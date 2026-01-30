@@ -1,0 +1,365 @@
+{
+  "metadata": {
+    "description": "Average streaming platforms per TV show/season by country",
+    "generated": "2026-01-12",
+    "source_files": [
+      "streaming_lookup_au.json",
+      "streaming_lookup_br.json",
+      "streaming_lookup_ca.json",
+      "streaming_lookup_de.json",
+      "streaming_lookup_es.json",
+      "streaming_lookup_fr.json",
+      "streaming_lookup_global.json",
+      "streaming_lookup_in.json",
+      "streaming_lookup_it.json",
+      "streaming_lookup_jp.json",
+      "streaming_lookup_kr.json",
+      "streaming_lookup_mx.json",
+      "streaming_lookup_nl.json",
+      "streaming_lookup_row.json",
+      "streaming_lookup_se.json",
+      "streaming_lookup_sg.json",
+      "streaming_lookup_gb.json",
+      "streaming_lookup_us.json"
+    ],
+    "total_countries": 18,
+    "total_title_country_combinations": 11416,
+    "updated": "2026-01-12",
+    "canonical_mapping_added": true
+  },
+  "summary": {
+    "simple_avg_platforms_per_title": 1.53,
+    "weighted_avg_platforms_per_title": 1.76,
+    "median_platforms_per_title": 1,
+    "mode_platforms_per_title": 1
+  },
+  "country_stats": {
+    "global": {
+      "country_code": "global",
+      "country_name": "Global",
+      "region": "Global",
+      "titles_analyzed": 2116,
+      "platforms_available": 19,
+      "avg_platforms_per_title": 2.77,
+      "min_platforms": 1,
+      "max_platforms": 11
+    },
+    "row": {
+      "country_code": "row",
+      "country_name": "Rest of World",
+      "region": "Global",
+      "titles_analyzed": 1300,
+      "platforms_available": 10,
+      "avg_platforms_per_title": 2.36,
+      "min_platforms": 1,
+      "max_platforms": 6
+    },
+    "us": {
+      "country_code": "us",
+      "country_name": "United States",
+      "region": "North America",
+      "titles_analyzed": 500,
+      "platforms_available": 11,
+      "avg_platforms_per_title": 1.97,
+      "min_platforms": 1,
+      "max_platforms": 7
+    },
+    "gb": {
+      "country_code": "gb",
+      "country_name": "United Kingdom",
+      "region": "Europe",
+      "titles_analyzed": 500,
+      "platforms_available": 8,
+      "avg_platforms_per_title": 1.7,
+      "min_platforms": 1,
+      "max_platforms": 5
+    },
+    "mx": {
+      "country_code": "mx",
+      "country_name": "Mexico",
+      "region": "Latin America",
+      "titles_analyzed": 500,
+      "platforms_available": 6,
+      "avg_platforms_per_title": 1.68,
+      "min_platforms": 1,
+      "max_platforms": 5
+    },
+    "au": {
+      "country_code": "au",
+      "country_name": "Australia",
+      "region": "Oceania",
+      "titles_analyzed": 500,
+      "platforms_available": 6,
+      "avg_platforms_per_title": 1.56,
+      "min_platforms": 1,
+      "max_platforms": 5
+    },
+    "de": {
+      "country_code": "de",
+      "country_name": "Germany",
+      "region": "Europe",
+      "titles_analyzed": 500,
+      "platforms_available": 6,
+      "avg_platforms_per_title": 1.55,
+      "min_platforms": 1,
+      "max_platforms": 4
+    },
+    "ca": {
+      "country_code": "ca",
+      "country_name": "Canada",
+      "region": "North America",
+      "titles_analyzed": 500,
+      "platforms_available": 6,
+      "avg_platforms_per_title": 1.54,
+      "min_platforms": 1,
+      "max_platforms": 4
+    },
+    "it": {
+      "country_code": "it",
+      "country_name": "Italy",
+      "region": "Europe",
+      "titles_analyzed": 500,
+      "platforms_available": 7,
+      "avg_platforms_per_title": 1.36,
+      "min_platforms": 1,
+      "max_platforms": 3
+    },
+    "fr": {
+      "country_code": "fr",
+      "country_name": "France",
+      "region": "Europe",
+      "titles_analyzed": 500,
+      "platforms_available": 6,
+      "avg_platforms_per_title": 1.31,
+      "min_platforms": 1,
+      "max_platforms": 4
+    },
+    "br": {
+      "country_code": "br",
+      "country_name": "Brazil",
+      "region": "Latin America",
+      "titles_analyzed": 500,
+      "platforms_available": 5,
+      "avg_platforms_per_title": 1.3,
+      "min_platforms": 1,
+      "max_platforms": 2
+    },
+    "se": {
+      "country_code": "se",
+      "country_name": "Sweden",
+      "region": "Europe",
+      "titles_analyzed": 500,
+      "platforms_available": 6,
+      "avg_platforms_per_title": 1.29,
+      "min_platforms": 1,
+      "max_platforms": 3
+    },
+    "es": {
+      "country_code": "es",
+      "country_name": "Spain",
+      "region": "Europe",
+      "titles_analyzed": 500,
+      "platforms_available": 5,
+      "avg_platforms_per_title": 1.28,
+      "min_platforms": 1,
+      "max_platforms": 3
+    },
+    "jp": {
+      "country_code": "jp",
+      "country_name": "Japan",
+      "region": "Asia",
+      "titles_analyzed": 500,
+      "platforms_available": 4,
+      "avg_platforms_per_title": 1.28,
+      "min_platforms": 1,
+      "max_platforms": 2
+    },
+    "in": {
+      "country_code": "in",
+      "country_name": "India",
+      "region": "Asia",
+      "titles_analyzed": 500,
+      "platforms_available": 3,
+      "avg_platforms_per_title": 1.21,
+      "min_platforms": 1,
+      "max_platforms": 2
+    },
+    "nl": {
+      "country_code": "nl",
+      "country_name": "Netherlands",
+      "region": "Europe",
+      "titles_analyzed": 500,
+      "platforms_available": 6,
+      "avg_platforms_per_title": 1.18,
+      "min_platforms": 1,
+      "max_platforms": 3
+    },
+    "kr": {
+      "country_code": "kr",
+      "country_name": "South Korea",
+      "region": "Asia",
+      "titles_analyzed": 500,
+      "platforms_available": 4,
+      "avg_platforms_per_title": 1.12,
+      "min_platforms": 1,
+      "max_platforms": 2
+    },
+    "sg": {
+      "country_code": "sg",
+      "country_name": "Singapore",
+      "region": "Asia",
+      "titles_analyzed": 500,
+      "platforms_available": 5,
+      "avg_platforms_per_title": 1.08,
+      "min_platforms": 1,
+      "max_platforms": 2
+    }
+  },
+  "distribution": {
+    "1": {
+      "count": 7103,
+      "percentage": 62.2,
+      "description": "Titles on exactly 1 platform"
+    },
+    "2": {
+      "count": 2303,
+      "percentage": 20.2,
+      "description": "Titles on exactly 2 platforms"
+    },
+    "3": {
+      "count": 823,
+      "percentage": 7.2,
+      "description": "Titles on exactly 3 platforms"
+    },
+    "4": {
+      "count": 503,
+      "percentage": 4.4,
+      "description": "Titles on exactly 4 platforms"
+    },
+    "5": {
+      "count": 390,
+      "percentage": 3.4,
+      "description": "Titles on exactly 5 platforms"
+    },
+    "6": {
+      "count": 167,
+      "percentage": 1.5,
+      "description": "Titles on exactly 6 platforms"
+    },
+    "7": {
+      "count": 67,
+      "percentage": 0.6,
+      "description": "Titles on exactly 7 platforms"
+    },
+    "8": {
+      "count": 36,
+      "percentage": 0.3,
+      "description": "Titles on exactly 8 platforms"
+    },
+    "9": {
+      "count": 14,
+      "percentage": 0.1,
+      "description": "Titles on exactly 9 platforms"
+    },
+    "10": {
+      "count": 7,
+      "percentage": 0.1,
+      "description": "Titles on exactly 10 platforms"
+    },
+    "11": {
+      "count": 3,
+      "percentage": 0.0,
+      "description": "Titles on exactly 11 platforms"
+    }
+  },
+  "lookup_by_country_code": {
+    "global": 2.77,
+    "row": 2.36,
+    "us": 1.97,
+    "gb": 1.7,
+    "mx": 1.68,
+    "au": 1.56,
+    "de": 1.55,
+    "ca": 1.54,
+    "it": 1.36,
+    "fr": 1.31,
+    "br": 1.3,
+    "se": 1.29,
+    "es": 1.28,
+    "jp": 1.28,
+    "in": 1.21,
+    "nl": 1.18,
+    "kr": 1.12,
+    "sg": 1.08
+  },
+  "lookup_canonical_mapping": {
+    "_description": "Maps short country codes to canonical platform names covered",
+    "platforms_covered": [
+      "netflix",
+      "prime",
+      "amazon",
+      "disney",
+      "hbo",
+      "max",
+      "hulu",
+      "peacock",
+      "paramount",
+      "apple",
+      "discovery",
+      "zee5",
+      "crave",
+      "now",
+      "stan",
+      "all4",
+      "iplayer",
+      "itvx",
+      "plutotv",
+      "tubi",
+      "wow"
+    ],
+    "canonical_names": [
+      "stan",
+      "wow_germany",
+      "pluto_tv",
+      "amazon_prime_video",
+      "apple_tv_plus",
+      "max_hbo",
+      "hulu",
+      "discovery_plus",
+      "now_tv",
+      "itvx",
+      "paramount_plus",
+      "zee5",
+      "disney_plus",
+      "crave",
+      "bbc_iplayer",
+      "channel4_all4",
+      "peacock",
+      "tubi",
+      "netflix"
+    ],
+    "short_to_canonical": {
+      "netflix": "netflix",
+      "prime": "amazon_prime_video",
+      "amazon": "amazon_prime_video",
+      "disney": "disney_plus",
+      "hbo": "max_hbo",
+      "max": "max_hbo",
+      "hulu": "hulu",
+      "peacock": "peacock",
+      "paramount": "paramount_plus",
+      "apple": "apple_tv_plus",
+      "discovery": "discovery_plus",
+      "zee5": "zee5",
+      "crave": "crave",
+      "now": "now_tv",
+      "stan": "stan",
+      "all4": "channel4_all4",
+      "iplayer": "bbc_iplayer",
+      "itvx": "itvx",
+      "plutotv": "pluto_tv",
+      "tubi": "tubi",
+      "wow": "wow_germany"
+    }
+  }
+}

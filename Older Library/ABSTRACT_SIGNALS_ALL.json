@@ -1,0 +1,3713 @@
+{
+  "platform_subscribers": {
+    "metadata": {
+      "source_file": "Streaming_Platform_Subscribers_2025.csv",
+      "rows": 30,
+      "columns": [
+        "Platform",
+        "Subscribers",
+        "Date Reported"
+      ],
+      "converted_date": "2026-01-12"
+    },
+    "data": [
+      {
+        "Platform": "Netflix",
+        "Subscribers": 301630000,
+        "Date Reported": "12/2024"
+      },
+      {
+        "Platform": "Amazon Prime",
+        "Subscribers": 200000000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "Disney+",
+        "Subscribers": 127800000,
+        "Date Reported": "06/2025"
+      },
+      {
+        "Platform": "HBO",
+        "Subscribers": 125700000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "Tencent Video",
+        "Subscribers": 117000000,
+        "Date Reported": "12/2024"
+      },
+      {
+        "Platform": "iQIYI",
+        "Subscribers": 101100000,
+        "Date Reported": "03/2024"
+      },
+      {
+        "Platform": "Paramount+",
+        "Subscribers": 77700000,
+        "Date Reported": "06/2025"
+      },
+      {
+        "Platform": "Hulu",
+        "Subscribers": 55500000,
+        "Date Reported": "06/2025"
+      },
+      {
+        "Platform": "Peacock",
+        "Subscribers": 41000000,
+        "Date Reported": "06/2025"
+      },
+      {
+        "Platform": "Hotstar",
+        "Subscribers": 35900000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "SonyLiv",
+        "Subscribers": 33300000,
+        "Date Reported": "12/2023"
+      },
+      {
+        "Platform": "Apple",
+        "Subscribers": 30000000,
+        "Date Reported": "12/2024"
+      },
+      {
+        "Platform": "CuriosityStream",
+        "Subscribers": 25000000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "ESPN",
+        "Subscribers": 24100000,
+        "Date Reported": "03/2025"
+      },
+      {
+        "Platform": "DAZN",
+        "Subscribers": 20000000,
+        "Date Reported": "12/2023"
+      },
+      {
+        "Platform": "Starz",
+        "Subscribers": 15900000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "Crunchyroll",
+        "Subscribers": 15000000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "MUBI",
+        "Subscribers": 12000000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "Viu",
+        "Subscribers": 11700000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "AMC+",
+        "Subscribers": 11600000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "JioCinema",
+        "Subscribers": 10000000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "KinoPoisk",
+        "Subscribers": 9800000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "Globoplay",
+        "Subscribers": 8000000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "Vix",
+        "Subscribers": 7000000,
+        "Date Reported": "12/2023"
+      },
+      {
+        "Platform": "Discovery Plus",
+        "Subscribers": 7000000,
+        "Date Reported": "09/2024"
+      },
+      {
+        "Platform": "RTL Plus",
+        "Subscribers": 6764000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "Zee5",
+        "Subscribers": 6500000,
+        "Date Reported": "12/2023"
+      },
+      {
+        "Platform": "Vii TV",
+        "Subscribers": 5300000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "Shahid",
+        "Subscribers": 5000000,
+        "Date Reported": "06/2024"
+      },
+      {
+        "Platform": "Eros Now",
+        "Subscribers": 5000000,
+        "Date Reported": "06/2024"
+      }
+    ]
+  },
+  "svod_subscribers_statistic_id1052770_": {
+    "metadata": {
+      "source_file": "statistic_id1052770_svod-subscriber-count-worldwide-2025-by-service.xlsx",
+      "sheets": [
+        "Overview",
+        "Data"
+      ],
+      "converted_date": "2026-01-12"
+    },
+    "data": {
+      "Overview": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Statistic as Excel data file",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of SVOD subscribers worldwide in 2025, by service (in millions)",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Access data",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": "Description"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": " As of December 2024, the total number of Netflix subscribers amounted to about\u00a0301.6 million, making it by far the most popular subscription video-on-demand service worldwide. Amazon Prime Video ranked second in the market, with an estimated 200 million users. American and Chinese SVOD services tended to have the highest numbers of subscribers overall. \n Why is Disney+ growing so fast? \n In 2018, The Walt Disney Company acquired 21st Century Fox, which also included the TV broadcaster Star India \u2013 the owner of India\u2019s most popular streaming platform Hotstar. Two years later, the media conglomerate launched the rebranded Disney Plus Hotstar in India and Indonesia. By 2026, the conversion of the preexisting platform will be rolled out to numerous other Asian countries. However, the number of Disney Plus subscribers decreased in the company's first two fiscal quarters of 2023 as Disney+ Hotstar, in particular, lost subscribers. In 2025, the Indian version of the platform was merged with JioCinema, forming JioHotstar. \n Leading VOD markets \n According to estimates, over-the-top TV revenue will reach 126 billion U.S. dollars in 2029, with subscription video-on-demand revenue accounting for the majority of that figure. It is further considered likely, that the United States and China will be the biggest markets. "
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": "Various sources; FlixPatrol",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Conducted by",
+          "Unnamed: 2": "Various sources",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Survey period",
+          "Unnamed: 2": "2025",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Region",
+          "Unnamed: 2": "Worldwide",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Type of survey",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of respondents",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Age group",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Special characteristics",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Note",
+          "Unnamed: 2": " * Estimate. ** Merger between Disney+ Hotstar and JioCinema. The source did not provide a date of publication. The date used here is the access date. ",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Published by",
+          "Unnamed: 2": "FlixPatrol",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication date",
+          "Unnamed: 2": "December 2025",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Original source",
+          "Unnamed: 2": "flixpatrol.com",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "ID",
+          "Unnamed: 2": "1052770",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        }
+      ],
+      "Data": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "SVOD subscriber count worldwide 2025, by service",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of SVOD subscribers worldwide in 2025, by service (in millions)",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Netflix (2024)",
+          "Unnamed: 2": 301.63
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Amazon Prime (2023)*",
+          "Unnamed: 2": 200.0
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Disney+ (2025)",
+          "Unnamed: 2": 131.6
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "HBO Max (2025)",
+          "Unnamed: 2": 128.0
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Tencent Video (2025)",
+          "Unnamed: 2": 114.0
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "iQIYI (2024)",
+          "Unnamed: 2": 101.1
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "JioHotstar (2025)**",
+          "Unnamed: 2": 100.0
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Paramount+ (2025)",
+          "Unnamed: 2": 79.1
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Hulu (2025)",
+          "Unnamed: 2": 64.1
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Peacock (2025)",
+          "Unnamed: 2": 41.0
+        }
+      ]
+    }
+  },
+  "svod_subscribers_statistic_id958094_n": {
+    "metadata": {
+      "source_file": "statistic_id958094_new-svod-subscribers-in-the-us-2022-2024-by-platform.xlsx",
+      "sheets": [
+        "Overview",
+        "Data"
+      ],
+      "converted_date": "2026-01-12"
+    },
+    "data": {
+      "Overview": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Statistic as Excel data file",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Share of new subscription video-on-demand subscribers in the United States from 1st quarter 2022 to 4th quarter 2024, by platform",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Access data",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": "Description"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": " In the fourth quarter of 2024, Amazon Prime Video gained the most new subscribers among subscription video-on-demand platforms in the United States, with a share of 16.3 percent. Paramount+ recorded the second-highest growth in new subscribers, followed by Hulu. "
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": "Kantar",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Conducted by",
+          "Unnamed: 2": "Kantar",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Survey period",
+          "Unnamed: 2": "Q1 2022 to Q4 2024",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Region",
+          "Unnamed: 2": "United States",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Type of survey",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of respondents",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Age group",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Special characteristics",
+          "Unnamed: 2": "excl. free ad-supported services; incl. activated bundle deals",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Note",
+          "Unnamed: 2": " The release date is the day of access. ",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Published by",
+          "Unnamed: 2": "Kantar",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication date",
+          "Unnamed: 2": "September 2025",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Original source",
+          "Unnamed: 2": "kantar.com",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "ID",
+          "Unnamed: 2": "958094",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        }
+      ],
+      "Data": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": null,
+          "Unnamed: 4": null,
+          "Unnamed: 5": null,
+          "Unnamed: 6": null,
+          "Unnamed: 7": null,
+          "Unnamed: 8": null,
+          "Unnamed: 9": null,
+          "Unnamed: 10": null,
+          "Unnamed: 11": null,
+          "Unnamed: 12": null,
+          "Unnamed: 13": null,
+          "Unnamed: 14": null,
+          "Unnamed: 15": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "New SVOD subscribers in the U.S. 2022-2024, by platform",
+          "Unnamed: 2": null,
+          "Unnamed: 3": null,
+          "Unnamed: 4": null,
+          "Unnamed: 5": null,
+          "Unnamed: 6": null,
+          "Unnamed: 7": null,
+          "Unnamed: 8": null,
+          "Unnamed: 9": null,
+          "Unnamed: 10": null,
+          "Unnamed: 11": null,
+          "Unnamed: 12": null,
+          "Unnamed: 13": null,
+          "Unnamed: 14": null,
+          "Unnamed: 15": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Share of new subscription video-on-demand subscribers in the United States from 1st quarter 2022 to 4th quarter 2024, by platform",
+          "Unnamed: 2": null,
+          "Unnamed: 3": null,
+          "Unnamed: 4": null,
+          "Unnamed: 5": null,
+          "Unnamed: 6": null,
+          "Unnamed: 7": null,
+          "Unnamed: 8": null,
+          "Unnamed: 9": null,
+          "Unnamed: 10": null,
+          "Unnamed: 11": null,
+          "Unnamed: 12": null,
+          "Unnamed: 13": null,
+          "Unnamed: 14": null,
+          "Unnamed: 15": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": "Prime Video",
+          "Unnamed: 3": "HBO Max",
+          "Unnamed: 4": "Disney+",
+          "Unnamed: 5": "Discovery+",
+          "Unnamed: 6": "Netflix",
+          "Unnamed: 7": "Hulu",
+          "Unnamed: 8": "Apple TV+",
+          "Unnamed: 9": "Paramount+",
+          "Unnamed: 10": "Peacock",
+          "Unnamed: 11": "ESPN+",
+          "Unnamed: 12": "Showtime",
+          "Unnamed: 13": "Britbox",
+          "Unnamed: 14": "Starzplay",
+          "Unnamed: 15": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q1 2022",
+          "Unnamed: 2": 13.1,
+          "Unnamed: 3": 12,
+          "Unnamed: 4": 8,
+          "Unnamed: 5": 6.7,
+          "Unnamed: 6": 6.3,
+          "Unnamed: 7": 10.2,
+          "Unnamed: 8": 5.3,
+          "Unnamed: 9": 13.7,
+          "Unnamed: 10": 7.6,
+          "Unnamed: 11": 4.3,
+          "Unnamed: 12": 2.8,
+          "Unnamed: 13": 1.6,
+          "Unnamed: 14": 2.3,
+          "Unnamed: 15": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q2 2022",
+          "Unnamed: 2": 16.1,
+          "Unnamed: 3": 9.2,
+          "Unnamed: 4": 11.7,
+          "Unnamed: 5": 4.9,
+          "Unnamed: 6": 5.1,
+          "Unnamed: 7": 11.2,
+          "Unnamed: 8": 8.4,
+          "Unnamed: 9": 9,
+          "Unnamed: 10": 4.7,
+          "Unnamed: 11": 3.4,
+          "Unnamed: 12": 3,
+          "Unnamed: 13": 1.4,
+          "Unnamed: 14": 4,
+          "Unnamed: 15": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q3 2022",
+          "Unnamed: 2": 17.7,
+          "Unnamed: 3": 7.3,
+          "Unnamed: 4": 8.1,
+          "Unnamed: 5": 5,
+          "Unnamed: 6": 6.6,
+          "Unnamed: 7": 9.5,
+          "Unnamed: 8": 6.8,
+          "Unnamed: 9": 16.5,
+          "Unnamed: 10": 8.3,
+          "Unnamed: 11": 2,
+          "Unnamed: 12": 2.6,
+          "Unnamed: 13": 2.2,
+          "Unnamed: 14": 2.8,
+          "Unnamed: 15": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q4 2022",
+          "Unnamed: 2": 22.1,
+          "Unnamed: 3": 9.8,
+          "Unnamed: 4": 6.5,
+          "Unnamed: 5": 3.5,
+          "Unnamed: 6": 5.4,
+          "Unnamed: 7": 7.7,
+          "Unnamed: 8": 5,
+          "Unnamed: 9": 12,
+          "Unnamed: 10": 15.6,
+          "Unnamed: 11": 1.6,
+          "Unnamed: 12": 2.5,
+          "Unnamed: 13": 1.5,
+          "Unnamed: 14": 0.8,
+          "Unnamed: 15": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q1 2023",
+          "Unnamed: 2": 20.4,
+          "Unnamed: 3": 9.8,
+          "Unnamed: 4": 5.9,
+          "Unnamed: 5": 3.2,
+          "Unnamed: 6": 6.3,
+          "Unnamed: 7": 5.5,
+          "Unnamed: 8": 7,
+          "Unnamed: 9": 19.8,
+          "Unnamed: 10": 9.9,
+          "Unnamed: 11": 2.7,
+          "Unnamed: 12": 1.6,
+          "Unnamed: 13": 1.4,
+          "Unnamed: 14": 1.3,
+          "Unnamed: 15": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q2 2023",
+          "Unnamed: 2": 12,
+          "Unnamed: 3": 7.8,
+          "Unnamed: 4": 6.7,
+          "Unnamed: 5": 5,
+          "Unnamed: 6": 7.3,
+          "Unnamed: 7": 8.3,
+          "Unnamed: 8": 9.8,
+          "Unnamed: 9": 15.9,
+          "Unnamed: 10": 8.3,
+          "Unnamed: 11": 4.6,
+          "Unnamed: 12": 6.1,
+          "Unnamed: 13": 2.9,
+          "Unnamed: 14": 4,
+          "Unnamed: 15": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q3 2023",
+          "Unnamed: 2": 12.4,
+          "Unnamed: 3": 6.4,
+          "Unnamed: 4": 6.1,
+          "Unnamed: 5": 3.6,
+          "Unnamed: 6": 8,
+          "Unnamed: 7": 11.1,
+          "Unnamed: 8": 10.8,
+          "Unnamed: 9": 16,
+          "Unnamed: 10": 7.8,
+          "Unnamed: 11": 4.2,
+          "Unnamed: 12": 4.3,
+          "Unnamed: 13": 2.2,
+          "Unnamed: 14": 4.6,
+          "Unnamed: 15": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q4 2023",
+          "Unnamed: 2": 11.5,
+          "Unnamed: 3": 7.7,
+          "Unnamed: 4": 7.2,
+          "Unnamed: 5": 2.3,
+          "Unnamed: 6": 9.5,
+          "Unnamed: 7": 14.6,
+          "Unnamed: 8": 8.6,
+          "Unnamed: 9": 12.8,
+          "Unnamed: 10": 9.6,
+          "Unnamed: 11": 3.9,
+          "Unnamed: 12": 3,
+          "Unnamed: 13": 3.2,
+          "Unnamed: 14": 4,
+          "Unnamed: 15": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q1 2024",
+          "Unnamed: 2": 11.8,
+          "Unnamed: 3": 5,
+          "Unnamed: 4": 6.8,
+          "Unnamed: 5": 2.8,
+          "Unnamed: 6": 9.2,
+          "Unnamed: 7": 10.4,
+          "Unnamed: 8": 10.7,
+          "Unnamed: 9": 15.1,
+          "Unnamed: 10": 13.4,
+          "Unnamed: 11": 3.5,
+          "Unnamed: 12": 4,
+          "Unnamed: 13": 3.1,
+          "Unnamed: 14": 2.4,
+          "Unnamed: 15": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q2 2024",
+          "Unnamed: 2": 11.9,
+          "Unnamed: 3": 7,
+          "Unnamed: 4": 5.8,
+          "Unnamed: 5": 4.7,
+          "Unnamed: 6": 11.4,
+          "Unnamed: 7": 9.9,
+          "Unnamed: 8": 10.6,
+          "Unnamed: 9": 11.7,
+          "Unnamed: 10": 8.1,
+          "Unnamed: 11": 5.4,
+          "Unnamed: 12": 4.3,
+          "Unnamed: 13": 2.8,
+          "Unnamed: 14": 4,
+          "Unnamed: 15": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q3 2024",
+          "Unnamed: 2": 15.6,
+          "Unnamed: 3": 5.4,
+          "Unnamed: 4": 5.4,
+          "Unnamed: 5": 3.6,
+          "Unnamed: 6": 8.4,
+          "Unnamed: 7": 10.8,
+          "Unnamed: 8": 6.3,
+          "Unnamed: 9": 15,
+          "Unnamed: 10": 13.4,
+          "Unnamed: 11": 4.1,
+          "Unnamed: 12": 3.8,
+          "Unnamed: 13": 3.3,
+          "Unnamed: 14": 2.9,
+          "Unnamed: 15": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q4 2024",
+          "Unnamed: 2": 16.3,
+          "Unnamed: 3": 8,
+          "Unnamed: 4": 7.1,
+          "Unnamed: 5": 2.6,
+          "Unnamed: 6": 8.8,
+          "Unnamed: 7": 10.9,
+          "Unnamed: 8": 8.9,
+          "Unnamed: 9": 13.3,
+          "Unnamed: 10": 8.7,
+          "Unnamed: 11": 3.9,
+          "Unnamed: 12": 3.7,
+          "Unnamed: 13": 2.2,
+          "Unnamed: 14": 3.4,
+          "Unnamed: 15": "in %"
+        }
+      ]
+    }
+  },
+  "ott_market_statistic_id1207843_": {
+    "metadata": {
+      "source_file": "statistic_id1207843_number-of-users-of-ott-video-worldwide-2021-2030.xlsx",
+      "sheets": [
+        "Overview",
+        "Data"
+      ],
+      "converted_date": "2026-01-12"
+    },
+    "data": {
+      "Overview": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Statistic as Excel data file",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of users of OTT video worldwide from 2021 to 2030 (in millions)",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Access data",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": "Description"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": "The global number of users in the 'OTT Video' segment of the media market was forecast to continuously increase between 2025 and 2030 by in total 73.9 million users (+18.5 percent). After the ninth consecutive increasing year, the number of users is estimated to reach 473.39 million users and therefore a new peak in 2030. Notably, the number of users of the 'OTT Video' segment of the media market was continuously increasing over the past years.\n\nFind further information concerning revenue in Thailand and user penetration worldwide .\n\n The Statista Market Insights cover a broad range of additional markets."
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": "Statista Advertising & Media Insights; Statista",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Conducted by",
+          "Unnamed: 2": "Statista Advertising & Media Insights",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Survey period",
+          "Unnamed: 2": "2021 to 2030",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Region",
+          "Unnamed: 2": "Worldwide",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Type of survey",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of respondents",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Age group",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Special characteristics",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Note",
+          "Unnamed: 2": "Data provided by Statista Market Insights are estimates. Definition: OTT Video refers to a digital media distribution model where users can access and watch video content at their convenience, usually through an online platform or service. With VoD, users have the flexibility to choose what content they want to watch, when they want to watch it, and how they want to consume it. This allows users to stream or download video content on demand, without the need for traditional broadcasting schedules or physical media. VoD platforms typically offer a wide range of content, including movies, TV shows, documentaries, and other video content, which can be accessed and viewed instantly or stored for later viewing. VoD has become increasingly popular in recent years, offering convenience, flexibility, and a personalized viewing experience for users. Structure: The market consists of several markets, namely Video Streaming (SVoD), which is streaming on a subscription basis, Pay-per-View (TVoD), which is paying for digital video content and watch it online, Video Downloads (EST), which is the download of digital video content and OTT Video Advertising, which is the advertising in video streaming. Additional Information: The market comprises revenues, users, average revenue per user, and penetration rates. Revenues are generated through purchases and subscriptions. Market numbers for OTT Video can also be found in the video-on-demand market. Key players in the market are companies, such as Netflix, Amazon or Disney+.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Published by",
+          "Unnamed: 2": "Statista",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication date",
+          "Unnamed: 2": "June 2025",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Original source",
+          "Unnamed: 2": "Statista Market Insights",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "ID",
+          "Unnamed: 2": "1207843",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        }
+      ],
+      "Data": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of users of OTT video worldwide 2021-2030",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of users of OTT video worldwide from 2021 to 2030 (in millions)",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2021",
+          "Unnamed: 2": 303.29
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2022",
+          "Unnamed: 2": 311.56
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2023",
+          "Unnamed: 2": 346.91
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2024",
+          "Unnamed: 2": 375.9
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2025",
+          "Unnamed: 2": 399.45
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2026",
+          "Unnamed: 2": 418.84
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2027",
+          "Unnamed: 2": 434.59
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2028",
+          "Unnamed: 2": 447.52
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2029",
+          "Unnamed: 2": 460.46
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2030",
+          "Unnamed: 2": 473.39
+        }
+      ]
+    }
+  },
+  "ott_market_statistic_id1207877_": {
+    "metadata": {
+      "source_file": "statistic_id1207877_penetration-rate-of-ott-video-worldwide-2020-2030.xlsx",
+      "sheets": [
+        "Overview",
+        "Data"
+      ],
+      "converted_date": "2026-01-12"
+    },
+    "data": {
+      "Overview": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Statistic as Excel data file",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Penetration rate of the OTT video market worldwide from 2020 to 2030",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Access data",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": "Description"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": " The global penetration rate in the 'OTT Video' segment of the media market was forecast to continuously increase between 2025 and 2030 by in total 0.7 percentage points. After the tenth consecutive increasing year, the penetration rate is estimated to reach 5.83 percent and therefore a new peak in 2030. Notably, the penetration rate of the 'OTT Video' segment of the media market was continuously increasing over the past years.\n\nFind further information concerning revenue in Thailand and number of users worldwide .\n\nThe Statista Market Insights cover a broad range of additional markets. "
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": "Statista Advertising & Media Insights; Statista",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Conducted by",
+          "Unnamed: 2": "Statista Advertising & Media Insights",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Survey period",
+          "Unnamed: 2": "2020 to 2030",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Region",
+          "Unnamed: 2": "Worldwide",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Type of survey",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of respondents",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Age group",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Special characteristics",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Note",
+          "Unnamed: 2": "Data provided by Statista Market Insights are estimates. Definition: OTT Video refers to a digital media distribution model where users can access and watch video content at their convenience, usually through an online platform or service. With VoD, users have the flexibility to choose what content they want to watch, when they want to watch it, and how they want to consume it. This allows users to stream or download video content on demand, without the need for traditional broadcasting schedules or physical media. VoD platforms typically offer a wide range of content, including movies, TV shows, documentaries, and other video content, which can be accessed and viewed instantly or stored for later viewing. VoD has become increasingly popular in recent years, offering convenience, flexibility, and a personalized viewing experience for users. Structure: The market consists of several markets, namely Video Streaming (SVoD), which is streaming on a subscription basis, Pay-per-View (TVoD), which is paying for digital video content and watch it online, Video Downloads (EST), which is the download of digital video content and OTT Video Advertising, which is the advertising in video streaming. Additional Information: The market comprises revenues, users, average revenue per user, and penetration rates. Revenues are generated through purchases and subscriptions. Market numbers for OTT Video can also be found in the video-on-demand market. Key players in the market are companies, such as Netflix, Amazon or Disney+.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Published by",
+          "Unnamed: 2": "Statista",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication date",
+          "Unnamed: 2": "June 2025",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Original source",
+          "Unnamed: 2": "Statista Market Insights",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "ID",
+          "Unnamed: 2": "1207877",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        }
+      ],
+      "Data": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN,
+          "Unnamed: 3": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Penetration rate of OTT video worldwide 2020-2030",
+          "Unnamed: 2": NaN,
+          "Unnamed: 3": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Penetration rate of the OTT video market worldwide from 2020 to 2030",
+          "Unnamed: 2": NaN,
+          "Unnamed: 3": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN,
+          "Unnamed: 3": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2020",
+          "Unnamed: 2": 3.54,
+          "Unnamed: 3": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2021",
+          "Unnamed: 2": 4.01,
+          "Unnamed: 3": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2022",
+          "Unnamed: 2": 4.09,
+          "Unnamed: 3": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2023",
+          "Unnamed: 2": 4.51,
+          "Unnamed: 3": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2024",
+          "Unnamed: 2": 4.85,
+          "Unnamed: 3": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2025",
+          "Unnamed: 2": 5.11,
+          "Unnamed: 3": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2026",
+          "Unnamed: 2": 5.32,
+          "Unnamed: 3": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2027",
+          "Unnamed: 2": 5.48,
+          "Unnamed: 3": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2028",
+          "Unnamed: 2": 5.59,
+          "Unnamed: 3": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2029",
+          "Unnamed: 2": 5.71,
+          "Unnamed: 3": "in %"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2030",
+          "Unnamed: 2": 5.83,
+          "Unnamed: 3": "in %"
+        }
+      ]
+    }
+  },
+  "ott_market_statistic_id1435799_": {
+    "metadata": {
+      "source_file": "statistic_id1435799_revenue-of-the-ott-video-market-worldwide-2020-2030.xlsx",
+      "sheets": [
+        "Overview",
+        "Data"
+      ],
+      "converted_date": "2026-01-12"
+    },
+    "data": {
+      "Overview": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Statistic as Excel data file",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Revenue of the over-the-top (OTT) video market worldwide from 2020 to 2030 (in billion U.S. dollars)",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Access data",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": "Description"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": "The global revenue in the 'OTT Video' segment of the media market was forecast to continuously increase between 2025 and 2030 by in total 123 billion U.S. dollars (+35.77 percent). After the tenth consecutive increasing year, the revenue is estimated to reach 466.82 billion U.S. dollars and therefore a new peak in 2030. Notably, the revenue of the 'OTT Video' segment of the media market was continuously increasing over the past years.\n\nFind further information concerning the number of users in the 'TV & Video' segment of the media market in India and the number of users in the 'TV & Video' segment of the media market in the United States .\n\n The Statista Market Insights cover a broad range of additional markets."
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": "Statista; Statista Market Insights",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Conducted by",
+          "Unnamed: 2": "Statista Market Insights",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Survey period",
+          "Unnamed: 2": "2020 to 2030",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Region",
+          "Unnamed: 2": "Worldwide",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Type of survey",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of respondents",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Age group",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Special characteristics",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Note",
+          "Unnamed: 2": "Data provided by Statista Market Insights are estimates. Definition: OTT Video refers to a digital media distribution model where users can access and watch video content at their convenience, usually through an online platform or service. With VoD, users have the flexibility to choose what content they want to watch, when they want to watch it, and how they want to consume it. This allows users to stream or download video content on demand, without the need for traditional broadcasting schedules or physical media. VoD platforms typically offer a wide range of content, including movies, TV shows, documentaries, and other video content, which can be accessed and viewed instantly or stored for later viewing. VoD has become increasingly popular in recent years, offering convenience, flexibility, and a personalized viewing experience for users. Structure: The market consists of several markets, namely Video Streaming (SVoD), which is streaming on a subscription basis, Pay-per-View (TVoD), which is paying for digital video content and watch it online, Video Downloads (EST), which is the download of digital video content and OTT Video Advertising, which is the advertising in video streaming. Additional Information: The market comprises revenues, users, average revenue per user, and penetration rates. Revenues are generated through purchases and subscriptions. Market numbers for OTT Video can also be found in the video-on-demand market. Key players in the market are companies, such as Netflix, Amazon or Disney+.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Published by",
+          "Unnamed: 2": "Statista Market Insights",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication date",
+          "Unnamed: 2": "June 2025",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Original source",
+          "Unnamed: 2": "Statista Market Insights",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "ID",
+          "Unnamed: 2": "1435799",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        }
+      ],
+      "Data": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Revenue of the OTT video market worldwide 2020-2030",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Revenue of the over-the-top (OTT) video market worldwide from 2020 to 2030 (in billion U.S. dollars)",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2020",
+          "Unnamed: 2": 179.29
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2021",
+          "Unnamed: 2": 236.0
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2022",
+          "Unnamed: 2": 254.47
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2023",
+          "Unnamed: 2": 285.1
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2024",
+          "Unnamed: 2": 316.4
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2025",
+          "Unnamed: 2": 343.82
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2026",
+          "Unnamed: 2": 370.17
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2027",
+          "Unnamed: 2": 395.3
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2028",
+          "Unnamed: 2": 419.76
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2029",
+          "Unnamed: 2": 443.29
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "2030",
+          "Unnamed: 2": 466.82
+        }
+      ]
+    }
+  },
+  "ott_market_statistic_id483076_o": {
+    "metadata": {
+      "source_file": "statistic_id483076_ott-tv-and-video-revenue-worldwide-2029-by-source.xlsx",
+      "sheets": [
+        "Overview",
+        "Data"
+      ],
+      "converted_date": "2026-01-12"
+    },
+    "data": {
+      "Overview": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Statistic as Excel data file",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Over-the-top (OTT) TV and video revenue worldwide in 2029, by source and region (in billion U.S. dollars)",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Access data",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": "Description"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": " Data on the global over-the-top TV and video revenue worldwide revealed that SVOD revenue will reach a value of over 126 billion U.S. dollars in 2029, remaining the largest video streaming segment. However, the ad-supported streaming market is likely to grow faster than SVOD in the years to come, and is forecast to generate 69.3 billion U.S. dollars in revenue in 2029. "
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": "Digital TV Research",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Conducted by",
+          "Unnamed: 2": "Digital TV Research",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Survey period",
+          "Unnamed: 2": "2023",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Region",
+          "Unnamed: 2": "Worldwide",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Type of survey",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of respondents",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Age group",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Special characteristics",
+          "Unnamed: 2": "forecast",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Note",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Published by",
+          "Unnamed: 2": "Digital TV Research",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication date",
+          "Unnamed: 2": "September 2023",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Original source",
+          "Unnamed: 2": "digitaltvresearch.com",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "ID",
+          "Unnamed: 2": "483076",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        }
+      ],
+      "Data": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "OTT TV and video revenue worldwide 2029, by source",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Over-the-top (OTT) TV and video revenue worldwide in 2029, by source and region (in billion U.S. dollars)",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "U.S. SVOD",
+          "Unnamed: 2": 54.6
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "U.S. AVOD",
+          "Unnamed: 2": 21.6
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "China SVOD",
+          "Unnamed: 2": 9.6
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "China AVOD",
+          "Unnamed: 2": 7.4
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Other SVOD",
+          "Unnamed: 2": 62.5
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Other AVOD",
+          "Unnamed: 2": 40.3
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Rental",
+          "Unnamed: 2": 9.7
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "DTO",
+          "Unnamed: 2": 9.2
+        }
+      ]
+    }
+  },
+  "platform_financials": {
+    "metadata": {
+      "description": "Platform Financial Results Q4 2025",
+      "version": "2025-Q4",
+      "generated_from": "platform_financials_q4_2025.csv",
+      "generated_date": "2026-01-12"
+    },
+    "platforms": {
+      "netflix": {
+        "Q3_2025": {
+          "revenue_billion_usd": 11.51,
+          "yoy_growth_pct": 17,
+          "operating_margin_pct": 28.2,
+          "profit_billion_usd": 2.55,
+          "eps_usd": 5.87,
+          "fcf_billion_usd": 2.66,
+          "subscribers_million": 310,
+          "source": "MacroTrends/HollywoodReporter",
+          "last_updated": "2025-10"
+        },
+        "Q4_2025_forecast": {
+          "revenue_billion_usd": 11.96,
+          "yoy_growth_pct": 17,
+          "operating_margin_pct": 23.9,
+          "subscribers_million": 310,
+          "source": "Netflix Guidance",
+          "last_updated": "2025-10"
+        },
+        "FY_2025_forecast": {
+          "revenue_billion_usd": 45.1,
+          "yoy_growth_pct": 16,
+          "operating_margin_pct": 29.0,
+          "source": "Netflix Guidance",
+          "last_updated": "2025-10"
+        }
+      },
+      "disney": {
+        "Q4_FY25": {
+          "revenue_billion_usd": 22.46,
+          "yoy_growth_pct": 0,
+          "profit_billion_usd": 1.11,
+          "profit_note": "adjusted",
+          "dtc_subscribers_million": 196,
+          "dtc_note": "D+/Hulu combined",
+          "source": "Variety",
+          "last_updated": "2025-11"
+        },
+        "FY25": {
+          "revenue_billion_usd": 94.43,
+          "yoy_growth_pct": 3,
+          "source": "Variety",
+          "last_updated": "2025-11"
+        },
+        "DTC_Q4_FY25": {
+          "operating_margin_pct": 5.3,
+          "source": "Variety",
+          "last_updated": "2025-11"
+        },
+        "FY26_guidance": {
+          "operating_margin_target_pct": 10.0,
+          "dtc_subscribers_million": 196,
+          "source": "Disney",
+          "last_updated": "2025-11"
+        }
+      }
+    },
+    "key_metrics": {
+      "netflix_q3_eps": 5.87,
+      "netflix_fy25_revenue": 45.1,
+      "disney_dtc_margin_q4": 5.3,
+      "disney_fy26_margin_target": 10.0
+    }
+  },
+  "seasonal_patterns": {
+    "metadata": {
+      "description": "Seasonal Viewing Patterns 2025",
+      "version": "2025",
+      "generated_from": "seasonal_viewing_patterns_2025.csv",
+      "generated_date": "2026-01-12"
+    },
+    "holiday_viewing": {
+      "thanksgiving_week": {
+        "viewing_increase_pct": 11,
+        "comparison": "vs non-holiday weeks",
+        "source": "Samsung",
+        "last_updated": "2025"
+      },
+      "christmas_week": {
+        "viewing_increase_pct": 19,
+        "comparison": "vs non-holiday weeks",
+        "source": "Samsung",
+        "last_updated": "2025"
+      },
+      "holiday_season": {
+        "household_participation_pct": 91,
+        "activity": "watch holiday programming",
+        "avg_holiday_content_hours": 21,
+        "content_types": "movies/TV/music specials",
+        "source": "Comcast",
+        "last_updated": "2025"
+      }
+    },
+    "seasonal_patterns": {
+      "winter_months": {
+        "viewing_level": "higher",
+        "reason": "people indoors more",
+        "source": "nScreenMedia"
+      },
+      "summer_months": {
+        "viewing_level": "lower",
+        "reason": "sunnier weather",
+        "source": "nScreenMedia"
+      }
+    },
+    "netflix_sub_growth_cycle": {
+      "Q4_Oct_Dec": {
+        "growth": "peak",
+        "source": "nScreenMedia"
+      },
+      "Q1_Jan_Mar": {
+        "growth": "peak",
+        "source": "nScreenMedia"
+      },
+      "Q2_Apr_Jun": {
+        "growth": "plummet",
+        "source": "nScreenMedia"
+      },
+      "Q3_Jul_Sep": {
+        "growth": "low/recovery",
+        "source": "nScreenMedia"
+      }
+    },
+    "counter_trends": {
+      "summer_ctv_ad_supported": {
+        "trend": "increase",
+        "notes": "counter to linear TV decline",
+        "source": "MNTN Research",
+        "last_updated": "2025"
+      }
+    },
+    "binge_timing": {
+      "most_popular_time": "Sunday Afternoon",
+      "weekend_evening_share_pct": 19.5,
+      "weekend_days": "Fri/Sat/Sun evenings",
+      "source": "SSOAR Study",
+      "last_updated": "2025"
+    },
+    "key_insights": {
+      "peak_viewing_period": "Christmas week (+19%)",
+      "peak_sub_growth": "Q4 and Q1",
+      "lowest_sub_growth": "Q2 (Apr-Jun)",
+      "binge_peak_day": "Sunday afternoon"
+    }
+  },
+  "genre_performance": {
+    "metadata": {
+      "description": "Genre Performance Metrics 2025",
+      "version": "2025",
+      "generated_from": "genre_performance_2025.csv",
+      "generated_date": "2026-01-12",
+      "total_records": 13
+    },
+    "genres": {
+      "drama": {
+        "preference_rank": {
+          "value": "1-2",
+          "region": "US",
+          "title_example": "Grey's Anatomy (38B mins)",
+          "source": "Statista/Nielsen"
+        },
+        "binge_frequency": {
+          "value": "most binged",
+          "platform": "all",
+          "source": "Gitnux"
+        },
+        "netflix_h1_2025": [
+          {
+            "title": "Adolescence",
+            "views_millions": 145,
+            "rank": 1
+          },
+          {
+            "title": "Zero Day",
+            "views_millions": 61
+          },
+          {
+            "title": "American Primeval",
+            "views_millions": 47
+          }
+        ]
+      },
+      "comedy": {
+        "preference_rank": {
+          "value": "1-2",
+          "region": "US",
+          "title_example": "Running Point (41M views)",
+          "source": "Statista/Netflix"
+        },
+        "netflix_h1_2025": [
+          {
+            "title": "Running Point S1",
+            "views_millions": 41
+          },
+          {
+            "title": "The Four Seasons S1",
+            "views_millions": 39
+          }
+        ]
+      },
+      "sci_fi_action": {
+        "viewing_minutes": {
+          "value_billions": 11.95,
+          "platform": "Prime Video",
+          "title_example": "Fallout",
+          "source": "Nielsen ARTEY",
+          "year": "2024"
+        }
+      },
+      "international_drama": {
+        "netflix_h1_2025": [
+          {
+            "title": "The Gardener (Spain)",
+            "views_millions": 34
+          }
+        ]
+      },
+      "docuseries_crime": {
+        "binge_rate": {
+          "value": "higher",
+          "comparison": "vs comedy/other drama",
+          "source": "Samba TV",
+          "year": "2024"
+        }
+      },
+      "non_english": {
+        "share_of_viewing": {
+          "value_pct": 33,
+          "note": "plus",
+          "platform": "Netflix",
+          "title_example": "Squid Game (231M views)",
+          "source": "Netflix"
+        }
+      },
+      "anime": {
+        "completion_rate": {
+          "value_pct": 90,
+          "platform": "all",
+          "notes": "stickiest genre",
+          "source": "Gitnux"
+        }
+      }
+    },
+    "key_insights": {
+      "top_genres_us": [
+        "drama",
+        "comedy"
+      ],
+      "highest_binge_rate": "docuseries_crime",
+      "highest_completion_rate": {
+        "genre": "anime",
+        "rate_pct": 90
+      },
+      "non_english_share": {
+        "platform": "Netflix",
+        "share_pct": 33
+      },
+      "top_netflix_h1_2025": {
+        "title": "Adolescence",
+        "views_millions": 145
+      }
+    }
+  },
+  "churn_retention": {
+    "metadata": {
+      "description": "Churn & Retention Metrics 2025",
+      "version": "2025",
+      "generated_from": "churn_retention_2025.csv",
+      "generated_date": "2026-01-12"
+    },
+    "by_platform": {
+      "netflix": {
+        "churn_rate_pct": 2.3,
+        "retention_note": "lowest in industry",
+        "return_rate_6mo_pct": 50,
+        "return_rate_12mo_pct": 61,
+        "source": "Recurly/Churnkey",
+        "last_updated": "2025"
+      },
+      "hulu": {
+        "churn_rate_pct": 4.1,
+        "tier": "premium",
+        "source": "Antenna",
+        "last_updated": "2025-Q1"
+      },
+      "disney_plus": {
+        "churn_rate_pct": 4.1,
+        "tier": "premium",
+        "source": "Antenna",
+        "last_updated": "2025-Q1"
+      },
+      "prime_video": {
+        "churn_rate_pct": 5.0,
+        "notes": "increased Q1 2025",
+        "source": "Kantar",
+        "last_updated": "2025-Q2"
+      },
+      "specialty_platforms": {
+        "churn_rate": "higher",
+        "examples": "Starz etc",
+        "source": "Churnkey",
+        "last_updated": "2025"
+      }
+    },
+    "industry_benchmarks": {
+      "industry_average": {
+        "churn_rate_pct": 5.5,
+        "trend": "up from 2% in 2019",
+        "return_rate_6mo_pct": 34,
+        "source": "MNTN Research",
+        "last_updated": "2025"
+      },
+      "premium_svod_avg": {
+        "churn_rate_pct": 5.0,
+        "since": "Jan 2023",
+        "source": "Antenna",
+        "last_updated": "2025"
+      }
+    },
+    "bundle_retention": {
+      "disney_hulu_max_bundle": {
+        "retention_at_3mo_pct": 80,
+        "source": "Deadline",
+        "last_updated": "2025"
+      }
+    },
+    "churn_demographics": {
+      "serial_churners": {
+        "share_of_us_audience_pct": 23,
+        "definition": "3+ cancels in 2 years",
+        "source": "BroadbandTVNews",
+        "last_updated": "2025"
+      },
+      "gen_z_millennial": {
+        "cancelled_in_6mo_pct": 50,
+        "notes": "50%+ cancelled in past 6 months",
+        "source": "Kantar",
+        "last_updated": "2025-Q2"
+      },
+      "cost_driven": {
+        "cite_high_costs_pct": 45,
+        "source": "Kantar",
+        "last_updated": "2025"
+      }
+    },
+    "key_insights": {
+      "lowest_churn": {
+        "platform": "Netflix",
+        "rate_pct": 2.3
+      },
+      "industry_churn_increase": "From 2% (2019) to 5.5% (2025)",
+      "bundle_effect": "80% retention at 3 months for D+/Hulu/Max bundle",
+      "serial_churners": "23% of US audience cancel 3+ times in 2 years",
+      "top_churn_reason": "Cost (45%)"
+    }
+  },
+  "viewer_demographics": {
+    "metadata": {
+      "description": "Viewer Demographics by Platform 2025",
+      "version": "2025",
+      "generated_from": "viewer_demographics_2025.csv",
+      "generated_date": "2026-01-12"
+    },
+    "by_platform": {
+      "hulu": {
+        "by_age": {
+          "18-29": 72,
+          "30-49": 60,
+          "50-64": 48,
+          "65+": 29
+        },
+        "source": "Pew Research"
+      },
+      "prime_video": {
+        "by_age": {
+          "18-29": 67,
+          "30-49": 78,
+          "50-64": 70,
+          "65+": 50
+        },
+        "notes": "30-49 is highest segment",
+        "source": "Pew Research"
+      },
+      "netflix": {
+        "by_age": {
+          "millennials_share_pct": 41
+        },
+        "notes": "Millennials drive 41% of base",
+        "source": "Netflix Stats"
+      },
+      "youtube": {
+        "by_age": {
+          "25-34": 95,
+          "75+": 51
+        },
+        "by_gender": {
+          "male": 55,
+          "female": 45
+        },
+        "notes": "25-34 highest penetration, 75+ lowest",
+        "source": "99firms"
+      },
+      "twitch": {
+        "by_age": {
+          "25-34": 52,
+          "18-24": 22.3
+        },
+        "by_gender": {
+          "male": 65,
+          "female": 35
+        },
+        "notes": "25-34 largest segment, female growing",
+        "source": "PlayerCounter"
+      }
+    },
+    "industry_wide": {
+      "all_streaming": {
+        "age_35_plus_pct": 58,
+        "notes": "majority of streamers",
+        "source": "Nielsen"
+      },
+      "ctv_viewers": {
+        "avg_hh_income_usd": 80000,
+        "comparison": "vs $71k general population",
+        "source": "MNTN Research"
+      },
+      "us_streaming_ethnicity": {
+        "white": 60,
+        "black": 17,
+        "hispanic": 17,
+        "asian": 4,
+        "source": "Nielsen"
+      }
+    },
+    "key_insights": {
+      "prime_video_sweet_spot": "30-49 age group (78%)",
+      "hulu_skews_young": "72% of 18-29 use Hulu",
+      "ctv_affluent": "CTV viewers avg $80k HH income vs $71k general",
+      "streaming_majority_older": "58% of streamers are 35+"
+    }
+  },
+  "social_engagement": {
+    "metadata": {
+      "description": "Social Media Engagement Metrics for Content",
+      "version": "2025",
+      "generated_date": "2026-01-12"
+    },
+    "platform_benchmarks": {
+      "tiktok": {
+        "engagement_rate_pct": 5.0,
+        "notes": "outperforms Instagram/YouTube"
+      },
+      "instagram": {
+        "engagement_rate_pct": 3.6
+      },
+      "youtube": {
+        "engagement_rate_pct": 3.4
+      },
+      "x_twitter": {
+        "monthly_users_millions": 500
+      },
+      "youtube_shorts": {
+        "max_duration_minutes": 3
+      }
+    },
+    "viral_case_studies": {
+      "squid_game": {
+        "tiktok_hashtag_views_billions": 44,
+        "viral_clip_views_millions": 128,
+        "brand_lift_pct": 7800
+      },
+      "jung_hoyeon": {
+        "follower_growth_millions": 23.8
+      },
+      "premier_league": {
+        "x_mentions_millions": 582.7
+      }
+    },
+    "key_insights": {
+      "highest_engagement_platform": {
+        "platform": "TikTok",
+        "rate_pct": 5.0
+      },
+      "largest_hashtag": {
+        "title": "Squid Game",
+        "views_billions": 44
+      },
+      "largest_brand_lift": {
+        "brand": "Vans",
+        "lift_pct": 7800
+      }
+    }
+  },
+  "ad_market_ad_tier_vs_premium_2": {
+    "metadata": {
+      "description": "Ad-Tier vs Premium Subscriber Distribution 2025",
+      "version": "2025",
+      "generated_from": "ad_tier_vs_premium_2025.csv",
+      "generated_date": "2026-01-12"
+    },
+    "platforms": {
+      "netflix": {
+        "us_households": {
+          "ad_tier_pct": 45,
+          "premium_pct": 55,
+          "growth_trend": "up from 34% in 2024",
+          "source": "Comscore",
+          "last_updated": "2025-10"
+        },
+        "new_signups_2025": {
+          "ad_tier_pct": 50,
+          "premium_pct": 50,
+          "growth_trend": "up from 40% in 2024",
+          "source": "ScreenRant",
+          "last_updated": "2025"
+        },
+        "us_subscribers": {
+          "ad_tier_pct": 24,
+          "premium_pct": 76,
+          "source": "Ampere",
+          "last_updated": "2025-01"
+        },
+        "global": {
+          "ad_tier_mau_millions": 190,
+          "source": "Netflix",
+          "last_updated": "2025-11"
+        }
+      },
+      "disney_plus": {
+        "us_subscribers": {
+          "ad_tier_pct": 14,
+          "premium_pct": 86,
+          "source": "Ampere",
+          "last_updated": "2025-01"
+        },
+        "estimate": {
+          "ad_tier_pct": "30-36",
+          "premium_pct": "64-70",
+          "notes": "varies by market",
+          "source": "CrispIdea",
+          "last_updated": "2025"
+        }
+      },
+      "disney_combined": {
+        "ad_tier_mau_millions": 164,
+        "platforms": "D+/Hulu/ESPN+",
+        "source": "Disney",
+        "last_updated": "2025"
+      },
+      "paramount_plus": {
+        "essential_tier": {
+          "ad_tier_pct": 60,
+          "premium_pct": 40,
+          "segment": "new subscribers Q1 2025",
+          "source": "Antenna",
+          "last_updated": "2025-Q1"
+        }
+      },
+      "max": {
+        "domestic": {
+          "ad_tier_pct": 50,
+          "premium_pct": 50,
+          "source": "Antenna",
+          "last_updated": "2025"
+        }
+      }
+    },
+    "industry_totals": {
+      "all_svod": {
+        "ad_tier_pct": 46,
+        "premium_pct": 54,
+        "source": "Deadline",
+        "last_updated": "2025"
+      },
+      "net_adds_past_9_quarters": {
+        "ad_tier_pct": 71,
+        "premium_pct": 29,
+        "source": "Deadline",
+        "last_updated": "2025"
+      },
+      "gross_adds_q1_2025": {
+        "ad_tier_pct": 57,
+        "premium_pct": 43,
+        "source": "Antenna",
+        "last_updated": "2025-Q1"
+      }
+    },
+    "key_insights": {
+      "ad_tier_dominant_growth": "71% of net adds over past 9 quarters are ad-tier",
+      "netflix_ad_tier_growth": "45% of US households (up from 34% in 2024)",
+      "paramount_ad_tier_leader": "60% of new subs choose Essential (ad) tier"
+    }
+  },
+  "ad_market_creative_metadata_ta": {
+    "metadata": {
+      "description": "Creative Metadata & Talent Rankings",
+      "version": "2025",
+      "generated_date": "2026-01-12"
+    },
+    "talent_rankings": [
+      {
+        "rank": 1,
+        "name": "Isabela Merced",
+        "title": "The Last of Us / Superman",
+        "platform": "HBO/DC",
+        "notes": "#1 Most Popular Star 2025"
+      },
+      {
+        "rank": 2,
+        "name": "Aimee Lou Wood",
+        "title": "The White Lotus",
+        "platform": "HBO",
+        "breakout": true,
+        "notes": "#1 Breakout Star 2025"
+      },
+      {
+        "rank": 3,
+        "name": "Walton Goggins",
+        "title": "Fallout / The White Lotus",
+        "platform": "Prime Video/HBO",
+        "notes": "Emmy-nominated"
+      },
+      {
+        "rank": 4,
+        "name": "David Corenswet",
+        "title": "Superman",
+        "platform": "DC",
+        "breakout": true
+      },
+      {
+        "rank": 5,
+        "name": "Sydney Chandler",
+        "title": "Alien: Earth",
+        "platform": "FX",
+        "breakout": true
+      },
+      {
+        "rank": 6,
+        "name": "Britt Lower",
+        "title": "Severance",
+        "platform": "Apple TV+",
+        "breakout": true,
+        "notes": "Emmy winner"
+      },
+      {
+        "rank": 7,
+        "name": "Vanessa Kirby",
+        "title": "Fantastic Four",
+        "platform": "Marvel"
+      },
+      {
+        "rank": 8,
+        "name": "Matthew Goode",
+        "title": "Dept. Q",
+        "platform": "Netflix",
+        "notes": "#1 global Netflix series"
+      },
+      {
+        "rank": 9,
+        "name": "Jacob Elordi",
+        "title": "Frankenstein",
+        "platform": "Netflix"
+      },
+      {
+        "rank": 10,
+        "name": "Charlie Hunnam",
+        "title": "Ed Gein Series",
+        "platform": "Netflix"
+      }
+    ],
+    "breakout_stars_2025": [
+      "Aimee Lou Wood",
+      "David Corenswet",
+      "Sydney Chandler",
+      "Britt Lower"
+    ]
+  },
+  "ad_market_ctv_ad_spend_2025_20": {
+    "metadata": {
+      "description": "CTV Ad Spend 2025-2029 Projections",
+      "version": "2025-2029",
+      "generated_from": "ctv_ad_spend_2025_2026.csv",
+      "generated_date": "2026-01-12"
+    },
+    "us_market": {
+      "2025": {
+        "ctv_ad_spend_billion_usd": 33.0,
+        "yoy_growth_pct": 16.8,
+        "streaming_ad_revenue_billion_usd": 17.0,
+        "source": "eMarketer/StreamTVInsider",
+        "last_updated": "2025"
+      },
+      "2026": {
+        "ctv_ad_spend_billion_usd": 38.0,
+        "yoy_growth_pct": 14.0,
+        "source": "eMarketer",
+        "last_updated": "2025"
+      },
+      "2029": {
+        "ctv_ad_spend_billion_usd": 51.0,
+        "yoy_growth_pct": 11.0,
+        "source": "eMarketer",
+        "last_updated": "2025"
+      }
+    },
+    "global_market": {
+      "2025": {
+        "ctv_ad_spend_billion_usd": 43.9,
+        "yoy_growth_pct": 15.2,
+        "streaming_tv_share_of_total_tv_pct": 26.2,
+        "source": "WPP Media",
+        "last_updated": "2025"
+      },
+      "2026": {
+        "ctv_ad_spend_billion_usd": 50.5,
+        "yoy_growth_pct": 15.1,
+        "streaming_tv_share_of_total_tv_pct": 29.6,
+        "source": "WPP Media",
+        "last_updated": "2025"
+      }
+    },
+    "retail_media_ctv": {
+      "2025": {
+        "spend_billion_usd": 4.99,
+        "source": "eMarketer"
+      },
+      "2028": {
+        "spend_billion_usd": 10.28,
+        "source": "eMarketer"
+      }
+    },
+    "key_insights": {
+      "us_2025_spend": "$33B",
+      "us_2029_projection": "$51B",
+      "global_streaming_share_2026": "29.6% of total TV ad spend",
+      "retail_media_growth": "2x growth from $4.99B (2025) to $10.28B (2028)"
+    }
+  },
+  "ad_market_ctv_platform_ad_shar": {
+    "metadata": {
+      "description": "CTV Platform Ad Revenue Share Forecast 2026",
+      "version": "2026-forecast",
+      "generated_from": "ctv_platform_ad_share_2026.csv",
+      "generated_date": "2026-01-12"
+    },
+    "platforms": {
+      "youtube": {
+        "ctv_ad_share_pct": 12.0,
+        "ad_revenue_billion_usd": 9.21,
+        "source": "eMarketer",
+        "last_updated": "2026-forecast"
+      },
+      "amazon": {
+        "ctv_ad_share_pct": 10.0,
+        "share_note": "10%+",
+        "properties": "Prime Video/Fire TV/Twitch/Freevee",
+        "source": "eMarketer",
+        "last_updated": "2026-forecast"
+      },
+      "disney_combined": {
+        "ctv_ad_share_pct": 10.8,
+        "platforms": "Hulu + Disney+ + ESPN",
+        "source": "eMarketer",
+        "last_updated": "2026-forecast"
+      }
+    },
+    "market_concentration": {
+      "top_3_combined_pct": 33.0,
+      "platforms": [
+        "YouTube",
+        "Amazon",
+        "Disney"
+      ],
+      "source": "eMarketer",
+      "last_updated": "2026-forecast"
+    },
+    "rankings": [
+      {
+        "rank": 1,
+        "platform": "YouTube",
+        "share_pct": 12.0,
+        "revenue_billion_usd": 9.21
+      },
+      {
+        "rank": 2,
+        "platform": "Disney Combined",
+        "share_pct": 10.8
+      },
+      {
+        "rank": 3,
+        "platform": "Amazon",
+        "share_pct": 10.0
+      }
+    ],
+    "key_insights": {
+      "market_leader": {
+        "platform": "YouTube",
+        "share_pct": 12.0
+      },
+      "top_3_control": "33% of CTV ad market",
+      "youtube_revenue": "$9.21B in CTV ad revenue"
+    }
+  },
+  "ad_market_statistic_id1311306_": {
+    "metadata": {
+      "source_file": "statistic_id1311306_leading-media-and-ad-agency-groups-worldwide-h1-2024-by-new-business-value.xlsx",
+      "sheets": [
+        "Overview",
+        "Data"
+      ],
+      "converted_date": "2026-01-12"
+    },
+    "data": {
+      "Overview": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Statistic as Excel data file",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Leading media and advertising agency groups worldwide during 1st half 2024, by new business value (in billion U.S. dollars)",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Access data",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": "Description"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": " It was calculated that Omnicom Media was the leading media group based on new business value worldwide during the first half of 2024, having gained 5.3 billion U.S. dollars from both retained and new clients. Publicis Media followed with 2.4 billion dollars in new business value, while GroupM rounded out the top three with 1.3 billion. "
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": "COMvergence; Media in Canada",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Conducted by",
+          "Unnamed: 2": "COMvergence",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Survey period",
+          "Unnamed: 2": "H1 2024",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Region",
+          "Unnamed: 2": "Worldwide",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Type of survey",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of respondents",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Age group",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Special characteristics",
+          "Unnamed: 2": "including retentions",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Note",
+          "Unnamed: 2": "Total new business value = wins+ retentions-losses",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Published by",
+          "Unnamed: 2": "Media in Canada",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication date",
+          "Unnamed: 2": "September 2024",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Original source",
+          "Unnamed: 2": "mediaincanada.com",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "ID",
+          "Unnamed: 2": "1311306",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        }
+      ],
+      "Data": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Leading media and ad agency groups worldwide H1 2024, by new business value",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Leading media and advertising agency groups worldwide during 1st half 2024, by new business value (in billion U.S. dollars)",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Omnicom Media Group",
+          "Unnamed: 2": 5300.0
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publicis Media",
+          "Unnamed: 2": 2400.0
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "GroupM",
+          "Unnamed: 2": 1300.0
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Havas Media Network",
+          "Unnamed: 2": 275.0
+        }
+      ]
+    }
+  },
+  "ad_market_statistic_id829495_f": {
+    "metadata": {
+      "source_file": "statistic_id829495_facebook-ads-cpm-worldwide-2025-by-country.xlsx",
+      "sheets": [
+        "Overview",
+        "Data"
+      ],
+      "converted_date": "2026-01-12"
+    },
+    "data": {
+      "Overview": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Statistic as Excel data file",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Cost-per-mille (CPM) of Facebook ads in selected countries worldwide as of February 2025 (in U.S. dollars)",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Access data",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": "Description"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": " Among the countries presented in the dataset, Facebook\u2019s highest advertising cost-per-mille (CPM) was in the United States, valued at\u00a021 U.S. dollars. For comparison, the lowest CPM,\u00a02.6 U.S. dollars, was recorded in India.\u00a0\n\n What are other Facebook advertising costs and metrics? \n\nCost-per-click (CPC) is another popular metric when it comes to advertising on the social platform. Globally, the average CPC on Facebook stood at 63 cents at the end of 2024.\u00a0This means that campaigns aiming at app installs, lead generation and product catalog sales are the most expensive, whereas campaigns targeting post engagement, messages and video views are on the opposite side of the spectrum. \n\n How does Facebook compare with other social media among marketers? \n\nThe majority of marketers indicate that Facebook is the most important social platform for their business , with 44 percent of respondents using the platform, compared to 21 percent on LinkedIn. However, with recent data breaches, Facebook has seen some decrease in growth. Its position is still strong enough that marketers increase their spending on the social network. However, Instagram seems to be overtaking the older platform, and more industry professionals are planning to increase investments in the photo sharing platform than in Facebook . "
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": "Business of Apps; Lebesgue",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Conducted by",
+          "Unnamed: 2": "Business of Apps",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Survey period",
+          "Unnamed: 2": "2025",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Region",
+          "Unnamed: 2": "Worldwide",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Type of survey",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of respondents",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Age group",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Special characteristics",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Note",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Published by",
+          "Unnamed: 2": "Business of Apps",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication date",
+          "Unnamed: 2": "February 2025",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Original source",
+          "Unnamed: 2": "businessofapps.com",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "ID",
+          "Unnamed: 2": "829495",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        }
+      ],
+      "Data": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Facebook ads CPM worldwide 2025, by country",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Cost-per-mille (CPM) of Facebook ads in selected countries worldwide as of February 2025 (in U.S. dollars)",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "United States",
+          "Unnamed: 2": 21.0
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Canada",
+          "Unnamed: 2": 14.03
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Ireland",
+          "Unnamed: 2": 11.08
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Australia",
+          "Unnamed: 2": 11.04
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "United Kingdom",
+          "Unnamed: 2": 10.31
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Germany",
+          "Unnamed: 2": 10.05
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Sweden",
+          "Unnamed: 2": 9.03
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Singapore",
+          "Unnamed: 2": 8.23
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "France",
+          "Unnamed: 2": 8.05
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Japan",
+          "Unnamed: 2": 6.74
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Mexico",
+          "Unnamed: 2": 5.26
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "India",
+          "Unnamed: 2": 2.6
+        }
+      ]
+    }
+  },
+  "ad_market_statistic_id873631_s": {
+    "metadata": {
+      "source_file": "statistic_id873631_social-media-ads-cpm-worldwide-2024-2025.xlsx",
+      "sheets": [
+        "Overview",
+        "Data"
+      ],
+      "converted_date": "2026-01-12"
+    },
+    "data": {
+      "Overview": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Statistic as Excel data file",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Social media advertising cost-per-mille (CPM) worldwide from 1st quarter 2024 to 1st quarter 2025 (in U.S. dollars)",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Access data",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": "Description"
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": " The cost-per-mille of advertising on social media was 5.48 U.S. dollars in the fourth quarter of 2024. In other words, advertisers had to pay this much to have their ads viewed by a thousand potential customers. Social media CPM is usually higher in the final quarters of each year. The surge in costs is prompted by increased demand for advertising space during pre-Christmas time, as brands compete for a share of the typically high consumer spending.\u00a0\n\n Is social media advertising profitable? \n\nAccording to recent calculations, social media impression numbers have improved year-on-year by close to 20 percent, which means that more and more advertising is viewed by social network users. However, this is mainly true for more passive types of ads such as video or stories. When it comes to traditional forms of advertising on social media the situation is reversed \u2013 clicks and clickthrough rates are decreasing . It might be because of this ever-changing environment that global marketers are divided on whether or not they are able to measure social media marketing ROI . "
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Source",
+          "Unnamed: 2": "Skai",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Conducted by",
+          "Unnamed: 2": "Skai",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Survey period",
+          "Unnamed: 2": "Q1 2024 to Q1 2025",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Region",
+          "Unnamed: 2": "Worldwide",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Type of survey",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Number of respondents",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Age group",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Special characteristics",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Note",
+          "Unnamed: 2": "n.a.",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication",
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": null,
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Published by",
+          "Unnamed: 2": "Skai",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Publication date",
+          "Unnamed: 2": "April 2025",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Original source",
+          "Unnamed: 2": "Quarterly Trends Report Q1 2025, page 18",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "ID",
+          "Unnamed: 2": "873631",
+          "Unnamed: 3": NaN,
+          "Unnamed: 4": null
+        }
+      ],
+      "Data": [
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Social media ads CPM worldwide 2024-2025",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Social media advertising cost-per-mille (CPM) worldwide from 1st quarter 2024 to 1st quarter 2025 (in U.S. dollars)",
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": null,
+          "Unnamed: 2": NaN
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q1 2024",
+          "Unnamed: 2": 4.16
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q2 2024",
+          "Unnamed: 2": 4.29
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q3 2024",
+          "Unnamed: 2": 4.54
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q4 2024",
+          "Unnamed: 2": 5.48
+        },
+        {
+          "Unnamed: 0": NaN,
+          "Unnamed: 1": "Q1 2025",
+          "Unnamed: 2": 4.37
+        }
+      ]
+    }
+  },
+  "streaming_share": {
+    "metadata": {
+      "source_file": "streaming_share_aug2025.csv",
+      "rows": 10,
+      "columns": [
+        "Service",
+        "Share (%)"
+      ],
+      "converted_date": "2026-01-12"
+    },
+    "data": [
+      {
+        "Service": "YouTube",
+        "Share (%)": 13.1
+      },
+      {
+        "Service": "Netflix",
+        "Share (%)": 8.7
+      },
+      {
+        "Service": "Disney",
+        "Share (%)": 4.6
+      },
+      {
+        "Service": "Prime Video",
+        "Share (%)": 3.9
+      },
+      {
+        "Service": "Roku Channel",
+        "Share (%)": 2.8
+      },
+      {
+        "Service": "Tubi",
+        "Share (%)": 2.2
+      },
+      {
+        "Service": "Paramount",
+        "Share (%)": 2.0
+      },
+      {
+        "Service": "Warner Bros. Discovery",
+        "Share (%)": 1.4
+      },
+      {
+        "Service": "Peacock",
+        "Share (%)": 1.4
+      },
+      {
+        "Service": "All others",
+        "Share (%)": 6.4
+      }
+    ]
+  },
+  "content_lifecycle": {
+    "metadata": {
+      "description": "Content Lifecycle & Distribution Windows",
+      "version": "2025",
+      "generated_date": "2026-01-12"
+    },
+    "windows": {
+      "theatrical": {
+        "order": 1,
+        "duration_days": "30-45",
+        "revenue_model": "Box Office",
+        "notes": "down from 90 days"
+      },
+      "pvod": {
+        "order": 2,
+        "duration_days": "17-31",
+        "revenue_model": "Transactional"
+      },
+      "tvod": {
+        "order": 3,
+        "revenue_model": "Transactional",
+        "notes": "Highest revenue per transaction"
+      },
+      "svod_first": {
+        "order": 4,
+        "revenue_model": "Subscription",
+        "notes": "First streaming window exclusive"
+      },
+      "svod_second": {
+        "order": 5,
+        "duration_days": "365+",
+        "revenue_model": "Subscription"
+      },
+      "avod": {
+        "order": 6,
+        "revenue_model": "Advertising"
+      },
+      "fast": {
+        "order": 7,
+        "revenue_model": "Advertising",
+        "notes": "Free ad-supported TV channels"
+      },
+      "basic_cable": {
+        "order": 8,
+        "revenue_model": "License Fee"
+      },
+      "pay_tv": {
+        "order": 9,
+        "revenue_model": "License Fee"
+      }
+    },
+    "special_models": {
+      "hybrid_svod_avod": {
+        "examples": [
+          "Hulu",
+          "Max",
+          "Prime"
+        ],
+        "revenue_model": "Both"
+      },
+      "dynamic_windowing": {
+        "notes": "Real-time pivot based on performance"
+      }
+    },
+    "key_insights": {
+      "theatrical_compression": "Down from 90 to 30-45 days",
+      "hybrid_trend": "Major platforms now offer both SVOD and AVOD tiers"
+    }
+  },
+  "fresh_crypto_rank_mean": 3.0,
+  "fresh_crypto_rank_max": 5.0,
+  "fresh_events_value_mean": 1.0,
+  "fresh_events_value_max": 1.0,
+  "fresh_events_confidence_mean": 1.0,
+  "fresh_events_confidence_max": 1.0,
+  "fresh_financial_value_mean": 1.0,
+  "fresh_financial_value_max": 1.0,
+  "fresh_financial_confidence_mean": 0.9,
+  "fresh_financial_confidence_max": 0.9,
+  "fresh_holiday_calendar_holiday_impact_mean": 0.6892857142857143,
+  "fresh_holiday_calendar_holiday_impact_max": 0.95,
+  "fresh_holidays_value_mean": 1.0,
+  "fresh_holidays_value_max": 1.0,
+  "fresh_holidays_confidence_mean": 1.0,
+  "fresh_holidays_confidence_max": 1.0,
+  "fresh_market_movers_rank_mean": 4.666666666666667,
+  "fresh_market_movers_rank_max": 10.0,
+  "fresh_school_breaks_break_impact_mean": 0.4727272727272727,
+  "fresh_school_breaks_break_impact_max": 0.6,
+  "fresh_twitter_trends_woeid_mean": 8280703.411764706,
+  "fresh_twitter_trends_woeid_max": 23424977.0,
+  "fresh_twitter_trends_rank_mean": 11.911764705882353,
+  "fresh_twitter_trends_rank_max": 24.0,
+  "fresh_twitter_trends_tweet_volume_mean": 233558.82352941178,
+  "fresh_twitter_trends_tweet_volume_max": 1000000.0,
+  "fresh_twitter_trends_streaming_relevance_mean": 0.022058823529411766,
+  "fresh_twitter_trends_streaming_relevance_max": 0.5,
+  "fresh_twitter_trends_volume_normalized_mean": 0.23355882352941176,
+  "fresh_twitter_trends_volume_normalized_max": 1.0,
+  "fresh_weather_value_mean": 6.974496644295301,
+  "fresh_weather_value_max": 29.2,
+  "fresh_weather_confidence_mean": 0.95,
+  "fresh_weather_confidence_max": 0.95,
+  "fresh_weather_data_lat_mean": 42.03762499999999,
+  "fresh_weather_data_lat_max": 51.5074,
+  "fresh_weather_data_lon_mean": -70.00182499999998,
+  "fresh_weather_data_lon_max": -0.1278,
+  "fresh_weather_data_tavg_celsius_mean": 2.5964285714285715,
+  "fresh_weather_data_tavg_celsius_max": 16.0,
+  "fresh_weather_data_tmin_celsius_mean": -0.5142857142857143,
+  "fresh_weather_data_tmin_celsius_max": 13.5,
+  "fresh_weather_data_tmax_celsius_mean": 5.3999999999999995,
+  "fresh_weather_data_tmax_celsius_max": 20.0,
+  "fresh_weather_data_precipitation_mm_mean": 1.4142857142857144,
+  "fresh_weather_data_precipitation_mm_max": 24.1,
+  "fresh_weather_data_wind_speed_kmh_mean": 12.424999999999999,
+  "fresh_weather_data_wind_speed_kmh_max": 19.1,
+  "fresh_weather_data_pressure_hpa_mean": 1014.3499999999998,
+  "fresh_weather_data_pressure_hpa_max": 1019.6,
+  "fresh_weather_data_weather_impact_score_mean": 0.6418365546218486,
+  "fresh_weather_data_weather_impact_score_max": 0.7023999999999999,
+  "_platform_weights_lookup": {},
+  "_genre_weights_lookup": {
+    "metadata": 1.0,
+    "genres": 1.0,
+    "key_insights": 1.0
+  },
+  "_seasonal_multipliers": {
+    "metadata": {
+      "description": "Seasonal Viewing Patterns 2025",
+      "version": "2025",
+      "generated_from": "seasonal_viewing_patterns_2025.csv",
+      "generated_date": "2026-01-12"
+    },
+    "holiday_viewing": {
+      "thanksgiving_week": {
+        "viewing_increase_pct": 11,
+        "comparison": "vs non-holiday weeks",
+        "source": "Samsung",
+        "last_updated": "2025"
+      },
+      "christmas_week": {
+        "viewing_increase_pct": 19,
+        "comparison": "vs non-holiday weeks",
+        "source": "Samsung",
+        "last_updated": "2025"
+      },
+      "holiday_season": {
+        "household_participation_pct": 91,
+        "activity": "watch holiday programming",
+        "avg_holiday_content_hours": 21,
+        "content_types": "movies/TV/music specials",
+        "source": "Comcast",
+        "last_updated": "2025"
+      }
+    },
+    "seasonal_patterns": {
+      "winter_months": {
+        "viewing_level": "higher",
+        "reason": "people indoors more",
+        "source": "nScreenMedia"
+      },
+      "summer_months": {
+        "viewing_level": "lower",
+        "reason": "sunnier weather",
+        "source": "nScreenMedia"
+      }
+    },
+    "netflix_sub_growth_cycle": {
+      "Q4_Oct_Dec": {
+        "growth": "peak",
+        "source": "nScreenMedia"
+      },
+      "Q1_Jan_Mar": {
+        "growth": "peak",
+        "source": "nScreenMedia"
+      },
+      "Q2_Apr_Jun": {
+        "growth": "plummet",
+        "source": "nScreenMedia"
+      },
+      "Q3_Jul_Sep": {
+        "growth": "low/recovery",
+        "source": "nScreenMedia"
+      }
+    },
+    "counter_trends": {
+      "summer_ctv_ad_supported": {
+        "trend": "increase",
+        "notes": "counter to linear TV decline",
+        "source": "MNTN Research",
+        "last_updated": "2025"
+      }
+    },
+    "binge_timing": {
+      "most_popular_time": "Sunday Afternoon",
+      "weekend_evening_share_pct": 19.5,
+      "weekend_days": "Fri/Sat/Sun evenings",
+      "source": "SSOAR Study",
+      "last_updated": "2025"
+    },
+    "key_insights": {
+      "peak_viewing_period": "Christmas week (+19%)",
+      "peak_sub_growth": "Q4 and Q1",
+      "lowest_sub_growth": "Q2 (Apr-Jun)",
+      "binge_peak_day": "Sunday afternoon"
+    }
+  }
+}

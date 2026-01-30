@@ -1,0 +1,247 @@
+{
+  "_metadata": {
+    "name": "NETFLIX_H2_QUARTERLY_WEIGHTS",
+    "version": "2.0.0",
+    "created": "2026-01-21",
+    "updated": "2026-01-21",
+    "purpose": "Lookup table for parsing Netflix H2 (Jul-Dec) reports into Q3/Q4 quarterly allocations",
+    "source_components": [
+      "Country_Weighting_Components/01_country_weights.json",
+      "Country_Weighting_Components/02_regional_aggregates.json",
+      "Country_Weighting_Components/03_platform_multipliers.json",
+      "Country_Weighting_Components/04_temporal_modifiers.json",
+      "Country_Weighting_Components/05_content_origin_adjustments.json",
+      "Country_Weighting_Components/06_platform_financials_Q4_2025.json",
+      "Country_Weighting_Components/07_platform_availability.json",
+      "Country_Weighting_Components/08_market_data.json"
+    ],
+    "schema_alignment": "SCHEMA_V25.00.json - countries_22",
+    "algorithm": "ALGO-80"
+  },
+
+  "report_info": {
+    "period": "H2",
+    "months": ["July", "August", "September", "October", "November", "December"],
+    "quarters_output": ["Q3", "Q4"],
+    "q3_months": ["July", "August", "September"],
+    "q4_months": ["October", "November", "December"]
+  },
+
+  "quarterly_split_weights": {
+    "_description": "Split H2 6-month total into Q3 and Q4",
+    "_source": "04_temporal_modifiers.json",
+    "_rationale": "Based on Q3 modifier 0.98, Q4 modifier 1.04 - normalized to sum=1.0",
+    "Q3": 0.485,
+    "Q4": 0.515,
+    "validation_sum": 1.0
+  },
+
+  "temporal_modifiers": {
+    "_source": "04_temporal_modifiers.json",
+    "quarterly": {
+      "Q1": {"modifier": 1.04, "rationale": "Post-holiday engagement, winter viewing"},
+      "Q2": {"modifier": 0.94, "rationale": "Spring decline, outdoor activities"},
+      "Q3": {"modifier": 0.98, "rationale": "Summer slump with late-quarter recovery"},
+      "Q4": {"modifier": 1.04, "rationale": "Holiday peak, Thanksgiving +11%, Christmas +19%"}
+    },
+    "half_yearly": {
+      "H1": {"modifier": 0.99},
+      "H2": {"modifier": 1.01}
+    },
+    "monthly_indices": {
+      "July": 0.95, "August": 0.97, "September": 1.00,
+      "October": 1.02, "November": 1.04, "December": 1.10
+    }
+  },
+
+  "hours_to_views": {
+    "_description": "Netflix reports Hours Viewed - convert to Views using avg view duration",
+    "_source": "WatchTime_to_Views_Config.json",
+    "use_views_if_available": true,
+    "avg_view_duration_minutes": 15,
+    "avg_view_duration_hours": 0.25,
+    "multiplier": 4,
+    "formula": "views = hours_viewed * 4 (since avg_view_duration = 15 min = 0.25 hrs)",
+    "formula_alternative": "views = hours_viewed / 0.25",
+    "example": "100 hours viewed * 4 = 400 views"
+  },
+
+  "country_weights_22": {
+    "_source": "01_country_weights.json",
+    "_total": 100.0,
+    "_description": "22 countries aligned with SCHEMA_V25.00",
+
+    "us": {"weight": 36.0, "region": "north_america", "confidence": "high"},
+    "cn": {"weight": 12.0, "region": "asia_pacific", "confidence": "high", "netflix_blocked": true},
+    "in": {"weight": 8.0, "region": "asia_pacific", "confidence": "medium"},
+    "gb": {"weight": 6.0, "region": "europe", "confidence": "high"},
+    "br": {"weight": 5.0, "region": "latin_america", "confidence": "medium"},
+    "de": {"weight": 4.5, "region": "europe", "confidence": "medium"},
+    "jp": {"weight": 4.0, "region": "asia_pacific", "confidence": "medium"},
+    "fr": {"weight": 3.5, "region": "europe", "confidence": "medium"},
+    "ca": {"weight": 3.3, "region": "north_america", "confidence": "medium"},
+    "mx": {"weight": 3.0, "region": "latin_america", "confidence": "medium"},
+    "au": {"weight": 2.5, "region": "oceania", "confidence": "medium"},
+    "es": {"weight": 2.0, "region": "europe", "confidence": "medium"},
+    "it": {"weight": 2.0, "region": "europe", "confidence": "medium"},
+    "kr": {"weight": 1.8, "region": "asia_pacific", "confidence": "medium"},
+    "ru": {"weight": 1.5, "region": "europe", "confidence": "low", "netflix_blocked": true},
+    "tr": {"weight": 1.2, "region": "europe", "confidence": "medium"},
+    "nl": {"weight": 1.0, "region": "europe", "confidence": "medium"},
+    "se": {"weight": 0.7, "region": "europe", "confidence": "high"},
+    "ie": {"weight": 0.6, "region": "europe", "confidence": "medium"},
+    "sg": {"weight": 0.5, "region": "asia_pacific", "confidence": "medium"},
+    "hk": {"weight": 0.4, "region": "asia_pacific", "confidence": "medium"},
+    "row": {"weight": 0.5, "region": "mixed", "confidence": "low"}
+  },
+
+  "flat_country_weights": {
+    "us": 36.0, "cn": 12.0, "in": 8.0, "gb": 6.0, "br": 5.0,
+    "de": 4.5, "jp": 4.0, "fr": 3.5, "ca": 3.3, "mx": 3.0,
+    "au": 2.5, "es": 2.0, "it": 2.0, "kr": 1.8, "ru": 1.5,
+    "tr": 1.2, "nl": 1.0, "se": 0.7, "ie": 0.6, "sg": 0.5,
+    "hk": 0.4, "row": 0.5
+  },
+
+  "netflix_platform_multipliers": {
+    "_source": "03_platform_multipliers.json",
+    "_description": "Netflix-specific country adjustments (0.0 = blocked)",
+    "us": 1.05, "ca": 1.05, "gb": 1.10, "de": 1.00, "fr": 1.00,
+    "in": 0.85, "cn": 0.0, "ru": 0.0, "jp": 0.90, "kr": 1.15,
+    "br": 1.10, "mx": 1.05, "au": 1.05, "es": 1.00, "it": 1.00,
+    "nl": 1.00, "se": 1.00, "sg": 1.00, "hk": 1.00, "ie": 1.05,
+    "tr": 0.95, "row": 1.00
+  },
+
+  "netflix_blocked_countries": ["cn", "ru"],
+
+  "netflix_adjusted_weights": {
+    "_description": "Country weights after applying Netflix multipliers and redistributing blocked countries",
+    "_methodology": "base_weight * netflix_multiplier, then normalized to 100%",
+    "us": 43.56, "in": 7.83, "gb": 7.60, "br": 6.34, "de": 5.19,
+    "jp": 4.15, "fr": 4.03, "ca": 3.99, "mx": 3.63, "au": 3.02,
+    "es": 2.30, "it": 2.30, "kr": 2.39, "tr": 1.31, "nl": 1.15,
+    "se": 0.81, "ie": 0.73, "sg": 0.58, "hk": 0.46, "row": 0.58
+  },
+
+  "regional_aggregates": {
+    "_source": "02_regional_aggregates.json",
+    "north_america": {
+      "weight_percent": 39.3,
+      "countries": ["us", "ca"],
+      "netflix_Q4_revenue_B": 5.34,
+      "netflix_share_pct": 44.3
+    },
+    "europe": {
+      "weight_percent": 21.5,
+      "countries": ["gb", "de", "fr", "es", "it", "nl", "se", "ie", "ru", "tr"],
+      "netflix_Q4_revenue_B": 3.87,
+      "netflix_share_pct": 32.1
+    },
+    "asia_pacific": {
+      "weight_percent": 26.7,
+      "countries": ["cn", "in", "jp", "kr", "sg", "hk"],
+      "netflix_Q4_revenue_B": 1.42,
+      "netflix_share_pct": 11.8
+    },
+    "latin_america": {
+      "weight_percent": 8.0,
+      "countries": ["br", "mx"],
+      "netflix_Q4_revenue_B": 1.41,
+      "netflix_share_pct": 11.7
+    },
+    "oceania": {
+      "weight_percent": 2.5,
+      "countries": ["au"]
+    },
+    "rest_of_world": {
+      "weight_percent": 0.5,
+      "countries": ["row"]
+    }
+  },
+
+  "hemisphere_quarterly_modifiers": {
+    "_description": "Adjust views based on hemisphere seasonality",
+
+    "northern": {
+      "countries": ["us", "gb", "de", "fr", "ca", "jp", "kr", "nl", "se", "es", "it", "mx", "in", "ie", "tr", "hk", "sg"],
+      "Q3": 0.98,
+      "Q4": 1.04,
+      "_note": "Q3 is summer (lower viewing), Q4 is fall/winter (higher)"
+    },
+
+    "southern": {
+      "countries": ["au", "br"],
+      "Q3": 1.04,
+      "Q4": 0.98,
+      "_note": "Reversed seasons - Q3 is winter, Q4 is summer"
+    }
+  },
+
+  "content_origin_adjustments": {
+    "_source": "05_content_origin_adjustments.json",
+    "_description": "Weight adjustments based on content origin/genre",
+    "_usage": "adjusted_weight = base_weight * content_origin_adjustment[type][country]",
+
+    "k_drama": {
+      "kr": 2.5, "jp": 1.3, "us": 1.2, "sg": 1.2, "hk": 1.2, "in": 1.0, "default": 1.0
+    },
+    "anime": {
+      "jp": 3.0, "us": 1.5, "br": 1.3, "mx": 1.2, "fr": 1.2, "de": 1.1, "default": 1.0
+    },
+    "bollywood": {
+      "in": 4.0, "gb": 1.5, "us": 1.2, "ca": 1.3, "au": 1.2, "sg": 1.3, "default": 0.8
+    },
+    "telenovela": {
+      "mx": 3.0, "br": 2.5, "es": 1.8, "us": 1.3, "default": 0.9
+    },
+    "british_drama": {
+      "gb": 2.5, "au": 1.5, "us": 1.3, "ca": 1.2, "ie": 1.4, "default": 1.0
+    },
+    "turkish_drama": {
+      "tr": 4.0, "es": 1.5, "br": 1.3, "mx": 1.2, "default": 0.9
+    },
+    "spanish_content": {
+      "es": 3.0, "mx": 1.5, "br": 1.2, "us": 1.2, "default": 1.0
+    }
+  },
+
+  "genre_modifiers": {
+    "_source": "05_content_origin_adjustments.json",
+    "reality_tv": {"us": 1.3, "gb": 1.2, "au": 1.2, "default": 1.0},
+    "true_crime": {"us": 1.4, "gb": 1.3, "au": 1.2, "default": 1.0},
+    "sports_documentary": {"us": 1.3, "gb": 1.2, "br": 1.2, "default": 1.0},
+    "kids_animation": {"us": 1.2, "au": 1.3, "gb": 1.2, "br": 1.1, "default": 1.0}
+  },
+
+  "netflix_financials_Q4_2025": {
+    "_source": "06_platform_financials_Q4_2025.json",
+    "total_subscribers_M": 325,
+    "q4_net_adds_M": 24,
+    "q4_revenue_B": 12.05,
+    "yoy_revenue_growth_pct": 18,
+    "regional_revenue": {
+      "US_Canada": {"revenue_B": 5.34, "share_pct": 44.3},
+      "EMEA": {"revenue_B": 3.87, "share_pct": 32.1},
+      "LATAM": {"revenue_B": 1.41, "share_pct": 11.7},
+      "APAC": {"revenue_B": 1.42, "share_pct": 11.8}
+    }
+  },
+
+  "output_columns": {
+    "_description": "Columns to generate in output file",
+    "quarterly_global": ["views_q3_total", "views_q4_total"],
+    "quarterly_by_country": {
+      "pattern": "views_{quarter}_{country}",
+      "countries_22": ["us", "cn", "in", "gb", "br", "de", "jp", "fr", "ca", "mx", "au", "es", "it", "kr", "ru", "tr", "nl", "se", "ie", "sg", "hk", "row"]
+    }
+  },
+
+  "formulas": {
+    "master_formula": "country_views = total_views * (weight_percent / 100) * platform_multiplier * temporal_modifier * content_adjustment",
+    "views_6m_to_q3": "views_q3 = views_6m * 0.485",
+    "views_6m_to_q4": "views_q4 = views_6m * 0.515",
+    "quarterly_to_country": "views_country = views_quarter * (netflix_adjusted_weight / 100)",
+    "with_hemisphere": "views_adjusted = views_country * hemisphere_modifier[quarter]"
+  }
+}

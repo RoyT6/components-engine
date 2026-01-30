@@ -1,0 +1,363 @@
+{
+  "_schema_metadata": {
+    "name": "Cranberry_Title_Credits",
+    "version": "1.00",
+    "type": "bridge_table",
+    "description": "Bridge/fact table linking titles (BFD) to persons - contains all cast and crew credits with billing order, character names, and role types",
+    "created": "2026-01-15",
+    "author": "Framecore Inc",
+    "parent_schema": "ALGO_80_cranberry_schema_v80.00.json",
+    "architecture": "star_schema_extension"
+  },
+
+  "_table_info": {
+    "filename": "Cranberry_Title_Credits_V1.00.parquet",
+    "estimated_rows": "2,000,000 - 10,000,000",
+    "primary_key": ["fc_uid", "person_id", "role_type"],
+    "foreign_keys": {
+      "fc_uid": "Cranberry_BFD.fc_uid",
+      "person_id": "Cranberry_Persons.person_id"
+    },
+    "storage_format": "parquet",
+    "compression": "snappy",
+    "partition_by": "role_type"
+  },
+
+  "_data_sources": {
+    "primary": {
+      "name": "IMDB Datasets",
+      "files": {
+        "principals": {
+          "url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+          "fields": ["tconst", "ordering", "nconst", "category", "job", "characters"]
+        },
+        "crew": {
+          "url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+          "fields": ["tconst", "directors", "writers"]
+        }
+      },
+      "update_frequency": "daily"
+    },
+    "secondary": {
+      "name": "TMDB API",
+      "endpoints": {
+        "movie_credits": "https://api.themoviedb.org/3/movie/{id}/credits",
+        "tv_credits": "https://api.themoviedb.org/3/tv/{id}/credits",
+        "tv_season_credits": "https://api.themoviedb.org/3/tv/{id}/season/{season}/credits"
+      },
+      "update_frequency": "weekly"
+    }
+  },
+
+  "columns": {
+    "credit_id": {
+      "dtype": "string",
+      "nullable": false,
+      "primary_key": true,
+      "description": "Unique credit identifier (composite of fc_uid + person_id + role_type + ordering)",
+      "format": "{fc_uid}_{person_id}_{role_type}_{ordering}",
+      "example": "fc_tt5421602_s01_nm0001667_cast_01",
+      "source": "Computed"
+    },
+    "fc_uid": {
+      "dtype": "string",
+      "nullable": false,
+      "foreign_key": "Cranberry_BFD.fc_uid",
+      "description": "Framecore unique identifier for the title (links to BFD)",
+      "format": "fc_tt[0-9]+(_s[0-9]+)?",
+      "example": "fc_tt5421602_s01",
+      "source": "BFD"
+    },
+    "imdb_id": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "IMDB title ID (denormalized for faster queries)",
+      "format": "tt[0-9]{7,8}",
+      "example": "tt5421602",
+      "source": "BFD.imdb_id"
+    },
+    "person_id": {
+      "dtype": "string",
+      "nullable": false,
+      "foreign_key": "Cranberry_Persons.person_id",
+      "description": "IMDB person ID",
+      "format": "nm[0-9]{7,8}",
+      "example": "nm0001667",
+      "source": "IMDB/TMDB"
+    },
+    "person_name": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Person name (denormalized for faster queries)",
+      "example": "Jean Smart",
+      "source": "Cranberry_Persons.person_name"
+    },
+    "role_type": {
+      "dtype": "string",
+      "nullable": false,
+      "description": "Type of credit/role",
+      "enum": ["cast", "director", "writer", "producer", "executive_producer", "creator", "showrunner", "composer", "cinematographer", "editor", "production_designer", "costume_designer", "casting_director", "stunt_coordinator", "other_crew"],
+      "example": "cast",
+      "source": "IMDB category or TMDB department"
+    },
+    "department": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "TMDB department classification",
+      "enum": ["Acting", "Directing", "Writing", "Production", "Camera", "Editing", "Sound", "Art", "Costume & Make-Up", "Crew", "Visual Effects", "Lighting"],
+      "example": "Acting",
+      "source": "TMDB API"
+    },
+    "billing_order": {
+      "dtype": "int16",
+      "nullable": true,
+      "description": "Order in credits (1 = top billed, 2 = second, etc.)",
+      "range": "1-1000",
+      "example": 1,
+      "source": "IMDB ordering or TMDB order"
+    },
+    "is_lead": {
+      "dtype": "bool",
+      "nullable": true,
+      "description": "Whether this is a lead role (billing_order <= 3 for cast)",
+      "example": true,
+      "source": "Computed from billing_order"
+    },
+    "is_supporting": {
+      "dtype": "bool",
+      "nullable": true,
+      "description": "Whether this is a supporting role (billing_order 4-10 for cast)",
+      "example": false,
+      "source": "Computed from billing_order"
+    },
+    "character_name": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Character name played (for cast)",
+      "example": "Deborah Vance",
+      "source": "IMDB characters or TMDB character"
+    },
+    "character_names_list": {
+      "dtype": "list<string>",
+      "nullable": true,
+      "description": "List of character names (for multiple roles in anthology series)",
+      "example": ["Deborah Vance"],
+      "source": "IMDB characters parsed"
+    },
+    "job_title": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Specific job title (for crew)",
+      "example": "Executive Producer",
+      "source": "IMDB job or TMDB job"
+    },
+    "episode_count": {
+      "dtype": "int16",
+      "nullable": true,
+      "description": "Number of episodes appeared in (for TV)",
+      "example": 38,
+      "source": "TMDB API aggregate_credits"
+    },
+    "season_regular": {
+      "dtype": "bool",
+      "nullable": true,
+      "description": "Whether this person is a season regular (appeared in 50%+ episodes)",
+      "example": true,
+      "source": "Computed from episode_count"
+    },
+    "credit_type": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "IMDB credit category (more specific than role_type)",
+      "enum": ["actor", "actress", "self", "archive_footage", "archive_sound", "director", "writer", "producer", "composer", "cinematographer", "editor"],
+      "example": "actress",
+      "source": "IMDB category"
+    },
+    "voice_role": {
+      "dtype": "bool",
+      "nullable": true,
+      "description": "Whether this is a voice-only role (animation, narration)",
+      "example": false,
+      "source": "Parsed from character_name or TMDB"
+    },
+    "uncredited": {
+      "dtype": "bool",
+      "nullable": true,
+      "description": "Whether this credit was uncredited",
+      "example": false,
+      "source": "TMDB API"
+    },
+    "tmdb_credit_id": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "TMDB unique credit identifier",
+      "example": "52fe4751c3a36847f812e049",
+      "source": "TMDB API credit_id"
+    },
+    "title_type": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Type of title (denormalized for filtering)",
+      "enum": ["movie", "tvSeries", "tvMiniSeries", "tvMovie", "tvSpecial", "short", "video", "videoGame"],
+      "example": "tvSeries",
+      "source": "BFD.title_type"
+    },
+    "title_name": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Title name (denormalized for display)",
+      "example": "Hacks",
+      "source": "BFD.title"
+    },
+    "title_year": {
+      "dtype": "int16",
+      "nullable": true,
+      "description": "Title release year (denormalized)",
+      "example": 2021,
+      "source": "BFD.start_year"
+    },
+    "season_number": {
+      "dtype": "int16",
+      "nullable": true,
+      "description": "Season number (for TV series)",
+      "example": 1,
+      "source": "BFD.season_number"
+    },
+    "created_at": {
+      "dtype": "datetime64[ns]",
+      "nullable": false,
+      "description": "Record creation timestamp",
+      "source": "System"
+    },
+    "updated_at": {
+      "dtype": "datetime64[ns]",
+      "nullable": false,
+      "description": "Record last update timestamp",
+      "source": "System"
+    },
+    "source_priority": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Which data source provided this record",
+      "enum": ["imdb", "tmdb", "parsed_bfd", "manual"],
+      "example": "imdb",
+      "source": "ETL process"
+    }
+  },
+
+  "indexes": {
+    "primary": "credit_id",
+    "secondary": ["fc_uid", "person_id", "role_type"],
+    "composite": [
+      ["fc_uid", "role_type", "billing_order"],
+      ["person_id", "role_type"],
+      ["person_id", "title_year"]
+    ]
+  },
+
+  "validation_rules": {
+    "fc_uid_exists": {
+      "rule": "fc_uid must exist in Cranberry_BFD",
+      "action_on_violation": "reject record"
+    },
+    "person_id_format": {
+      "rule": "must match pattern nm[0-9]{7,8}",
+      "action_on_violation": "reject record"
+    },
+    "billing_order_positive": {
+      "rule": "billing_order > 0 when not null",
+      "action_on_violation": "set to null"
+    },
+    "role_type_valid": {
+      "rule": "role_type must be in enum list",
+      "action_on_violation": "set to 'other_crew'"
+    }
+  },
+
+  "relationships": {
+    "to_bfd": {
+      "type": "many_to_one",
+      "foreign_table": "Cranberry_BFD",
+      "join_key": "fc_uid",
+      "description": "Many credits belong to one title"
+    },
+    "to_persons": {
+      "type": "many_to_one",
+      "foreign_table": "Cranberry_Persons",
+      "join_key": "person_id",
+      "description": "Many credits belong to one person"
+    }
+  },
+
+  "role_type_mapping": {
+    "_description": "Maps IMDB categories and TMDB departments to role_type",
+    "imdb_to_role_type": {
+      "actor": "cast",
+      "actress": "cast",
+      "self": "cast",
+      "archive_footage": "cast",
+      "director": "director",
+      "writer": "writer",
+      "producer": "producer",
+      "composer": "composer",
+      "cinematographer": "cinematographer",
+      "editor": "editor",
+      "production_designer": "production_designer"
+    },
+    "tmdb_department_to_role_type": {
+      "Acting": "cast",
+      "Directing": "director",
+      "Writing": "writer",
+      "Production": "producer",
+      "Camera": "cinematographer",
+      "Editing": "editor",
+      "Sound": "composer",
+      "Art": "production_designer",
+      "Costume & Make-Up": "costume_designer",
+      "Crew": "other_crew",
+      "Visual Effects": "other_crew",
+      "Lighting": "other_crew"
+    }
+  },
+
+  "sample_queries": {
+    "get_title_cast": "SELECT tc.*, p.star_power_score FROM Cranberry_Title_Credits tc JOIN Cranberry_Persons p ON tc.person_id = p.person_id WHERE tc.fc_uid = 'fc_tt5421602_s01' AND tc.role_type = 'cast' ORDER BY tc.billing_order",
+    "get_person_filmography": "SELECT tc.*, b.views_computed FROM Cranberry_Title_Credits tc JOIN Cranberry_BFD b ON tc.fc_uid = b.fc_uid WHERE tc.person_id = 'nm0001667' ORDER BY b.start_year DESC",
+    "top_billed_per_title": "SELECT fc_uid, person_id, person_name, character_name FROM Cranberry_Title_Credits WHERE role_type = 'cast' AND billing_order <= 3 ORDER BY fc_uid, billing_order",
+    "actor_genre_analysis": "SELECT p.person_name, b.genre_primary, COUNT(*) as title_count, AVG(b.views_computed) as avg_views FROM Cranberry_Title_Credits tc JOIN Cranberry_Persons p ON tc.person_id = p.person_id JOIN Cranberry_BFD b ON tc.fc_uid = b.fc_uid WHERE tc.role_type = 'cast' GROUP BY p.person_name, b.genre_primary",
+    "costar_network": "SELECT tc2.person_id as costar_id, p2.person_name as costar_name, COUNT(*) as shared_titles FROM Cranberry_Title_Credits tc1 JOIN Cranberry_Title_Credits tc2 ON tc1.fc_uid = tc2.fc_uid AND tc1.person_id != tc2.person_id JOIN Cranberry_Persons p2 ON tc2.person_id = p2.person_id WHERE tc1.person_id = 'nm0001667' AND tc1.role_type = 'cast' AND tc2.role_type = 'cast' GROUP BY tc2.person_id, p2.person_name ORDER BY shared_titles DESC"
+  },
+
+  "aggregation_views": {
+    "title_cast_summary": {
+      "description": "Pre-aggregated cast summary per title",
+      "columns": ["fc_uid", "lead_cast_names", "lead_cast_ids", "cast_count", "avg_star_power", "total_social_reach"],
+      "refresh": "on BFD update"
+    },
+    "person_career_summary": {
+      "description": "Pre-aggregated career summary per person",
+      "columns": ["person_id", "total_titles", "total_views", "avg_views", "top_genre", "career_span_years"],
+      "refresh": "weekly"
+    }
+  },
+
+  "etl_notes": {
+    "imdb_principals_load": "Load from title.principals.tsv.gz - one row per credit",
+    "imdb_crew_load": "Parse directors/writers from title.crew.tsv.gz - comma-separated nm IDs",
+    "tmdb_enrichment": "Add character names and episode counts from TMDB credits endpoint",
+    "bfd_parsing": "Parse existing cast_data column to extract names, then match to person_ids",
+    "deduplication": "Use (fc_uid, person_id, role_type) as unique key - allow same person in multiple roles"
+  },
+
+  "display_formatting": {
+    "imdb_style": {
+      "template": "Stars: {cast[0].name} \u2022 {cast[1].name} \u2022 {cast[2].name}",
+      "query": "SELECT person_name FROM Cranberry_Title_Credits WHERE fc_uid = ? AND role_type = 'cast' ORDER BY billing_order LIMIT 3",
+      "example": "Stars: Jean Smart \u2022 Hannah Einbinder \u2022 Carl Clemons-Hopkins"
+    },
+    "full_cast_list": {
+      "template": "{cast[].name} as {cast[].character}",
+      "example": "Jean Smart as Deborah Vance, Hannah Einbinder as Ava Daniels"
+    }
+  }
+}

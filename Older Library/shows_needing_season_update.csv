@@ -1,0 +1,93 @@
+title,max_seasons_bench,season_number,YEAR,title_lower,expected_max,max_seasons_master,master_found,seasons_diff
+30 for 301,,3.0,2009.0,30 for 301,3.0,,False,2.0
+A Clean Sweep24,,2.0,2022.0,a clean sweep24,2.0,,False,1.0
+All That,,2.0,1994.0,all that,2.0,1.0,True,1.0
+American Idol,15.0,18.0,2020.0,american idol,18.0,8.0,True,10.0
+Andes mágicos,,2.0,2019.0,andes mágicos,2.0,,False,1.0
+Angry Birds Toons,,4.0,2013.0,angry birds toons,4.0,3.0,True,1.0
+Aquí no hay quien viva,,3.0,2003.0,aquí no hay quien viva,3.0,,False,2.0
+Ask Us Anything Fortune Teller24,,2.0,2019.0,ask us anything fortune teller24,2.0,,False,1.0
+Benjamin Blümchen,,4.0,1989.0,benjamin blümchen,4.0,,False,3.0
+Bibi Blocksberg,,6.0,1997.0,bibi blocksberg,6.0,,False,5.0
+Bibi und Tina,,5.0,2006.0,bibi und tina,5.0,,False,4.0
+Bluelock,,2.0,2022.0,bluelock,2.0,,False,1.0
+Boruto: Naruto Next Generations1,,4.0,2017.0,boruto: naruto next generations1,4.0,,False,3.0
+Chip and Potato,,4.0,2018.0,chip and potato,4.0,3.0,True,1.0
+Christmas Gameday,,2.0,,christmas gameday,2.0,,False,1.0
+DI4RI,,2.0,2022.0,di4ri,2.0,,False,1.0
+Dead Ringers,7.0,1.0,2023.0,dead ringers,7.0,1.0,True,6.0
+Dope,,3.0,2017.0,dope,3.0,1.0,True,2.0
+Dr.STOЯKS15,,2.0,2015.0,dr.stoяks15,2.0,,False,1.0
+Drake & Josh,,3.0,2004.0,drake & josh,3.0,,False,2.0
+Earth to Luna!,,4.0,2014.0,earth to luna!,4.0,2.0,True,2.0
+Emergency Interrogation Room14,,2.0,2014.0,emergency interrogation room14,2.0,,False,1.0
+Every Family Has a Secret,,3.0,2019.0,every family has a secret,3.0,1.0,True,2.0
+Feuer & Flamme 5 Mit Feuerwehrmännern im Einsatz,,5.0,2017.0,feuer & flamme 5 mit feuerwehrmännern im einsatz,5.0,,False,4.0
+Fireman Sam,,8.0,1987.0,fireman sam,8.0,,False,7.0
+Floribama Shore,,2.0,2017.0,floribama shore,2.0,,False,1.0
+Forever Queens,,2.0,2022.0,forever queens,2.0,,False,1.0
+Ghost Hunters,,9.0,2004.0,ghost hunters,9.0,2.0,True,7.0
+Gogglesprogs,,2.0,,gogglesprogs,2.0,,False,1.0
+Hit and Miss Tour,,2.0,2023.0,hit and miss tour,2.0,,False,1.0
+How do you like Wednesday?,,2.0,1996.0,how do you like wednesday?,2.0,,False,1.0
+I Am Solo24,,2.0,2021.0,i am solo24,2.0,,False,1.0
+"I'm SOLO, Love goes on24",,2.0,2022.0,"i'm solo, love goes on24",2.0,,False,1.0
+Inside the NFL,,4.0,1977.0,inside the nfl,4.0,,False,3.0
+Jini's Job Exploration,,2.0,,jini's job exploration,2.0,,False,1.0
+LEGO City17,,2.0,2011.0,lego city17,2.0,,False,1.0
+LEGO Friends,,5.0,2012.0,lego friends,5.0,1.0,True,4.0
+La Pimpa,,4.0,1982.0,la pimpa,4.0,,False,3.0
+Laguna Beach,,3.0,2004.0,laguna beach,3.0,,False,2.0
+Law & Order: Special Victims Unit,,6.0,1999.0,law & order: special victims unit,6.0,,False,5.0
+Love Is Blind,,6.0,2020.0,love is blind,6.0,1.0,True,5.0
+Love Island UK,,3.0,2015.0,love island uk,3.0,,False,2.0
+Love Rats,,2.0,,love rats,2.0,,False,1.0
+Mechamato The Animated Series,,2.0,2021.0,mechamato the animated series,2.0,,False,1.0
+Money Heist: From Tokyo to Berlin,,2.0,2021.0,money heist: from tokyo to berlin,2.0,1.0,True,1.0
+Monty Python's Flying Circus,,4.0,1969.0,monty python's flying circus,4.0,,False,3.0
+Mother Goose Club,,3.0,2010.0,mother goose club,3.0,2.0,True,1.0
+Mr. Bean: The Animated Series,,3.0,2002.0,mr. bean: the animated series,3.0,,False,2.0
+My Golden Kids24,,2.0,2020.0,my golden kids24,2.0,,False,1.0
+My Little Pony: Make Your Mark,,6.0,2022.0,my little pony: make your mark,6.0,4.0,True,2.0
+Naruto Shippuden,,8.0,2007.0,naruto shippuden,8.0,,False,7.0
+Oddbods,,3.0,2015.0,oddbods,3.0,,False,2.0
+Old Enough!,,2.0,2022.0,old enough!,2.0,,False,1.0
+Oshi no Ko,,2.0,2023.0,oshi no ko,2.0,1.0,True,1.0
+Peep Show,,4.0,2003.0,peep show,4.0,,False,3.0
+Peppa Pig,,6.0,2004.0,peppa pig,6.0,,False,5.0
+Pokémon01,,3.0,1997.0,pokémon01,3.0,,False,2.0
+Poo Poo in Nature,,6.0,2022.0,poo poo in nature,6.0,,False,5.0
+Porni,,4.0,2021.0,porni,4.0,,False,3.0
+Power Rangers,,2.0,1993.0,power rangers,2.0,,False,1.0
+Power Rangers Beast Morphers,,2.0,2019.0,power rangers beast morphers,2.0,,False,1.0
+Re:ZERO -Starting Life in Another World-1,,3.0,2016.0,re:zero -starting life in another world-1,3.0,,False,2.0
+Rhythm + Flow: France,,3.0,2022.0,rhythm + flow: france,3.0,,False,2.0
+Scooby Doo! Mystery Incorporated,,2.0,2010.0,scooby doo! mystery incorporated,2.0,,False,1.0
+Seinfeld,9.0,9.0,1989.0,seinfeld,9.0,,False,8.0
+Space Goofs,,2.0,1997.0,space goofs,2.0,,False,1.0
+SpongeBob SquarePants,,5.0,1999.0,spongebob squarepants,5.0,,False,4.0
+The Adventures of Tintin,,2.0,1991.0,the adventures of tintin,2.0,,False,1.0
+The Comedy Lineup,,2.0,2018.0,the comedy lineup,2.0,1.0,True,1.0
+The Fabulous Lives of Bollywood Wives,,3.0,2020.0,the fabulous lives of bollywood wives,3.0,,False,2.0
+The Fairly OddParents,,4.0,2001.0,the fairly oddparents,4.0,,False,3.0
+The Fisherman and the City,,5.0,2017.0,the fisherman and the city,5.0,,False,4.0
+The Haunting of Bly Manor,,2.0,2020.0,the haunting of bly manor,2.0,1.0,True,1.0
+The Nanny,,2.0,1993.0,the nanny,2.0,,False,1.0
+The Octonauts,,2.0,2010.0,the octonauts,2.0,,False,1.0
+The Sopranos,6.0,6.0,1999.0,the sopranos,6.0,,False,5.0
+The Upshaws,,5.0,2021.0,the upshaws,5.0,4.0,True,1.0
+The Voice Thailand24,,2.0,2012.0,the voice thailand24,2.0,,False,1.0
+The Wiggles,,4.0,1998.0,the wiggles,4.0,,False,3.0
+Thomas & Friends,,2.0,1984.0,thomas & friends,2.0,,False,1.0
+Tootuff,,2.0,2001.0,tootuff,2.0,,False,1.0
+Total Drama Presents: The Ridonculous Race,,4.0,2015.0,total drama presents: the ridonculous race,4.0,1.0,True,3.0
+Total Drama: Revenge of the Island,,3.0,2012.0,total drama: revenge of the island,3.0,1.0,True,2.0
+Totally Spies!,,2.0,2001.0,totally spies!,2.0,,False,1.0
+Transformers: War for Cybertron: Earthrise,,2.0,2020.0,transformers: war for cybertron: earthrise,2.0,1.0,True,1.0
+Transformers: War for Cybertron: Kingdom,,3.0,2021.0,transformers: war for cybertron: kingdom,3.0,1.0,True,2.0
+Unsolved Mysteries,,4.0,2020.0,unsolved mysteries,4.0,3.0,True,1.0
+Welcome to Waikiki 2,,2.0,2019.0,welcome to waikiki 2,2.0,1.0,True,1.0
+What If,3.0,1.0,2019.0,what if,3.0,1.0,True,2.0
+Winx Club,,6.0,2004.0,winx club,6.0,,False,5.0
+Yoshimoto Shinkigeki,,3.0,1962.0,yoshimoto shinkigeki,3.0,,False,2.0
+upGRADE you: Teachers24,,2.0,2023.0,upgrade you: teachers24,2.0,,False,1.0

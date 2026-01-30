@@ -1,0 +1,130 @@
+{
+  "_metadata": {
+    "version": "22.02",
+    "created": "2026-01-17",
+    "source": "BFD_V22.02.parquet",
+    "source_column": "title_type",
+    "total_titles": 765862
+  },
+  "content_types": {
+    "movie": {
+      "display_name": "Movie",
+      "description": "Feature films and theatrical releases",
+      "source_values": [
+        "movie",
+        "film"
+      ],
+      "count": 539716,
+      "aliases": [
+        "film",
+        "feature",
+        "theatrical"
+      ]
+    },
+    "series": {
+      "display_name": "TV Series",
+      "description": "Television series with multiple episodes/seasons",
+      "source_values": [
+        "tvSeries",
+        "tv_series"
+      ],
+      "count": 7,
+      "aliases": [
+        "tv",
+        "show",
+        "television",
+        "tv_series",
+        "tvSeries"
+      ]
+    },
+    "tv_season": {
+      "display_name": "TV Season",
+      "description": "Individual season of a TV series",
+      "source_values": [
+        "tv_season"
+      ],
+      "count": 226138,
+      "aliases": [
+        "season"
+      ]
+    },
+    "episode": {
+      "display_name": "Episode",
+      "description": "Individual episode of a series",
+      "source_values": [
+        "episode"
+      ],
+      "count": 1,
+      "aliases": [
+        "ep"
+      ]
+    },
+    "special": {
+      "display_name": "Special",
+      "description": "One-off specials, documentaries, stand-up, etc.",
+      "source_values": [
+        "special",
+        "tvSpecial"
+      ],
+      "count": 0,
+      "aliases": [
+        "documentary",
+        "standup",
+        "one_off",
+        "tvSpecial"
+      ]
+    },
+    "mini_series": {
+      "display_name": "Mini-Series",
+      "description": "Limited series with defined episode count",
+      "source_values": [
+        "mini_series",
+        "tvMiniSeries"
+      ],
+      "count": 0,
+      "aliases": [
+        "limited_series",
+        "miniseries",
+        "tvMiniSeries"
+      ]
+    }
+  },
+  "raw_type_distribution": {
+    "film": 539620,
+    "tv_season": 226138,
+    "movie": 96,
+    "tvSeries": 7,
+    "episode": 1
+  },
+  "normalization_map": {
+    "film": "movie",
+    "movie": "movie",
+    "tvSeries": "series",
+    "tv_series": "series",
+    "tv_season": "tv_season",
+    "episode": "episode",
+    "special": "special",
+    "tvSpecial": "special",
+    "mini_series": "mini_series",
+    "tvMiniSeries": "mini_series"
+  },
+  "validation": {
+    "allowed_raw_values": [
+      "film",
+      "tv_season",
+      "movie",
+      "tvSeries",
+      "episode"
+    ],
+    "normalized_values": [
+      "movie",
+      "series",
+      "tv_season",
+      "episode",
+      "special",
+      "mini_series"
+    ],
+    "case_sensitive": true,
+    "default_type": "movie"
+  }
+}

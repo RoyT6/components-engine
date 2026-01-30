@@ -1,0 +1,202 @@
+{
+  "_metadata": {
+    "file_name": "studio_classification_rules.json",
+    "version": "1.0.0",
+    "created": "2026-01-15",
+    "purpose": "Rules for automatically classifying studios vs production companies",
+    "author": "FrameCore Studio Engine",
+    "patent_reference": "FC-STUDIO-ENGINE-2026-001"
+  },
+
+  "classification_rules": {
+    "major_studio_exact_matches": [
+      "Disney", "Walt Disney", "20th Century", "20th Century Fox",
+      "Warner Bros", "Warner Brothers", "WB",
+      "Universal", "Universal Pictures", "NBCUniversal",
+      "Paramount", "Paramount Pictures",
+      "Sony Pictures", "Columbia Pictures", "TriStar",
+      "MGM", "Metro-Goldwyn-Mayer",
+      "Lionsgate", "Lions Gate",
+      "Marvel Studios", "Lucasfilm", "Pixar",
+      "DreamWorks", "DreamWorks Animation",
+      "Searchlight", "Fox Searchlight",
+      "New Line Cinema", "Focus Features"
+    ],
+
+    "tv_studio_exact_matches": [
+      "ITV Studios", "ITV", "Granada",
+      "BBC Studios", "BBC",
+      "Banijay", "Endemol", "Endemol Shine",
+      "Fremantle", "FremantleMedia",
+      "All3Media", "All 3 Media",
+      "Sony Pictures Television", "SPT",
+      "FX", "FX Networks", "FX Productions",
+      "Studio Dragon", "CJ ENM",
+      "Shine Group", "Kudos",
+      "CBS Studios", "ABC Studios",
+      "NBC Studios", "HBO"
+    ],
+
+    "streamer_studio_exact_matches": [
+      "Netflix", "Netflix Studios", "Netflix Originals",
+      "Amazon Studios", "Amazon MGM", "Prime Video",
+      "Apple TV+", "Apple Studios", "Apple Original Films",
+      "Disney+", "Disney Plus",
+      "Hulu", "Hulu Originals",
+      "HBO Max", "Max",
+      "Peacock", "Peacock Originals",
+      "Paramount+", "Paramount Plus"
+    ],
+
+    "production_company_patterns": [
+      ".*Productions$",
+      ".*Entertainment$",
+      ".*Pictures$",
+      ".*Films$",
+      ".*Media$",
+      ".*Television$",
+      ".*TV$"
+    ],
+
+    "vanity_label_indicators": [
+      "Talent Name + Productions",
+      "First-look deal",
+      "Housekeeping deal",
+      "Overall deal"
+    ],
+
+    "classification_priority": [
+      "1. Check major_studio_exact_matches",
+      "2. Check tv_studio_exact_matches",
+      "3. Check streamer_studio_exact_matches",
+      "4. Check parent company relationship",
+      "5. Check production_company_patterns",
+      "6. Default to production_company if unclear"
+    ]
+  },
+
+  "ownership_chains": {
+    "warner_bros_discovery": {
+      "parent": "Warner Bros. Discovery",
+      "ticker": "WBD",
+      "owns": ["Warner Bros.", "HBO", "Max", "New Line Cinema", "Castle Rock", "Turner", "CNN"]
+    },
+    "disney": {
+      "parent": "The Walt Disney Company",
+      "ticker": "DIS",
+      "owns": ["Disney", "Marvel Studios", "Lucasfilm", "Pixar", "20th Century Studios", "Searchlight", "FX", "ABC", "ESPN", "Hulu", "Disney+"]
+    },
+    "comcast": {
+      "parent": "Comcast NBCUniversal",
+      "ticker": "CMCSA",
+      "owns": ["Universal", "NBCUniversal", "Peacock", "DreamWorks Animation", "Focus Features", "Working Title"]
+    },
+    "paramount_global": {
+      "parent": "Paramount Global",
+      "ticker": "PARA",
+      "owns": ["Paramount Pictures", "CBS Studios", "MTV", "Nickelodeon", "Paramount+", "Showtime"]
+    },
+    "sony": {
+      "parent": "Sony Pictures Entertainment",
+      "ticker": "SONY",
+      "owns": ["Sony Pictures", "Columbia Pictures", "TriStar", "Sony Pictures Television", "Crunchyroll"]
+    },
+    "amazon": {
+      "parent": "Amazon.com Inc.",
+      "ticker": "AMZN",
+      "owns": ["Amazon Studios", "MGM", "Prime Video"]
+    },
+    "apple": {
+      "parent": "Apple Inc.",
+      "ticker": "AAPL",
+      "owns": ["Apple TV+", "Apple Studios", "Apple Original Films"]
+    },
+    "netflix": {
+      "parent": "Netflix Inc.",
+      "ticker": "NFLX",
+      "owns": ["Netflix Studios"]
+    },
+    "rtl_bertelsmann": {
+      "parent": "RTL Group / Bertelsmann",
+      "ticker": null,
+      "owns": ["Fremantle", "FremantleMedia"]
+    },
+    "banijay_group": {
+      "parent": "Banijay Group",
+      "ticker": null,
+      "owns": ["Banijay", "Endemol Shine Group", "Remarkable", "Tiger Aspect", "Kudos", "Shine Group", "Raw TV"]
+    },
+    "all3media_owners": {
+      "parent": "Liberty Global / Sony Pictures Television",
+      "ticker": "LBTYA",
+      "owns": ["All3Media", "Studio Lambert", "Objective Media", "Lion TV", "Lime Pictures"]
+    },
+    "itv_plc": {
+      "parent": "ITV plc",
+      "ticker": "ITV.L",
+      "owns": ["ITV Studios", "Mammoth Screen", "Cattleya", "Tomorrow Studios"]
+    }
+  },
+
+  "country_of_origin_rules": {
+    "description": "Determine country of origin based on studio headquarters",
+    "primary_rule": "Country of the principal offices of the production company",
+    "fallback_rules": [
+      "If multiple studios, use first-billed studio country",
+      "If co-production, list both countries",
+      "If unknown, use country of primary filming location"
+    ],
+    "country_mappings": {
+      "US": ["United States", "USA", "America"],
+      "GB": ["United Kingdom", "UK", "Britain", "England", "Scotland", "Wales"],
+      "CA": ["Canada"],
+      "AU": ["Australia"],
+      "FR": ["France"],
+      "DE": ["Germany"],
+      "KR": ["South Korea", "Korea"],
+      "JP": ["Japan"],
+      "IN": ["India"],
+      "ES": ["Spain"],
+      "IT": ["Italy"],
+      "NL": ["Netherlands", "Holland"]
+    }
+  },
+
+  "revenue_customer_identification": {
+    "description": "Rules for identifying potential FrameCore customers",
+    "criteria": [
+      "type == 'tv_studio' AND revenue_customer == true",
+      "type == 'production_company' AND revenue_customer == true",
+      "NOT owned by streamer (Netflix, Amazon, Apple, Disney+)",
+      "NOT owned by major studio with own data systems"
+    ],
+    "priority_customers": [
+      "ITV Studios",
+      "Banijay",
+      "101 Studios",
+      "All3Media",
+      "Fremantle",
+      "BBC Studios",
+      "A24",
+      "Blumhouse",
+      "Lionsgate"
+    ],
+    "pricing_tiers": {
+      "enterprise": {
+        "price_usd": 10000,
+        "per": "month per seat",
+        "target": "Major TV studios (ITV, Banijay, 101 Studios)"
+      },
+      "talent": {
+        "price_usd": 100,
+        "per": "month",
+        "target": "Individual producers, directors, actors"
+      },
+      "consumer": {
+        "price_usd": 0,
+        "per": "free with upgrades",
+        "target": "General public"
+      }
+    }
+  }
+}

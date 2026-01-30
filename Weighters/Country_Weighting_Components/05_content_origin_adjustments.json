@@ -1,0 +1,178 @@
+{
+  "_metadata": {
+    "component": "content_origin_adjustments",
+    "version": "1.01",
+    "created": "2026-01-20",
+    "purpose": "Weight adjustments based on content origin/genre",
+    "usage": "adjusted_weight = base_weight * content_origin_adjustment[content_type][country]",
+    "notes": "Apply when content has strong regional affinity"
+  },
+  "content_types": {
+    "k_drama": {
+      "description": "Korean drama series",
+      "adjustments": {
+        "kr": 2.5,
+        "jp": 1.3,
+        "us": 1.2,
+        "sg": 1.2,
+        "hk": 1.2,
+        "in": 1.0,
+        "default": 1.0
+      },
+      "notes": "Korean content over-indexes in Korea, Japan, and US markets. Strong in SEA."
+    },
+    "anime": {
+      "description": "Japanese animation",
+      "adjustments": {
+        "jp": 3.0,
+        "us": 1.5,
+        "br": 1.3,
+        "mx": 1.2,
+        "fr": 1.2,
+        "de": 1.1,
+        "default": 1.0
+      },
+      "notes": "Anime over-indexes in Japan, US, and LATAM. Growing in Europe."
+    },
+    "bollywood": {
+      "description": "Indian Hindi-language film/TV",
+      "adjustments": {
+        "in": 4.0,
+        "gb": 1.5,
+        "us": 1.2,
+        "ca": 1.3,
+        "au": 1.2,
+        "sg": 1.3,
+        "default": 0.8
+      },
+      "notes": "Indian content strong in India, UK diaspora, and Middle East."
+    },
+    "telenovela": {
+      "description": "Spanish-language drama series",
+      "adjustments": {
+        "mx": 3.0,
+        "br": 2.5,
+        "es": 1.8,
+        "us": 1.3,
+        "default": 0.9
+      },
+      "notes": "Spanish-language content strong in LATAM and Spain."
+    },
+    "british_drama": {
+      "description": "UK-produced drama series",
+      "adjustments": {
+        "gb": 2.5,
+        "au": 1.5,
+        "us": 1.3,
+        "ca": 1.2,
+        "ie": 1.4,
+        "nz": 1.3,
+        "default": 1.0
+      },
+      "notes": "British content strong in Commonwealth and US."
+    },
+    "nordic_noir": {
+      "description": "Scandinavian crime/thriller",
+      "adjustments": {
+        "se": 3.0,
+        "dk": 3.0,
+        "no": 3.0,
+        "fi": 2.5,
+        "gb": 1.5,
+        "de": 1.3,
+        "default": 1.0
+      },
+      "notes": "Nordic crime dramas popular in Scandinavia and UK/Germany."
+    },
+    "turkish_drama": {
+      "description": "Turkish drama series (dizi)",
+      "adjustments": {
+        "tr": 4.0,
+        "es": 1.5,
+        "br": 1.3,
+        "mx": 1.2,
+        "default": 0.9
+      },
+      "notes": "Turkish dramas popular in Turkey and Spanish-speaking markets."
+    },
+    "chinese_drama": {
+      "description": "Chinese-language drama series",
+      "adjustments": {
+        "cn": 5.0,
+        "hk": 2.0,
+        "sg": 1.5,
+        "default": 0.5
+      },
+      "notes": "Chinese content primarily consumed domestically. Limited intl distribution."
+    },
+    "french_content": {
+      "description": "French-language film/TV",
+      "adjustments": {
+        "fr": 3.0,
+        "be": 2.0,
+        "ca": 1.5,
+        "ch": 1.5,
+        "default": 0.8
+      },
+      "notes": "French content strong in francophone markets."
+    },
+    "german_content": {
+      "description": "German-language film/TV",
+      "adjustments": {
+        "de": 3.0,
+        "at": 2.5,
+        "ch": 2.0,
+        "default": 0.8
+      },
+      "notes": "German content strong in DACH region."
+    },
+    "spanish_content": {
+      "description": "Spanish (Spain) produced content",
+      "adjustments": {
+        "es": 3.0,
+        "mx": 1.5,
+        "br": 1.2,
+        "us": 1.2,
+        "default": 1.0
+      },
+      "notes": "Spanish productions (La Casa de Papel style) have global appeal."
+    },
+    "australian_content": {
+      "description": "Australian-produced content",
+      "adjustments": {
+        "au": 3.5,
+        "nz": 2.0,
+        "gb": 1.3,
+        "default": 0.9
+      },
+      "notes": "Australian content strong in Oceania and UK."
+    }
+  },
+  "genre_modifiers": {
+    "reality_tv": {
+      "us": 1.3,
+      "gb": 1.2,
+      "au": 1.2,
+      "default": 1.0
+    },
+    "true_crime": {
+      "us": 1.4,
+      "gb": 1.3,
+      "au": 1.2,
+      "default": 1.0
+    },
+    "sports_documentary": {
+      "us": 1.3,
+      "gb": 1.2,
+      "br": 1.2,
+      "default": 1.0
+    },
+    "kids_animation": {
+      "us": 1.2,
+      "au": 1.3,
+      "gb": 1.2,
+      "br": 1.1,
+      "default": 1.0
+    }
+  }
+}

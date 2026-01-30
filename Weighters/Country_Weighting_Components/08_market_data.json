@@ -1,0 +1,91 @@
+{
+  "_metadata": {
+    "component": "market_data",
+    "version": "1.01",
+    "created": "2026-01-20",
+    "purpose": "Global streaming market size and growth data",
+    "sources": ["Statista", "GrandView Research", "Straits Research"]
+  },
+  "global_market_2025": {
+    "total_value_B": 156.86,
+    "source": "Straits Research"
+  },
+  "market_by_country": {
+    "us": {
+      "revenue_B": 47.89,
+      "share_of_global_pct": 30.5,
+      "rank": 1,
+      "source": "Statista"
+    }
+  },
+  "market_by_region": {
+    "north_america": {
+      "revenue_B": 43.03,
+      "share_pct": 31.3,
+      "cagr_pct": 14.1,
+      "notes": "Largest revenue share globally",
+      "source": "GrandView/Straits Research"
+    },
+    "asia_pacific": {
+      "revenue_B": 18.0,
+      "cagr_pct": 14.7,
+      "notes": "Fastest growing - China/India/Japan lead",
+      "source": "GrandView"
+    },
+    "europe": {
+      "notes": "High subscription penetration, significant market",
+      "source": "GrandView"
+    },
+    "africa": {
+      "surge_pct": 273,
+      "notes": "Greatest surge in streaming activity",
+      "source": "Streaming Stats"
+    },
+    "oceania": {
+      "surge_pct": 80,
+      "notes": "Second highest surge",
+      "source": "Streaming Stats"
+    }
+  },
+  "projections": {
+    "2030": {
+      "market_value_B": 416.8,
+      "cagr_2025_2030_pct": 21.5,
+      "source": "GrandView"
+    }
+  },
+  "paid_subscription_rates_by_country": {
+    "se": {"rate_pct": 68, "rank": 1, "notes": "Highest globally"},
+    "au": {"rate_pct": 62, "rank": 2},
+    "de": {"rate_pct": 60, "rank": 3},
+    "es": {"rate_pct": 57, "rank": 4},
+    "br": {"rate_pct": 55, "rank": 5},
+    "gb": {"rate_pct": 53, "rank": 6},
+    "mx": {"rate_pct": 53, "rank": 7},
+    "us": {"rate_pct": 51, "rank": 8},
+    "sg": {"rate_pct": 43, "rank": 9},
+    "nl": {"rate_pct": 42, "rank": 10},
+    "jp": {"rate_pct": 32, "rank": 11, "notes": "48% free streaming"},
+    "cn": {"rate_pct": 17, "rank": 12, "notes": "Local platforms dominate"},
+    "source": "Simon-Kucher 2024 Global Streaming Study"
+  },
+  "ad_tier_trends": {
+    "industry_wide": {
+      "ad_tier_pct": 46,
+      "premium_pct": 54,
+      "net_adds_9_quarters_ad_tier_pct": 71,
+      "source": "Deadline"
+    },
+    "netflix": {
+      "us_household_ad_tier_pct": 45,
+      "growth_from_2024_pct": 34,
+      "global_ad_tier_mau_M": 190,
+      "source": "Comscore"
+    },
+    "paramount_plus": {
+      "ad_tier_pct": 60,
+      "notes": "Essential tier dominates new signups",
+      "source": "Antenna"
+    }
+  }
+}

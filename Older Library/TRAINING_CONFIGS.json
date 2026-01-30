@@ -1,0 +1,758 @@
+{
+  "TRUE VIEWS SOURCES - 52.json": {
+    "metadata": {
+      "description": "True View Training Data Sources - 52 Empirical Published Entities",
+      "count": 52,
+      "updated": "2026-01-12"
+    },
+    "sources": [
+      {
+        "name": "Netflix_What_We_Watched",
+        "description": "Official Netflix bi-annual engagement reports",
+        "access": "Visit whatwewatched.netflix.com for free downloads",
+        "tier": "free"
+      },
+      {
+        "name": "FlixPatrol",
+        "description": "Third-party streaming rankings aggregator",
+        "access": "Access via flixpatrol.com",
+        "tier": "freemium"
+      },
+      {
+        "name": "Nielsen_Streaming_Top10",
+        "description": "Nielsen SVOD measurement (US)",
+        "access": "View weekly reports on nielsen.com",
+        "tier": "subscription"
+      },
+      {
+        "name": "BARB_UK",
+        "description": "UK TV audience measurement board",
+        "access": "Access reports on barb.co.uk",
+        "tier": "subscription"
+      },
+      {
+        "name": "Kantar",
+        "description": "Market research firm streaming data",
+        "access": "Purchase reports via kantar.com",
+        "tier": "subscription"
+      },
+      {
+        "name": "Platform_Press_Release",
+        "description": "Official announcements from streamers",
+        "access": "Search company press rooms",
+        "tier": "free"
+      },
+      {
+        "name": "Parrot_Analytics",
+        "description": "Content demand measurement",
+        "access": "Subscribe to parrotanalytics.com",
+        "tier": "subscription"
+      },
+      {
+        "name": "Comscore",
+        "description": "Streaming viewership reports",
+        "access": "Access via comscore.com",
+        "tier": "subscription"
+      },
+      {
+        "name": "Samba_TV",
+        "description": "TV time and audience analytics",
+        "access": "Request data via sambatv.com",
+        "tier": "partnership"
+      },
+      {
+        "name": "Luminate",
+        "description": "Streaming minutes watched data",
+        "access": "Subscribe to luminate.com",
+        "tier": "subscription"
+      },
+      {
+        "name": "Ampere_Analysis",
+        "description": "Market research on streaming trends",
+        "access": "Purchase reports from ampereanalysis.com",
+        "tier": "subscription"
+      },
+      {
+        "name": "Omdia",
+        "description": "Tech and media forecasts",
+        "access": "Access via omdia.informa.com",
+        "tier": "subscription"
+      },
+      {
+        "name": "Statista",
+        "description": "Streaming statistics",
+        "access": "Subscribe to statista.com",
+        "tier": "freemium"
+      },
+      {
+        "name": "EMARKETER",
+        "description": "Trends and marketing reports",
+        "access": "Access via insiderintelligence.com",
+        "tier": "subscription"
+      },
+      {
+        "name": "Variety",
+        "description": "Trade articles and interviews",
+        "access": "Read articles on variety.com",
+        "tier": "freemium"
+      },
+      {
+        "name": "Deadline",
+        "description": "Trade articles and interviews",
+        "access": "View on deadline.com",
+        "tier": "freemium"
+      },
+      {
+        "name": "The_Hollywood_Reporter",
+        "description": "Trade articles and interviews",
+        "access": "Access via hollywoodreporter.com",
+        "tier": "freemium"
+      },
+      {
+        "name": "SEC_Filings",
+        "description": "Company financial results",
+        "access": "Search free on sec.gov/edgar",
+        "tier": "free"
+      },
+      {
+        "name": "Seeking_Alpha",
+        "description": "Earnings call transcripts",
+        "access": "Free access on seekingalpha.com",
+        "tier": "free"
+      },
+      {
+        "name": "JustWatch",
+        "description": "Popularity rankings",
+        "access": "Use justwatch.com for free rankings",
+        "tier": "freemium"
+      },
+      {
+        "name": "Reelgood",
+        "description": "Popularity rankings",
+        "access": "Access via reelgood.com",
+        "tier": "free"
+      },
+      {
+        "name": "Nielsen_The_Gauge",
+        "description": "Monthly TV usage and streaming share reports (US)",
+        "access": "View reports on nielsen.com",
+        "tier": "free"
+      },
+      {
+        "name": "Netflix_Tudum",
+        "description": "Official Netflix blog with articles, interviews, and viewership insights",
+        "access": "Browse tudum.com",
+        "tier": "free"
+      },
+      {
+        "name": "Deloitte_Digital_Media_Trends",
+        "description": "Annual survey on digital media consumption trends",
+        "access": "Download free reports from deloitte.com",
+        "tier": "free"
+      },
+      {
+        "name": "DataReportal",
+        "description": "Digital reports including TV and streaming trends worldwide",
+        "access": "Free downloads on datareportal.com",
+        "tier": "free"
+      },
+      {
+        "name": "GWI",
+        "description": "Consumer insights and streaming statistics",
+        "access": "Subscribe to gwi.com",
+        "tier": "subscription"
+      },
+      {
+        "name": "USTVDB",
+        "description": "US TV program and network ratings database",
+        "access": "Free access on ustvdb.com",
+        "tier": "free"
+      },
+      {
+        "name": "Whip_Media",
+        "description": "TV and film metadata, ratings, and analytics",
+        "access": "Partner or subscribe via whipmedia.com",
+        "tier": "partnership"
+      },
+      {
+        "name": "TVTime",
+        "description": "Consumer insights and TV engagement data",
+        "access": "Access reports via tvtime.com",
+        "tier": "free"
+      },
+      {
+        "name": "Realgood_Streaming_Observer",
+        "description": "Weekly streaming reports",
+        "access": "View via realgood.com",
+        "tier": "free"
+      },
+      {
+        "name": "Morning_Consult",
+        "description": "Brand and entertainment surveys",
+        "access": "Reports on morningconsult.com",
+        "tier": "freemium"
+      },
+      {
+        "name": "YouGov",
+        "description": "Consumer surveys and brand tracking",
+        "access": "Access via yougov.com",
+        "tier": "freemium"
+      },
+      {
+        "name": "Rotten_Tomatoes",
+        "description": "Critic and audience scores",
+        "access": "Free access on rottentomatoes.com",
+        "tier": "free"
+      },
+      {
+        "name": "IMDB",
+        "description": "Ratings, votes, and popularity rankings",
+        "access": "Free access on imdb.com",
+        "tier": "free"
+      },
+      {
+        "name": "TMDb",
+        "description": "Movie and TV metadata with popularity",
+        "access": "Free API at themoviedb.org",
+        "tier": "free"
+      },
+      {
+        "name": "TVDB",
+        "description": "TV show metadata and episode info",
+        "access": "Free API at thetvdb.com",
+        "tier": "freemium"
+      },
+      {
+        "name": "Trakt",
+        "description": "Watch history and statistics",
+        "access": "API access via trakt.tv",
+        "tier": "freemium"
+      },
+      {
+        "name": "Ratingraph",
+        "description": "TV show rating trends",
+        "access": "View trends on ratingraph.com",
+        "tier": "free"
+      },
+      {
+        "name": "TV_Series_Finale",
+        "description": "TV show renewal and cancellation news",
+        "access": "View on tvseriesfinale.com",
+        "tier": "free"
+      },
+      {
+        "name": "ShowBuzzDaily",
+        "description": "US cable and broadcast ratings",
+        "access": "View on showbuzzdaily.com",
+        "tier": "free"
+      },
+      {
+        "name": "TV_By_The_Numbers",
+        "description": "TV ratings and renewals",
+        "access": "Archive on tvbythenumbers.zap2it.com",
+        "tier": "free"
+      },
+      {
+        "name": "Metacritic",
+        "description": "Aggregated critic scores",
+        "access": "Free access on metacritic.com",
+        "tier": "free"
+      },
+      {
+        "name": "Box_Office_Mojo",
+        "description": "Box office data",
+        "access": "Free access on boxofficemojo.com",
+        "tier": "free"
+      },
+      {
+        "name": "The_Numbers",
+        "description": "Box office and financial data",
+        "access": "View on the-numbers.com",
+        "tier": "free"
+      },
+      {
+        "name": "CinemaScore",
+        "description": "Audience exit polls",
+        "access": "View on cinemascore.com",
+        "tier": "free"
+      },
+      {
+        "name": "PostTrak",
+        "description": "Audience surveys",
+        "access": "Reports via screen-engine.com",
+        "tier": "subscription"
+      },
+      {
+        "name": "Google_Trends",
+        "description": "Search interest over time",
+        "access": "Free access on trends.google.com",
+        "tier": "free"
+      },
+      {
+        "name": "Social_Blade",
+        "description": "Social media statistics",
+        "access": "View on socialblade.com",
+        "tier": "freemium"
+      },
+      {
+        "name": "Twitter_Analytics",
+        "description": "Social mentions and trends",
+        "access": "Via X/Twitter API",
+        "tier": "freemium"
+      },
+      {
+        "name": "Reddit_Metrics",
+        "description": "Subreddit growth and engagement",
+        "access": "View on subredditstats.com",
+        "tier": "free"
+      },
+      {
+        "name": "Wikipedia_Page_Views",
+        "description": "Daily page view statistics",
+        "access": "Via tools.wmflabs.org/pageviews",
+        "tier": "free"
+      },
+      {
+        "name": "Streaming_Availability_API",
+        "description": "Which titles available on which platforms",
+        "access": "Via RapidAPI",
+        "tier": "freemium"
+      }
+    ]
+  },
+  "WatchTime_to_Views_Config.json": {
+    "$schema": "ViewerDBX_WatchTime_to_Views_v1.0",
+    "metadata": {
+      "title": "Rule of Thumb: Hours/Minutes to Views Conversion",
+      "author": "Roy Taylor",
+      "version": "1.0",
+      "date": "2025-11",
+      "description": "Configuration for converting watch time metrics to estimated view counts in ViewerDBX"
+    },
+    "content_categories": {
+      "short_form": {
+        "description": "YouTube Shorts, TikTok, clips under 5 minutes",
+        "avg_video_length_min": 5,
+        "expected_watch_percentage": {
+          "min": 0.5,
+          "max": 0.7,
+          "default": 0.6
+        },
+        "avg_view_duration_min": 3.0,
+        "platforms": [
+          "youtube_shorts",
+          "tiktok",
+          "instagram_reels",
+          "clips"
+        ]
+      },
+      "long_form": {
+        "description": "TV episodes, movies, series, streaming content over 5 minutes",
+        "avg_video_length_min": 30,
+        "expected_watch_percentage": {
+          "min": 0.4,
+          "max": 0.6,
+          "default": 0.5
+        },
+        "avg_view_duration_min": 15.0,
+        "platforms": [
+          "netflix",
+          "hulu",
+          "disney_plus",
+          "amazon_prime",
+          "linear_tv",
+          "cable"
+        ]
+      }
+    },
+    "default_category": "long_form",
+    "calculations": {
+      "avg_view_duration": {
+        "formula": "total_watch_time_min / total_views",
+        "description": "Average View Duration = Total Watch Time (minutes) / Total Views",
+        "unit": "minutes"
+      },
+      "estimated_views": {
+        "formula": "total_watch_time_min / avg_view_duration_min",
+        "description": "Estimated Views = Total Watch Time (minutes) / Avg View Duration per category",
+        "unit": "views"
+      },
+      "estimated_views_per_person_per_day": {
+        "formula": "total_min / avg_view_duration_min",
+        "description": "Approximate number of content views per person per day",
+        "default_divisor": 15,
+        "unit": "views_per_person_per_day"
+      },
+      "engagement_rate": {
+        "formula": "avg_view_duration / video_length",
+        "description": "Percentage of video watched on average",
+        "unit": "percentage"
+      }
+    },
+    "column_mappings": {
+      "input_columns": {
+        "total_watch_time_min": [
+          "Total_Min",
+          "Watch_Time_Min",
+          "Viewership_Minutes"
+        ],
+        "total_watch_time_hours": [
+          "Total_Hours",
+          "Watch_Time_Hours",
+          "Viewership_Hours"
+        ],
+        "video_length_min": [
+          "Video_Length",
+          "Content_Duration",
+          "Duration_Min"
+        ]
+      },
+      "output_columns": {
+        "estimated_views": "Estimated_Views",
+        "estimated_views_per_person_per_day": "Estimated_Views_per_Person_Per_Day",
+        "avg_view_duration": "Avg_View_Duration_Min",
+        "engagement_rate": "Engagement_Rate_Pct"
+      }
+    },
+    "gpu_processing": {
+      "cudf_operations": {
+        "estimate_views_long_form": "df['Estimated_Views'] = df['Total_Min'] / 15.0",
+        "estimate_views_short_form": "df['Estimated_Views'] = df['Total_Min'] / 3.0",
+        "views_per_person_day": "df['Estimated_Views_per_Person_Per_Day'] = df['Total_Min'] / 15.0",
+        "convert_hours_to_min": "df['Total_Min'] = df['Total_Hours'] * 60.0"
+      },
+      "batch_size_rows": 1000000,
+      "memory_optimization": "chunked"
+    },
+    "quality_thresholds": {
+      "minimum_view_duration_sec": 3,
+      "note": "Views under 3 seconds may be accidental and should be filtered",
+      "engagement_quality": {
+        "excellent": {
+          "min": 0.7,
+          "max": 1.0
+        },
+        "good": {
+          "min": 0.5,
+          "max": 0.7
+        },
+        "average": {
+          "min": 0.3,
+          "max": 0.5
+        },
+        "poor": {
+          "min": 0.0,
+          "max": 0.3
+        }
+      }
+    },
+    "validation_rules": {
+      "total_min_must_be_positive": true,
+      "estimated_views_must_be_positive": true,
+      "engagement_rate_max": 1.0,
+      "log_before_after_counts": true
+    }
+  },
+  "country_viewership_weights_2025.json": {
+    "_metadata": {
+      "version": "1.0",
+      "created": "2026-01-09",
+      "purpose": "Country weighting percentages for distributing global views data",
+      "methodology": "Synthesized from: market revenue share, subscriber base, streaming penetration, Simon-Kucher 2024 Global Streaming Study",
+      "total_weight": 100.0,
+      "confidence_levels": {
+        "high": "Multiple corroborating sources",
+        "medium": "Derived from regional data + platform presence",
+        "low": "Extrapolated from limited data"
+      },
+      "usage": "weights[country_code].weight_percent to distribute global views"
+    },
+    "weights": {
+      "US": {
+        "country_name": "United States",
+        "region": "North America",
+        "weight_percent": 37.0,
+        "confidence": "high",
+        "sources": [
+          "Statista market revenue $47.89B (2025)",
+          "GrandView NA 31-40% share",
+          "Nielsen streaming data"
+        ],
+        "notes": "Largest single market. 51% paid subscription rate (Simon-Kucher). 20+ streaming services."
+      },
+      "CN": {
+        "country_name": "China",
+        "region": "Asia-Pacific",
+        "weight_percent": 12.5,
+        "confidence": "high",
+        "sources": [
+          "Tencent Video 117M subs",
+          "iQIYI 101.1M subs",
+          "Simon-Kucher study"
+        ],
+        "notes": "Dominated by local platforms. Only 17% paid subscription rate. 218M+ local platform subscribers."
+      },
+      "IN": {
+        "country_name": "India",
+        "region": "Asia-Pacific",
+        "weight_percent": 8.0,
+        "confidence": "medium",
+        "sources": [
+          "Hotstar 35.9M subs",
+          "SonyLIV 33.3M subs",
+          "JioCinema 10M subs",
+          "Zee5 6.5M subs"
+        ],
+        "notes": "Fast-growing market. Mix of global (Netflix, Prime) and local platforms. High mobile streaming."
+      },
+      "GB": {
+        "country_name": "United Kingdom",
+        "region": "Europe",
+        "weight_percent": 6.5,
+        "confidence": "high",
+        "sources": [
+          "BARB UK data",
+          "Simon-Kucher study",
+          "Uswitch statistics"
+        ],
+        "notes": "Mature market. 53% paid subscription rate. Strong BBC iPlayer presence. 17 major services."
+      },
+      "BR": {
+        "country_name": "Brazil",
+        "region": "Latin America",
+        "weight_percent": 5.0,
+        "confidence": "medium",
+        "sources": [
+          "Globoplay 8M subs",
+          "Simon-Kucher study (55% paid rate)"
+        ],
+        "notes": "Largest LATAM market. Strong local platform (Globoplay). 14 major streaming services."
+      },
+      "DE": {
+        "country_name": "Germany",
+        "region": "Europe",
+        "weight_percent": 4.5,
+        "confidence": "medium",
+        "sources": [
+          "Simon-Kucher study (60% paid rate)",
+          "RTL Plus 6.8M subs"
+        ],
+        "notes": "Largest European market by population. High infrastructure quality."
+      },
+      "JP": {
+        "country_name": "Japan",
+        "region": "Asia-Pacific",
+        "weight_percent": 4.0,
+        "confidence": "medium",
+        "sources": [
+          "Simon-Kucher study",
+          "TVer dominance"
+        ],
+        "notes": "32% paid, 48% free streaming. Strong local platforms (TVer). Unique anime/content preferences."
+      },
+      "FR": {
+        "country_name": "France",
+        "region": "Europe",
+        "weight_percent": 3.5,
+        "confidence": "medium",
+        "sources": [
+          "Canal+ dominance",
+          "19 streaming services"
+        ],
+        "notes": "Strong local player (Canal+). Regulatory protections for French content."
+      },
+      "CA": {
+        "country_name": "Canada",
+        "region": "North America",
+        "weight_percent": 3.5,
+        "confidence": "medium",
+        "sources": [
+          "Similar penetration to US",
+          "Amazon Prime leads"
+        ],
+        "notes": "High streaming penetration. Often follows US trends."
+      },
+      "MX": {
+        "country_name": "Mexico",
+        "region": "Latin America",
+        "weight_percent": 3.0,
+        "confidence": "medium",
+        "sources": [
+          "Simon-Kucher study (53% paid rate)",
+          "Vix presence"
+        ],
+        "notes": "Second largest LATAM market. Growing rapidly."
+      },
+      "AU": {
+        "country_name": "Australia",
+        "region": "Oceania",
+        "weight_percent": 2.5,
+        "confidence": "medium",
+        "sources": [
+          "Simon-Kucher study (62% paid rate)",
+          "Statista Oceania surge"
+        ],
+        "notes": "High paid subscription rate. Strong Stan local platform."
+      },
+      "ES": {
+        "country_name": "Spain",
+        "region": "Europe",
+        "weight_percent": 2.0,
+        "confidence": "medium",
+        "sources": [
+          "Simon-Kucher study (57% paid rate)"
+        ],
+        "notes": "Growing market with DAZN sports dominance."
+      },
+      "IT": {
+        "country_name": "Italy",
+        "region": "Europe",
+        "weight_percent": 2.0,
+        "confidence": "medium",
+        "sources": [
+          "RaiPlay local platform",
+          "Amazon Prime presence"
+        ],
+        "notes": "Strong local public broadcaster. Growing streaming adoption."
+      },
+      "KR": {
+        "country_name": "South Korea",
+        "region": "Asia-Pacific",
+        "weight_percent": 1.8,
+        "confidence": "medium",
+        "sources": [
+          "Coupang Play local dominance",
+          "Netflix K-content"
+        ],
+        "notes": "K-content production hub. Strong local platforms."
+      },
+      "NL": {
+        "country_name": "Netherlands",
+        "region": "Europe",
+        "weight_percent": 1.0,
+        "confidence": "medium",
+        "sources": [
+          "Simon-Kucher study (42% paid rate)",
+          "Videoland local"
+        ],
+        "notes": "Lower paid rate but high internet penetration."
+      },
+      "SE": {
+        "country_name": "Sweden",
+        "region": "Europe",
+        "weight_percent": 0.7,
+        "confidence": "high",
+        "sources": [
+          "Simon-Kucher study (68% paid rate)"
+        ],
+        "notes": "Highest paid subscription rate globally. Small but valuable market."
+      },
+      "SG": {
+        "country_name": "Singapore",
+        "region": "Asia-Pacific",
+        "weight_percent": 0.5,
+        "confidence": "medium",
+        "sources": [
+          "Simon-Kucher study (43% paid rate)"
+        ],
+        "notes": "Small but high-value market. Regional hub for SEA content."
+      },
+      "ROW": {
+        "country_name": "Rest of World",
+        "region": "Mixed",
+        "weight_percent": 2.0,
+        "confidence": "low",
+        "sources": [
+          "Aggregated from remaining markets"
+        ],
+        "notes": "Includes: Africa (high growth surge), Middle East (Shahid 5M), SEA, Eastern Europe, LATAM remainder"
+      }
+    },
+    "regional_aggregates": {
+      "North_America": {
+        "weight_percent": 40.5,
+        "countries": [
+          "US",
+          "CA"
+        ],
+        "notes": "Dominated by US market"
+      },
+      "Europe": {
+        "weight_percent": 20.2,
+        "countries": [
+          "GB",
+          "DE",
+          "FR",
+          "ES",
+          "IT",
+          "NL",
+          "SE"
+        ],
+        "notes": "Fragmented by language/regulation"
+      },
+      "Asia_Pacific": {
+        "weight_percent": 26.8,
+        "countries": [
+          "CN",
+          "IN",
+          "JP",
+          "KR",
+          "SG"
+        ],
+        "notes": "High growth, local platforms dominate"
+      },
+      "Latin_America": {
+        "weight_percent": 8.0,
+        "countries": [
+          "BR",
+          "MX"
+        ],
+        "notes": "Fast growing with local+global mix"
+      },
+      "Rest_of_World": {
+        "weight_percent": 4.5,
+        "countries": [
+          "AU",
+          "ROW"
+        ],
+        "notes": "Oceania + Africa + Middle East"
+      }
+    },
+    "platform_adjustments": {
+      "_description": "Optional multipliers when distributing platform-specific global views",
+      "Netflix": {
+        "US": 1.1,
+        "IN": 0.9,
+        "CN": 0.0,
+        "notes": "Netflix not available in China"
+      },
+      "Amazon_Prime": {
+        "US": 0.95,
+        "IN": 1.3,
+        "CN": 0.0,
+        "notes": "Strong in India"
+      },
+      "Disney_Plus": {
+        "US": 1.2,
+        "IN": 1.4,
+        "CN": 0.0,
+        "notes": "Hotstar integration in India"
+      },
+      "Tencent_Video": {
+        "CN": 5.0,
+        "default": 0.0,
+        "notes": "China-only platform"
+      },
+      "iQIYI": {
+        "CN": 5.0,
+        "default": 0.0,
+        "notes": "China-only platform"
+      }
+    },
+    "usage_example": {
+      "scenario": "Distribute 1,000,000 global views across countries",
+      "code": "views_us = global_views * (weights['US']['weight_percent'] / 100)  # = 370,000",
+      "formula": "country_views = global_views * (weight_percent / 100) * platform_adjustment.get(platform, 1.0)"
+    }
+  }
+}

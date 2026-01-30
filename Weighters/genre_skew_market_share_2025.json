@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "description": "Genre Demand Share & Market Skew for ALGO-80",
+    "version": "2025",
+    "generated_from": "genre_skew_market_share_2025.csv",
+    "generated_date": "2026-01-12",
+    "total_genres": 9
+  },
+  "genres": {
+    "drama": {
+      "us_demand_share_pct": 43.1,
+      "global_demand_share_pct": null,
+      "ucla_top_shows_share_pct": 53,
+      "binge_rank": 1,
+      "notes": "most commonly binged",
+      "source": "Parrot Analytics Q1 2024",
+      "last_updated": "2024"
+    },
+    "comedy": {
+      "us_demand_share_pct": 15.3,
+      "global_demand_share_pct": null,
+      "ucla_top_shows_share_pct": 20,
+      "binge_rank": null,
+      "notes": "most-watched genre overall",
+      "source": "Parrot Analytics/Gitnux",
+      "last_updated": "2024"
+    },
+    "reality": {
+      "us_demand_share_pct": 20.1,
+      "global_demand_share_pct": "lower",
+      "ucla_top_shows_share_pct": null,
+      "binge_rank": null,
+      "notes": "US highest share globally",
+      "source": "Parrot Analytics Q1 2024",
+      "last_updated": "2024"
+    },
+    "documentary": {
+      "us_demand_share_pct": 14.8,
+      "global_demand_share_pct": 8.6,
+      "ucla_top_shows_share_pct": null,
+      "binge_rank": null,
+      "notes": "US highest share globally",
+      "source": "Parrot Analytics Q1 2024",
+      "last_updated": "2024"
+    },
+    "action": {
+      "us_demand_share_pct": 17.2,
+      "global_demand_share_pct": null,
+      "ucla_top_shows_share_pct": null,
+      "binge_rank": 3,
+      "notes": null,
+      "source": "Parrot Analytics Q2 2024",
+      "last_updated": "2024"
+    },
+    "animation": {
+      "us_demand_share_pct": null,
+      "global_demand_share_pct": null,
+      "ucla_top_shows_share_pct": 17,
+      "binge_rank": null,
+      "notes": null,
+      "source": "UCLA HDR 2024",
+      "last_updated": "2024"
+    },
+    "alternative": {
+      "us_demand_share_pct": null,
+      "global_demand_share_pct": null,
+      "ucla_top_shows_share_pct": 10,
+      "binge_rank": null,
+      "notes": "news/docs/reality combined",
+      "source": "UCLA HDR 2024",
+      "last_updated": "2024"
+    },
+    "thriller": {
+      "us_demand_share_pct": null,
+      "global_demand_share_pct": null,
+      "ucla_top_shows_share_pct": null,
+      "binge_rank": 2,
+      "notes": "second most binged",
+      "source": "Gitnux",
+      "last_updated": "2025"
+    },
+    "talk_show": {
+      "us_demand_share_pct": 3.5,
+      "global_demand_share_pct": null,
+      "ucla_top_shows_share_pct": null,
+      "binge_rank": null,
+      "notes": "US Q2 2024",
+      "source": "Parrot Analytics Q2 2024",
+      "last_updated": "2024"
+    }
+  },
+  "rankings": {
+    "by_us_demand_share": [
+      {"genre": "drama", "share_pct": 43.1},
+      {"genre": "reality", "share_pct": 20.1},
+      {"genre": "action", "share_pct": 17.2},
+      {"genre": "comedy", "share_pct": 15.3},
+      {"genre": "documentary", "share_pct": 14.8},
+      {"genre": "talk_show", "share_pct": 3.5}
+    ],
+    "by_binge_rank": [
+      {"genre": "drama", "rank": 1},
+      {"genre": "thriller", "rank": 2},
+      {"genre": "action", "rank": 3}
+    ],
+    "by_ucla_top_shows": [
+      {"genre": "drama", "share_pct": 53},
+      {"genre": "comedy", "share_pct": 20},
+      {"genre": "animation", "share_pct": 17},
+      {"genre": "alternative", "share_pct": 10}
+    ]
+  },
+  "us_vs_global_skew": {
+    "reality": {"us_pct": 20.1, "global": "lower", "skew": "US over-indexes"},
+    "documentary": {"us_pct": 14.8, "global_pct": 8.6, "skew": "US over-indexes by 72%"}
+  }
+}

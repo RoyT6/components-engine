@@ -1,0 +1,164 @@
+{
+  "metadata": {
+    "source_file": "Streaming_Platform_Subscribers_2025.csv",
+    "rows": 30,
+    "columns": [
+      "Platform",
+      "Subscribers",
+      "Date Reported"
+    ],
+    "converted_date": "2026-01-12"
+  },
+  "data": [
+    {
+      "Platform": "Netflix",
+      "Subscribers": 301630000,
+      "Date Reported": "12/2024"
+    },
+    {
+      "Platform": "Amazon Prime",
+      "Subscribers": 200000000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "Disney+",
+      "Subscribers": 127800000,
+      "Date Reported": "06/2025"
+    },
+    {
+      "Platform": "HBO",
+      "Subscribers": 125700000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "Tencent Video",
+      "Subscribers": 117000000,
+      "Date Reported": "12/2024"
+    },
+    {
+      "Platform": "iQIYI",
+      "Subscribers": 101100000,
+      "Date Reported": "03/2024"
+    },
+    {
+      "Platform": "Paramount+",
+      "Subscribers": 77700000,
+      "Date Reported": "06/2025"
+    },
+    {
+      "Platform": "Hulu",
+      "Subscribers": 55500000,
+      "Date Reported": "06/2025"
+    },
+    {
+      "Platform": "Peacock",
+      "Subscribers": 41000000,
+      "Date Reported": "06/2025"
+    },
+    {
+      "Platform": "Hotstar",
+      "Subscribers": 35900000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "SonyLiv",
+      "Subscribers": 33300000,
+      "Date Reported": "12/2023"
+    },
+    {
+      "Platform": "Apple",
+      "Subscribers": 30000000,
+      "Date Reported": "12/2024"
+    },
+    {
+      "Platform": "CuriosityStream",
+      "Subscribers": 25000000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "ESPN",
+      "Subscribers": 24100000,
+      "Date Reported": "03/2025"
+    },
+    {
+      "Platform": "DAZN",
+      "Subscribers": 20000000,
+      "Date Reported": "12/2023"
+    },
+    {
+      "Platform": "Starz",
+      "Subscribers": 15900000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "Crunchyroll",
+      "Subscribers": 15000000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "MUBI",
+      "Subscribers": 12000000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "Viu",
+      "Subscribers": 11700000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "AMC+",
+      "Subscribers": 11600000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "JioCinema",
+      "Subscribers": 10000000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "KinoPoisk",
+      "Subscribers": 9800000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "Globoplay",
+      "Subscribers": 8000000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "Vix",
+      "Subscribers": 7000000,
+      "Date Reported": "12/2023"
+    },
+    {
+      "Platform": "Discovery Plus",
+      "Subscribers": 7000000,
+      "Date Reported": "09/2024"
+    },
+    {
+      "Platform": "RTL Plus",
+      "Subscribers": 6764000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "Zee5",
+      "Subscribers": 6500000,
+      "Date Reported": "12/2023"
+    },
+    {
+      "Platform": "Vii TV",
+      "Subscribers": 5300000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "Shahid",
+      "Subscribers": 5000000,
+      "Date Reported": "06/2024"
+    },
+    {
+      "Platform": "Eros Now",
+      "Subscribers": 5000000,
+      "Date Reported": "06/2024"
+    }
+  ]
+}

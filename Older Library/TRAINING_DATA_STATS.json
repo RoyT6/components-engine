@@ -1,0 +1,36 @@
+{
+  "files_attempted": 22,
+  "files_loaded": 20,
+  "files_failed": 2,
+  "total_records": 139120,
+  "total_views": 708854210000.0,
+  "sources": {
+    "ETL_trueviews.csv": 75734,
+    "AGGREGATED_VIEWS_BY_IMDB.csv": 1863,
+    "AGGREGATED_VIEWS_BY_TITLE.csv": 32662,
+    "AGGREGATED_VIEWS_BY_TMDB.csv": 1883,
+    "INCOMING_hoursviewed_FP_ALL_tv.csv": 4709,
+    "INCOMING_hoursviewed_FP_ALL_movies.csv": 4715,
+    "INCOMING_hoursviewed_FP_29.25_tv_shows.csv": 1000,
+    "INCOMING_metadata_FP_29.25_tv_shows.csv": 0,
+    "NETFLIX 2023 2024 wGENRES.csv": 16522,
+    "Netflix_Master_First_Week_Hours.csv": 9,
+    "Netflix_Most_Watched_By_Hours_Viewed.csv": 20,
+    "Netflix_Movies_First_Week_Hours.csv": 3,
+    "What_We_Watched_A_Netflix_Engagement_Report_2024Jan-Jun.xlsx": 0,
+    "What_We_Watched_A_Netflix_Engagement_Report_2025Jan-Jun.xlsx": 0,
+    "NETFLIX 20K Records 23-24.xlsx": 0,
+    "ESSENTIAL Top 1004 TV Shows Dec 2025.xlsx": 0,
+    "TRUE VIEWS SOURCES - 52.json": 2,
+    "WatchTime_to_Views_Config.json": 9,
+    "country_viewership_weights_2025.json": 5,
+    "IMDB Seasons Allocated.csv": 0
+  },
+  "distribution": {
+    "min": 0.0,
+    "max": 1014200000.0,
+    "mean": 5095271.779758482,
+    "median": 700000.0,
+    "std": 19652214.700436775
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "_metadata": {
+    "name": "FC_VIEWS_COUNTRY_ALLOCATION_v80",
+    "version": "80.00",
+    "created": "2026-01-11",
+    "updated": "2026-01-11",
+    "purpose": "Define temporal-to-country views allocation for ALGO 80",
+    "source_weights": "country_viewership_weights_2025.json",
+    "total_countries": 18,
+    "total_weight_percent": 100.0
+  },
+
+  "_allocation_flow": {
+    "description": "ALGO 80 calculates views in TWO steps",
+    "step_1": {
+      "name": "CALCULATE_GLOBAL_VIEWS",
+      "input": "title + temporal_period",
+      "output": "views_global for that period",
+      "formula": "V_global = ML_prediction x scale_factor x S_i x T_g x period_weight",
+      "example": {
+        "title": "Breaking Bad",
+        "fc_uid": "tt0903747_S05",
+        "temporal_period": "Q1_2024",
+        "views_global": 10000000
+      }
+    },
+    "step_2": {
+      "name": "ALLOCATE_TO_COUNTRIES",
+      "input": "views_global from Step 1",
+      "output": "views per country for that period",
+      "formula": "V_country = V_global x (country_weight_percent / 100)",
+      "example": {
+        "views_q1_2024_total": 10000000,
+        "views_q1_2024_us": 3700000,
+        "views_q1_2024_cn": 1250000,
+        "views_q1_2024_in": 800000,
+        "views_q1_2024_gb": 650000,
+        "views_q1_2024_row": 200000,
+        "validation": "SUM = 10,000,000 (100%)"
+      }
+    }
+  },
+
+  "_temporal_periods": {
+    "quarterly": {
+      "periods": ["Q1", "Q2", "Q3", "Q4"],
+      "years": ["2023", "2024", "2025", "2026"],
+      "column_format": "views_{period}_{year}_{country}",
+      "examples": [
+        "views_q1_2024_total",
+        "views_q1_2024_us",
+        "views_q2_2024_gb",
+        "views_q4_2025_cn"
+      ],
+      "seasonality_weights": {
+        "Q1": 0.95,
+        "Q2": 0.98,
+        "Q3": 1.00,
+        "Q4": 1.07
+      }
+    },
+    "half_year": {
+      "periods": ["H1", "H2"],
+      "years": ["2023", "2024", "2025", "2026"],
+      "column_format": "views_{period}_{year}_{country}",
+      "examples": [
+        "views_h1_2024_total",
+        "views_h1_2024_us",
+        "views_h2_2024_gb"
+      ],
+      "seasonality_weights": {
+        "H1": 0.97,
+        "H2": 1.03
+      }
+    }
+  },
+
+  "_country_weights": {
+    "_source": "country_viewership_weights_2025.json",
+    "_total": 100.0,
+
+    "US": {
+      "country_name": "United States",
+      "region": "North_America",
+      "weight_percent": 37.0,
+      "column_suffix": "us"
+    },
+    "CN": {
+      "country_name": "China",
+      "region": "Asia_Pacific",
+      "weight_percent": 12.5,
+      "column_suffix": "cn"
+    },
+    "IN": {
+      "country_name": "India",
+      "region": "Asia_Pacific",
+      "weight_percent": 8.0,
+      "column_suffix": "in"
+    },
+    "GB": {
+      "country_name": "United Kingdom",
+      "region": "Europe",
+      "weight_percent": 6.5,
+      "column_suffix": "gb",
+      "aliases": ["UK", "GBR"]
+    },
+    "BR": {
+      "country_name": "Brazil",
+      "region": "Latin_America",
+      "weight_percent": 5.0,
+      "column_suffix": "br"
+    },
+    "DE": {
+      "country_name": "Germany",
+      "region": "Europe",
+      "weight_percent": 4.5,
+      "column_suffix": "de"
+    },
+    "JP": {
+      "country_name": "Japan",
+      "region": "Asia_Pacific",
+      "weight_percent": 4.0,
+      "column_suffix": "jp"
+    },
+    "FR": {
+      "country_name": "France",
+      "region": "Europe",
+      "weight_percent": 3.5,
+      "column_suffix": "fr"
+    },
+    "CA": {
+      "country_name": "Canada",
+      "region": "North_America",
+      "weight_percent": 3.5,
+      "column_suffix": "ca"
+    },
+    "MX": {
+      "country_name": "Mexico",
+      "region": "Latin_America",
+      "weight_percent": 3.0,
+      "column_suffix": "mx"
+    },
+    "AU": {
+      "country_name": "Australia",
+      "region": "Oceania",
+      "weight_percent": 2.5,
+      "column_suffix": "au"
+    },
+    "ES": {
+      "country_name": "Spain",
+      "region": "Europe",
+      "weight_percent": 2.0,
+      "column_suffix": "es"
+    },
+    "IT": {
+      "country_name": "Italy",
+      "region": "Europe",
+      "weight_percent": 2.0,
+      "column_suffix": "it"
+    },
+    "KR": {
+      "country_name": "South Korea",
+      "region": "Asia_Pacific",
+      "weight_percent": 1.8,
+      "column_suffix": "kr"
+    },
+    "NL": {
+      "country_name": "Netherlands",
+      "region": "Europe",
+      "weight_percent": 1.0,
+      "column_suffix": "nl"
+    },
+    "SE": {
+      "country_name": "Sweden",
+      "region": "Europe",
+      "weight_percent": 0.7,
+      "column_suffix": "se"
+    },
+    "SG": {
+      "country_name": "Singapore",
+      "region": "Asia_Pacific",
+      "weight_percent": 0.5,
+      "column_suffix": "sg"
+    },
+    "ROW": {
+      "country_name": "Rest of World",
+      "region": "Mixed",
+      "weight_percent": 2.0,
+      "column_suffix": "row"
+    }
+  },
+
+  "_regional_aggregates": {
+    "North_America": {
+      "weight_percent": 40.5,
+      "countries": ["US", "CA"],
+      "column_suffix": "na"
+    },
+    "Europe": {
+      "weight_percent": 20.2,
+      "countries": ["GB", "DE", "FR", "ES", "IT", "NL", "SE"],
+      "column_suffix": "eu"
+    },
+    "Asia_Pacific": {
+      "weight_percent": 26.8,
+      "countries": ["CN", "IN", "JP", "KR", "SG"],
+      "column_suffix": "apac"
+    },
+    "Latin_America": {
+      "weight_percent": 8.0,
+      "countries": ["BR", "MX"],
+      "column_suffix": "latam"
+    },
+    "Oceania_ROW": {
+      "weight_percent": 4.5,
+      "countries": ["AU", "ROW"],
+      "column_suffix": "oceania"
+    }
+  },
+
+  "_output_columns_per_title": {
+    "description": "For each title, these columns are generated per temporal period",
+
+    "quarterly_columns_per_year": {
+      "global": ["views_q1_{year}_global", "views_q2_{year}_global", "views_q3_{year}_global", "views_q4_{year}_global"],
+      "per_country_18": [
+        "views_q1_{year}_us", "views_q1_{year}_cn", "views_q1_{year}_in", "views_q1_{year}_gb",
+        "views_q1_{year}_br", "views_q1_{year}_de", "views_q1_{year}_jp", "views_q1_{year}_fr",
+        "views_q1_{year}_ca", "views_q1_{year}_mx", "views_q1_{year}_au", "views_q1_{year}_es",
+        "views_q1_{year}_it", "views_q1_{year}_kr", "views_q1_{year}_nl", "views_q1_{year}_se",
+        "views_q1_{year}_sg", "views_q1_{year}_row"
+      ],
+      "columns_per_quarter": 19,
+      "columns_per_year": 76,
+      "note": "Repeat pattern for Q2, Q3, Q4"
+    },
+
+    "halfyear_columns_per_year": {
+      "global": ["views_h1_{year}_global", "views_h2_{year}_global"],
+      "per_country_18": [
+        "views_h1_{year}_us", "views_h1_{year}_cn", "views_h1_{year}_in", "views_h1_{year}_gb",
+        "views_h1_{year}_br", "views_h1_{year}_de", "views_h1_{year}_jp", "views_h1_{year}_fr",
+        "views_h1_{year}_ca", "views_h1_{year}_mx", "views_h1_{year}_au", "views_h1_{year}_es",
+        "views_h1_{year}_it", "views_h1_{year}_kr", "views_h1_{year}_nl", "views_h1_{year}_se",
+        "views_h1_{year}_sg", "views_h1_{year}_row"
+      ],
+      "columns_per_half": 19,
+      "columns_per_year": 38,
+      "note": "Repeat pattern for H2"
+    },
+
+    "total_views_columns": {
+      "years_covered": ["2023", "2024", "2025", "2026"],
+      "quarterly_total": "76 columns x 4 years = 304 columns",
+      "halfyear_total": "38 columns x 4 years = 152 columns",
+      "grand_total": 456
+    }
+  },
+
+  "_allocation_example": {
+    "title": "Breaking Bad",
+    "fc_uid": "tt0903747_S05",
+    "season_number": 5,
+
+    "step_1_global_calculation": {
+      "period": "Q1_2024",
+      "ml_prediction": 8500000,
+      "scale_factor": 1.10,
+      "studio_weight_S_i": 1.32,
+      "genre_decay_T_g": 0.95,
+      "quarter_weight": 0.95,
+      "formula": "8500000 x 1.10 x 1.32 x 0.95 x 0.95",
+      "views_q1_2024_total": 11144181
+    },
+
+    "step_2_country_allocation": {
+      "views_q1_2024_total": 11144181,
+      "allocations": {
+        "views_q1_2024_us": {"weight": 37.0, "views": 4123347},
+        "views_q1_2024_cn": {"weight": 12.5, "views": 1393023},
+        "views_q1_2024_in": {"weight": 8.0, "views": 891534},
+        "views_q1_2024_gb": {"weight": 6.5, "views": 723872},
+        "views_q1_2024_br": {"weight": 5.0, "views": 557209},
+        "views_q1_2024_de": {"weight": 4.5, "views": 501488},
+        "views_q1_2024_jp": {"weight": 4.0, "views": 445767},
+        "views_q1_2024_fr": {"weight": 3.5, "views": 390046},
+        "views_q1_2024_ca": {"weight": 3.5, "views": 390046},
+        "views_q1_2024_mx": {"weight": 3.0, "views": 334325},
+        "views_q1_2024_au": {"weight": 2.5, "views": 278605},
+        "views_q1_2024_es": {"weight": 2.0, "views": 222884},
+        "views_q1_2024_it": {"weight": 2.0, "views": 222884},
+        "views_q1_2024_kr": {"weight": 1.8, "views": 200595},
+        "views_q1_2024_nl": {"weight": 1.0, "views": 111442},
+        "views_q1_2024_se": {"weight": 0.7, "views": 78009},
+        "views_q1_2024_sg": {"weight": 0.5, "views": 55721},
+        "views_q1_2024_row": {"weight": 2.0, "views": 222884}
+      },
+      "validation_sum": 11144181,
+      "validation_percent": 100.0,
+      "status": "PASS"
+    }
+  },
+
+  "_python_implementation": {
+    "allocate_views_to_countries": "def allocate_views_to_countries(views_global: int, country_weights: dict) -> dict:\n    \"\"\"Allocate global views to 18 countries.\n    \n    Args:\n        views_global: Total global views for title + temporal_period\n        country_weights: Dict from country_viewership_weights_2025.json\n    \n    Returns:\n        Dict mapping country codes to allocated views\n    \"\"\"\n    allocations = {}\n    total_allocated = 0\n    \n    for code, data in country_weights['weights'].items():\n        weight_pct = data['weight_percent']\n        allocated = int(views_global * (weight_pct / 100.0))\n        allocations[code.lower()] = allocated\n        total_allocated += allocated\n    \n    # Handle rounding remainder (assign to US)\n    remainder = views_global - total_allocated\n    if remainder > 0:\n        allocations['us'] += remainder\n    \n    return allocations",
+
+    "create_temporal_columns": "def create_temporal_columns(df, country_weights: dict, periods: list, years: list):\n    \"\"\"Create all views columns for all periods and countries.\n    \n    For each period (Q1, Q2, Q3, Q4, H1, H2) and year:\n    1. Calculate views_{period}_{year}_global\n    2. Allocate to 18 countries\n    \"\"\"\n    for year in years:\n        for period in periods:\n            global_col = f'views_{period.lower()}_{year}_global'\n            \n            # Step 1: Global already calculated by ML\n            if global_col not in df.columns:\n                continue\n            \n            # Step 2: Allocate to each country\n            for code, data in country_weights['weights'].items():\n                country_col = f'views_{period.lower()}_{year}_{code.lower()}'\n                weight = data['weight_percent'] / 100.0\n                df[country_col] = (df[global_col] * weight).astype('int64')\n    \n    return df"
+  },
+
+  "_validation_rules": {
+    "rule_1": "SUM of all 18 country allocations MUST equal global views",
+    "rule_2": "No country allocation can be negative",
+    "rule_3": "Country weights MUST sum to exactly 100.0%",
+    "rule_4": "Each temporal period gets its own allocation (no sharing)",
+    "formula": "views_{period}_{year}_global = SUM(views_{period}_{year}_{country} for all 18 countries)"
+  }
+}

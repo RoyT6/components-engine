@@ -1,0 +1,97 @@
+{
+  "$schema": "ViewerDBX_WatchTime_to_Views_v1.0",
+  "metadata": {
+    "title": "Rule of Thumb: Hours/Minutes to Views Conversion",
+    "author": "Roy Taylor",
+    "version": "1.0",
+    "date": "2025-11",
+    "description": "Configuration for converting watch time metrics to estimated view counts in ViewerDBX"
+  },
+  "content_categories": {
+    "short_form": {
+      "description": "YouTube Shorts, TikTok, clips under 5 minutes",
+      "avg_video_length_min": 5,
+      "expected_watch_percentage": {
+        "min": 0.50,
+        "max": 0.70,
+        "default": 0.60
+      },
+      "avg_view_duration_min": 3.0,
+      "platforms": ["youtube_shorts", "tiktok", "instagram_reels", "clips"]
+    },
+    "long_form": {
+      "description": "TV episodes, movies, series, streaming content over 5 minutes",
+      "avg_video_length_min": 30,
+      "expected_watch_percentage": {
+        "min": 0.40,
+        "max": 0.60,
+        "default": 0.50
+      },
+      "avg_view_duration_min": 15.0,
+      "platforms": ["netflix", "hulu", "disney_plus", "amazon_prime", "linear_tv", "cable"]
+    }
+  },
+  "default_category": "long_form",
+  "calculations": {
+    "avg_view_duration": {
+      "formula": "total_watch_time_min / total_views",
+      "description": "Average View Duration = Total Watch Time (minutes) / Total Views",
+      "unit": "minutes"
+    },
+    "estimated_views": {
+      "formula": "total_watch_time_min / avg_view_duration_min",
+      "description": "Estimated Views = Total Watch Time (minutes) / Avg View Duration per category",
+      "unit": "views"
+    },
+    "estimated_views_per_person_per_day": {
+      "formula": "total_min / avg_view_duration_min",
+      "description": "Approximate number of content views per person per day",
+      "default_divisor": 15,
+      "unit": "views_per_person_per_day"
+    },
+    "engagement_rate": {
+      "formula": "avg_view_duration / video_length",
+      "description": "Percentage of video watched on average",
+      "unit": "percentage"
+    }
+  },
+  "column_mappings": {
+    "input_columns": {
+      "total_watch_time_min": ["Total_Min", "Watch_Time_Min", "Viewership_Minutes"],
+      "total_watch_time_hours": ["Total_Hours", "Watch_Time_Hours", "Viewership_Hours"],
+      "video_length_min": ["Video_Length", "Content_Duration", "Duration_Min"]
+    },
+    "output_columns": {
+      "estimated_views": "Estimated_Views",
+      "estimated_views_per_person_per_day": "Estimated_Views_per_Person_Per_Day",
+      "avg_view_duration": "Avg_View_Duration_Min",
+      "engagement_rate": "Engagement_Rate_Pct"
+    }
+  },
+  "gpu_processing": {
+    "cudf_operations": {
+      "estimate_views_long_form": "df['Estimated_Views'] = df['Total_Min'] / 15.0",
+      "estimate_views_short_form": "df['Estimated_Views'] = df['Total_Min'] / 3.0",
+      "views_per_person_day": "df['Estimated_Views_per_Person_Per_Day'] = df['Total_Min'] / 15.0",
+      "convert_hours_to_min": "df['Total_Min'] = df['Total_Hours'] * 60.0"
+    },
+    "batch_size_rows": 1000000,
+    "memory_optimization": "chunked"
+  },
+  "quality_thresholds": {
+    "minimum_view_duration_sec": 3,
+    "note": "Views under 3 seconds may be accidental and should be filtered",
+    "engagement_quality": {
+      "excellent": { "min": 0.70, "max": 1.00 },
+      "good": { "min": 0.50, "max": 0.70 },
+      "average": { "min": 0.30, "max": 0.50 },
+      "poor": { "min": 0.00, "max": 0.30 }
+    }
+  },
+  "validation_rules": {
+    "total_min_must_be_positive": true,
+    "estimated_views_must_be_positive": true,
+    "engagement_rate_max": 1.0,
+    "log_before_after_counts": true
+  }
+}

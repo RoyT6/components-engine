@@ -1,0 +1,135 @@
+{
+  "netflix": {
+    "name": "Netflix",
+    "ad_tier_pct": 0.45,
+    "ads_per_hour": 4,
+    "avg_cpm_usd": 35.0,
+    "beta_p": 1.0,
+    "base_sub_price": 15.49,
+    "ad_sub_price": 6.99,
+    "churn_rate": 0.023,
+    "content_investment_b": 17.0,
+    "global_subs_m": 283,
+    "avg_session_min": 60,
+    "completion_rate": 0.7,
+    "_metadata": {
+      "source": "seeking_alpha",
+      "confidence": "high",
+      "updated": "2026-01-16T01:32:05.811560"
+    }
+  },
+  "prime": {
+    "name": "Amazon",
+    "ad_tier_pct": 0.85,
+    "ads_per_hour": 4,
+    "avg_cpm_usd": 28.0,
+    "beta_p": 1.0,
+    "base_sub_price": 14.99,
+    "ad_sub_price": 8.99,
+    "churn_rate": 0.018,
+    "content_investment_b": 12.0,
+    "global_subs_m": 200,
+    "avg_session_min": 60,
+    "completion_rate": 0.7,
+    "_metadata": {
+      "source": "seeking_alpha+baseline",
+      "confidence": "medium",
+      "updated": "2026-01-16T01:32:18.433469"
+    }
+  },
+  "disney": {
+    "name": "Disney",
+    "ad_tier_pct": 0.35,
+    "ads_per_hour": 4,
+    "avg_cpm_usd": 32.0,
+    "beta_p": 1.0,
+    "base_sub_price": 13.99,
+    "ad_sub_price": 7.99,
+    "churn_rate": 0.04,
+    "content_investment_b": 9.0,
+    "global_subs_m": 150,
+    "avg_session_min": 60,
+    "completion_rate": 0.7,
+    "_metadata": {
+      "source": "seeking_alpha",
+      "confidence": "high",
+      "updated": "2026-01-16T01:32:08.077542"
+    }
+  },
+  "hbo": {
+    "name": "Warner Bros Discovery",
+    "ad_tier_pct": 0.5,
+    "ads_per_hour": 4,
+    "avg_cpm_usd": 30.0,
+    "beta_p": 1.0,
+    "base_sub_price": 15.99,
+    "ad_sub_price": 9.99,
+    "churn_rate": 0.045,
+    "content_investment_b": 8.0,
+    "global_subs_m": 100,
+    "avg_session_min": 60,
+    "completion_rate": 0.7,
+    "_metadata": {
+      "source": "seeking_alpha+baseline",
+      "confidence": "medium",
+      "updated": "2026-01-16T01:32:10.790218"
+    }
+  },
+  "apple": {
+    "name": "Apple",
+    "ad_tier_pct": 0.0,
+    "ads_per_hour": 4,
+    "avg_cpm_usd": 25.0,
+    "beta_p": 1.0,
+    "base_sub_price": 9.99,
+    "ad_sub_price": 0.0,
+    "churn_rate": 0.055,
+    "content_investment_b": 6.0,
+    "global_subs_m": 75,
+    "avg_session_min": 60,
+    "completion_rate": 0.7,
+    "_metadata": {
+      "source": "seeking_alpha",
+      "confidence": "high",
+      "updated": "2026-01-16T01:32:20.351937"
+    }
+  },
+  "peacock": {
+    "name": "NBCUniversal (Comcast)",
+    "ad_tier_pct": 0.8,
+    "ads_per_hour": 4,
+    "avg_cpm_usd": 25.0,
+    "beta_p": 1.0,
+    "base_sub_price": 11.99,
+    "ad_sub_price": 5.99,
+    "churn_rate": 0.05,
+    "content_investment_b": 3.0,
+    "global_subs_m": 35,
+    "avg_session_min": 60,
+    "completion_rate": 0.7,
+    "_metadata": {
+      "source": "seeking_alpha+baseline",
+      "confidence": "medium",
+      "updated": "2026-01-16T01:32:16.262507"
+    }
+  },
+  "paramount": {
+    "name": "Paramount Global",
+    "ad_tier_pct": 0.6,
+    "ads_per_hour": 4,
+    "avg_cpm_usd": 22.0,
+    "beta_p": 1.0,
+    "base_sub_price": 11.99,
+    "ad_sub_price": 5.99,
+    "churn_rate": 0.048,
+    "content_investment_b": 6.0,
+    "global_subs_m": 63,
+    "avg_session_min": 60,
+    "completion_rate": 0.7,
+    "_metadata": {
+      "source": "seeking_alpha",
+      "confidence": "high",
+      "updated": "2026-01-16T01:32:13.211694"
+    }
+  }
+}

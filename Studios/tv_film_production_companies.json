@@ -1,0 +1,4777 @@
+{
+  "metadata": {
+    "source": "Worlds Top Studios_Production Companies.xlsx",
+    "description": "TV & Film Production Companies Only",
+    "total_companies": 793,
+    "excluded_count": 7,
+    "excluded_entities": [
+      "BFI",
+      "Telefilm Canada",
+      "Screen Australia",
+      "UK Film Council",
+      "Irish Film Board",
+      "Eurimages",
+      "CNC"
+    ]
+  },
+  "production_companies": [
+    {
+      "name": "Universal Pictures",
+      "movies_count": 374,
+      "domestic_box_office": 23937767740,
+      "worldwide_box_office": 54786354073
+    },
+    {
+      "name": "Warner Bros.",
+      "movies_count": 360,
+      "domestic_box_office": 25447933024,
+      "worldwide_box_office": 58461213149
+    },
+    {
+      "name": "Columbia Pictures",
+      "movies_count": 323,
+      "domestic_box_office": 22943787985,
+      "worldwide_box_office": 50384089388
+    },
+    {
+      "name": "Paramount Pictures",
+      "movies_count": 290,
+      "domestic_box_office": 19084178479,
+      "worldwide_box_office": 40959012609
+    },
+    {
+      "name": "Lionsgate",
+      "movies_count": 284,
+      "domestic_box_office": 6077874484,
+      "worldwide_box_office": 11590624261
+    },
+    {
+      "name": "Canal Plus",
+      "movies_count": 244,
+      "domestic_box_office": 1343117629,
+      "worldwide_box_office": 5091617083
+    },
+    {
+      "name": "Netflix",
+      "movies_count": 198,
+      "domestic_box_office": 156521,
+      "worldwide_box_office": 25629756
+    },
+    {
+      "name": "Walt Disney Pictures",
+      "movies_count": 188,
+      "domestic_box_office": 19676772225,
+      "worldwide_box_office": 46865822809
+    },
+    {
+      "name": "BBC Films",
+      "movies_count": 181,
+      "domestic_box_office": 727704550,
+      "worldwide_box_office": 2050800225
+    },
+    {
+      "name": "The Hallmark Channel",
+      "movies_count": 169,
+      "domestic_box_office": 0,
+      "worldwide_box_office": 0
+    },
+    {
+      "name": "Metro-Goldwyn-Mayer Pictures",
+      "movies_count": 160,
+      "domestic_box_office": 6477868103,
+      "worldwide_box_office": 15251825687
+    },
+    {
+      "name": "New Line Cinema",
+      "movies_count": 155,
+      "domestic_box_office": 8412104740,
+      "worldwide_box_office": 19414398542
+    },
+    {
+      "name": "Regency Enterprises",
+      "movies_count": 152,
+      "domestic_box_office": 6070235949,
+      "worldwide_box_office": 13262877503
+    },
+    {
+      "name": "Blumhouse",
+      "movies_count": 145,
+      "domestic_box_office": 3353424955,
+      "worldwide_box_office": 6329216395
+    },
+    {
+      "name": "StudioCanal",
+      "movies_count": 140,
+      "domestic_box_office": 993187164,
+      "worldwide_box_office": 4412402618
+    },
+    {
+      "name": "Cine Plus",
+      "movies_count": 134,
+      "domestic_box_office": 485813639,
+      "worldwide_box_office": 1927834409
+    },
+    {
+      "name": "20th Century Fox",
+      "movies_count": 125,
+      "domestic_box_office": 11188072107,
+      "worldwide_box_office": 27388230475
+    },
+    {
+      "name": "Relativity Media",
+      "movies_count": 119,
+      "domestic_box_office": 7363680845,
+      "worldwide_box_office": 15370606774
+    },
+    {
+      "name": "Magnolia Pictures",
+      "movies_count": 119,
+      "domestic_box_office": 35013259,
+      "worldwide_box_office": 89749097
+    },
+    {
+      "name": "Vertical Entertainment",
+      "movies_count": 118,
+      "domestic_box_office": 18912827,
+      "worldwide_box_office": 50972341
+    },
+    {
+      "name": "Focus Features",
+      "movies_count": 116,
+      "domestic_box_office": 1910685825,
+      "worldwide_box_office": 4192065731
+    },
+    {
+      "name": "Working Title Films",
+      "movies_count": 108,
+      "domestic_box_office": 2558887186,
+      "worldwide_box_office": 8197869565
+    },
+    {
+      "name": "Participant Media",
+      "movies_count": 107,
+      "domestic_box_office": 1630478805,
+      "worldwide_box_office": 3254039262
+    },
+    {
+      "name": "France 2 Cinema",
+      "movies_count": 107,
+      "domestic_box_office": 91246378,
+      "worldwide_box_office": 1035479018
+    },
+    {
+      "name": "A24",
+      "movies_count": 106,
+      "domestic_box_office": 789285796,
+      "worldwide_box_office": 3345249445
+    },
+    {
+      "name": "Samuel Goldwyn Films",
+      "movies_count": 103,
+      "domestic_box_office": 305632858,
+      "worldwide_box_office": 628937211
+    },
+    {
+      "name": "XYZ Films",
+      "movies_count": 102,
+      "domestic_box_office": 29981673,
+      "worldwide_box_office": 58840681
+    },
+    {
+      "name": "Ingenious Media",
+      "movies_count": 94,
+      "domestic_box_office": 1650759713,
+      "worldwide_box_office": 4552921536
+    },
+    {
+      "name": "Village Roadshow Productions",
+      "movies_count": 90,
+      "domestic_box_office": 6289366847,
+      "worldwide_box_office": 15184137937
+    },
+    {
+      "name": "DreamWorks Pictures",
+      "movies_count": 89,
+      "domestic_box_office": 6828271883,
+      "worldwide_box_office": 13572290016
+    },
+    {
+      "name": "Arte",
+      "movies_count": 89,
+      "domestic_box_office": 18535780,
+      "worldwide_box_office": 153097201
+    },
+    {
+      "name": "Amazon Studios",
+      "movies_count": 87,
+      "domestic_box_office": 356519447,
+      "worldwide_box_office": 722817643
+    },
+    {
+      "name": "Grindstone Entertainment Group",
+      "movies_count": 87,
+      "domestic_box_office": 114273,
+      "worldwide_box_office": 60669582
+    },
+    {
+      "name": "IFC Films",
+      "movies_count": 86,
+      "domestic_box_office": 22309874,
+      "worldwide_box_office": 77359186
+    },
+    {
+      "name": "Fox Searchlight Pictures",
+      "movies_count": 81,
+      "domestic_box_office": 1429105448,
+      "worldwide_box_office": 3260759995
+    },
+    {
+      "name": "Saban Films",
+      "movies_count": 80,
+      "domestic_box_office": 12520631,
+      "worldwide_box_office": 196518328
+    },
+    {
+      "name": "France Television",
+      "movies_count": 78,
+      "domestic_box_office": 45799413,
+      "worldwide_box_office": 530753644
+    },
+    {
+      "name": "Tri-Star Pictures",
+      "movies_count": 77,
+      "domestic_box_office": 2562629926,
+      "worldwide_box_office": 4819033100
+    },
+    {
+      "name": "Entertainment One",
+      "movies_count": 77,
+      "domestic_box_office": 977545611,
+      "worldwide_box_office": 2175643917
+    },
+    {
+      "name": "Marvel Studios",
+      "movies_count": 75,
+      "domestic_box_office": 18192210408,
+      "worldwide_box_office": 45115906192
+    },
+    {
+      "name": "Touchstone Pictures",
+      "movies_count": 75,
+      "domestic_box_office": 4631831192,
+      "worldwide_box_office": 8786673014
+    },
+    {
+      "name": "FilmNation Entertainment",
+      "movies_count": 75,
+      "domestic_box_office": 775889258,
+      "worldwide_box_office": 1718743923
+    },
+    {
+      "name": "Legendary Pictures",
+      "movies_count": 74,
+      "domestic_box_office": 7440967661,
+      "worldwide_box_office": 19454848960
+    },
+    {
+      "name": "Summit Entertainment",
+      "movies_count": 74,
+      "domestic_box_office": 3382277200,
+      "worldwide_box_office": 8573485297
+    },
+    {
+      "name": "Lipsync Productions",
+      "movies_count": 74,
+      "domestic_box_office": 111965371,
+      "worldwide_box_office": 299022262
+    },
+    {
+      "name": "Amblin Entertainment",
+      "movies_count": 73,
+      "domestic_box_office": 7045095309,
+      "worldwide_box_office": 17015119358
+    },
+    {
+      "name": "Screen Gems",
+      "movies_count": 72,
+      "domestic_box_office": 2188678183,
+      "worldwide_box_office": 4350811876
+    },
+    {
+      "name": "Dune Entertainment",
+      "movies_count": 71,
+      "domestic_box_office": 6414270544,
+      "worldwide_box_office": 16886180969
+    },
+    {
+      "name": "France 3 Cinema",
+      "movies_count": 70,
+      "domestic_box_office": 131448837,
+      "worldwide_box_office": 588648640
+    },
+    {
+      "name": "Wild Bunch",
+      "movies_count": 69,
+      "domestic_box_office": 223788348,
+      "worldwide_box_office": 789232410
+    },
+    {
+      "name": "Voltage Pictures",
+      "movies_count": 69,
+      "domestic_box_office": 184618684,
+      "worldwide_box_office": 475873460
+    },
+    {
+      "name": "Imagine Entertainment",
+      "movies_count": 67,
+      "domestic_box_office": 2842799412,
+      "worldwide_box_office": 5672752776
+    },
+    {
+      "name": "Arte France Cinema",
+      "movies_count": 67,
+      "domestic_box_office": 48365571,
+      "worldwide_box_office": 258265175
+    },
+    {
+      "name": "ARTE France",
+      "movies_count": 67,
+      "domestic_box_office": 19474827,
+      "worldwide_box_office": 192185872
+    },
+    {
+      "name": "Film4",
+      "movies_count": 66,
+      "domestic_box_office": 349139214,
+      "worldwide_box_office": 1179183575
+    },
+    {
+      "name": "New Regency",
+      "movies_count": 65,
+      "domestic_box_office": 1999025862,
+      "worldwide_box_office": 4659435437
+    },
+    {
+      "name": "Miramax Films",
+      "movies_count": 65,
+      "domestic_box_office": 1326008189,
+      "worldwide_box_office": 2877577711
+    },
+    {
+      "name": "Film i Vast",
+      "movies_count": 65,
+      "domestic_box_office": 76624274,
+      "worldwide_box_office": 338927464
+    },
+    {
+      "name": "RAI Cinema",
+      "movies_count": 65,
+      "domestic_box_office": 21999297,
+      "worldwide_box_office": 232833836
+    },
+    {
+      "name": "Twentieth Century Fox",
+      "movies_count": 64,
+      "domestic_box_office": 3159289593,
+      "worldwide_box_office": 7293510534
+    },
+    {
+      "name": "Pathe",
+      "movies_count": 64,
+      "domestic_box_office": 297889446,
+      "worldwide_box_office": 909913525
+    },
+    {
+      "name": "Head Gear Films",
+      "movies_count": 64,
+      "domestic_box_office": 97658111,
+      "worldwide_box_office": 223441987
+    },
+    {
+      "name": "Castle Rock Entertainment",
+      "movies_count": 62,
+      "domestic_box_office": 2079725910,
+      "worldwide_box_office": 3431517097
+    },
+    {
+      "name": "DreamWorks Animation",
+      "movies_count": 59,
+      "domestic_box_office": 6976144498,
+      "worldwide_box_office": 18545319250
+    },
+    {
+      "name": "Scott Free Films",
+      "movies_count": 59,
+      "domestic_box_office": 2069115608,
+      "worldwide_box_office": 5490524533
+    },
+    {
+      "name": "Bondit",
+      "movies_count": 58,
+      "domestic_box_office": 6823034,
+      "worldwide_box_office": 17956097
+    },
+    {
+      "name": "Gravitas Ventures",
+      "movies_count": 58,
+      "domestic_box_office": 718212,
+      "worldwide_box_office": 8675574
+    },
+    {
+      "name": "Neon Films",
+      "movies_count": 56,
+      "domestic_box_office": 289418525,
+      "worldwide_box_office": 739540658
+    },
+    {
+      "name": "Anonymous Content",
+      "movies_count": 55,
+      "domestic_box_office": 456209010,
+      "worldwide_box_office": 1135507898
+    },
+    {
+      "name": "Sony Pictures Classics",
+      "movies_count": 55,
+      "domestic_box_office": 266656059,
+      "worldwide_box_office": 654005746
+    },
+    {
+      "name": "HanWay Films",
+      "movies_count": 55,
+      "domestic_box_office": 150497838,
+      "worldwide_box_office": 428100464
+    },
+    {
+      "name": "Metrol Technology",
+      "movies_count": 55,
+      "domestic_box_office": 24796736,
+      "worldwide_box_office": 112999450
+    },
+    {
+      "name": "Highland Film Group",
+      "movies_count": 54,
+      "domestic_box_office": 12784553,
+      "worldwide_box_office": 31317504
+    },
+    {
+      "name": "Davis Entertainment",
+      "movies_count": 52,
+      "domestic_box_office": 1768489344,
+      "worldwide_box_office": 4100737891
+    },
+    {
+      "name": "ZDF",
+      "movies_count": 52,
+      "domestic_box_office": 16850919,
+      "worldwide_box_office": 134695306
+    },
+    {
+      "name": "TSG Entertainment",
+      "movies_count": 51,
+      "domestic_box_office": 3662975717,
+      "worldwide_box_office": 10331002468
+    },
+    {
+      "name": "Fox 2000 Pictures",
+      "movies_count": 51,
+      "domestic_box_office": 2742508438,
+      "worldwide_box_office": 5915266509
+    },
+    {
+      "name": "Millennium Films",
+      "movies_count": 50,
+      "domestic_box_office": 1042862115,
+      "worldwide_box_office": 2640285670
+    },
+    {
+      "name": "Film 4",
+      "movies_count": 49,
+      "domestic_box_office": 255029259,
+      "worldwide_box_office": 882996614
+    },
+    {
+      "name": "Temple Hill Entertainment",
+      "movies_count": 48,
+      "domestic_box_office": 2261705793,
+      "worldwide_box_office": 5401098103
+    },
+    {
+      "name": "Plan B Entertainment",
+      "movies_count": 48,
+      "domestic_box_office": 1883506862,
+      "worldwide_box_office": 4405577705
+    },
+    {
+      "name": "Stage 6 Films",
+      "movies_count": 48,
+      "domestic_box_office": 857799734,
+      "worldwide_box_office": 1755508249
+    },
+    {
+      "name": "Amazon MGM Studios",
+      "movies_count": 47,
+      "domestic_box_office": 229763775,
+      "worldwide_box_office": 442962629
+    },
+    {
+      "name": "Greenwich Entertainment",
+      "movies_count": 47,
+      "domestic_box_office": 5567998,
+      "worldwide_box_office": 15148989
+    },
+    {
+      "name": "Abramorama",
+      "movies_count": 47,
+      "domestic_box_office": 957682,
+      "worldwide_box_office": 1494837
+    },
+    {
+      "name": "RatPac Entertainment",
+      "movies_count": 46,
+      "domestic_box_office": 3963515749,
+      "worldwide_box_office": 10111327522
+    },
+    {
+      "name": "Sony Pictures",
+      "movies_count": 46,
+      "domestic_box_office": 1093977904,
+      "worldwide_box_office": 2174751195
+    },
+    {
+      "name": "Automatik",
+      "movies_count": 46,
+      "domestic_box_office": 216589036,
+      "worldwide_box_office": 365729250
+    },
+    {
+      "name": "The Fyzz Facility",
+      "movies_count": 46,
+      "domestic_box_office": 168374378,
+      "worldwide_box_office": 370918503
+    },
+    {
+      "name": "Skydance Productions",
+      "movies_count": 45,
+      "domestic_box_office": 3430410198,
+      "worldwide_box_office": 9284065567
+    },
+    {
+      "name": "Orion Pictures",
+      "movies_count": 45,
+      "domestic_box_office": 491013262,
+      "worldwide_box_office": 689366467
+    },
+    {
+      "name": "IM Global",
+      "movies_count": 45,
+      "domestic_box_office": 344758012,
+      "worldwide_box_office": 731613251
+    },
+    {
+      "name": "Gaumont",
+      "movies_count": 45,
+      "domestic_box_office": 153033547,
+      "worldwide_box_office": 109787072
+    },
+    {
+      "name": "Bleecker Street",
+      "movies_count": 45,
+      "domestic_box_office": 106113857,
+      "worldwide_box_office": 188828640
+    },
+    {
+      "name": "Original Film",
+      "movies_count": 44,
+      "domestic_box_office": 3356806484,
+      "worldwide_box_office": 9827965152
+    },
+    {
+      "name": "Vertigo Entertainment",
+      "movies_count": 44,
+      "domestic_box_office": 2235429884,
+      "worldwide_box_office": 4445162024
+    },
+    {
+      "name": "Scott Rudin Productions",
+      "movies_count": 44,
+      "domestic_box_office": 2177058414,
+      "worldwide_box_office": 3834275694
+    },
+    {
+      "name": "United Artists",
+      "movies_count": 44,
+      "domestic_box_office": 1303913230,
+      "worldwide_box_office": 3266190018
+    },
+    {
+      "name": "Creative Scotland",
+      "movies_count": 44,
+      "domestic_box_office": 23169850,
+      "worldwide_box_office": 134789099
+    },
+    {
+      "name": "Centre National du Cinema et de L Image Animee",
+      "movies_count": 44,
+      "domestic_box_office": 20548408,
+      "worldwide_box_office": 158511478
+    },
+    {
+      "name": "IFC Midnight",
+      "movies_count": 44,
+      "domestic_box_office": 2267764,
+      "worldwide_box_office": 15785998
+    },
+    {
+      "name": "Perfect World Pictures",
+      "movies_count": 43,
+      "domestic_box_office": 2876281190,
+      "worldwide_box_office": 7452767844
+    },
+    {
+      "name": "Silver Pictures",
+      "movies_count": 43,
+      "domestic_box_office": 2710165042,
+      "worldwide_box_office": 5755718389
+    },
+    {
+      "name": "Roadside Attractions",
+      "movies_count": 43,
+      "domestic_box_office": 162506633,
+      "worldwide_box_office": 278687163
+    },
+    {
+      "name": "Impact Partners",
+      "movies_count": 43,
+      "domestic_box_office": 87530901,
+      "worldwide_box_office": 182150864
+    },
+    {
+      "name": "HBO Documentary Films",
+      "movies_count": 43,
+      "domestic_box_office": 10241845,
+      "worldwide_box_office": 47958375
+    },
+    {
+      "name": "Weinstein Company",
+      "movies_count": 42,
+      "domestic_box_office": 1330227851,
+      "worldwide_box_office": 3153828602
+    },
+    {
+      "name": "Happy Madison",
+      "movies_count": 41,
+      "domestic_box_office": 2338633161,
+      "worldwide_box_office": 3907017289
+    },
+    {
+      "name": "Killer Films",
+      "movies_count": 41,
+      "domestic_box_office": 115171228,
+      "worldwide_box_office": 274717989
+    },
+    {
+      "name": "Thunder Road Film",
+      "movies_count": 40,
+      "domestic_box_office": 1245767323,
+      "worldwide_box_office": 2936892343
+    },
+    {
+      "name": "Lakeshore Entertainment",
+      "movies_count": 40,
+      "domestic_box_office": 1084249761,
+      "worldwide_box_office": 2209456977
+    },
+    {
+      "name": "Constantin Film",
+      "movies_count": 40,
+      "domestic_box_office": 611126764,
+      "worldwide_box_office": 2222365346
+    },
+    {
+      "name": "Bron Studios",
+      "movies_count": 40,
+      "domestic_box_office": 132883912,
+      "worldwide_box_office": 205054687
+    },
+    {
+      "name": "21 Laps Entertainment",
+      "movies_count": 39,
+      "domestic_box_office": 1213957919,
+      "worldwide_box_office": 2729597447
+    },
+    {
+      "name": "Gold Circle Films",
+      "movies_count": 39,
+      "domestic_box_office": 945824316,
+      "worldwide_box_office": 1573529051
+    },
+    {
+      "name": "Screen Ireland",
+      "movies_count": 39,
+      "domestic_box_office": 28189903,
+      "worldwide_box_office": 64576025
+    },
+    {
+      "name": "EuropaCorp",
+      "movies_count": 38,
+      "domestic_box_office": 842993958,
+      "worldwide_box_office": 2477394583
+    },
+    {
+      "name": "Annapurna Pictures",
+      "movies_count": 38,
+      "domestic_box_office": 839237941,
+      "worldwide_box_office": 1373466241
+    },
+    {
+      "name": "Quiver Distribution Inc.",
+      "movies_count": 38,
+      "domestic_box_office": 1205059,
+      "worldwide_box_office": 1685426
+    },
+    {
+      "name": "Disney-Pixar",
+      "movies_count": 37,
+      "domestic_box_office": 7086033741,
+      "worldwide_box_office": 17267692623
+    },
+    {
+      "name": "Marc Platt Productions",
+      "movies_count": 37,
+      "domestic_box_office": 2229430796,
+      "worldwide_box_office": 4717423558
+    },
+    {
+      "name": "Revolution Studios",
+      "movies_count": 37,
+      "domestic_box_office": 1802983900,
+      "worldwide_box_office": 3223848476
+    },
+    {
+      "name": "Tribeca Film",
+      "movies_count": 37,
+      "domestic_box_office": 967941549,
+      "worldwide_box_office": 2408899626
+    },
+    {
+      "name": "Black Bear",
+      "movies_count": 37,
+      "domestic_box_office": 244128323,
+      "worldwide_box_office": 543857194
+    },
+    {
+      "name": "Passion Pictures",
+      "movies_count": 37,
+      "domestic_box_office": 9288379,
+      "worldwide_box_office": 29718073
+    },
+    {
+      "name": "Heyday Films",
+      "movies_count": 36,
+      "domestic_box_office": 4520588396,
+      "worldwide_box_office": 13649776453
+    },
+    {
+      "name": "Walden Media",
+      "movies_count": 36,
+      "domestic_box_office": 1726270472,
+      "worldwide_box_office": 4144202038
+    },
+    {
+      "name": "Reliance Entertainment",
+      "movies_count": 36,
+      "domestic_box_office": 923130201,
+      "worldwide_box_office": 2113268301
+    },
+    {
+      "name": "Medienboard Berlin-Brandenburg",
+      "movies_count": 36,
+      "domestic_box_office": 20576040,
+      "worldwide_box_office": 142840592
+    },
+    {
+      "name": "RTBF",
+      "movies_count": 36,
+      "domestic_box_office": 10197125,
+      "worldwide_box_office": 128552245
+    },
+    {
+      "name": "Ontario Creates",
+      "movies_count": 36,
+      "domestic_box_office": 8262763,
+      "worldwide_box_office": 13872279
+    },
+    {
+      "name": "Oscilloscope Laboratories",
+      "movies_count": 36,
+      "domestic_box_office": 4953961,
+      "worldwide_box_office": 13294485
+    },
+    {
+      "name": "ITVS",
+      "movies_count": 36,
+      "domestic_box_office": 4372283,
+      "worldwide_box_office": 4531786
+    },
+    {
+      "name": "Blue Fox Entertainment",
+      "movies_count": 36,
+      "domestic_box_office": 3136821,
+      "worldwide_box_office": 4346967
+    },
+    {
+      "name": "Kino Lorber",
+      "movies_count": 36,
+      "domestic_box_office": 1580172,
+      "worldwide_box_office": 10373308
+    },
+    {
+      "name": "di Bonaventura Pictures",
+      "movies_count": 35,
+      "domestic_box_office": 2928140665,
+      "worldwide_box_office": 8189684754
+    },
+    {
+      "name": "LD Entertainment",
+      "movies_count": 35,
+      "domestic_box_office": 325574943,
+      "worldwide_box_office": 447702283
+    },
+    {
+      "name": "Bord Scannan na hEireann",
+      "movies_count": 35,
+      "domestic_box_office": 86846265,
+      "worldwide_box_office": 195697900
+    },
+    {
+      "name": "Danish Film Institute",
+      "movies_count": 35,
+      "domestic_box_office": 16267016,
+      "worldwide_box_office": 79687930
+    },
+    {
+      "name": "Screen Media Films",
+      "movies_count": 35,
+      "domestic_box_office": 2883118,
+      "worldwide_box_office": 39663849
+    },
+    {
+      "name": "The Kennedy/Marshall Company",
+      "movies_count": 34,
+      "domestic_box_office": 2822419499,
+      "worldwide_box_office": 6841464714
+    },
+    {
+      "name": "Dimension Films",
+      "movies_count": 34,
+      "domestic_box_office": 1031935790,
+      "worldwide_box_office": 1838765705
+    },
+    {
+      "name": "Ford Foundation",
+      "movies_count": 34,
+      "domestic_box_office": 3170273,
+      "worldwide_box_office": 3794476
+    },
+    {
+      "name": "Searchlight Pictures",
+      "movies_count": 33,
+      "domestic_box_office": 174361005,
+      "worldwide_box_office": 541536137
+    },
+    {
+      "name": "Protagonist Pictures",
+      "movies_count": 33,
+      "domestic_box_office": 50189024,
+      "worldwide_box_office": 125351685
+    },
+    {
+      "name": "Scope Pictures",
+      "movies_count": 33,
+      "domestic_box_office": 8305864,
+      "worldwide_box_office": 147464971
+    },
+    {
+      "name": "Yale Productions",
+      "movies_count": 33,
+      "domestic_box_office": 5736519,
+      "worldwide_box_office": 7256443
+    },
+    {
+      "name": "Magnet Releasing",
+      "movies_count": 33,
+      "domestic_box_office": 755488,
+      "worldwide_box_office": 16485389
+    },
+    {
+      "name": "Epic Pictures Group",
+      "movies_count": 33,
+      "domestic_box_office": 273415,
+      "worldwide_box_office": 5714855
+    },
+    {
+      "name": "Walt Disney Animation Studios",
+      "movies_count": 32,
+      "domestic_box_office": 4717308728,
+      "worldwide_box_office": 12287023361
+    },
+    {
+      "name": "Chernin Entertainment",
+      "movies_count": 32,
+      "domestic_box_office": 1896780200,
+      "worldwide_box_office": 4622632831
+    },
+    {
+      "name": "Why Not Productions",
+      "movies_count": 32,
+      "domestic_box_office": 261721549,
+      "worldwide_box_office": 559983635
+    },
+    {
+      "name": "Northern Ireland Screen",
+      "movies_count": 32,
+      "domestic_box_office": 12412180,
+      "worldwide_box_office": 76614152
+    },
+    {
+      "name": "Spyglass Entertainment",
+      "movies_count": 31,
+      "domestic_box_office": 2340583218,
+      "worldwide_box_office": 4454624355
+    },
+    {
+      "name": "MTV Films",
+      "movies_count": 31,
+      "domestic_box_office": 1122391455,
+      "worldwide_box_office": 1569273344
+    },
+    {
+      "name": "TF1 Film Productions",
+      "movies_count": 31,
+      "domestic_box_office": 369284158,
+      "worldwide_box_office": 1829445895
+    },
+    {
+      "name": "Momentum Pictures",
+      "movies_count": 31,
+      "domestic_box_office": 179122127,
+      "worldwide_box_office": 565536313
+    },
+    {
+      "name": "OCS.",
+      "movies_count": 31,
+      "domestic_box_office": 97504879,
+      "worldwide_box_office": 441394574
+    },
+    {
+      "name": "Well Go USA Entertainment",
+      "movies_count": 31,
+      "domestic_box_office": 43549293,
+      "worldwide_box_office": 1457280134
+    },
+    {
+      "name": "Umedia",
+      "movies_count": 31,
+      "domestic_box_office": 22811941,
+      "worldwide_box_office": 105857781
+    },
+    {
+      "name": "RLJ Entertainment",
+      "movies_count": 31,
+      "domestic_box_office": 10555432,
+      "worldwide_box_office": 14330586
+    },
+    {
+      "name": "Great Point Media",
+      "movies_count": 31,
+      "domestic_box_office": 4162218,
+      "worldwide_box_office": 20231065
+    },
+    {
+      "name": "20th Century Studios",
+      "movies_count": 30,
+      "domestic_box_office": 1244646948,
+      "worldwide_box_office": 3687254323
+    },
+    {
+      "name": "WWE Studios",
+      "movies_count": 30,
+      "domestic_box_office": 123532610,
+      "worldwide_box_office": 180411057
+    },
+    {
+      "name": "Cinecinema",
+      "movies_count": 30,
+      "domestic_box_office": 111766976,
+      "worldwide_box_office": 969666309
+    },
+    {
+      "name": "CJ Entertainment",
+      "movies_count": 30,
+      "domestic_box_office": 88754719,
+      "worldwide_box_office": 772691544
+    },
+    {
+      "name": "Screen Yorkshire",
+      "movies_count": 30,
+      "domestic_box_office": 13574336,
+      "worldwide_box_office": 94837730
+    },
+    {
+      "name": "SSS Entertainment",
+      "movies_count": 30,
+      "domestic_box_office": 4500549,
+      "worldwide_box_office": 5977749
+    },
+    {
+      "name": "Sony Pictures Animation",
+      "movies_count": 29,
+      "domestic_box_office": 2174312292,
+      "worldwide_box_office": 5759399463
+    },
+    {
+      "name": "The Safran Company",
+      "movies_count": 29,
+      "domestic_box_office": 2076375009,
+      "worldwide_box_office": 5704817645
+    },
+    {
+      "name": "Nickelodeon Films",
+      "movies_count": 29,
+      "domestic_box_office": 1222605048,
+      "worldwide_box_office": 2478008204
+    },
+    {
+      "name": "Alcon Entertainment",
+      "movies_count": 29,
+      "domestic_box_office": 1200325878,
+      "worldwide_box_office": 2238392865
+    },
+    {
+      "name": "Appian Way",
+      "movies_count": 29,
+      "domestic_box_office": 798309417,
+      "worldwide_box_office": 2064943101
+    },
+    {
+      "name": "Cinereach Films",
+      "movies_count": 29,
+      "domestic_box_office": 39942492,
+      "worldwide_box_office": 54507342
+    },
+    {
+      "name": "Elevation Pictures",
+      "movies_count": 29,
+      "domestic_box_office": 24071082,
+      "worldwide_box_office": 30579045
+    },
+    {
+      "name": "The Orchard",
+      "movies_count": 29,
+      "domestic_box_office": 5893527,
+      "worldwide_box_office": 16918370
+    },
+    {
+      "name": "Escape Artists",
+      "movies_count": 28,
+      "domestic_box_office": 1110320725,
+      "worldwide_box_office": 2153469013
+    },
+    {
+      "name": "STX Films",
+      "movies_count": 28,
+      "domestic_box_office": 518746759,
+      "worldwide_box_office": 825085729
+    },
+    {
+      "name": "CNN Films",
+      "movies_count": 28,
+      "domestic_box_office": 50474676,
+      "worldwide_box_office": 55640124
+    },
+    {
+      "name": "SVT",
+      "movies_count": 28,
+      "domestic_box_office": 11435045,
+      "worldwide_box_office": 104383906
+    },
+    {
+      "name": "WDR",
+      "movies_count": 28,
+      "domestic_box_office": 4273769,
+      "worldwide_box_office": 28000650
+    },
+    {
+      "name": "Just Films",
+      "movies_count": 28,
+      "domestic_box_office": 2716896,
+      "worldwide_box_office": 3320188
+    },
+    {
+      "name": "Mandeville Films",
+      "movies_count": 27,
+      "domestic_box_office": 1604477578,
+      "worldwide_box_office": 3227693208
+    },
+    {
+      "name": "Bron Creative",
+      "movies_count": 27,
+      "domestic_box_office": 1044104627,
+      "worldwide_box_office": 2137511702
+    },
+    {
+      "name": "Red Hour Productions",
+      "movies_count": 27,
+      "domestic_box_office": 703899231,
+      "worldwide_box_office": 1192291970
+    },
+    {
+      "name": "Sidney Kimmel Entertainment",
+      "movies_count": 27,
+      "domestic_box_office": 382412896,
+      "worldwide_box_office": 650848508
+    },
+    {
+      "name": "Myriad Pictures",
+      "movies_count": 27,
+      "domestic_box_office": 47458591,
+      "worldwide_box_office": 156569256
+    },
+    {
+      "name": "Cohen Media Group",
+      "movies_count": 27,
+      "domestic_box_office": 39330680,
+      "worldwide_box_office": 116157608
+    },
+    {
+      "name": "Nordisk Film",
+      "movies_count": 27,
+      "domestic_box_office": 17742194,
+      "worldwide_box_office": 133074602
+    },
+    {
+      "name": "Screen NSW",
+      "movies_count": 27,
+      "domestic_box_office": 10642081,
+      "worldwide_box_office": 108789543
+    },
+    {
+      "name": "Emmett Furla Oasis Films",
+      "movies_count": 27,
+      "domestic_box_office": 9183420,
+      "worldwide_box_office": 40881431
+    },
+    {
+      "name": "Pandora Filmproduktion",
+      "movies_count": 27,
+      "domestic_box_office": 7914430,
+      "worldwide_box_office": 81017748
+    },
+    {
+      "name": "The Match Factory",
+      "movies_count": 27,
+      "domestic_box_office": 6381770,
+      "worldwide_box_office": 51869913
+    },
+    {
+      "name": "Buffalo 8 Productions",
+      "movies_count": 27,
+      "domestic_box_office": 2004041,
+      "worldwide_box_office": 4428636
+    },
+    {
+      "name": "Dark Sky Films",
+      "movies_count": 27,
+      "domestic_box_office": 111641,
+      "worldwide_box_office": 2086369
+    },
+    {
+      "name": "Lionsgate Premiere",
+      "movies_count": 27,
+      "domestic_box_office": 48084,
+      "worldwide_box_office": 32805768
+    },
+    {
+      "name": "Lucasfilm",
+      "movies_count": 26,
+      "domestic_box_office": 5911373414,
+      "worldwide_box_office": 12092253859
+    },
+    {
+      "name": "Bad Robot",
+      "movies_count": 26,
+      "domestic_box_office": 3055104013,
+      "worldwide_box_office": 7124756698
+    },
+    {
+      "name": "Atomic Monster",
+      "movies_count": 26,
+      "domestic_box_office": 1261736019,
+      "worldwide_box_office": 3548881848
+    },
+    {
+      "name": "Open Road Films",
+      "movies_count": 26,
+      "domestic_box_office": 457193600,
+      "worldwide_box_office": 790176652
+    },
+    {
+      "name": "Element Pictures",
+      "movies_count": 26,
+      "domestic_box_office": 115182054,
+      "worldwide_box_office": 350853479
+    },
+    {
+      "name": "30 West",
+      "movies_count": 26,
+      "domestic_box_office": 95404274,
+      "worldwide_box_office": 214150629
+    },
+    {
+      "name": "AGC",
+      "movies_count": 26,
+      "domestic_box_office": 90953005,
+      "worldwide_box_office": 212016280
+    },
+    {
+      "name": "FIS Eireann",
+      "movies_count": 26,
+      "domestic_box_office": 24064074,
+      "worldwide_box_office": 51806118
+    },
+    {
+      "name": "Shudder",
+      "movies_count": 26,
+      "domestic_box_office": 23630361,
+      "worldwide_box_office": 35043638
+    },
+    {
+      "name": "Film- und Medienstiftung NRW",
+      "movies_count": 26,
+      "domestic_box_office": 18274932,
+      "worldwide_box_office": 88437120
+    },
+    {
+      "name": "New Zealand Film Commission",
+      "movies_count": 26,
+      "domestic_box_office": 6592556,
+      "worldwide_box_office": 39237727
+    },
+    {
+      "name": "Artemis Prods",
+      "movies_count": 26,
+      "domestic_box_office": 4254909,
+      "worldwide_box_office": 99307512
+    },
+    {
+      "name": "FFilm Cymru Wales",
+      "movies_count": 26,
+      "domestic_box_office": 4151623,
+      "worldwide_box_office": 11753289
+    },
+    {
+      "name": "Chicken and Egg Pictures",
+      "movies_count": 26,
+      "domestic_box_office": 3076120,
+      "worldwide_box_office": 3164304
+    },
+    {
+      "name": "The Canada Media Fund",
+      "movies_count": 26,
+      "domestic_box_office": 2521112,
+      "worldwide_box_office": 3239750
+    },
+    {
+      "name": "Eon Productions",
+      "movies_count": 25,
+      "domestic_box_office": 2068675169,
+      "worldwide_box_office": 7114118085
+    },
+    {
+      "name": "Platinum Dunes",
+      "movies_count": 25,
+      "domestic_box_office": 1408050991,
+      "worldwide_box_office": 2609042532
+    },
+    {
+      "name": "Will Packer Productions",
+      "movies_count": 25,
+      "domestic_box_office": 705051807,
+      "worldwide_box_office": 870259542
+    },
+    {
+      "name": "Mandalay Pictures",
+      "movies_count": 25,
+      "domestic_box_office": 142377962,
+      "worldwide_box_office": 222366325
+    },
+    {
+      "name": "Silver Reel Entertainment",
+      "movies_count": 25,
+      "domestic_box_office": 83008068,
+      "worldwide_box_office": 254718726
+    },
+    {
+      "name": "Ontario Media Development Corporation",
+      "movies_count": 25,
+      "domestic_box_office": 38726975,
+      "worldwide_box_office": 82634359
+    },
+    {
+      "name": "Embankment Films",
+      "movies_count": 25,
+      "domestic_box_office": 27202030,
+      "worldwide_box_office": 148172569
+    },
+    {
+      "name": "Mars Films",
+      "movies_count": 25,
+      "domestic_box_office": 15745408,
+      "worldwide_box_office": 231055211
+    },
+    {
+      "name": "Swedish Film Institute",
+      "movies_count": 25,
+      "domestic_box_office": 12008087,
+      "worldwide_box_office": 71798935
+    },
+    {
+      "name": "Motto Pictures",
+      "movies_count": 25,
+      "domestic_box_office": 7865366,
+      "worldwide_box_office": 9181773
+    },
+    {
+      "name": "First Run Features",
+      "movies_count": 25,
+      "domestic_box_office": 253070,
+      "worldwide_box_office": 311337
+    },
+    {
+      "name": "1492 Pictures",
+      "movies_count": 24,
+      "domestic_box_office": 2475648430,
+      "worldwide_box_office": 6134256948
+    },
+    {
+      "name": "LStar Capital",
+      "movies_count": 24,
+      "domestic_box_office": 1505383803,
+      "worldwide_box_office": 3701770919
+    },
+    {
+      "name": "CBS Films",
+      "movies_count": 24,
+      "domestic_box_office": 484518704,
+      "worldwide_box_office": 844130535
+    },
+    {
+      "name": "Vertigo Films",
+      "movies_count": 24,
+      "domestic_box_office": 272614227,
+      "worldwide_box_office": 677285647
+    },
+    {
+      "name": "Anton Capital Entertainment",
+      "movies_count": 24,
+      "domestic_box_office": 261873038,
+      "worldwide_box_office": 1073294554
+    },
+    {
+      "name": "Endeavor Content",
+      "movies_count": 24,
+      "domestic_box_office": 92787362,
+      "worldwide_box_office": 181550719
+    },
+    {
+      "name": "The Solution Entertainment Group",
+      "movies_count": 24,
+      "domestic_box_office": 61075453,
+      "worldwide_box_office": 113320842
+    },
+    {
+      "name": "Fox Star Studios",
+      "movies_count": 24,
+      "domestic_box_office": 24492841,
+      "worldwide_box_office": 206242188
+    },
+    {
+      "name": "MK2",
+      "movies_count": 24,
+      "domestic_box_office": 19291869,
+      "worldwide_box_office": 123308088
+    },
+    {
+      "name": "Harold Greenberg Fund",
+      "movies_count": 24,
+      "domestic_box_office": 15996487,
+      "worldwide_box_office": 49580728
+    },
+    {
+      "name": "Creative Europe",
+      "movies_count": 24,
+      "domestic_box_office": 1842585,
+      "worldwide_box_office": 11042858
+    },
+    {
+      "name": "Weed Road Pictures",
+      "movies_count": 23,
+      "domestic_box_office": 916454321,
+      "worldwide_box_office": 2314280769
+    },
+    {
+      "name": "Cross Creek Pictures",
+      "movies_count": 23,
+      "domestic_box_office": 523791164,
+      "worldwide_box_office": 1446578603
+    },
+    {
+      "name": "American Zoetrope",
+      "movies_count": 23,
+      "domestic_box_office": 456442512,
+      "worldwide_box_office": 945892596
+    },
+    {
+      "name": "Toho Co",
+      "movies_count": 23,
+      "domestic_box_office": 356893569,
+      "worldwide_box_office": 1591845995
+    },
+    {
+      "name": "Huayi Brothers Corp.",
+      "movies_count": 23,
+      "domestic_box_office": 230319851,
+      "worldwide_box_office": 1540812868
+    },
+    {
+      "name": "Likely Story",
+      "movies_count": 23,
+      "domestic_box_office": 170306410,
+      "worldwide_box_office": 358074975
+    },
+    {
+      "name": "Creative Wealth Media Finance",
+      "movies_count": 23,
+      "domestic_box_office": 108875097,
+      "worldwide_box_office": 172374879
+    },
+    {
+      "name": "Worldview Entertainment",
+      "movies_count": 23,
+      "domestic_box_office": 77201934,
+      "worldwide_box_office": 188201179
+    },
+    {
+      "name": "Film Victoria",
+      "movies_count": 23,
+      "domestic_box_office": 55063890,
+      "worldwide_box_office": 186990508
+    },
+    {
+      "name": "Rocket Science",
+      "movies_count": 23,
+      "domestic_box_office": 24150999,
+      "worldwide_box_office": 78233451
+    },
+    {
+      "name": "Polish Film Institute",
+      "movies_count": 23,
+      "domestic_box_office": 18806421,
+      "worldwide_box_office": 114361244
+    },
+    {
+      "name": "South Australian Film Corp.",
+      "movies_count": 23,
+      "domestic_box_office": 13490938,
+      "worldwide_box_office": 51830138
+    },
+    {
+      "name": "Creative England",
+      "movies_count": 23,
+      "domestic_box_office": 5776493,
+      "worldwide_box_office": 37337697
+    },
+    {
+      "name": "Whitewater Films",
+      "movies_count": 23,
+      "domestic_box_office": 3659104,
+      "worldwide_box_office": 4458526
+    },
+    {
+      "name": "Hulu",
+      "movies_count": 23,
+      "domestic_box_office": 2625418,
+      "worldwide_box_office": 7540479
+    },
+    {
+      "name": "Jigsaw Productions",
+      "movies_count": 23,
+      "domestic_box_office": 2492276,
+      "worldwide_box_office": 5487704
+    },
+    {
+      "name": "Sundance Institute Documentary Film Program",
+      "movies_count": 23,
+      "domestic_box_office": 775969,
+      "worldwide_box_office": 1106973
+    },
+    {
+      "name": "Good Deed Entertainment",
+      "movies_count": 23,
+      "domestic_box_office": 393158,
+      "worldwide_box_office": 706678
+    },
+    {
+      "name": "Overbrook Entertainment",
+      "movies_count": 22,
+      "domestic_box_office": 1744864394,
+      "worldwide_box_office": 3936529668
+    },
+    {
+      "name": "Brian Grazer Productions",
+      "movies_count": 22,
+      "domestic_box_office": 1614007001,
+      "worldwide_box_office": 3581788843
+    },
+    {
+      "name": "Malpaso Productions",
+      "movies_count": 22,
+      "domestic_box_office": 1317416808,
+      "worldwide_box_office": 2262111956
+    },
+    {
+      "name": "Dark Castle Entertainment",
+      "movies_count": 22,
+      "domestic_box_office": 421394937,
+      "worldwide_box_office": 824171150
+    },
+    {
+      "name": "Apple Original Films",
+      "movies_count": 22,
+      "domestic_box_office": 318290983,
+      "worldwide_box_office": 987006424
+    },
+    {
+      "name": "Goldcrest Films",
+      "movies_count": 22,
+      "domestic_box_office": 229018589,
+      "worldwide_box_office": 519095670
+    },
+    {
+      "name": "Crave Films",
+      "movies_count": 22,
+      "domestic_box_office": 145727856,
+      "worldwide_box_office": 300721024
+    },
+    {
+      "name": "Isle of Man Film",
+      "movies_count": 22,
+      "domestic_box_office": 24942368,
+      "worldwide_box_office": 134201420
+    },
+    {
+      "name": "Artemis Rising Foundation",
+      "movies_count": 22,
+      "domestic_box_office": 9973935,
+      "worldwide_box_office": 17906015
+    },
+    {
+      "name": "ZDF/ARTE",
+      "movies_count": 22,
+      "domestic_box_office": 3778236,
+      "worldwide_box_office": 13964239
+    },
+    {
+      "name": "Altitude Film Entertainment",
+      "movies_count": 22,
+      "domestic_box_office": 3206205,
+      "worldwide_box_office": 26570391
+    },
+    {
+      "name": "Shout! Studios",
+      "movies_count": 22,
+      "domestic_box_office": 117365,
+      "worldwide_box_office": 704956
+    },
+    {
+      "name": "Illumination Entertainment",
+      "movies_count": 21,
+      "domestic_box_office": 4212238705,
+      "worldwide_box_office": 10702308690
+    },
+    {
+      "name": "Jerry Bruckheimer",
+      "movies_count": 21,
+      "domestic_box_office": 3101090066,
+      "worldwide_box_office": 7377901227
+    },
+    {
+      "name": "Hollywood Pictures",
+      "movies_count": 21,
+      "domestic_box_office": 1125227872,
+      "worldwide_box_office": 2036429870
+    },
+    {
+      "name": "Gary Sanchez Productions",
+      "movies_count": 21,
+      "domestic_box_office": 1108845084,
+      "worldwide_box_office": 1685018031
+    },
+    {
+      "name": "Jersey Films",
+      "movies_count": 21,
+      "domestic_box_office": 782151943,
+      "worldwide_box_office": 1265569954
+    },
+    {
+      "name": "Mandate Pictures",
+      "movies_count": 21,
+      "domestic_box_office": 765962964,
+      "worldwide_box_office": 1203331029
+    },
+    {
+      "name": "Radar Pictures",
+      "movies_count": 21,
+      "domestic_box_office": 378549701,
+      "worldwide_box_office": 1046991283
+    },
+    {
+      "name": "Wanda Media",
+      "movies_count": 21,
+      "domestic_box_office": 184393825,
+      "worldwide_box_office": 3401046984
+    },
+    {
+      "name": "Studio Ghibli",
+      "movies_count": 21,
+      "domestic_box_office": 128759501,
+      "worldwide_box_office": 1788051871
+    },
+    {
+      "name": "RT Features",
+      "movies_count": 21,
+      "domestic_box_office": 122937081,
+      "worldwide_box_office": 297513155
+    },
+    {
+      "name": "CAA Media Finance",
+      "movies_count": 21,
+      "domestic_box_office": 82220590,
+      "worldwide_box_office": 157667400
+    },
+    {
+      "name": "Yash Raj Films",
+      "movies_count": 21,
+      "domestic_box_office": 49759601,
+      "worldwide_box_office": 436533054
+    },
+    {
+      "name": "Faliro House Productions",
+      "movies_count": 21,
+      "domestic_box_office": 41457329,
+      "worldwide_box_office": 84658942
+    },
+    {
+      "name": "Rabbit Bandini Productions",
+      "movies_count": 21,
+      "domestic_box_office": 36834747,
+      "worldwide_box_office": 62190000
+    },
+    {
+      "name": "Parts and Labor",
+      "movies_count": 21,
+      "domestic_box_office": 35939754,
+      "worldwide_box_office": 65318211
+    },
+    {
+      "name": "BBC Storyville",
+      "movies_count": 21,
+      "domestic_box_office": 20727732,
+      "worldwide_box_office": 26229953
+    },
+    {
+      "name": "Duplass Brothers",
+      "movies_count": 21,
+      "domestic_box_office": 9062867,
+      "worldwide_box_office": 9960782
+    },
+    {
+      "name": "The Exchange",
+      "movies_count": 21,
+      "domestic_box_office": 4491408,
+      "worldwide_box_office": 35444511
+    },
+    {
+      "name": "120dB Films",
+      "movies_count": 21,
+      "domestic_box_office": 4452716,
+      "worldwide_box_office": 9296737
+    },
+    {
+      "name": "Submarine Entertainment",
+      "movies_count": 21,
+      "domestic_box_office": 3411904,
+      "worldwide_box_office": 5865182
+    },
+    {
+      "name": "DC Films",
+      "movies_count": 20,
+      "domestic_box_office": 3219342218,
+      "worldwide_box_office": 8129519791
+    },
+    {
+      "name": "Parkes+Macdonald Productions",
+      "movies_count": 20,
+      "domestic_box_office": 1775206313,
+      "worldwide_box_office": 4301876647
+    },
+    {
+      "name": "Playtone",
+      "movies_count": 20,
+      "domestic_box_office": 989767175,
+      "worldwide_box_office": 2220444673
+    },
+    {
+      "name": "Morgan Creek Productions",
+      "movies_count": 20,
+      "domestic_box_office": 869221822,
+      "worldwide_box_office": 1390131954
+    },
+    {
+      "name": "Nu Image",
+      "movies_count": 20,
+      "domestic_box_office": 552513920,
+      "worldwide_box_office": 1555813177
+    },
+    {
+      "name": "HBO Films",
+      "movies_count": 20,
+      "domestic_box_office": 406919338,
+      "worldwide_box_office": 924902391
+    },
+    {
+      "name": "Hyde Park Entertainment",
+      "movies_count": 20,
+      "domestic_box_office": 313663269,
+      "worldwide_box_office": 498183773
+    },
+    {
+      "name": "See-Saw Films",
+      "movies_count": 20,
+      "domestic_box_office": 262643685,
+      "worldwide_box_office": 799719831
+    },
+    {
+      "name": "Pantelion Films",
+      "movies_count": 20,
+      "domestic_box_office": 149277687,
+      "worldwide_box_office": 299324834
+    },
+    {
+      "name": "Riverstone Pictures",
+      "movies_count": 20,
+      "domestic_box_office": 86681964,
+      "worldwide_box_office": 200214035
+    },
+    {
+      "name": "RadicalMedia",
+      "movies_count": 20,
+      "domestic_box_office": 80716757,
+      "worldwide_box_office": 134719199
+    },
+    {
+      "name": "Pulse Films",
+      "movies_count": 20,
+      "domestic_box_office": 30449331,
+      "worldwide_box_office": 52271782
+    },
+    {
+      "name": "Washington Square Films",
+      "movies_count": 20,
+      "domestic_box_office": 18332031,
+      "worldwide_box_office": 40844756
+    },
+    {
+      "name": "Le Pacte",
+      "movies_count": 20,
+      "domestic_box_office": 13432534,
+      "worldwide_box_office": 167833357
+    },
+    {
+      "name": "The Movie Network",
+      "movies_count": 20,
+      "domestic_box_office": 9904152,
+      "worldwide_box_office": 29715412
+    },
+    {
+      "name": "Procirep",
+      "movies_count": 20,
+      "domestic_box_office": 1641271,
+      "worldwide_box_office": 31965127
+    },
+    {
+      "name": "Zeitgeist Films",
+      "movies_count": 20,
+      "domestic_box_office": 1013046,
+      "worldwide_box_office": 8000963
+    },
+    {
+      "name": "Mosaic Media",
+      "movies_count": 19,
+      "domestic_box_office": 1037360850,
+      "worldwide_box_office": 1751901188
+    },
+    {
+      "name": "Saturn Films",
+      "movies_count": 19,
+      "domestic_box_office": 642072621,
+      "worldwide_box_office": 1411440619
+    },
+    {
+      "name": "Fuji Television Network",
+      "movies_count": 19,
+      "domestic_box_office": 635823002,
+      "worldwide_box_office": 1947407918
+    },
+    {
+      "name": "Broken Road",
+      "movies_count": 19,
+      "domestic_box_office": 609617978,
+      "worldwide_box_office": 1278953883
+    },
+    {
+      "name": "3 Arts Entertainment",
+      "movies_count": 19,
+      "domestic_box_office": 589360172,
+      "worldwide_box_office": 1073716043
+    },
+    {
+      "name": "Phoenix Pictures",
+      "movies_count": 19,
+      "domestic_box_office": 572315566,
+      "worldwide_box_office": 1532878526
+    },
+    {
+      "name": "Rogue Pictures",
+      "movies_count": 19,
+      "domestic_box_office": 509343672,
+      "worldwide_box_office": 996438171
+    },
+    {
+      "name": "STX Entertainment",
+      "movies_count": 19,
+      "domestic_box_office": 433669642,
+      "worldwide_box_office": 741421723
+    },
+    {
+      "name": "BoulderLight Pictures",
+      "movies_count": 19,
+      "domestic_box_office": 223876792,
+      "worldwide_box_office": 368283104
+    },
+    {
+      "name": "Big Beach",
+      "movies_count": 19,
+      "domestic_box_office": 191164099,
+      "worldwide_box_office": 263482077
+    },
+    {
+      "name": "Blueprint Films",
+      "movies_count": 19,
+      "domestic_box_office": 186235416,
+      "worldwide_box_office": 551420616
+    },
+    {
+      "name": "The Netherlands Film Fund",
+      "movies_count": 19,
+      "domestic_box_office": 24588699,
+      "worldwide_box_office": 58468319
+    },
+    {
+      "name": "Zentropa Entertainments",
+      "movies_count": 19,
+      "domestic_box_office": 10321170,
+      "worldwide_box_office": 80309288
+    },
+    {
+      "name": "SWR",
+      "movies_count": 19,
+      "domestic_box_office": 2840101,
+      "worldwide_box_office": 15570879
+    },
+    {
+      "name": "Music Box Films",
+      "movies_count": 19,
+      "domestic_box_office": 2133696,
+      "worldwide_box_office": 25130467
+    },
+    {
+      "name": "Indican Pictures",
+      "movies_count": 19,
+      "domestic_box_office": 675431,
+      "worldwide_box_office": 675431
+    },
+    {
+      "name": "Brainstorm Media",
+      "movies_count": 19,
+      "domestic_box_office": 94669,
+      "worldwide_box_office": 422293
+    },
+    {
+      "name": "Xlrator Media",
+      "movies_count": 19,
+      "domestic_box_office": 0,
+      "worldwide_box_office": 7048949
+    },
+    {
+      "name": "Hasbro Studios",
+      "movies_count": 18,
+      "domestic_box_office": 2034916892,
+      "worldwide_box_office": 5604531511
+    },
+    {
+      "name": "Atlas Entertainment",
+      "movies_count": 18,
+      "domestic_box_office": 1922153172,
+      "worldwide_box_office": 5258802502
+    },
+    {
+      "name": "Donners’ Company",
+      "movies_count": 18,
+      "domestic_box_office": 1908989117,
+      "worldwide_box_office": 4692528974
+    },
+    {
+      "name": "Seven Bucks Productions",
+      "movies_count": 18,
+      "domestic_box_office": 1257922951,
+      "worldwide_box_office": 3509795711
+    },
+    {
+      "name": "GK Films",
+      "movies_count": 18,
+      "domestic_box_office": 1239672149,
+      "worldwide_box_office": 3453923043
+    },
+    {
+      "name": "MRC",
+      "movies_count": 18,
+      "domestic_box_office": 932859150,
+      "worldwide_box_office": 2662526123
+    },
+    {
+      "name": "Michael De Luca Productions",
+      "movies_count": 18,
+      "domestic_box_office": 783959451,
+      "worldwide_box_office": 2236527093
+    },
+    {
+      "name": "Image Nation Abu Dhabi",
+      "movies_count": 18,
+      "domestic_box_office": 485588858,
+      "worldwide_box_office": 929753506
+    },
+    {
+      "name": "Hartbeat Productions",
+      "movies_count": 18,
+      "domestic_box_office": 459386728,
+      "worldwide_box_office": 1076467710
+    },
+    {
+      "name": "PolyGram Filmed Entertainment",
+      "movies_count": 18,
+      "domestic_box_office": 349154129,
+      "worldwide_box_office": 945550777
+    },
+    {
+      "name": "DNA Films",
+      "movies_count": 18,
+      "domestic_box_office": 281170283,
+      "worldwide_box_office": 647242707
+    },
+    {
+      "name": "Imperative Entertainment",
+      "movies_count": 18,
+      "domestic_box_office": 225970659,
+      "worldwide_box_office": 473949885
+    },
+    {
+      "name": "Pure Flix",
+      "movies_count": 18,
+      "domestic_box_office": 186864544,
+      "worldwide_box_office": 200219458
+    },
+    {
+      "name": "Disney Nature",
+      "movies_count": 18,
+      "domestic_box_office": 151613280,
+      "worldwide_box_office": 333621946
+    },
+    {
+      "name": "Topic",
+      "movies_count": 18,
+      "domestic_box_office": 77492611,
+      "worldwide_box_office": 155047418
+    },
+    {
+      "name": "Dharma Productions",
+      "movies_count": 18,
+      "domestic_box_office": 42748474,
+      "worldwide_box_office": 421153768
+    },
+    {
+      "name": "PBS",
+      "movies_count": 18,
+      "domestic_box_office": 25828241,
+      "worldwide_box_office": 28465815
+    },
+    {
+      "name": "Diamond Docs",
+      "movies_count": 18,
+      "domestic_box_office": 11029803,
+      "worldwide_box_office": 21326111
+    },
+    {
+      "name": "La Region-Ile-de-France",
+      "movies_count": 18,
+      "domestic_box_office": 5559595,
+      "worldwide_box_office": 53638246
+    },
+    {
+      "name": "DR Nordisk Film & TV Fond",
+      "movies_count": 18,
+      "domestic_box_office": 4592283,
+      "worldwide_box_office": 20031128
+    },
+    {
+      "name": "Memento Films International",
+      "movies_count": 18,
+      "domestic_box_office": 3192700,
+      "worldwide_box_office": 73207972
+    },
+    {
+      "name": "Les Films du Worso",
+      "movies_count": 18,
+      "domestic_box_office": 1592872,
+      "worldwide_box_office": 21047720
+    },
+    {
+      "name": "VOO ET BETV",
+      "movies_count": 18,
+      "domestic_box_office": 1464382,
+      "worldwide_box_office": 63614581
+    },
+    {
+      "name": "Bankside Films",
+      "movies_count": 18,
+      "domestic_box_office": 187605,
+      "worldwide_box_office": 7125788
+    },
+    {
+      "name": "Larry Levinson Productions",
+      "movies_count": 18,
+      "domestic_box_office": 0,
+      "worldwide_box_office": 0
+    },
+    {
+      "name": "Point Grey",
+      "movies_count": 17,
+      "domestic_box_office": 815211857,
+      "worldwide_box_office": 1245930892
+    },
+    {
+      "name": "Montecito Picture Company",
+      "movies_count": 17,
+      "domestic_box_office": 670377551,
+      "worldwide_box_office": 1159851592
+    },
+    {
+      "name": "Rough House Pictures",
+      "movies_count": 17,
+      "domestic_box_office": 412514741,
+      "worldwide_box_office": 669734617
+    },
+    {
+      "name": "Affirm Films",
+      "movies_count": 17,
+      "domestic_box_office": 396525228,
+      "worldwide_box_office": 442491374
+    },
+    {
+      "name": "Endgame Entertainment",
+      "movies_count": 17,
+      "domestic_box_office": 249904237,
+      "worldwide_box_office": 532194986
+    },
+    {
+      "name": "Bold Films",
+      "movies_count": 17,
+      "domestic_box_office": 146342647,
+      "worldwide_box_office": 286454515
+    },
+    {
+      "name": "Star Thrower Entertainment",
+      "movies_count": 17,
+      "domestic_box_office": 137036380,
+      "worldwide_box_office": 271179292
+    },
+    {
+      "name": "Macro Media",
+      "movies_count": 17,
+      "domestic_box_office": 130165435,
+      "worldwide_box_office": 156542171
+    },
+    {
+      "name": "Briarcliff Entertainment",
+      "movies_count": 17,
+      "domestic_box_office": 66454921,
+      "worldwide_box_office": 87502931
+    },
+    {
+      "name": "Circle of Confusion",
+      "movies_count": 17,
+      "domestic_box_office": 38207368,
+      "worldwide_box_office": 68960351
+    },
+    {
+      "name": "Number 9 Films",
+      "movies_count": 17,
+      "domestic_box_office": 33027305,
+      "worldwide_box_office": 161350203
+    },
+    {
+      "name": "Recorded Picture Company",
+      "movies_count": 17,
+      "domestic_box_office": 26836920,
+      "worldwide_box_office": 133603721
+    },
+    {
+      "name": "Deutscher Filmfoerderfonds",
+      "movies_count": 17,
+      "domestic_box_office": 15998807,
+      "worldwide_box_office": 65451883
+    },
+    {
+      "name": "Maven Pictures",
+      "movies_count": 17,
+      "domestic_box_office": 10244830,
+      "worldwide_box_office": 24803568
+    },
+    {
+      "name": "Utopia Films",
+      "movies_count": 17,
+      "domestic_box_office": 9986118,
+      "worldwide_box_office": 12905308
+    },
+    {
+      "name": "Les Films du Fleuve",
+      "movies_count": 17,
+      "domestic_box_office": 7021488,
+      "worldwide_box_office": 80019974
+    },
+    {
+      "name": "DR",
+      "movies_count": 17,
+      "domestic_box_office": 6944273,
+      "worldwide_box_office": 71080500
+    },
+    {
+      "name": "CBC Films",
+      "movies_count": 17,
+      "domestic_box_office": 4518641,
+      "worldwide_box_office": 6298689
+    },
+    {
+      "name": "Sundance Selects",
+      "movies_count": 17,
+      "domestic_box_office": 4424504,
+      "worldwide_box_office": 24329676
+    },
+    {
+      "name": "Shanghai Film Group",
+      "movies_count": 17,
+      "domestic_box_office": 3330276,
+      "worldwide_box_office": 683591587
+    },
+    {
+      "name": "Quickfire Films",
+      "movies_count": 17,
+      "domestic_box_office": 1842720,
+      "worldwide_box_office": 43980912
+    },
+    {
+      "name": "Media Finance Capital",
+      "movies_count": 17,
+      "domestic_box_office": 1470138,
+      "worldwide_box_office": 2785873
+    },
+    {
+      "name": "Cinema Libre Studio",
+      "movies_count": 17,
+      "domestic_box_office": 1283546,
+      "worldwide_box_office": 6408524
+    },
+    {
+      "name": "JoBro",
+      "movies_count": 17,
+      "domestic_box_office": 530823,
+      "worldwide_box_office": 1457870
+    },
+    {
+      "name": "Kreo Films",
+      "movies_count": 17,
+      "domestic_box_office": 15340,
+      "worldwide_box_office": 17625909
+    },
+    {
+      "name": "Wingnut Films",
+      "movies_count": 16,
+      "domestic_box_office": 2378570794,
+      "worldwide_box_office": 7241040775
+    },
+    {
+      "name": "Jerry Bruckheimer Films",
+      "movies_count": 16,
+      "domestic_box_office": 1758156646,
+      "worldwide_box_office": 4041192226
+    },
+    {
+      "name": "Ingenious Film Partners",
+      "movies_count": 16,
+      "domestic_box_office": 1534127803,
+      "worldwide_box_office": 5182192098
+    },
+    {
+      "name": "Dentsu Inc.",
+      "movies_count": 16,
+      "domestic_box_office": 1138564354,
+      "worldwide_box_office": 4422432220
+    },
+    {
+      "name": "ImageMovers",
+      "movies_count": 16,
+      "domestic_box_office": 1066319055,
+      "worldwide_box_office": 2051944089
+    },
+    {
+      "name": "Bluegrass Films",
+      "movies_count": 16,
+      "domestic_box_office": 947131337,
+      "worldwide_box_office": 2134955384
+    },
+    {
+      "name": "Warner Animation Group",
+      "movies_count": 16,
+      "domestic_box_office": 778726229,
+      "worldwide_box_office": 1598068868
+    },
+    {
+      "name": "The Mark Gordon Company",
+      "movies_count": 16,
+      "domestic_box_office": 562575756,
+      "worldwide_box_office": 1583137913
+    },
+    {
+      "name": "Paramount Players",
+      "movies_count": 16,
+      "domestic_box_office": 298996822,
+      "worldwide_box_office": 503237153
+    },
+    {
+      "name": "Gotham Group",
+      "movies_count": 16,
+      "domestic_box_office": 242459865,
+      "worldwide_box_office": 952580403
+    },
+    {
+      "name": "Waypoint Entertainment",
+      "movies_count": 16,
+      "domestic_box_office": 116112425,
+      "worldwide_box_office": 225214307
+    },
+    {
+      "name": "Aperture Media Partners",
+      "movies_count": 16,
+      "domestic_box_office": 68482895,
+      "worldwide_box_office": 102325559
+    },
+    {
+      "name": "Picturestart",
+      "movies_count": 16,
+      "domestic_box_office": 64754659,
+      "worldwide_box_office": 106010485
+    },
+    {
+      "name": "Baby Cow",
+      "movies_count": 16,
+      "domestic_box_office": 48124591,
+      "worldwide_box_office": 135274135
+    },
+    {
+      "name": "Fabula",
+      "movies_count": 16,
+      "domestic_box_office": 34910808,
+      "worldwide_box_office": 81838549
+    },
+    {
+      "name": "Strand Releasing",
+      "movies_count": 16,
+      "domestic_box_office": 26271655,
+      "worldwide_box_office": 34026582
+    },
+    {
+      "name": "Rhombus Media",
+      "movies_count": 16,
+      "domestic_box_office": 18646812,
+      "worldwide_box_office": 25748847
+    },
+    {
+      "name": "Mongrel Media",
+      "movies_count": 16,
+      "domestic_box_office": 16101644,
+      "worldwide_box_office": 28626239
+    },
+    {
+      "name": "Arclight Films",
+      "movies_count": 16,
+      "domestic_box_office": 13128804,
+      "worldwide_box_office": 47171251
+    },
+    {
+      "name": "SBS Productions",
+      "movies_count": 16,
+      "domestic_box_office": 7958396,
+      "worldwide_box_office": 73918632
+    },
+    {
+      "name": "Piccadilly Pictures",
+      "movies_count": 16,
+      "domestic_box_office": 7917364,
+      "worldwide_box_office": 26079273
+    },
+    {
+      "name": "United King Films",
+      "movies_count": 16,
+      "domestic_box_office": 3913398,
+      "worldwide_box_office": 11485207
+    },
+    {
+      "name": "Burn Later",
+      "movies_count": 16,
+      "domestic_box_office": 3699850,
+      "worldwide_box_office": 4590341
+    },
+    {
+      "name": "Rhone-Alpes Cinema",
+      "movies_count": 16,
+      "domestic_box_office": 3317205,
+      "worldwide_box_office": 38736961
+    },
+    {
+      "name": "Beta Cinema",
+      "movies_count": 16,
+      "domestic_box_office": 1813103,
+      "worldwide_box_office": 10217834
+    },
+    {
+      "name": "Patriot Pictures",
+      "movies_count": 16,
+      "domestic_box_office": 1755613,
+      "worldwide_box_office": 3887876
+    },
+    {
+      "name": "Anchor Bay Films",
+      "movies_count": 16,
+      "domestic_box_office": 453027,
+      "worldwide_box_office": 4711072
+    },
+    {
+      "name": "Unified Pictures",
+      "movies_count": 16,
+      "domestic_box_office": 380916,
+      "worldwide_box_office": 2270773
+    },
+    {
+      "name": "Pascal Pictures",
+      "movies_count": 15,
+      "domestic_box_office": 2194628886,
+      "worldwide_box_office": 5379015452
+    },
+    {
+      "name": "Color Force",
+      "movies_count": 15,
+      "domestic_box_office": 1946945892,
+      "worldwide_box_office": 3823000878
+    },
+    {
+      "name": "Sunswept Entertainment",
+      "movies_count": 15,
+      "domestic_box_office": 1656770075,
+      "worldwide_box_office": 3966329922
+    },
+    {
+      "name": "Blinding Edge Pictures",
+      "movies_count": 15,
+      "domestic_box_office": 1131757368,
+      "worldwide_box_office": 2444112360
+    },
+    {
+      "name": "Benderspink Productions",
+      "movies_count": 15,
+      "domestic_box_office": 743326878,
+      "worldwide_box_office": 1350338950
+    },
+    {
+      "name": "MARV Films",
+      "movies_count": 15,
+      "domestic_box_office": 591358781,
+      "worldwide_box_office": 1665918397
+    },
+    {
+      "name": "Good Universe",
+      "movies_count": 15,
+      "domestic_box_office": 532850614,
+      "worldwide_box_office": 869896500
+    },
+    {
+      "name": "M6 Films",
+      "movies_count": 15,
+      "domestic_box_office": 444035404,
+      "worldwide_box_office": 1244002948
+    },
+    {
+      "name": "Pariah Productions",
+      "movies_count": 15,
+      "domestic_box_office": 380014495,
+      "worldwide_box_office": 794996975
+    },
+    {
+      "name": "Protozoa Pictures",
+      "movies_count": 15,
+      "domestic_box_office": 312051044,
+      "worldwide_box_office": 897834653
+    },
+    {
+      "name": "Big Talk Pictures",
+      "movies_count": 15,
+      "domestic_box_office": 267186069,
+      "worldwide_box_office": 609807846
+    },
+    {
+      "name": "40 Acres and a Mule Filmworks",
+      "movies_count": 15,
+      "domestic_box_office": 242858251,
+      "worldwide_box_office": 296865034
+    },
+    {
+      "name": "River Road Entertainment",
+      "movies_count": 15,
+      "domestic_box_office": 225713325,
+      "worldwide_box_office": 726918796
+    },
+    {
+      "name": "Depth of Field",
+      "movies_count": 15,
+      "domestic_box_office": 207314317,
+      "worldwide_box_office": 564460925
+    },
+    {
+      "name": "Media Capital Technologies",
+      "movies_count": 15,
+      "domestic_box_office": 188784352,
+      "worldwide_box_office": 299449646
+    },
+    {
+      "name": "Bona Fide",
+      "movies_count": 15,
+      "domestic_box_office": 171664350,
+      "worldwide_box_office": 301359360
+    },
+    {
+      "name": "Hercules Film Fund",
+      "movies_count": 15,
+      "domestic_box_office": 152659744,
+      "worldwide_box_office": 332685837
+    },
+    {
+      "name": "Snoot Entertainment",
+      "movies_count": 15,
+      "domestic_box_office": 50163203,
+      "worldwide_box_office": 86456146
+    },
+    {
+      "name": "Screen Queensland",
+      "movies_count": 15,
+      "domestic_box_office": 29888873,
+      "worldwide_box_office": 114595208
+    },
+    {
+      "name": "Nadiadwala Grandson Entertainment",
+      "movies_count": 15,
+      "domestic_box_office": 22748405,
+      "worldwide_box_office": 123745638
+    },
+    {
+      "name": "Revolution Films",
+      "movies_count": 15,
+      "domestic_box_office": 17517103,
+      "worldwide_box_office": 40438780
+    },
+    {
+      "name": "Cold Iron Pictures",
+      "movies_count": 15,
+      "domestic_box_office": 15473443,
+      "worldwide_box_office": 20827569
+    },
+    {
+      "name": "UTV Communications",
+      "movies_count": 15,
+      "domestic_box_office": 15183341,
+      "worldwide_box_office": 222949833
+    },
+    {
+      "name": "Verdi Productions",
+      "movies_count": 15,
+      "domestic_box_office": 12184083,
+      "worldwide_box_office": 31157271
+    },
+    {
+      "name": "T-Series",
+      "movies_count": 15,
+      "domestic_box_office": 7967129,
+      "worldwide_box_office": 71085029
+    },
+    {
+      "name": "HBO Max",
+      "movies_count": 15,
+      "domestic_box_office": 5354970,
+      "worldwide_box_office": 34999708
+    },
+    {
+      "name": "Productivity Media",
+      "movies_count": 15,
+      "domestic_box_office": 1782220,
+      "worldwide_box_office": 3991973
+    },
+    {
+      "name": "Bow & Arrow",
+      "movies_count": 15,
+      "domestic_box_office": 1351748,
+      "worldwide_box_office": 1816594
+    },
+    {
+      "name": "The Corporation for Public Broadcasting",
+      "movies_count": 15,
+      "domestic_box_office": 680631,
+      "worldwide_box_office": 1037529
+    },
+    {
+      "name": "Shudder Films",
+      "movies_count": 15,
+      "domestic_box_office": 481559,
+      "worldwide_box_office": 5699270
+    },
+    {
+      "name": "Roth Films",
+      "movies_count": 14,
+      "domestic_box_office": 1565167142,
+      "worldwide_box_office": 4629719248
+    },
+    {
+      "name": "Centropolis Entertainment",
+      "movies_count": 14,
+      "domestic_box_office": 1248492191,
+      "worldwide_box_office": 3670073209
+    },
+    {
+      "name": "LuckyChap Entertainment",
+      "movies_count": 14,
+      "domestic_box_office": 774231394,
+      "worldwide_box_office": 1753554603
+    },
+    {
+      "name": "87North",
+      "movies_count": 14,
+      "domestic_box_office": 650822872,
+      "worldwide_box_office": 1479256352
+    },
+    {
+      "name": "Mattel Entertainment",
+      "movies_count": 14,
+      "domestic_box_office": 640604140,
+      "worldwide_box_office": 1452248556
+    },
+    {
+      "name": "Mad Chance",
+      "movies_count": 14,
+      "domestic_box_office": 633139373,
+      "worldwide_box_office": 1198558006
+    },
+    {
+      "name": "Media Rights Capital",
+      "movies_count": 14,
+      "domestic_box_office": 612944070,
+      "worldwide_box_office": 1491053064
+    },
+    {
+      "name": "Reliance BIG Entertainment",
+      "movies_count": 14,
+      "domestic_box_office": 584336381,
+      "worldwide_box_office": 1168625410
+    },
+    {
+      "name": "Di Novi Pictures",
+      "movies_count": 14,
+      "domestic_box_office": 530457978,
+      "worldwide_box_office": 831023944
+    },
+    {
+      "name": "Beacon Pictures",
+      "movies_count": 14,
+      "domestic_box_office": 513253401,
+      "worldwide_box_office": 940925373
+    },
+    {
+      "name": "Image Nation",
+      "movies_count": 14,
+      "domestic_box_office": 490850841,
+      "worldwide_box_office": 1409965487
+    },
+    {
+      "name": "Leverage",
+      "movies_count": 14,
+      "domestic_box_office": 439457774,
+      "worldwide_box_office": 669952600
+    },
+    {
+      "name": "Indian Paintbrush",
+      "movies_count": 14,
+      "domestic_box_office": 243560995,
+      "worldwide_box_office": 543734208
+    },
+    {
+      "name": "Studio Babelsberg",
+      "movies_count": 14,
+      "domestic_box_office": 233948616,
+      "worldwide_box_office": 680365309
+    },
+    {
+      "name": "Gloria Sanchez",
+      "movies_count": 14,
+      "domestic_box_office": 132844673,
+      "worldwide_box_office": 185792029
+    },
+    {
+      "name": "The Picture Company",
+      "movies_count": 14,
+      "domestic_box_office": 128853442,
+      "worldwide_box_office": 292094560
+    },
+    {
+      "name": "Merchant Ivory Productions",
+      "movies_count": 14,
+      "domestic_box_office": 78550593,
+      "worldwide_box_office": 122721308
+    },
+    {
+      "name": "Benaroya Pictures",
+      "movies_count": 14,
+      "domestic_box_office": 56330948,
+      "worldwide_box_office": 97694378
+    },
+    {
+      "name": "Orange Studio",
+      "movies_count": 14,
+      "domestic_box_office": 46267012,
+      "worldwide_box_office": 294027928
+    },
+    {
+      "name": "Shivhans Pictures",
+      "movies_count": 14,
+      "domestic_box_office": 31845172,
+      "worldwide_box_office": 59453332
+    },
+    {
+      "name": "Scythia Films",
+      "movies_count": 14,
+      "domestic_box_office": 29318121,
+      "worldwide_box_office": 55053391
+    },
+    {
+      "name": "Big Indie Pictures",
+      "movies_count": 14,
+      "domestic_box_office": 28290787,
+      "worldwide_box_office": 56320264
+    },
+    {
+      "name": "Echo Lake Entertainment",
+      "movies_count": 14,
+      "domestic_box_office": 24068633,
+      "worldwide_box_office": 62336207
+    },
+    {
+      "name": "National Geographic Documentary Films",
+      "movies_count": 14,
+      "domestic_box_office": 19886386,
+      "worldwide_box_office": 33281987
+    },
+    {
+      "name": "UFund",
+      "movies_count": 14,
+      "domestic_box_office": 17848071,
+      "worldwide_box_office": 114606366
+    },
+    {
+      "name": "Blinder Films",
+      "movies_count": 14,
+      "domestic_box_office": 17405249,
+      "worldwide_box_office": 29706793
+    },
+    {
+      "name": "Komplizen",
+      "movies_count": 14,
+      "domestic_box_office": 10870324,
+      "worldwide_box_office": 33363645
+    },
+    {
+      "name": "Signature Entertainment",
+      "movies_count": 14,
+      "domestic_box_office": 10519388,
+      "worldwide_box_office": 14889950
+    },
+    {
+      "name": "Sixteen Films",
+      "movies_count": 14,
+      "domestic_box_office": 5644853,
+      "worldwide_box_office": 76840789
+    },
+    {
+      "name": "Bayerischer Rundfunk",
+      "movies_count": 14,
+      "domestic_box_office": 4144988,
+      "worldwide_box_office": 35573494
+    },
+    {
+      "name": "Media Programme of the European Union",
+      "movies_count": 14,
+      "domestic_box_office": 3645104,
+      "worldwide_box_office": 11906540
+    },
+    {
+      "name": "SSS Film Capital",
+      "movies_count": 14,
+      "domestic_box_office": 1442454,
+      "worldwide_box_office": 1956817
+    },
+    {
+      "name": "Northern Ontario Heritage Fund Corporation",
+      "movies_count": 14,
+      "domestic_box_office": 1204026,
+      "worldwide_box_office": 2745130
+    },
+    {
+      "name": "Bord Cadre",
+      "movies_count": 14,
+      "domestic_box_office": 1056656,
+      "worldwide_box_office": 5603766
+    },
+    {
+      "name": "Doha Film Institute",
+      "movies_count": 14,
+      "domestic_box_office": 332366,
+      "worldwide_box_office": 3970327
+    },
+    {
+      "name": "Fork Films",
+      "movies_count": 14,
+      "domestic_box_office": 324404,
+      "worldwide_box_office": 376011
+    },
+    {
+      "name": "101 Films",
+      "movies_count": 14,
+      "domestic_box_office": 139270,
+      "worldwide_box_office": 14993047
+    },
+    {
+      "name": "Campfire",
+      "movies_count": 14,
+      "domestic_box_office": 38758,
+      "worldwide_box_office": 109199
+    },
+    {
+      "name": "Vision Films",
+      "movies_count": 14,
+      "domestic_box_office": 7051,
+      "worldwide_box_office": 8908
+    },
+    {
+      "name": "Zancuk Company",
+      "movies_count": 13,
+      "domestic_box_office": 1717146021,
+      "worldwide_box_office": 4077553909
+    },
+    {
+      "name": "Blue Sky Studios",
+      "movies_count": 13,
+      "domestic_box_office": 1545098142,
+      "worldwide_box_office": 5080704457
+    },
+    {
+      "name": "One Race Films",
+      "movies_count": 13,
+      "domestic_box_office": 1460906128,
+      "worldwide_box_office": 6122702280
+    },
+    {
+      "name": "Icon Productions",
+      "movies_count": 13,
+      "domestic_box_office": 781954876,
+      "worldwide_box_office": 1355576203
+    },
+    {
+      "name": "Tyler Perry Studios",
+      "movies_count": 13,
+      "domestic_box_office": 597476825,
+      "worldwide_box_office": 625770070
+    },
+    {
+      "name": "Flynn Picture Company",
+      "movies_count": 13,
+      "domestic_box_office": 585483613,
+      "worldwide_box_office": 1757333617
+    },
+    {
+      "name": "Closest to the Hole",
+      "movies_count": 13,
+      "domestic_box_office": 569183541,
+      "worldwide_box_office": 865510109
+    },
+    {
+      "name": "Apatow Productions",
+      "movies_count": 13,
+      "domestic_box_office": 355283039,
+      "worldwide_box_office": 475995889
+    },
+    {
+      "name": "Huayi Brothers Pictures Ltd",
+      "movies_count": 13,
+      "domestic_box_office": 349346114,
+      "worldwide_box_office": 1213951976
+    },
+    {
+      "name": "Wonderland Sound and Vision",
+      "movies_count": 13,
+      "domestic_box_office": 339697891,
+      "worldwide_box_office": 768171276
+    },
+    {
+      "name": "Black Label Media",
+      "movies_count": 13,
+      "domestic_box_office": 337811955,
+      "worldwide_box_office": 790270284
+    },
+    {
+      "name": "Sikelia Productions",
+      "movies_count": 13,
+      "domestic_box_office": 326663076,
+      "worldwide_box_office": 879474732
+    },
+    {
+      "name": "Misher Films",
+      "movies_count": 13,
+      "domestic_box_office": 313428319,
+      "worldwide_box_office": 665863089
+    },
+    {
+      "name": "Emmett/Furla Films",
+      "movies_count": 13,
+      "domestic_box_office": 309680505,
+      "worldwide_box_office": 562360875
+    },
+    {
+      "name": "Davis Films",
+      "movies_count": 13,
+      "domestic_box_office": 251661342,
+      "worldwide_box_office": 1244914429
+    },
+    {
+      "name": "Provident Films",
+      "movies_count": 13,
+      "domestic_box_office": 246002767,
+      "worldwide_box_office": 257274565
+    },
+    {
+      "name": "G-Base",
+      "movies_count": 13,
+      "domestic_box_office": 208057308,
+      "worldwide_box_office": 404814454
+    },
+    {
+      "name": "Amblin Partners",
+      "movies_count": 13,
+      "domestic_box_office": 183340814,
+      "worldwide_box_office": 416731894
+    },
+    {
+      "name": "Intrepid Pictures",
+      "movies_count": 13,
+      "domestic_box_office": 171763601,
+      "worldwide_box_office": 324186038
+    },
+    {
+      "name": "Limelight",
+      "movies_count": 13,
+      "domestic_box_office": 162574591,
+      "worldwide_box_office": 249470314
+    },
+    {
+      "name": "Millennium Media",
+      "movies_count": 13,
+      "domestic_box_office": 154054005,
+      "worldwide_box_office": 318699269
+    },
+    {
+      "name": "Bazelevs Company",
+      "movies_count": 13,
+      "domestic_box_office": 138592509,
+      "worldwide_box_office": 299559370
+    },
+    {
+      "name": "Campbell Grobman Films",
+      "movies_count": 13,
+      "domestic_box_office": 127308498,
+      "worldwide_box_office": 262537934
+    },
+    {
+      "name": "Demarest Films",
+      "movies_count": 13,
+      "domestic_box_office": 108165971,
+      "worldwide_box_office": 255215152
+    },
+    {
+      "name": "Groundswell Productions",
+      "movies_count": 13,
+      "domestic_box_office": 104558314,
+      "worldwide_box_office": 164247883
+    },
+    {
+      "name": "Hammer Films",
+      "movies_count": 13,
+      "domestic_box_office": 103618322,
+      "worldwide_box_office": 223854484
+    },
+    {
+      "name": "Liddell Entertainment",
+      "movies_count": 13,
+      "domestic_box_office": 102107930,
+      "worldwide_box_office": 125878158
+    },
+    {
+      "name": "Fifth Season",
+      "movies_count": 13,
+      "domestic_box_office": 97238722,
+      "worldwide_box_office": 17072508
+    },
+    {
+      "name": "Electric Entertainment",
+      "movies_count": 13,
+      "domestic_box_office": 84714916,
+      "worldwide_box_office": 307313296
+    },
+    {
+      "name": "BNP Paribas Film Fund",
+      "movies_count": 13,
+      "domestic_box_office": 55784117,
+      "worldwide_box_office": 331454289
+    },
+    {
+      "name": "Broad Green Pictures",
+      "movies_count": 13,
+      "domestic_box_office": 45574122,
+      "worldwide_box_office": 66660553
+    },
+    {
+      "name": "Filmgate Films",
+      "movies_count": 13,
+      "domestic_box_office": 41839817,
+      "worldwide_box_office": 99952306
+    },
+    {
+      "name": "Channel 4",
+      "movies_count": 13,
+      "domestic_box_office": 31551495,
+      "worldwide_box_office": 92914221
+    },
+    {
+      "name": "Topic Studios",
+      "movies_count": 13,
+      "domestic_box_office": 20333146,
+      "worldwide_box_office": 31437699
+    },
+    {
+      "name": "UTV Motion Pictures",
+      "movies_count": 13,
+      "domestic_box_office": 17979143,
+      "worldwide_box_office": 151862885
+    },
+    {
+      "name": "Aide aux Cinemas du Monde",
+      "movies_count": 13,
+      "domestic_box_office": 14522435,
+      "worldwide_box_office": 80763933
+    },
+    {
+      "name": "FilmRise",
+      "movies_count": 13,
+      "domestic_box_office": 4601438,
+      "worldwide_box_office": 5041681
+    },
+    {
+      "name": "Morena Films",
+      "movies_count": 13,
+      "domestic_box_office": 4122970,
+      "worldwide_box_office": 95105273
+    },
+    {
+      "name": "Gunpowder and Sky",
+      "movies_count": 13,
+      "domestic_box_office": 2894098,
+      "worldwide_box_office": 6339934
+    },
+    {
+      "name": "Paper Street Films",
+      "movies_count": 13,
+      "domestic_box_office": 1752993,
+      "worldwide_box_office": 7308083
+    },
+    {
+      "name": "Film Fund Luxembourg",
+      "movies_count": 13,
+      "domestic_box_office": 1179993,
+      "worldwide_box_office": 19197576
+    },
+    {
+      "name": "VPRO",
+      "movies_count": 13,
+      "domestic_box_office": 852082,
+      "worldwide_box_office": 2833755
+    },
+    {
+      "name": "Media House Capital",
+      "movies_count": 13,
+      "domestic_box_office": 834382,
+      "worldwide_box_office": 2198775
+    },
+    {
+      "name": "ESX Entertainment",
+      "movies_count": 13,
+      "domestic_box_office": 725042,
+      "worldwide_box_office": 725514
+    },
+    {
+      "name": "Buffalo Gal Pictures",
+      "movies_count": 13,
+      "domestic_box_office": 516597,
+      "worldwide_box_office": 7565486
+    },
+    {
+      "name": "Film Movement",
+      "movies_count": 13,
+      "domestic_box_office": 472473,
+      "worldwide_box_office": 783275
+    },
+    {
+      "name": "Motion Picture Capital",
+      "movies_count": 13,
+      "domestic_box_office": 281136,
+      "worldwide_box_office": 17924600
+    },
+    {
+      "name": "American Express",
+      "movies_count": 13,
+      "domestic_box_office": 198580,
+      "worldwide_box_office": 217413
+    },
+    {
+      "name": "Raven Banner Entertainment",
+      "movies_count": 13,
+      "domestic_box_office": 62080,
+      "worldwide_box_office": 210263
+    },
+    {
+      "name": "VMI Worldwide",
+      "movies_count": 13,
+      "domestic_box_office": 22233,
+      "worldwide_box_office": 91828
+    },
+    {
+      "name": "Kinberg Genre",
+      "movies_count": 12,
+      "domestic_box_office": 1379335869,
+      "worldwide_box_office": 3891749905
+    },
+    {
+      "name": "Judd Apatow",
+      "movies_count": 12,
+      "domestic_box_office": 1086967505,
+      "worldwide_box_office": 1466602831
+    },
+    {
+      "name": "20th Century Fox Animation",
+      "movies_count": 12,
+      "domestic_box_office": 935230337,
+      "worldwide_box_office": 2699416199
+    },
+    {
+      "name": "De Line Pictures",
+      "movies_count": 12,
+      "domestic_box_office": 806456341,
+      "worldwide_box_office": 1724131178
+    },
+    {
+      "name": "Lawrence Gordon",
+      "movies_count": 12,
+      "domestic_box_office": 703090390,
+      "worldwide_box_office": 1335500841
+    },
+    {
+      "name": "State Street Pictures",
+      "movies_count": 12,
+      "domestic_box_office": 343191615,
+      "worldwide_box_office": 452016670
+    },
+    {
+      "name": "Dino De Laurentiis",
+      "movies_count": 12,
+      "domestic_box_office": 318631854,
+      "worldwide_box_office": 576011345
+    },
+    {
+      "name": "Exclusive Media Group",
+      "movies_count": 12,
+      "domestic_box_office": 266036687,
+      "worldwide_box_office": 596129880
+    },
+    {
+      "name": "Bona Film Group",
+      "movies_count": 12,
+      "domestic_box_office": 247040806,
+      "worldwide_box_office": 1250980034
+    },
+    {
+      "name": "Alliance Films",
+      "movies_count": 12,
+      "domestic_box_office": 220917826,
+      "worldwide_box_office": 429000838
+    },
+    {
+      "name": "Kingdom Story Company",
+      "movies_count": 12,
+      "domestic_box_office": 181115982,
+      "worldwide_box_office": 194623337
+    },
+    {
+      "name": "Angel Studios",
+      "movies_count": 12,
+      "domestic_box_office": 170802031,
+      "worldwide_box_office": 191095215
+    },
+    {
+      "name": "Denver & Delilah Films",
+      "movies_count": 12,
+      "domestic_box_office": 146145980,
+      "worldwide_box_office": 273335933
+    },
+    {
+      "name": "Phantom Four",
+      "movies_count": 12,
+      "domestic_box_office": 131445813,
+      "worldwide_box_office": 271360502
+    },
+    {
+      "name": "Material Pictures",
+      "movies_count": 12,
+      "domestic_box_office": 113985603,
+      "worldwide_box_office": 218550347
+    },
+    {
+      "name": "Sierra Films",
+      "movies_count": 12,
+      "domestic_box_office": 93876327,
+      "worldwide_box_office": 178810973
+    },
+    {
+      "name": "New World Pictures",
+      "movies_count": 12,
+      "domestic_box_office": 91040934,
+      "worldwide_box_office": 91107582
+    },
+    {
+      "name": "BCDF Pictures",
+      "movies_count": 12,
+      "domestic_box_office": 84782797,
+      "worldwide_box_office": 415173683
+    },
+    {
+      "name": "Electric Shadow Company",
+      "movies_count": 12,
+      "domestic_box_office": 82639095,
+      "worldwide_box_office": 91123119
+    },
+    {
+      "name": "Sodec",
+      "movies_count": 12,
+      "domestic_box_office": 75790613,
+      "worldwide_box_office": 206202840
+    },
+    {
+      "name": "Studio 37",
+      "movies_count": 12,
+      "domestic_box_office": 54202137,
+      "worldwide_box_office": 223139675
+    },
+    {
+      "name": "GKIDS",
+      "movies_count": 12,
+      "domestic_box_office": 53435301,
+      "worldwide_box_office": 461792134
+    },
+    {
+      "name": "Shoebox Films",
+      "movies_count": 12,
+      "domestic_box_office": 45901828,
+      "worldwide_box_office": 119234836
+    },
+    {
+      "name": "Beijing Enlight Pictures",
+      "movies_count": 12,
+      "domestic_box_office": 27012600,
+      "worldwide_box_office": 3066223661
+    },
+    {
+      "name": "Medusa Film",
+      "movies_count": 12,
+      "domestic_box_office": 25873440,
+      "worldwide_box_office": 220033615
+    },
+    {
+      "name": "Fox International Productions",
+      "movies_count": 12,
+      "domestic_box_office": 25667803,
+      "worldwide_box_office": 149158426
+    },
+    {
+      "name": "Divide/Conquer",
+      "movies_count": 12,
+      "domestic_box_office": 25587659,
+      "worldwide_box_office": 44906215
+    },
+    {
+      "name": "Telecinco Cinema",
+      "movies_count": 12,
+      "domestic_box_office": 25387799,
+      "worldwide_box_office": 398821531
+    },
+    {
+      "name": "X Filme Creative Pool",
+      "movies_count": 12,
+      "domestic_box_office": 24460498,
+      "worldwide_box_office": 92121951
+    },
+    {
+      "name": "Red Crown",
+      "movies_count": 12,
+      "domestic_box_office": 18884577,
+      "worldwide_box_office": 24200632
+    },
+    {
+      "name": "Nostromo Pictures",
+      "movies_count": 12,
+      "domestic_box_office": 18127503,
+      "worldwide_box_office": 69577371
+    },
+    {
+      "name": "Prescience",
+      "movies_count": 12,
+      "domestic_box_office": 16842842,
+      "worldwide_box_office": 108826614
+    },
+    {
+      "name": "Rhea Films",
+      "movies_count": 12,
+      "domestic_box_office": 14364021,
+      "worldwide_box_office": 21550401
+    },
+    {
+      "name": "Republic Pictures",
+      "movies_count": 12,
+      "domestic_box_office": 11733692,
+      "worldwide_box_office": 18632483
+    },
+    {
+      "name": "Diaphana",
+      "movies_count": 12,
+      "domestic_box_office": 10015657,
+      "worldwide_box_office": 71695783
+    },
+    {
+      "name": "Adelaide Film Festival",
+      "movies_count": 12,
+      "domestic_box_office": 9695773,
+      "worldwide_box_office": 23789489
+    },
+    {
+      "name": "Screenwest",
+      "movies_count": 12,
+      "domestic_box_office": 9658389,
+      "worldwide_box_office": 35863648
+    },
+    {
+      "name": "Lotterywest",
+      "movies_count": 12,
+      "domestic_box_office": 9658389,
+      "worldwide_box_office": 35863648
+    },
+    {
+      "name": "Versus Productions",
+      "movies_count": 12,
+      "domestic_box_office": 9546116,
+      "worldwide_box_office": 29573706
+    },
+    {
+      "name": "Nine Stories Productions",
+      "movies_count": 12,
+      "domestic_box_office": 7714316,
+      "worldwide_box_office": 17639716
+    },
+    {
+      "name": "CG Cinema",
+      "movies_count": 12,
+      "domestic_box_office": 5413707,
+      "worldwide_box_office": 23049867
+    },
+    {
+      "name": "Les Films Pelleas",
+      "movies_count": 12,
+      "domestic_box_office": 5349418,
+      "worldwide_box_office": 57269115
+    },
+    {
+      "name": "Israel Film Fund",
+      "movies_count": 12,
+      "domestic_box_office": 4829342,
+      "worldwide_box_office": 8334508
+    },
+    {
+      "name": "Caviar",
+      "movies_count": 12,
+      "domestic_box_office": 4443454,
+      "worldwide_box_office": 34096468
+    },
+    {
+      "name": "Concordia Studio",
+      "movies_count": 12,
+      "domestic_box_office": 3053528,
+      "worldwide_box_office": 4407987
+    },
+    {
+      "name": "Showtime Documentary Films",
+      "movies_count": 12,
+      "domestic_box_office": 2485401,
+      "worldwide_box_office": 3527900
+    },
+    {
+      "name": "Centre Du Cinema Et L'Audiovisuel De La Federation Wallonie Bruxelles",
+      "movies_count": 12,
+      "domestic_box_office": 2038803,
+      "worldwide_box_office": 29994076
+    },
+    {
+      "name": "Vanishing Angle",
+      "movies_count": 12,
+      "domestic_box_office": 1554068,
+      "worldwide_box_office": 1954150
+    },
+    {
+      "name": "SRG",
+      "movies_count": 12,
+      "domestic_box_office": 1483994,
+      "worldwide_box_office": 26345732
+    },
+    {
+      "name": "Sandbox Films",
+      "movies_count": 12,
+      "domestic_box_office": 1163165,
+      "worldwide_box_office": 3069360
+    },
+    {
+      "name": "NDR",
+      "movies_count": 12,
+      "domestic_box_office": 696115,
+      "worldwide_box_office": 1346308
+    },
+    {
+      "name": "Zipper Brothers",
+      "movies_count": 12,
+      "domestic_box_office": 676461,
+      "worldwide_box_office": 899932
+    },
+    {
+      "name": "ORF",
+      "movies_count": 12,
+      "domestic_box_office": 435425,
+      "worldwide_box_office": 3428068
+    },
+    {
+      "name": "British Film Company",
+      "movies_count": 12,
+      "domestic_box_office": 415545,
+      "worldwide_box_office": 16878124
+    },
+    {
+      "name": "Drafthouse Films",
+      "movies_count": 12,
+      "domestic_box_office": 207387,
+      "worldwide_box_office": 7648760
+    },
+    {
+      "name": "Level 33 Entertainment",
+      "movies_count": 12,
+      "domestic_box_office": 128342,
+      "worldwide_box_office": 197036
+    },
+    {
+      "name": "Canadian Film or Video Production Tax Credit",
+      "movies_count": 12,
+      "domestic_box_office": 73515,
+      "worldwide_box_office": 1073207
+    },
+    {
+      "name": "MarVista Entertainment",
+      "movies_count": 12,
+      "domestic_box_office": 32705,
+      "worldwide_box_office": 33394
+    },
+    {
+      "name": "Minds Eye Entertainment",
+      "movies_count": 12,
+      "domestic_box_office": 22233,
+      "worldwide_box_office": 9273388
+    },
+    {
+      "name": "Good Wizard",
+      "movies_count": 12,
+      "domestic_box_office": 0,
+      "worldwide_box_office": 1131256
+    },
+    {
+      "name": "Film Mode Entertainment",
+      "movies_count": 12,
+      "domestic_box_office": 0,
+      "worldwide_box_office": 142377
+    },
+    {
+      "name": "Premiere Entertainment Group",
+      "movies_count": 12,
+      "domestic_box_office": 0,
+      "worldwide_box_office": 96029
+    },
+    {
+      "name": "Freestyle Digital Media",
+      "movies_count": 12,
+      "domestic_box_office": 0,
+      "worldwide_box_office": 0
+    },
+    {
+      "name": "Rideback",
+      "movies_count": 11,
+      "domestic_box_office": 1164391094,
+      "worldwide_box_office": 2862595683
+    },
+    {
+      "name": "Tencent Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 1014568912,
+      "worldwide_box_office": 3039555105
+    },
+    {
+      "name": "Big Screen Prods",
+      "movies_count": 11,
+      "domestic_box_office": 726109547,
+      "worldwide_box_office": 2282559153
+    },
+    {
+      "name": "87Eleven Inc.",
+      "movies_count": 11,
+      "domestic_box_office": 619982884,
+      "worldwide_box_office": 1303243820
+    },
+    {
+      "name": "Troublemaker Studios",
+      "movies_count": 11,
+      "domestic_box_office": 600411124,
+      "worldwide_box_office": 1370393955
+    },
+    {
+      "name": "Brownstone",
+      "movies_count": 11,
+      "domestic_box_office": 448702470,
+      "worldwide_box_office": 765171058
+    },
+    {
+      "name": "China Film Company",
+      "movies_count": 11,
+      "domestic_box_office": 359853514,
+      "worldwide_box_office": 2792136098
+    },
+    {
+      "name": "Mirage",
+      "movies_count": 11,
+      "domestic_box_office": 355802865,
+      "worldwide_box_office": 558599339
+    },
+    {
+      "name": "Smokehouse Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 352736628,
+      "worldwide_box_office": 671383025
+    },
+    {
+      "name": "Double Feature Films",
+      "movies_count": 11,
+      "domestic_box_office": 298581978,
+      "worldwide_box_office": 519326182
+    },
+    {
+      "name": "IMAX Corporation",
+      "movies_count": 11,
+      "domestic_box_office": 295836358,
+      "worldwide_box_office": 441551152
+    },
+    {
+      "name": "Impact Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 289243313,
+      "worldwide_box_office": 1417754412
+    },
+    {
+      "name": "Lorimar Film Entertainment",
+      "movies_count": 11,
+      "domestic_box_office": 256730349,
+      "worldwide_box_office": 310337702
+    },
+    {
+      "name": "Feigco Entertainment",
+      "movies_count": 11,
+      "domestic_box_office": 245405932,
+      "worldwide_box_office": 515060468
+    },
+    {
+      "name": "Pearl Street",
+      "movies_count": 11,
+      "domestic_box_office": 238718689,
+      "worldwide_box_office": 559155303
+    },
+    {
+      "name": "Entertainment 360",
+      "movies_count": 11,
+      "domestic_box_office": 188365476,
+      "worldwide_box_office": 375124107
+    },
+    {
+      "name": "TPS Star",
+      "movies_count": 11,
+      "domestic_box_office": 178399693,
+      "worldwide_box_office": 367968288
+    },
+    {
+      "name": "Gilbert Films",
+      "movies_count": 11,
+      "domestic_box_office": 175064514,
+      "worldwide_box_office": 547287266
+    },
+    {
+      "name": "Northern Lights Films",
+      "movies_count": 11,
+      "domestic_box_office": 168092560,
+      "worldwide_box_office": 219478633
+    },
+    {
+      "name": "A&E Indiefilms",
+      "movies_count": 11,
+      "domestic_box_office": 146645297,
+      "worldwide_box_office": 357941619
+    },
+    {
+      "name": "IPR.VC",
+      "movies_count": 11,
+      "domestic_box_office": 124969766,
+      "worldwide_box_office": 256446888
+    },
+    {
+      "name": "PalmStar Media",
+      "movies_count": 11,
+      "domestic_box_office": 115272344,
+      "worldwide_box_office": 238164022
+    },
+    {
+      "name": "MadRiver Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 106835755,
+      "worldwide_box_office": 227840337
+    },
+    {
+      "name": "AGBO",
+      "movies_count": 11,
+      "domestic_box_office": 106756314,
+      "worldwide_box_office": 191333706
+    },
+    {
+      "name": "Diamond Film Productions",
+      "movies_count": 11,
+      "domestic_box_office": 93116053,
+      "worldwide_box_office": 200691081
+    },
+    {
+      "name": "Safehouse Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 89861548,
+      "worldwide_box_office": 267924073
+    },
+    {
+      "name": "The Cannon Group",
+      "movies_count": 11,
+      "domestic_box_office": 85770346,
+      "worldwide_box_office": 107948217
+    },
+    {
+      "name": "Argent Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 84476669,
+      "worldwide_box_office": 187051666
+    },
+    {
+      "name": "Oddfellows Entertainment",
+      "movies_count": 11,
+      "domestic_box_office": 77958090,
+      "worldwide_box_office": 131856604
+    },
+    {
+      "name": "AI Film",
+      "movies_count": 11,
+      "domestic_box_office": 70407174,
+      "worldwide_box_office": 129514124
+    },
+    {
+      "name": "Apple Film",
+      "movies_count": 11,
+      "domestic_box_office": 69028873,
+      "worldwide_box_office": 163637486
+    },
+    {
+      "name": "Makeready",
+      "movies_count": 11,
+      "domestic_box_office": 64789895,
+      "worldwide_box_office": 80932344
+    },
+    {
+      "name": "TreeHouse Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 41683857,
+      "worldwide_box_office": 103702960
+    },
+    {
+      "name": "Archer Gray Productions",
+      "movies_count": 11,
+      "domestic_box_office": 34213505,
+      "worldwide_box_office": 55721454
+    },
+    {
+      "name": "El Deseo",
+      "movies_count": 11,
+      "domestic_box_office": 26991995,
+      "worldwide_box_office": 265057454
+    },
+    {
+      "name": "Warner Bros Animation",
+      "movies_count": 11,
+      "domestic_box_office": 18033938,
+      "worldwide_box_office": 37145690
+    },
+    {
+      "name": "Excel Entertainment",
+      "movies_count": 11,
+      "domestic_box_office": 15200177,
+      "worldwide_box_office": 40412393
+    },
+    {
+      "name": "Tempo Productions",
+      "movies_count": 11,
+      "domestic_box_office": 14465627,
+      "worldwide_box_office": 39511026
+    },
+    {
+      "name": "Capstone Group LLC",
+      "movies_count": 11,
+      "domestic_box_office": 12825235,
+      "worldwide_box_office": 18864398
+    },
+    {
+      "name": "Jeff Rice Films",
+      "movies_count": 11,
+      "domestic_box_office": 12575863,
+      "worldwide_box_office": 18539866
+    },
+    {
+      "name": "Romulus Entertainment",
+      "movies_count": 11,
+      "domestic_box_office": 11559130,
+      "worldwide_box_office": 17677419
+    },
+    {
+      "name": "Micro_Scope",
+      "movies_count": 11,
+      "domestic_box_office": 11299926,
+      "worldwide_box_office": 46593457
+    },
+    {
+      "name": "Sundial Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 10281414,
+      "worldwide_box_office": 16100434
+    },
+    {
+      "name": "3311 Productions",
+      "movies_count": 11,
+      "domestic_box_office": 8353722,
+      "worldwide_box_office": 11093493
+    },
+    {
+      "name": "Park Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 8330811,
+      "worldwide_box_office": 8465648
+    },
+    {
+      "name": "The Bureau",
+      "movies_count": 11,
+      "domestic_box_office": 7768771,
+      "worldwide_box_office": 55922968
+    },
+    {
+      "name": "Sveriges Television",
+      "movies_count": 11,
+      "domestic_box_office": 6854252,
+      "worldwide_box_office": 49080147
+    },
+    {
+      "name": "Nexus Factory",
+      "movies_count": 11,
+      "domestic_box_office": 6686821,
+      "worldwide_box_office": 160569774
+    },
+    {
+      "name": "Nickel City Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 5578430,
+      "worldwide_box_office": 10922284
+    },
+    {
+      "name": "Sight Unseen",
+      "movies_count": 11,
+      "domestic_box_office": 5294857,
+      "worldwide_box_office": 8725128
+    },
+    {
+      "name": "Mandarin Cinema",
+      "movies_count": 11,
+      "domestic_box_office": 4765383,
+      "worldwide_box_office": 109053038
+    },
+    {
+      "name": "K5 International",
+      "movies_count": 11,
+      "domestic_box_office": 3519393,
+      "worldwide_box_office": 19545993
+    },
+    {
+      "name": "42",
+      "movies_count": 11,
+      "domestic_box_office": 3500126,
+      "worldwide_box_office": 26843807
+    },
+    {
+      "name": "Twickenham Studios",
+      "movies_count": 11,
+      "domestic_box_office": 2998905,
+      "worldwide_box_office": 36702526
+    },
+    {
+      "name": "Gramercy Park Media",
+      "movies_count": 11,
+      "domestic_box_office": 2862096,
+      "worldwide_box_office": 4335310
+    },
+    {
+      "name": "Proximus",
+      "movies_count": 11,
+      "domestic_box_office": 2834660,
+      "worldwide_box_office": 23756335
+    },
+    {
+      "name": "Bleiberg Entertainment",
+      "movies_count": 11,
+      "domestic_box_office": 2700021,
+      "worldwide_box_office": 4086171
+    },
+    {
+      "name": "The Avenue",
+      "movies_count": 11,
+      "domestic_box_office": 2507158,
+      "worldwide_box_office": 9533574
+    },
+    {
+      "name": "Wallimage",
+      "movies_count": 11,
+      "domestic_box_office": 1858494,
+      "worldwide_box_office": 24950560
+    },
+    {
+      "name": "Ad Vitam",
+      "movies_count": 11,
+      "domestic_box_office": 1760276,
+      "worldwide_box_office": 31040886
+    },
+    {
+      "name": "Dogwoof",
+      "movies_count": 11,
+      "domestic_box_office": 1736277,
+      "worldwide_box_office": 2463552
+    },
+    {
+      "name": "INCAA",
+      "movies_count": 11,
+      "domestic_box_office": 1604810,
+      "worldwide_box_office": 12421706
+    },
+    {
+      "name": "Department of Motion Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 1506052,
+      "worldwide_box_office": 2315026
+    },
+    {
+      "name": "Movie Central",
+      "movies_count": 11,
+      "domestic_box_office": 1426682,
+      "worldwide_box_office": 7835166
+    },
+    {
+      "name": "Arcadia Motion Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 1365253,
+      "worldwide_box_office": 11362251
+    },
+    {
+      "name": "Sky",
+      "movies_count": 11,
+      "domestic_box_office": 1342073,
+      "worldwide_box_office": 25631784
+    },
+    {
+      "name": "Kartemquin Films",
+      "movies_count": 11,
+      "domestic_box_office": 1266271,
+      "worldwide_box_office": 1353452
+    },
+    {
+      "name": "Wavelength Films",
+      "movies_count": 11,
+      "domestic_box_office": 1237002,
+      "worldwide_box_office": 1270801
+    },
+    {
+      "name": "Angoa Intl",
+      "movies_count": 11,
+      "domestic_box_office": 1234519,
+      "worldwide_box_office": 23061458
+    },
+    {
+      "name": "Elevated",
+      "movies_count": 11,
+      "domestic_box_office": 1091620,
+      "worldwide_box_office": 14846085
+    },
+    {
+      "name": "Mitteldeutsche Medienfoerderung",
+      "movies_count": 11,
+      "domestic_box_office": 915494,
+      "worldwide_box_office": 10581027
+    },
+    {
+      "name": "Razor Films",
+      "movies_count": 11,
+      "domestic_box_office": 804852,
+      "worldwide_box_office": 4335425
+    },
+    {
+      "name": "POV",
+      "movies_count": 11,
+      "domestic_box_office": 735707,
+      "worldwide_box_office": 1093307
+    },
+    {
+      "name": "Manitoba Film & Music",
+      "movies_count": 11,
+      "domestic_box_office": 641749,
+      "worldwide_box_office": 2642438
+    },
+    {
+      "name": "The Independent Television Service",
+      "movies_count": 11,
+      "domestic_box_office": 641367,
+      "worldwide_box_office": 918665
+    },
+    {
+      "name": "RTE",
+      "movies_count": 11,
+      "domestic_box_office": 589825,
+      "worldwide_box_office": 5503412
+    },
+    {
+      "name": "Field of Vision",
+      "movies_count": 11,
+      "domestic_box_office": 363698,
+      "worldwide_box_office": 1528251
+    },
+    {
+      "name": "Glass Eye Pix",
+      "movies_count": 11,
+      "domestic_box_office": 212286,
+      "worldwide_box_office": 1798258
+    },
+    {
+      "name": "TrustNordisk",
+      "movies_count": 11,
+      "domestic_box_office": 176419,
+      "worldwide_box_office": 24034336
+    },
+    {
+      "name": "RTS",
+      "movies_count": 11,
+      "domestic_box_office": 161183,
+      "worldwide_box_office": 951947
+    },
+    {
+      "name": "American High",
+      "movies_count": 11,
+      "domestic_box_office": 101508,
+      "worldwide_box_office": 101508
+    },
+    {
+      "name": "Cleopatra Entertainment",
+      "movies_count": 11,
+      "domestic_box_office": 44736,
+      "worldwide_box_office": 494164
+    },
+    {
+      "name": "Dark Star Pictures",
+      "movies_count": 11,
+      "domestic_box_office": 0,
+      "worldwide_box_office": 2983
+    },
+    {
+      "name": "Domain Entertainment",
+      "movies_count": 10,
+      "domestic_box_office": 1169507702,
+      "worldwide_box_office": 2587492877
+    },
+    {
+      "name": "Gil Netter Productions",
+      "movies_count": 10,
+      "domestic_box_office": 714491535,
+      "worldwide_box_office": 1482286542
+    },
+    {
+      "name": "Team Todd",
+      "movies_count": 10,
+      "domestic_box_office": 593007059,
+      "worldwide_box_office": 1058849462
+    },
+    {
+      "name": "Trigger Street Productions",
+      "movies_count": 10,
+      "domestic_box_office": 417764214,
+      "worldwide_box_office": 1112995853
+    },
+    {
+      "name": "Twisted Pictures",
+      "movies_count": 10,
+      "domestic_box_office": 388934836,
+      "worldwide_box_office": 890755094
+    },
+    {
+      "name": "Ghost House Pictures",
+      "movies_count": 10,
+      "domestic_box_office": 387121091,
+      "worldwide_box_office": 704095417
+    },
+    {
+      "name": "Contrafilm",
+      "movies_count": 10,
+      "domestic_box_office": 381207362,
+      "worldwide_box_office": 897102615
+    },
+    {
+      "name": "Aardman Animations",
+      "movies_count": 10,
+      "domestic_box_office": 332685255,
+      "worldwide_box_office": 1083442207
+    },
+    {
+      "name": "Spyglass Media Group",
+      "movies_count": 10,
+      "domestic_box_office": 305034941,
+      "worldwide_box_office": 442443585
+    },
+    {
+      "name": "Intermedia Film",
+      "movies_count": 10,
+      "domestic_box_office": 273968026,
+      "worldwide_box_office": 593693238
+    },
+    {
+      "name": "QED International",
+      "movies_count": 10,
+      "domestic_box_office": 237929378,
+      "worldwide_box_office": 638583903
+    },
+    {
+      "name": "Mr. Mudd",
+      "movies_count": 10,
+      "domestic_box_office": 207575892,
+      "worldwide_box_office": 327133759
+    },
+    {
+      "name": "OddLot Entertainment",
+      "movies_count": 10,
+      "domestic_box_office": 183036751,
+      "worldwide_box_office": 355934043
+    },
+    {
+      "name": "Berlanti Productions",
+      "movies_count": 10,
+      "domestic_box_office": 177247140,
+      "worldwide_box_office": 512803165
+    },
+    {
+      "name": "Mandalay Vision",
+      "movies_count": 10,
+      "domestic_box_office": 176125637,
+      "worldwide_box_office": 306070923
+    },
+    {
+      "name": "Gulfstream Pictures",
+      "movies_count": 10,
+      "domestic_box_office": 174597610,
+      "worldwide_box_office": 378804804
+    },
+    {
+      "name": "Gran Via",
+      "movies_count": 10,
+      "domestic_box_office": 133908167,
+      "worldwide_box_office": 205067778
+    },
+    {
+      "name": "Ruby Films",
+      "movies_count": 10,
+      "domestic_box_office": 127195724,
+      "worldwide_box_office": 251721927
+    },
+    {
+      "name": "Maiden Voyage Films",
+      "movies_count": 10,
+      "domestic_box_office": 126400943,
+      "worldwide_box_office": 229193700
+    },
+    {
+      "name": "Zero Gravity Management",
+      "movies_count": 10,
+      "domestic_box_office": 116630475,
+      "worldwide_box_office": 201854339
+    },
+    {
+      "name": "Company Films",
+      "movies_count": 10,
+      "domestic_box_office": 104266728,
+      "worldwide_box_office": 313003279
+    },
+    {
+      "name": "Route One",
+      "movies_count": 10,
+      "domestic_box_office": 95156116,
+      "worldwide_box_office": 145992932
+    },
+    {
+      "name": "Rainmaker Entertainment",
+      "movies_count": 10,
+      "domestic_box_office": 87616425,
+      "worldwide_box_office": 130113061
+    },
+    {
+      "name": "Square Peg",
+      "movies_count": 10,
+      "domestic_box_office": 86696374,
+      "worldwide_box_office": 154044101
+    },
+    {
+      "name": "Scion Films",
+      "movies_count": 10,
+      "domestic_box_office": 73815113,
+      "worldwide_box_office": 185973489
+    },
+    {
+      "name": "National Geographic Entertainment",
+      "movies_count": 10,
+      "domestic_box_office": 70968080,
+      "worldwide_box_office": 159112533
+    },
+    {
+      "name": "Parallel Films",
+      "movies_count": 10,
+      "domestic_box_office": 59182433,
+      "worldwide_box_office": 98242944
+    },
+    {
+      "name": "DJ Films",
+      "movies_count": 10,
+      "domestic_box_office": 57135017,
+      "worldwide_box_office": 222574110
+    },
+    {
+      "name": "Amasia Entertainment",
+      "movies_count": 10,
+      "domestic_box_office": 52279731,
+      "worldwide_box_office": 72310806
+    },
+    {
+      "name": "Global Road Entertainment",
+      "movies_count": 10,
+      "domestic_box_office": 45511712,
+      "worldwide_box_office": 87845393
+    },
+    {
+      "name": "Animal Kingdom",
+      "movies_count": 10,
+      "domestic_box_office": 38189697,
+      "worldwide_box_office": 64049672
+    },
+    {
+      "name": "Los Angeles Media Fund",
+      "movies_count": 10,
+      "domestic_box_office": 37734265,
+      "worldwide_box_office": 5890834
+    },
+    {
+      "name": "ARD/Degeto",
+      "movies_count": 10,
+      "domestic_box_office": 31704257,
+      "worldwide_box_office": 180216364
+    },
+    {
+      "name": "Rooks Nest Entertainment",
+      "movies_count": 10,
+      "domestic_box_office": 28375667,
+      "worldwide_box_office": 43947010
+    },
+    {
+      "name": "Verisimilitude",
+      "movies_count": 10,
+      "domestic_box_office": 23781522,
+      "worldwide_box_office": 50753903
+    },
+    {
+      "name": "Indigo Film",
+      "movies_count": 10,
+      "domestic_box_office": 23492552,
+      "worldwide_box_office": 96941742
+    },
+    {
+      "name": "Huayi Brothers International",
+      "movies_count": 10,
+      "domestic_box_office": 22429226,
+      "worldwide_box_office": 508274713
+    },
+    {
+      "name": "Serendipity Point Films",
+      "movies_count": 10,
+      "domestic_box_office": 21710665,
+      "worldwide_box_office": 63258691
+    },
+    {
+      "name": "Sovereign Films",
+      "movies_count": 10,
+      "domestic_box_office": 18982252,
+      "worldwide_box_office": 97448463
+    },
+    {
+      "name": "Brightlight Pictures",
+      "movies_count": 10,
+      "domestic_box_office": 14081022,
+      "worldwide_box_office": 27129276
+    },
+    {
+      "name": "THINKFilm",
+      "movies_count": 10,
+      "domestic_box_office": 12264229,
+      "worldwide_box_office": 54246576
+    },
+    {
+      "name": "Greek Film Center",
+      "movies_count": 10,
+      "domestic_box_office": 11946536,
+      "worldwide_box_office": 23418878
+    },
+    {
+      "name": "Haut et Court",
+      "movies_count": 10,
+      "domestic_box_office": 11288843,
+      "worldwide_box_office": 27956531
+    },
+    {
+      "name": "Movistar Plus",
+      "movies_count": 10,
+      "domestic_box_office": 9705587,
+      "worldwide_box_office": 125460328
+    },
+    {
+      "name": "Silver Screen",
+      "movies_count": 10,
+      "domestic_box_office": 9214527,
+      "worldwide_box_office": 11192300
+    },
+    {
+      "name": "ARC Entertainment",
+      "movies_count": 10,
+      "domestic_box_office": 9152313,
+      "worldwide_box_office": 20657319
+    },
+    {
+      "name": "Tea Shop Productions",
+      "movies_count": 10,
+      "domestic_box_office": 7709138,
+      "worldwide_box_office": 22486784
+    },
+    {
+      "name": "Taylor & Dodge",
+      "movies_count": 10,
+      "domestic_box_office": 7665865,
+      "worldwide_box_office": 15723816
+    },
+    {
+      "name": "Les Films du Losange",
+      "movies_count": 10,
+      "domestic_box_office": 7251267,
+      "worldwide_box_office": 41509583
+    },
+    {
+      "name": "Pinewood Pictures",
+      "movies_count": 10,
+      "domestic_box_office": 7193824,
+      "worldwide_box_office": 34212918
+    },
+    {
+      "name": "Heretic Films",
+      "movies_count": 10,
+      "domestic_box_office": 5465751,
+      "worldwide_box_office": 36995742
+    },
+    {
+      "name": "The Film Arcade",
+      "movies_count": 10,
+      "domestic_box_office": 5357469,
+      "worldwide_box_office": 5438958
+    },
+    {
+      "name": "Three Point Capital",
+      "movies_count": 10,
+      "domestic_box_office": 4828948,
+      "worldwide_box_office": 13512148
+    },
+    {
+      "name": "Itaca Films",
+      "movies_count": 10,
+      "domestic_box_office": 4645161,
+      "worldwide_box_office": 8375330
+    },
+    {
+      "name": "EM Media",
+      "movies_count": 10,
+      "domestic_box_office": 4155175,
+      "worldwide_box_office": 29297914
+    },
+    {
+      "name": "Regione Lazio",
+      "movies_count": 10,
+      "domestic_box_office": 3896877,
+      "worldwide_box_office": 52392100
+    },
+    {
+      "name": "Louverture Films",
+      "movies_count": 10,
+      "domestic_box_office": 3809309,
+      "worldwide_box_office": 5843078
+    },
+    {
+      "name": "Snowglobe",
+      "movies_count": 10,
+      "domestic_box_office": 3731534,
+      "worldwide_box_office": 24270141
+    },
+    {
+      "name": "Entre Chien et Loup",
+      "movies_count": 10,
+      "domestic_box_office": 3544444,
+      "worldwide_box_office": 21796932
+    },
+    {
+      "name": "Cornerstone Films",
+      "movies_count": 10,
+      "domestic_box_office": 3496761,
+      "worldwide_box_office": 23199952
+    },
+    {
+      "name": "Yari Film Group",
+      "movies_count": 10,
+      "domestic_box_office": 2825355,
+      "worldwide_box_office": 8296959
+    },
+    {
+      "name": "Moxie Pictures",
+      "movies_count": 10,
+      "domestic_box_office": 2777059,
+      "worldwide_box_office": 7170047
+    },
+    {
+      "name": "Augenschein Filmproduktion",
+      "movies_count": 10,
+      "domestic_box_office": 1950547,
+      "worldwide_box_office": 2620125
+    },
+    {
+      "name": "Yehoshua Rabinovich Tel-Aviv Foundation for the Arts",
+      "movies_count": 10,
+      "domestic_box_office": 1753567,
+      "worldwide_box_office": 2812949
+    },
+    {
+      "name": "Headgear Films",
+      "movies_count": 10,
+      "domestic_box_office": 1475910,
+      "worldwide_box_office": 12024126
+    },
+    {
+      "name": "Darius Films",
+      "movies_count": 10,
+      "domestic_box_office": 1458276,
+      "worldwide_box_office": 3319725
+    },
+    {
+      "name": "Creativity Capital",
+      "movies_count": 10,
+      "domestic_box_office": 1437726,
+      "worldwide_box_office": 4470143
+    },
+    {
+      "name": "SSR",
+      "movies_count": 10,
+      "domestic_box_office": 1407742,
+      "worldwide_box_office": 24442207
+    },
+    {
+      "name": "Rectangle Productions",
+      "movies_count": 10,
+      "domestic_box_office": 1339931,
+      "worldwide_box_office": 4460145
+    },
+    {
+      "name": "Nord-Quest Films",
+      "movies_count": 10,
+      "domestic_box_office": 1311498,
+      "worldwide_box_office": 36908873
+    },
+    {
+      "name": "Snowfort Pictures",
+      "movies_count": 10,
+      "domestic_box_office": 1051077,
+      "worldwide_box_office": 1795603
+    },
+    {
+      "name": "WestEnd Films",
+      "movies_count": 10,
+      "domestic_box_office": 1013078,
+      "worldwide_box_office": 11466339
+    },
+    {
+      "name": "Austrian Film Institute",
+      "movies_count": 10,
+      "domestic_box_office": 830966,
+      "worldwide_box_office": 2955915
+    },
+    {
+      "name": "MFG Film Funding Baden Wuerttemberg",
+      "movies_count": 10,
+      "domestic_box_office": 791194,
+      "worldwide_box_office": 1444673
+    },
+    {
+      "name": "SND",
+      "movies_count": 10,
+      "domestic_box_office": 733923,
+      "worldwide_box_office": 49581978
+    },
+    {
+      "name": "Carte Blanche Cinema",
+      "movies_count": 10,
+      "domestic_box_office": 717903,
+      "worldwide_box_office": 2708472
+    },
+    {
+      "name": "American Documentary",
+      "movies_count": 10,
+      "domestic_box_office": 533641,
+      "worldwide_box_office": 905279
+    },
+    {
+      "name": "1091 Media",
+      "movies_count": 10,
+      "domestic_box_office": 151307,
+      "worldwide_box_office": 159264
+    },
+    {
+      "name": "Bertha Foundation",
+      "movies_count": 10,
+      "domestic_box_office": 136532,
+      "worldwide_box_office": 811052
+    },
+    {
+      "name": "Visit Films",
+      "movies_count": 10,
+      "domestic_box_office": 69065,
+      "worldwide_box_office": 81131
+    },
+    {
+      "name": "Particular Crowd",
+      "movies_count": 10,
+      "domestic_box_office": 54364,
+      "worldwide_box_office": 425669
+    },
+    {
+      "name": "13 Films",
+      "movies_count": 10,
+      "domestic_box_office": 32452,
+      "worldwide_box_office": 731431
+    },
+    {
+      "name": "Shoreline Entertainment",
+      "movies_count": 10,
+      "domestic_box_office": 15908,
+      "worldwide_box_office": 400793
+    },
+    {
+      "name": "Samson Films",
+      "movies_count": 10,
+      "domestic_box_office": 15643,
+      "worldwide_box_office": 1677039
+    },
+    {
+      "name": "River Bay Films",
+      "movies_count": 10,
+      "domestic_box_office": 14000,
+      "worldwide_box_office": 3197617
+    },
+    {
+      "name": "Creative BC",
+      "movies_count": 10,
+      "domestic_box_office": 0,
+      "worldwide_box_office": 5738
+    },
+    {
+      "name": "Carl Jackson Studios",
+      "movies_count": 10,
+      "domestic_box_office": 0,
+      "worldwide_box_office": 0
+    },
+    {
+      "name": "Syncopy",
+      "movies_count": 9,
+      "domestic_box_office": 2352371170,
+      "worldwide_box_office": 6100002083
+    },
+    {
+      "name": "PDI",
+      "movies_count": 9,
+      "domestic_box_office": 1938034172,
+      "worldwide_box_office": 4838663107
+    },
+    {
+      "name": "Matt Tolmach Productions",
+      "movies_count": 9,
+      "domestic_box_office": 1056230756,
+      "worldwide_box_office": 2880445635
+    },
+    {
+      "name": "Arad Productions",
+      "movies_count": 9,
+      "domestic_box_office": 898692047,
+      "worldwide_box_office": 2377670109
+    },
+    {
+      "name": "Everyman Pictures",
+      "movies_count": 9,
+      "domestic_box_office": 838803963,
+      "worldwide_box_office": 1453096602
+    },
+    {
+      "name": "Imprint Entertainment",
+      "movies_count": 9,
+      "domestic_box_office": 821378602,
+      "worldwide_box_office": 1826596745
+    },
+    {
+      "name": "Mace Neufeld",
+      "movies_count": 9,
+      "domestic_box_office": 748460578,
+      "worldwide_box_office": 1420638155
+    },
+    {
+      "name": "Alphaville",
+      "movies_count": 9,
+      "domestic_box_office": 718406015,
+      "worldwide_box_office": 1725417853
+    },
+    {
+      "name": "2.0 Entertainment",
+      "movies_count": 9,
+      "domestic_box_office": 674813372,
+      "worldwide_box_office": 1583064879
+    },
+    {
+      "name": "Monkeypaw Pictures",
+      "movies_count": 9,
+      "domestic_box_office": 657817583,
+      "worldwide_box_office": 936693144
+    },
+    {
+      "name": "Eddie Murphy Production",
+      "movies_count": 9,
+      "domestic_box_office": 645859399,
+      "worldwide_box_office": 1072340697
+    },
+    {
+      "name": "A Band Apart",
+      "movies_count": 9,
+      "domestic_box_office": 607790772,
+      "worldwide_box_office": 1488979679
+    },
+    {
+      "name": "Gracie Films",
+      "movies_count": 9,
+      "domestic_box_office": 595298169,
+      "worldwide_box_office": 1240154007
+    },
+    {
+      "name": "Robert Simonds Company",
+      "movies_count": 9,
+      "domestic_box_office": 572994756,
+      "worldwide_box_office": 858567795
+    },
+    {
+      "name": "Animal Logic",
+      "movies_count": 9,
+      "domestic_box_office": 468692995,
+      "worldwide_box_office": 1163730878
+    },
+    {
+      "name": "Scholastic Entertainment Inc.",
+      "movies_count": 9,
+      "domestic_box_office": 335693903,
+      "worldwide_box_office": 948321915
+    },
+    {
+      "name": "Alcor Films",
+      "movies_count": 9,
+      "domestic_box_office": 319629315,
+      "worldwide_box_office": 481130112
+    },
+    {
+      "name": "Flower Films",
+      "movies_count": 9,
+      "domestic_box_office": 297192272,
+      "worldwide_box_office": 635980778
+    },
+    {
+      "name": "Le Grisbi",
+      "movies_count": 9,
+      "domestic_box_office": 289112418,
+      "worldwide_box_office": 540828262
+    },
+    {
+      "name": "Jim Henson Productions",
+      "movies_count": 9,
+      "domestic_box_office": 259046750,
+      "worldwide_box_office": 320868814
+    },
+    {
+      "name": "Interscope Films",
+      "movies_count": 9,
+      "domestic_box_office": 223676887,
+      "worldwide_box_office": 450408931
+    },
+    {
+      "name": "Image Entertainment",
+      "movies_count": 9,
+      "domestic_box_office": 210173616,
+      "worldwide_box_office": 557378913
+    },
+    {
+      "name": "Overture Films",
+      "movies_count": 9,
+      "domestic_box_office": 196045847,
+      "worldwide_box_office": 329100713
+    },
+    {
+      "name": "Outlier Productions",
+      "movies_count": 9,
+      "domestic_box_office": 192250117,
+      "worldwide_box_office": 327050117
+    },
+    {
+      "name": "Electric City Entertainment",
+      "movies_count": 9,
+      "domestic_box_office": 145617243,
+      "worldwide_box_office": 278003664
+    },
+    {
+      "name": "Free Association",
+      "movies_count": 9,
+      "domestic_box_office": 138684250,
+      "worldwide_box_office": 238817292
+    },
+    {
+      "name": "Paramount Vantage",
+      "movies_count": 9,
+      "domestic_box_office": 121658551,
+      "worldwide_box_office": 230540330
+    },
+    {
+      "name": "Ley Line",
+      "movies_count": 9,
+      "domestic_box_office": 110314007,
+      "worldwide_box_office": 184569126
+    },
+    {
+      "name": "Permut Presentations",
+      "movies_count": 9,
+      "domestic_box_office": 101042015,
+      "worldwide_box_office": 203601264
+    },
+    {
+      "name": "Codeblack Films",
+      "movies_count": 9,
+      "domestic_box_office": 100930948,
+      "worldwide_box_office": 115340535
+    },
+    {
+      "name": "Vendome Pictures",
+      "movies_count": 9,
+      "domestic_box_office": 91614622,
+      "worldwide_box_office": 345231688
+    },
+    {
+      "name": "Balboa Productions",
+      "movies_count": 9,
+      "domestic_box_office": 83138470,
+      "worldwide_box_office": 216053591
+    },
+    {
+      "name": "SpringHill Entertainment",
+      "movies_count": 9,
+      "domestic_box_office": 79603479,
+      "worldwide_box_office": 172986979
+    },
+    {
+      "name": "Union Investment Partners",
+      "movies_count": 9,
+      "domestic_box_office": 74658272,
+      "worldwide_box_office": 102470963
+    },
+    {
+      "name": "Gramercy Pictures",
+      "movies_count": 9,
+      "domestic_box_office": 71972728,
+      "worldwide_box_office": 83076728
+    },
+    {
+      "name": "Ecosse Films",
+      "movies_count": 9,
+      "domestic_box_office": 67768156,
+      "worldwide_box_office": 190094097
+    },
+    {
+      "name": "Nippon Television Network",
+      "movies_count": 9,
+      "domestic_box_office": 62626893,
+      "worldwide_box_office": 1080802987
+    },
+    {
+      "name": "Boies/Schiller",
+      "movies_count": 9,
+      "domestic_box_office": 62240426,
+      "worldwide_box_office": 177520037
+    },
+    {
+      "name": "Mediapro",
+      "movies_count": 9,
+      "domestic_box_office": 61517255,
+      "worldwide_box_office": 212088120
+    },
+    {
+      "name": "Significant Productions",
+      "movies_count": 9,
+      "domestic_box_office": 52360642,
+      "worldwide_box_office": 55435934
+    },
+    {
+      "name": "Fragile Films",
+      "movies_count": 9,
+      "domestic_box_office": 51234426,
+      "worldwide_box_office": 161513958
+    },
+    {
+      "name": "FilmFour",
+      "movies_count": 9,
+      "domestic_box_office": 50135585,
+      "worldwide_box_office": 162821710
+    },
+    {
+      "name": "Item 7",
+      "movies_count": 9,
+      "domestic_box_office": 40549924,
+      "worldwide_box_office": 66887278
+    },
+    {
+      "name": "Lotus Entertainment",
+      "movies_count": 9,
+      "domestic_box_office": 39695895,
+      "worldwide_box_office": 58832089
+    },
+    {
+      "name": "After Dark Films",
+      "movies_count": 9,
+      "domestic_box_office": 37308778,
+      "worldwide_box_office": 65874877
+    }
+  ]
+}

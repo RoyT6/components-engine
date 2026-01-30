@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "source_file": "Streaming_Services_Global.csv",
+    "rows": 5,
+    "columns": [
+      "Rank",
+      "Company",
+      "Brand",
+      "Country",
+      "Type",
+      "Countries Available"
+    ],
+    "converted_date": "2026-01-12"
+  },
+  "data": [
+    {
+      "Rank": 1,
+      "Company": "Netflix",
+      "Brand": "Netflix",
+      "Country": "United States",
+      "Type": "SVOD",
+      "Countries Available": 192
+    },
+    {
+      "Rank": 2,
+      "Company": "Amazon Prime",
+      "Brand": "Amazon Prime",
+      "Country": "United States",
+      "Type": "SVOD",
+      "Countries Available": 191
+    },
+    {
+      "Rank": 3,
+      "Company": "MUBI",
+      "Brand": "MUBI",
+      "Country": "United Kingdom",
+      "Type": "SVOD",
+      "Countries Available": 191
+    },
+    {
+      "Rank": 4,
+      "Company": "Google",
+      "Brand": "Google",
+      "Country": "United States",
+      "Type": "TVOD",
+      "Countries Available": 112
+    },
+    {
+      "Rank": 5,
+      "Company": "iTunes",
+      "Brand": "iTunes",
+      "Country": "United States",
+      "Type": "TVOD",
+      "Countries Available": 102
+    }
+  ]
+}

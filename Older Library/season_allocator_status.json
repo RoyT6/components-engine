@@ -1,0 +1,50 @@
+{
+  "running": false,
+  "complete": true,
+  "error": null,
+  "stage": "Complete",
+  "progress": 100,
+  "timestamp": "2026-01-08T13:17:23.898761",
+  "behavior_params": {
+    "continuation_base": 0.4,
+    "acquired_base": 0.35,
+    "rewatcher_base": 0.25,
+    "acquired_flow_rate": 0.7,
+    "rewatcher_decay": 0.5
+  },
+  "behavior_stats": {
+    "total_seasons": 10162,
+    "total_shows": 3645,
+    "total_views_allocated": 230754538915.99997,
+    "continuation_views": 81130174647.65248,
+    "continuation_pct": 35.15864737862675,
+    "acquired_views": 120460390248.63745,
+    "acquired_pct": 52.20282591818827,
+    "rewatcher_views": 29163974019.710052,
+    "rewatcher_pct": 12.638526703184988,
+    "trending_seasons": 344,
+    "avg_trend_boost": 1.4835834998081123
+  },
+  "log": [
+    "[13:16:28] Cleaning and normalizing titles",
+    "[13:17:10] Loading ratingraph trend data",
+    "[13:17:10] Processing viewed_hours_h1_2025_global",
+    "[13:17:11] Processing views_h1_2023_total",
+    "[13:17:12] Processing views_h1_2024_total",
+    "[13:17:13] Processing views_h1_2025_total",
+    "[13:17:14] Processing views_h2_2023_total",
+    "[13:17:15] Processing views_h2_2024_total",
+    "[13:17:15] Processing views_q1_2023_total",
+    "[13:17:16] Processing views_q1_2024_total",
+    "[13:17:17] Processing views_q1_2025_total",
+    "[13:17:18] Processing views_q2_2023_total",
+    "[13:17:19] Processing views_q2_2024_total",
+    "[13:17:19] Processing views_q2_2025_total",
+    "[13:17:20] Processing views_q3_2023_total",
+    "[13:17:21] Processing views_q3_2024_total",
+    "[13:17:22] Processing views_q4_2023_total",
+    "[13:17:22] Processing views_q4_2024_total",
+    "[13:17:23] Combining all period allocations",
+    "[13:17:23] Allocated 230,754,538,916 views to 10,162 seasons"
+  ]
+}

@@ -1,0 +1,14 @@
+2026-01-16T01:43:42.907082 | LOAD         | platform_config      | OK   | Loaded 7 platforms
+2026-01-16T01:43:42.909128 | HANDSHAKE    | FC-ALGO-80           | FAIL | Missing files: /mnt/c/Users/RoyT6/Downloads/Cranberry_BFD_V19.75.parquet
+2026-01-16T01:43:42.909366 | HANDSHAKE    | Star Schema          | FAIL | Missing: /mnt/c/Users/RoyT6/Downloads/Cranberry_Star_Schema_V19.75.parquet
+2026-01-16T01:43:42.912168 | HANDSHAKE    | Studio Engine        | OK   | Studio Engine ready for revenue calculations
+2026-01-16T01:43:42.916746 | HANDSHAKE    | SCHIG                | OK   | SCHIG ready. Last refresh: 2026-01-16T01:32:20.988264
+2026-01-16T01:43:42.918240 | HANDSHAKE    | Abstract Engine      | OK   | Abstract Engine ready
+2026-01-16T01:43:42.918334 | EXPORT       | FC-ALGO-80           | OK   | Exported 7 platforms
+2026-01-16T01:44:16.106403 | LOAD         | platform_config      | OK   | Loaded 7 platforms
+2026-01-16T01:44:16.109166 | HANDSHAKE    | FC-ALGO-80           | OK   | Ready for FC-ALGO-80. 7 platforms loaded.
+2026-01-16T01:44:16.110186 | HANDSHAKE    | Star Schema          | OK   | Ready for Star Schema. Weights: 7 platforms.
+2026-01-16T01:44:16.113165 | HANDSHAKE    | Studio Engine        | OK   | Studio Engine ready for revenue calculations
+2026-01-16T01:44:16.117978 | HANDSHAKE    | SCHIG                | OK   | SCHIG ready. Last refresh: 2026-01-16T01:32:20.988264
+2026-01-16T01:44:16.119382 | HANDSHAKE    | Abstract Engine      | OK   | Abstract Engine ready
+2026-01-16T01:44:16.119455 | EXPORT       | FC-ALGO-80           | OK   | Exported 7 platforms

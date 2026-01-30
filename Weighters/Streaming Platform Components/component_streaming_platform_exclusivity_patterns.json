@@ -1,0 +1,280 @@
+{
+  "_metadata": {
+    "description": "Platform content exclusivity patterns for ALGO-80 Phase 6.5",
+    "version": "1.0.0",
+    "created": "2026-01-12",
+    "purpose": "Define which platforms get exclusive rights by content origin and region",
+    "usage": "When allocating views, check if title matches exclusivity pattern before applying standard market share"
+  },
+
+  "exclusivity_rules": {
+    "_description": "If content matches origin studio AND target country, platform gets exclusivity multiplier",
+
+    "britbox_gb_content_usa": {
+      "platform": "britbox",
+      "origin_studios": ["BBC", "BBC Studios", "ITV", "ITV Studios", "BBC/ITV", "Mammoth Screen", "Kudos", "World Productions"],
+      "origin_countries": ["GB", "UK"],
+      "target_countries": ["US", "CA", "AU"],
+      "content_types": ["drama", "mystery", "crime", "period_drama"],
+      "exclusivity_multiplier": 3.0,
+      "market_share_override_pct": 45,
+      "examples": [
+        "Agatha Christie adaptations (Poirot, Marple, etc.)",
+        "Midsomer Murders",
+        "Doc Martin",
+        "Vera",
+        "Inspector Lewis",
+        "Death in Paradise",
+        "McDonald & Dodds"
+      ],
+      "notes": "BritBox has first-run exclusive US rights for most BBC/ITV dramas"
+    },
+
+    "acorn_gb_content_usa": {
+      "platform": "acorn_tv",
+      "origin_studios": ["BBC", "ITV", "Channel 4", "All3Media", "Banijay UK"],
+      "origin_countries": ["GB", "UK", "AU", "NZ"],
+      "target_countries": ["US", "CA"],
+      "content_types": ["mystery", "crime", "drama"],
+      "exclusivity_multiplier": 2.0,
+      "market_share_override_pct": 25,
+      "examples": [
+        "Queens of Mystery",
+        "Deadwater Fell",
+        "Blood",
+        "Jack Irish"
+      ],
+      "notes": "Acorn focuses on British/Australian mysteries - overlaps with BritBox"
+    },
+
+    "crunchyroll_anime_global": {
+      "platform": "crunchyroll",
+      "origin_studios": ["Toei Animation", "Studio Ghibli", "MAPPA", "Wit Studio", "Bones", "A-1 Pictures", "Kyoto Animation", "Sunrise", "Madhouse"],
+      "origin_countries": ["JP"],
+      "target_countries": ["US", "CA", "UK", "AU", "DE", "FR", "ES", "IT", "MX", "BR"],
+      "content_types": ["anime", "animation"],
+      "exclusivity_multiplier": 2.5,
+      "market_share_override_pct": 60,
+      "examples": [
+        "One Piece",
+        "My Hero Academia",
+        "Jujutsu Kaisen",
+        "Demon Slayer",
+        "Attack on Titan"
+      ],
+      "notes": "Crunchyroll dominates anime streaming globally after Funimation merger"
+    },
+
+    "shudder_horror_usa": {
+      "platform": "shudder",
+      "origin_studios": ["Blumhouse", "A24", "IFC Midnight", "NEON"],
+      "origin_countries": ["US", "UK", "CA"],
+      "target_countries": ["US", "CA", "UK", "AU"],
+      "content_types": ["horror", "thriller"],
+      "exclusivity_multiplier": 2.0,
+      "market_share_override_pct": 35,
+      "examples": [
+        "Creepshow",
+        "The Last Drive-In",
+        "V/H/S series"
+      ],
+      "notes": "Shudder has exclusive horror content + curated horror library"
+    },
+
+    "mubi_arthouse_global": {
+      "platform": "mubi",
+      "origin_studios": ["A24", "NEON", "Criterion", "Janus Films", "Curzon"],
+      "origin_countries": ["US", "UK", "FR", "DE", "IT", "ES", "JP", "KR"],
+      "target_countries": ["US", "UK", "DE", "FR", "IT", "ES", "AU", "CA"],
+      "content_types": ["arthouse", "indie", "foreign", "classic"],
+      "exclusivity_multiplier": 2.0,
+      "market_share_override_pct": 40,
+      "examples": [
+        "Film festival winners",
+        "International cinema",
+        "Classic restorations"
+      ],
+      "notes": "MUBI curates 30 films rotating monthly + MUBI GO theatrical"
+    },
+
+    "paramount_plus_cbs_viacom": {
+      "platform": "paramount_plus",
+      "origin_studios": ["CBS Studios", "Paramount Television", "Showtime", "MTV Entertainment", "Nickelodeon"],
+      "origin_countries": ["US"],
+      "target_countries": ["US", "CA", "UK", "AU", "DE", "IT", "FR"],
+      "content_types": ["all"],
+      "exclusivity_multiplier": 2.5,
+      "market_share_override_pct": 85,
+      "examples": [
+        "Star Trek franchise",
+        "Yellowstone spinoffs (1883, 1923)",
+        "NCIS franchise",
+        "CBS procedurals"
+      ],
+      "notes": "Paramount+ exclusive for all CBS/Showtime/Paramount content"
+    },
+
+    "peacock_nbc_universal": {
+      "platform": "peacock",
+      "origin_studios": ["NBC", "Universal Television", "DreamWorks Animation"],
+      "origin_countries": ["US"],
+      "target_countries": ["US"],
+      "content_types": ["all"],
+      "exclusivity_multiplier": 2.5,
+      "market_share_override_pct": 90,
+      "examples": [
+        "The Office",
+        "Parks and Recreation",
+        "Law & Order franchise",
+        "Chicago franchise"
+      ],
+      "notes": "Peacock exclusive for NBC/Universal content in US only"
+    },
+
+    "disney_plus_disney_content": {
+      "platform": "disney_plus",
+      "origin_studios": ["Walt Disney Studios", "Marvel Studios", "Lucasfilm", "Pixar", "20th Century Studios", "Searchlight"],
+      "origin_countries": ["US"],
+      "target_countries": ["GLOBAL"],
+      "content_types": ["all"],
+      "exclusivity_multiplier": 3.0,
+      "market_share_override_pct": 95,
+      "examples": [
+        "Marvel MCU series",
+        "Star Wars series",
+        "Pixar films",
+        "Disney Animation"
+      ],
+      "notes": "Disney+ exclusive for all Disney-owned content globally"
+    },
+
+    "hbo_max_warner_content": {
+      "platform": "max_hbo",
+      "origin_studios": ["HBO", "Warner Bros Television", "DC Studios", "Adult Swim", "Cartoon Network"],
+      "origin_countries": ["US"],
+      "target_countries": ["US", "LATAM", "EU"],
+      "content_types": ["all"],
+      "exclusivity_multiplier": 2.5,
+      "market_share_override_pct": 90,
+      "examples": [
+        "House of the Dragon",
+        "The Last of Us",
+        "White Lotus",
+        "Succession"
+      ],
+      "notes": "Max exclusive for HBO/Warner content"
+    },
+
+    "apple_tv_plus_originals": {
+      "platform": "apple_tv_plus",
+      "origin_studios": ["Apple Studios", "Apple TV+ Originals"],
+      "origin_countries": ["US"],
+      "target_countries": ["GLOBAL"],
+      "content_types": ["all"],
+      "exclusivity_multiplier": 3.0,
+      "market_share_override_pct": 100,
+      "examples": [
+        "Ted Lasso",
+        "Severance",
+        "The Morning Show",
+        "Foundation",
+        "Silo"
+      ],
+      "notes": "Apple TV+ only - all originals exclusive"
+    },
+
+    "amazon_prime_originals": {
+      "platform": "prime",
+      "origin_studios": ["Amazon Studios", "Amazon MGM Studios", "Amazon Prime Video", "MGM Television"],
+      "origin_countries": ["US"],
+      "target_countries": ["GLOBAL"],
+      "content_types": ["all"],
+      "exclusivity_multiplier": 3.0,
+      "market_share_override_pct": 100,
+      "detection_method": "streaming_platform_us contains 'Amazon Prime Video' AND does NOT contain Netflix/Hulu/Disney/HBO",
+      "examples": [
+        "Reacher",
+        "The Boys",
+        "Jack Ryan",
+        "The Marvelous Mrs. Maisel",
+        "Rings of Power",
+        "Citadel",
+        "Fallout",
+        "Upload",
+        "Invincible"
+      ],
+      "notes": "Amazon Prime Video originals - 100% exclusive to Prime globally. Detection: If streaming_platform_us shows Prime as primary streaming (not just purchase/rent) and no other major streamers, it's an Amazon original."
+    },
+
+    "netflix_originals": {
+      "platform": "netflix",
+      "origin_studios": ["Netflix", "Netflix Studios", "Netflix Animation"],
+      "origin_countries": ["US"],
+      "target_countries": ["GLOBAL"],
+      "content_types": ["all"],
+      "exclusivity_multiplier": 3.0,
+      "market_share_override_pct": 100,
+      "detection_method": "streaming_platform_us shows Netflix only for streaming",
+      "examples": [
+        "Stranger Things",
+        "Squid Game",
+        "Wednesday",
+        "Bridgerton",
+        "The Witcher",
+        "Cobra Kai"
+      ],
+      "notes": "Netflix originals - 100% exclusive to Netflix globally"
+    }
+  },
+
+  "studio_to_platform_mapping": {
+    "_description": "Quick lookup: which platform gets priority for content from each studio",
+
+    "BBC": {"primary": "britbox", "secondary": ["bbc_iplayer", "netflix"], "regions": {"UK": "bbc_iplayer", "US": "britbox", "GLOBAL": "netflix"}},
+    "BBC Studios": {"primary": "britbox", "secondary": ["bbc_iplayer", "netflix"], "regions": {"UK": "bbc_iplayer", "US": "britbox"}},
+    "ITV": {"primary": "britbox", "secondary": ["itvx"], "regions": {"UK": "itvx", "US": "britbox"}},
+    "ITV Studios": {"primary": "britbox", "secondary": ["itvx", "netflix"], "regions": {"UK": "itvx", "US": "britbox"}},
+    "Channel 4": {"primary": "channel4_all4", "secondary": ["netflix"], "regions": {"UK": "channel4_all4", "US": "netflix"}},
+
+    "CBS Studios": {"primary": "paramount_plus", "regions": {"GLOBAL": "paramount_plus"}},
+    "Paramount Television": {"primary": "paramount_plus", "regions": {"GLOBAL": "paramount_plus"}},
+    "Showtime": {"primary": "paramount_plus", "regions": {"GLOBAL": "paramount_plus"}},
+
+    "NBC": {"primary": "peacock", "regions": {"US": "peacock", "GLOBAL": "netflix"}},
+    "Universal Television": {"primary": "peacock", "regions": {"US": "peacock"}},
+
+    "HBO": {"primary": "max_hbo", "regions": {"GLOBAL": "max_hbo"}},
+    "Warner Bros Television": {"primary": "max_hbo", "regions": {"GLOBAL": "max_hbo"}},
+
+    "Walt Disney Studios": {"primary": "disney_plus", "regions": {"GLOBAL": "disney_plus"}},
+    "Marvel Studios": {"primary": "disney_plus", "regions": {"GLOBAL": "disney_plus"}},
+    "Lucasfilm": {"primary": "disney_plus", "regions": {"GLOBAL": "disney_plus"}},
+    "Pixar": {"primary": "disney_plus", "regions": {"GLOBAL": "disney_plus"}},
+
+    "Apple Studios": {"primary": "apple_tv_plus", "regions": {"GLOBAL": "apple_tv_plus"}},
+
+    "Toei Animation": {"primary": "crunchyroll", "regions": {"GLOBAL": "crunchyroll"}},
+    "MAPPA": {"primary": "crunchyroll", "regions": {"GLOBAL": "crunchyroll"}},
+    "Wit Studio": {"primary": "crunchyroll", "regions": {"GLOBAL": "crunchyroll"}},
+
+    "Blumhouse": {"primary": "peacock", "secondary": ["shudder", "prime"], "regions": {"US": "peacock"}},
+
+    "Amazon Studios": {"primary": "prime", "regions": {"GLOBAL": "prime"}},
+    "Amazon MGM Studios": {"primary": "prime", "regions": {"GLOBAL": "prime"}},
+    "MGM Television": {"primary": "prime", "regions": {"GLOBAL": "prime"}},
+
+    "Netflix": {"primary": "netflix", "regions": {"GLOBAL": "netflix"}},
+    "Netflix Studios": {"primary": "netflix", "regions": {"GLOBAL": "netflix"}}
+  },
+
+  "implementation": {
+    "phase_6_5_logic": {
+      "step_1": "Check if title.studio matches any exclusivity_rules.origin_studios",
+      "step_2": "Check if title.origin_country matches exclusivity_rules.origin_countries",
+      "step_3": "Check if target_country matches exclusivity_rules.target_countries",
+      "step_4": "If all match, apply market_share_override_pct instead of default market share",
+      "step_5": "Allocate remaining views to other platforms proportionally"
+    },
+    "python_example": "def get_platform_share(title, country):\n    for rule_name, rule in exclusivity_rules.items():\n        if (title.studio in rule['origin_studios'] and\n            title.origin_country in rule['origin_countries'] and\n            country in rule['target_countries']):\n            return {rule['platform']: rule['market_share_override_pct']}\n    return default_market_shares[country]"
+  }
+}

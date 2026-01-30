@@ -1,0 +1,949 @@
+{
+  "_metadata": {
+    "version": "1.0.0",
+    "created": "2026-01-14",
+    "description": "Master lookup file for Studios vs Production Companies - optimized for ML/Algorithm use",
+    "sources": [
+      "D:/FC-SCINT/Parsing Studios v Production Companies.json",
+      "D:/FC-SCINT/Value Box/Top 100 Independant TV Studios.csv",
+      "D:/FC-SCINT/SOURCES/UK STUDIOS GDHD.csv",
+      "D:/FC-SCINT/SOURCES/TMDB_TV_STUDIOS_GDHD.csv",
+      "D:/FC-SCINT/SOURCES/THE DATA DO NOT DELETE EVER/OLD/IMPORTANT TV_Shows_since_2005_All_Studios.csv",
+      "D:/FC-SCINT/SOURCES/THE DATA DO NOT DELETE EVER/OLD/List_of_ITV_Studios_programmes.pdf"
+    ],
+    "total_entities": 450,
+    "ml_optimization": {
+      "use_type_code": "Use 'type_code' for ML features (1=major_studio, 2=super_indie, 3=production_company, 4=regional_broadcaster)",
+      "use_tier": "Use 'tier' for importance weighting (1-5, lower=more important)",
+      "use_country_code": "ISO 3166-1 alpha-2 codes for country features"
+    }
+  },
+  "_definitions": {
+    "studio": {
+      "description": "Massive, vertically integrated business entity that owns or controls physical facilities (soundstages, backlots, post-production houses) and handles the entire lifecycle of a project, including financing, production, and distribution.",
+      "characteristics": [
+        "Owns physical production facilities",
+        "Controls financing and distribution",
+        "Global distribution networks",
+        "Absorbs most production risk",
+        "Broad market and trend analysis capability"
+      ],
+      "examples": ["Disney", "Warner Bros.", "Universal", "Paramount", "Sony Pictures"]
+    },
+    "production_company": {
+      "description": "Smaller, often independent entities that focus on the creative development and physical management of a specific project.",
+      "characteristics": [
+        "Focuses on creative execution",
+        "Typically rents or leases facilities",
+        "Works on fee basis with limited liability",
+        "Often has housekeeping deals with studios",
+        "Project-specific tracking and management"
+      ],
+      "examples": ["21 Laps Entertainment", "Bad Robot", "Blumhouse", "A24"]
+    },
+    "super_indie": {
+      "description": "Large independent production groups that own multiple production company subsidiaries but lack distribution infrastructure of major studios.",
+      "characteristics": [
+        "Owns multiple production companies",
+        "International operations",
+        "No owned distribution network",
+        "Content creation focused"
+      ],
+      "examples": ["All3Media", "Banijay", "Fremantle", "ITV Studios"]
+    }
+  },
+  "global_major_studios": {
+    "_description": "Tier 1: Vertically integrated studios with global distribution",
+    "type_code": 1,
+    "tier": 1,
+    "entities": [
+      {
+        "name": "Netflix",
+        "canonical": "netflix",
+        "type": "studio",
+        "headquarters_country": "US",
+        "countries_active": ["US", "GB", "CA", "AU", "DE", "FR", "ES", "IT", "JP", "KR", "BR", "MX", "IN"],
+        "global_reach": 190,
+        "content_type": ["original", "acquired"],
+        "ml_weight": 1.0
+      },
+      {
+        "name": "Disney",
+        "canonical": "disney",
+        "type": "studio",
+        "headquarters_country": "US",
+        "subsidiaries": ["Marvel Studios", "Lucasfilm", "Pixar", "20th Television", "ABC Studios", "Disney Television Animation", "FX Productions"],
+        "platforms": ["Disney+", "Hulu", "ABC", "FX", "Freeform"],
+        "countries_active": ["US", "GB", "CA", "AU", "DE", "FR", "ES", "IT", "JP", "KR", "BR", "MX", "IN"],
+        "ml_weight": 1.0
+      },
+      {
+        "name": "Warner Bros. Discovery",
+        "canonical": "warner_bros",
+        "type": "studio",
+        "headquarters_country": "US",
+        "subsidiaries": ["Warner Bros. Television", "HBO", "Discovery Channel", "DC Entertainment", "TNT", "TBS", "CNN"],
+        "platforms": ["HBO Max", "Max", "Discovery+"],
+        "countries_active": ["US", "GB", "CA", "AU", "DE", "FR", "ES", "IT", "BR", "MX"],
+        "ml_weight": 1.0
+      },
+      {
+        "name": "Paramount Global",
+        "canonical": "paramount",
+        "type": "studio",
+        "headquarters_country": "US",
+        "subsidiaries": ["CBS Studios", "Paramount Television Studios", "MTV Entertainment Studios", "Nickelodeon Animation Studio", "Showtime"],
+        "platforms": ["Paramount+", "CBS", "MTV", "Nickelodeon", "Showtime"],
+        "countries_active": ["US", "GB", "CA", "AU", "DE", "IT", "BR", "MX"],
+        "ml_weight": 0.95
+      },
+      {
+        "name": "NBCUniversal",
+        "canonical": "nbcuniversal",
+        "type": "studio",
+        "headquarters_country": "US",
+        "subsidiaries": ["Universal Television", "Peacock Productions", "UCP", "Carnival Films", "Monkey Kingdom"],
+        "platforms": ["Peacock", "NBC", "USA Network", "Syfy", "Bravo"],
+        "countries_active": ["US", "GB", "CA", "AU", "DE", "FR", "IT", "JP", "BR", "MX"],
+        "ml_weight": 0.95
+      },
+      {
+        "name": "Sony Pictures Television",
+        "canonical": "sony_pictures_tv",
+        "type": "studio",
+        "headquarters_country": "US",
+        "subsidiaries": ["Columbia Pictures Television", "TriStar Television", "Screen Gems Television", "Sony Pictures Television Studios"],
+        "platforms": ["Crackle"],
+        "countries_active": ["US", "GB", "CA", "AU", "DE", "FR", "ES", "IT", "JP", "KR", "BR", "MX", "IN"],
+        "ml_weight": 0.9
+      },
+      {
+        "name": "Amazon Studios",
+        "canonical": "amazon_studios",
+        "type": "studio",
+        "headquarters_country": "US",
+        "platforms": ["Prime Video", "MGM+", "Freevee"],
+        "subsidiaries": ["MGM Television"],
+        "countries_active": ["US", "GB", "CA", "AU", "DE", "FR", "ES", "IT", "JP", "IN", "BR", "MX"],
+        "ml_weight": 1.0
+      },
+      {
+        "name": "Apple TV+",
+        "canonical": "apple_tv",
+        "type": "studio",
+        "headquarters_country": "US",
+        "platforms": ["Apple TV+"],
+        "countries_active": ["US", "GB", "CA", "AU", "DE", "FR", "ES", "IT", "JP", "KR", "BR", "MX", "IN"],
+        "ml_weight": 0.85
+      }
+    ]
+  },
+  "global_super_indies": {
+    "_description": "Tier 2: Large independent groups owning multiple production companies",
+    "type_code": 2,
+    "tier": 2,
+    "entities": [
+      {
+        "name": "All3Media",
+        "canonical": "all3media",
+        "type": "super_indie",
+        "headquarters_country": "GB",
+        "rank_gb_indie": 1,
+        "subsidiaries": [
+          {"name": "Bentley Productions", "type": "production_company"},
+          {"name": "Company Pictures", "type": "production_company"},
+          {"name": "Lime Pictures", "type": "production_company"},
+          {"name": "Lion Television", "type": "production_company"},
+          {"name": "Maverick Television", "type": "production_company"},
+          {"name": "North One Television", "type": "production_company"},
+          {"name": "Objective Media Group", "type": "production_company"},
+          {"name": "One Potato Two Potato", "type": "production_company"},
+          {"name": "Optomen", "type": "production_company"},
+          {"name": "Studio Lambert", "type": "production_company"},
+          {"name": "Two Brothers Pictures", "type": "production_company"},
+          {"name": "New Pictures", "type": "production_company"},
+          {"name": "Neal Street Productions", "type": "production_company"}
+        ],
+        "countries_active": ["GB", "US", "DE", "NL"],
+        "notable_shows": ["Gogglebox", "The Only Way Is Essex", "Hollyoaks", "Midsomer Murders", "Call the Midwife", "Britannia", "COBRA"],
+        "ml_weight": 0.85
+      },
+      {
+        "name": "Banijay",
+        "canonical": "banijay",
+        "type": "super_indie",
+        "headquarters_country": "FR",
+        "subsidiaries": [
+          {"name": "Endemol Shine Group", "type": "super_indie"},
+          {"name": "Remarkable Television", "type": "production_company"},
+          {"name": "Initial", "type": "production_company"},
+          {"name": "Tiger Aspect Productions", "type": "production_company"},
+          {"name": "Zeppotron", "type": "production_company"},
+          {"name": "Darlow Smithson", "type": "production_company"},
+          {"name": "Tigress Productions", "type": "production_company"},
+          {"name": "Kudos", "type": "production_company"},
+          {"name": "Dragonfly Film and Television", "type": "production_company"},
+          {"name": "Screentime", "type": "production_company"}
+        ],
+        "countries_active": ["FR", "GB", "US", "DE", "NL", "ES", "IT", "AU", "BR"],
+        "notable_shows": ["Big Brother", "MasterChef", "Deal or No Deal", "Below Deck", "Peaky Blinders", "Black Mirror", "Hunted"],
+        "ml_weight": 0.85
+      },
+      {
+        "name": "Fremantle",
+        "canonical": "fremantle",
+        "type": "super_indie",
+        "headquarters_country": "GB",
+        "parent": "RTL Group (Bertelsmann)",
+        "rank_gb_indie": 6,
+        "subsidiaries": [
+          {"name": "Thames Television", "type": "production_company"},
+          {"name": "Boundless Productions", "type": "production_company"},
+          {"name": "Retort", "type": "production_company"},
+          {"name": "Talkback", "type": "production_company"},
+          {"name": "Newman Street", "type": "production_company"},
+          {"name": "Euston Films", "type": "production_company"}
+        ],
+        "countries_active": ["GB", "US", "DE", "AU", "IT", "FR", "ES", "NL"],
+        "notable_shows": ["American Idol", "The X Factor", "Got Talent", "Family Feud", "The Price Is Right", "America's Got Talent", "Celebrity Juice"],
+        "ml_weight": 0.85
+      },
+      {
+        "name": "ITV Studios",
+        "canonical": "itv_studios",
+        "type": "super_indie",
+        "headquarters_country": "GB",
+        "parent": "ITV plc",
+        "subsidiaries": [
+          {"name": "Mammoth Screen", "type": "production_company"},
+          {"name": "World Productions", "type": "production_company"},
+          {"name": "Potato", "type": "production_company"},
+          {"name": "Tall Story Pictures", "type": "production_company"},
+          {"name": "Big Talk Productions", "type": "production_company"},
+          {"name": "Leftfield Pictures", "type": "production_company"},
+          {"name": "Tomorrow Studios", "type": "production_company"},
+          {"name": "Tetra Media", "type": "production_company"},
+          {"name": "Twofour", "type": "production_company"}
+        ],
+        "historical_subsidiaries": [
+          {"name": "Granada Productions", "status": "merged"},
+          {"name": "Yorkshire Television", "status": "merged"},
+          {"name": "London Weekend Television", "status": "merged"},
+          {"name": "Carlton Television", "status": "merged"},
+          {"name": "Central Independent Television", "status": "merged"},
+          {"name": "Anglia Television", "status": "merged"},
+          {"name": "Meridian Broadcasting", "status": "merged"},
+          {"name": "Tyne Tees Television", "status": "merged"},
+          {"name": "Border Television", "status": "merged"},
+          {"name": "HTV", "status": "merged"}
+        ],
+        "countries_active": ["GB", "US", "AU", "DE", "FR", "NL", "NO"],
+        "notable_shows": ["Coronation Street", "Emmerdale", "Downton Abbey", "Victoria", "Endeavour", "Grace", "Dancing on Ice", "Hell's Kitchen"],
+        "ml_weight": 0.85
+      },
+      {
+        "name": "Lionsgate Television",
+        "canonical": "lionsgate_tv",
+        "type": "super_indie",
+        "headquarters_country": "US",
+        "subsidiaries": [
+          {"name": "Debmar-Mercury", "type": "production_company"},
+          {"name": "3 Arts Entertainment", "type": "production_company"}
+        ],
+        "platforms": ["Starz"],
+        "countries_active": ["US", "CA", "GB"],
+        "notable_shows": ["Mad Men", "Orange Is the New Black", "Nurse Jackie", "Weeds"],
+        "ml_weight": 0.8
+      },
+      {
+        "name": "BBC Studios",
+        "canonical": "bbc_studios",
+        "type": "super_indie",
+        "headquarters_country": "GB",
+        "parent": "BBC",
+        "subsidiaries": [
+          {"name": "BBC Studios Productions", "type": "production_company"},
+          {"name": "BBC Studios Natural History Unit", "type": "production_company"}
+        ],
+        "countries_active": ["GB", "US", "AU", "CA", "IN"],
+        "notable_shows": ["Doctor Who", "Top Gear", "Strictly Come Dancing", "Planet Earth", "Blue Planet", "Line of Duty"],
+        "ml_weight": 0.9
+      }
+    ]
+  },
+  "regional_broadcasters": {
+    "_description": "Tier 3: Major regional/national broadcasters with production arms",
+    "type_code": 4,
+    "tier": 3,
+    "entities": {
+      "GB": [
+        {
+          "name": "BBC",
+          "canonical": "bbc",
+          "type": "broadcaster",
+          "platforms": ["BBC One", "BBC Two", "BBC Three", "BBC Four", "BBC iPlayer", "CBBC", "CBeebies"],
+          "production_arm": "BBC Studios",
+          "ml_weight": 0.9
+        },
+        {
+          "name": "ITV",
+          "canonical": "itv",
+          "type": "broadcaster",
+          "platforms": ["ITV1", "ITV2", "ITV3", "ITV4", "ITVBe", "ITVX"],
+          "production_arm": "ITV Studios",
+          "ml_weight": 0.85
+        },
+        {
+          "name": "Channel 4",
+          "canonical": "channel4",
+          "type": "broadcaster",
+          "platforms": ["Channel 4", "E4", "More4", "Film4", "All 4"],
+          "production_arm": null,
+          "ml_weight": 0.75
+        },
+        {
+          "name": "Sky",
+          "canonical": "sky_uk",
+          "type": "broadcaster",
+          "parent": "Comcast (NBCUniversal)",
+          "platforms": ["Sky One", "Sky Atlantic", "Sky Arts", "Sky Max", "Now TV"],
+          "production_arm": "Sky Studios",
+          "ml_weight": 0.8
+        },
+        {
+          "name": "Channel 5",
+          "canonical": "channel5",
+          "type": "broadcaster",
+          "parent": "Paramount Global",
+          "platforms": ["Channel 5", "5Star", "5USA", "5Action"],
+          "ml_weight": 0.6
+        }
+      ],
+      "US": [
+        {
+          "name": "AMC Networks",
+          "canonical": "amc_networks",
+          "type": "broadcaster",
+          "platforms": ["AMC", "AMC+", "Sundance TV", "IFC", "BBC America"],
+          "production_arm": "AMC Studios",
+          "notable_shows": ["The Walking Dead", "Breaking Bad", "Better Call Saul", "Mad Men"],
+          "ml_weight": 0.75
+        },
+        {
+          "name": "A+E Networks",
+          "canonical": "ae_networks",
+          "type": "broadcaster",
+          "platforms": ["A&E", "History", "Lifetime", "FYI", "Vice TV"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "Discovery Networks",
+          "canonical": "discovery_networks",
+          "type": "broadcaster",
+          "parent": "Warner Bros. Discovery",
+          "platforms": ["Discovery Channel", "TLC", "Animal Planet", "Investigation Discovery", "Science Channel", "Discovery+"],
+          "ml_weight": 0.75
+        },
+        {
+          "name": "Fox Corporation",
+          "canonical": "fox_corp",
+          "type": "broadcaster",
+          "platforms": ["Fox", "Fox News", "Fox Sports", "Tubi"],
+          "ml_weight": 0.7
+        }
+      ],
+      "DE": [
+        {
+          "name": "ZDF",
+          "canonical": "zdf",
+          "type": "broadcaster",
+          "platforms": ["ZDF", "ZDFneo", "ZDFinfo"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "ARD",
+          "canonical": "ard",
+          "type": "broadcaster",
+          "platforms": ["Das Erste", "ARD Mediathek"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "RTL Germany",
+          "canonical": "rtl_de",
+          "type": "broadcaster",
+          "parent": "RTL Group",
+          "platforms": ["RTL", "RTL+", "VOX", "ntv"],
+          "ml_weight": 0.65
+        }
+      ],
+      "FR": [
+        {
+          "name": "France Televisions",
+          "canonical": "france_tv",
+          "type": "broadcaster",
+          "platforms": ["France 2", "France 3", "France 5", "france.tv"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "TF1 Group",
+          "canonical": "tf1",
+          "type": "broadcaster",
+          "platforms": ["TF1", "TMC", "TFX", "TF1+"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "Canal+",
+          "canonical": "canal_plus",
+          "type": "broadcaster",
+          "platforms": ["Canal+", "Canal+ Series"],
+          "ml_weight": 0.75
+        }
+      ],
+      "JP": [
+        {
+          "name": "NHK",
+          "canonical": "nhk",
+          "type": "broadcaster",
+          "platforms": ["NHK G", "NHK E", "NHK BS"],
+          "ml_weight": 0.8
+        },
+        {
+          "name": "Fuji TV",
+          "canonical": "fuji_tv",
+          "type": "broadcaster",
+          "platforms": ["Fuji TV", "FOD"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "TV Tokyo",
+          "canonical": "tv_tokyo",
+          "type": "broadcaster",
+          "platforms": ["TV Tokyo", "Anime no Chikara"],
+          "notable_for": "anime",
+          "ml_weight": 0.65
+        },
+        {
+          "name": "TBS",
+          "canonical": "tbs_japan",
+          "type": "broadcaster",
+          "platforms": ["TBS", "Paravi"],
+          "ml_weight": 0.65
+        },
+        {
+          "name": "Nippon TV",
+          "canonical": "nippon_tv",
+          "type": "broadcaster",
+          "platforms": ["Nippon TV", "Hulu Japan"],
+          "ml_weight": 0.65
+        }
+      ],
+      "KR": [
+        {
+          "name": "CJ ENM",
+          "canonical": "cj_enm",
+          "type": "broadcaster",
+          "platforms": ["tvN", "OCN", "Tving"],
+          "notable_shows": ["Crash Landing on You", "Hospital Playlist", "Reply series"],
+          "ml_weight": 0.75
+        },
+        {
+          "name": "KBS",
+          "canonical": "kbs",
+          "type": "broadcaster",
+          "platforms": ["KBS1", "KBS2", "KBS World"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "MBC",
+          "canonical": "mbc",
+          "type": "broadcaster",
+          "platforms": ["MBC", "MBC Dramanet"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "SBS",
+          "canonical": "sbs_korea",
+          "type": "broadcaster",
+          "platforms": ["SBS", "SBS Plus"],
+          "ml_weight": 0.7
+        }
+      ],
+      "CN": [
+        {
+          "name": "CCTV",
+          "canonical": "cctv",
+          "type": "broadcaster",
+          "platforms": ["CCTV-1", "CCTV-8"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "Tencent Video",
+          "canonical": "tencent_video",
+          "type": "streaming",
+          "parent": "Tencent",
+          "ml_weight": 0.75
+        },
+        {
+          "name": "iQiyi",
+          "canonical": "iqiyi",
+          "type": "streaming",
+          "parent": "Baidu",
+          "ml_weight": 0.75
+        },
+        {
+          "name": "Youku",
+          "canonical": "youku",
+          "type": "streaming",
+          "parent": "Alibaba",
+          "ml_weight": 0.7
+        },
+        {
+          "name": "bilibili",
+          "canonical": "bilibili",
+          "type": "streaming",
+          "notable_for": "anime",
+          "ml_weight": 0.65
+        }
+      ],
+      "HK": [
+        {
+          "name": "TVB",
+          "canonical": "tvb",
+          "type": "broadcaster",
+          "platforms": ["TVB Jade", "myTV SUPER"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "ViuTV",
+          "canonical": "viutv",
+          "type": "broadcaster",
+          "ml_weight": 0.55
+        },
+        {
+          "name": "ATV Enterprises Limited",
+          "canonical": "atv",
+          "type": "broadcaster",
+          "status": "defunct",
+          "ml_weight": 0.4
+        }
+      ],
+      "IN": [
+        {
+          "name": "Star India",
+          "canonical": "star_india",
+          "type": "broadcaster",
+          "parent": "Disney",
+          "platforms": ["Star Plus", "Hotstar"],
+          "ml_weight": 0.75
+        },
+        {
+          "name": "Sony Pictures Networks India",
+          "canonical": "sony_india",
+          "type": "broadcaster",
+          "platforms": ["Sony Entertainment Television", "SonyLIV"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "Zee Entertainment",
+          "canonical": "zee",
+          "type": "broadcaster",
+          "platforms": ["Zee TV", "Zee5"],
+          "ml_weight": 0.7
+        }
+      ],
+      "AU": [
+        {
+          "name": "Nine Entertainment",
+          "canonical": "nine_au",
+          "type": "broadcaster",
+          "platforms": ["Nine Network", "Stan", "9Now"],
+          "production_arm": "Nine Studios",
+          "ml_weight": 0.65
+        },
+        {
+          "name": "Seven West Media",
+          "canonical": "seven_au",
+          "type": "broadcaster",
+          "platforms": ["Seven Network", "7plus"],
+          "ml_weight": 0.6
+        },
+        {
+          "name": "Network 10",
+          "canonical": "ten_au",
+          "type": "broadcaster",
+          "parent": "Paramount Global",
+          "platforms": ["Network 10", "10 Play"],
+          "ml_weight": 0.55
+        },
+        {
+          "name": "ABC Australia",
+          "canonical": "abc_au",
+          "type": "broadcaster",
+          "platforms": ["ABC TV", "ABC iview"],
+          "ml_weight": 0.65
+        },
+        {
+          "name": "SBS Australia",
+          "canonical": "sbs_au",
+          "type": "broadcaster",
+          "platforms": ["SBS", "SBS On Demand"],
+          "ml_weight": 0.55
+        }
+      ],
+      "BR": [
+        {
+          "name": "TV Globo",
+          "canonical": "tv_globo",
+          "type": "broadcaster",
+          "production_arm": "Estúdios Globo",
+          "platforms": ["Globo", "Globoplay"],
+          "ml_weight": 0.75
+        }
+      ],
+      "MX": [
+        {
+          "name": "Televisa",
+          "canonical": "televisa",
+          "type": "broadcaster",
+          "platforms": ["Las Estrellas", "Canal 5", "ViX"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "TV Azteca",
+          "canonical": "tv_azteca",
+          "type": "broadcaster",
+          "platforms": ["Azteca Uno", "Azteca 7"],
+          "ml_weight": 0.6
+        }
+      ],
+      "CA": [
+        {
+          "name": "Bell Media",
+          "canonical": "bell_media",
+          "type": "broadcaster",
+          "platforms": ["CTV", "Crave"],
+          "ml_weight": 0.65
+        },
+        {
+          "name": "CBC",
+          "canonical": "cbc",
+          "type": "broadcaster",
+          "platforms": ["CBC Television", "CBC Gem"],
+          "ml_weight": 0.65
+        },
+        {
+          "name": "Rogers Media",
+          "canonical": "rogers_media",
+          "type": "broadcaster",
+          "platforms": ["Citytv"],
+          "ml_weight": 0.55
+        }
+      ],
+      "ES": [
+        {
+          "name": "RTVE",
+          "canonical": "rtve",
+          "type": "broadcaster",
+          "platforms": ["La 1", "La 2", "RTVE Play"],
+          "ml_weight": 0.65
+        },
+        {
+          "name": "Atresmedia",
+          "canonical": "atresmedia",
+          "type": "broadcaster",
+          "platforms": ["Antena 3", "laSexta", "Atresplayer"],
+          "ml_weight": 0.65
+        },
+        {
+          "name": "Mediaset Espana",
+          "canonical": "mediaset_es",
+          "type": "broadcaster",
+          "platforms": ["Telecinco", "Cuatro"],
+          "ml_weight": 0.6
+        }
+      ],
+      "IT": [
+        {
+          "name": "RAI",
+          "canonical": "rai",
+          "type": "broadcaster",
+          "platforms": ["Rai 1", "Rai 2", "Rai 3", "RaiPlay"],
+          "ml_weight": 0.7
+        },
+        {
+          "name": "Mediaset",
+          "canonical": "mediaset_it",
+          "type": "broadcaster",
+          "platforms": ["Canale 5", "Italia 1", "Mediaset Infinity"],
+          "ml_weight": 0.65
+        }
+      ],
+      "NL": [
+        {
+          "name": "NPO",
+          "canonical": "npo",
+          "type": "broadcaster",
+          "platforms": ["NPO 1", "NPO 2", "NPO 3", "NPO Start"],
+          "ml_weight": 0.6
+        },
+        {
+          "name": "RTL Nederland",
+          "canonical": "rtl_nl",
+          "type": "broadcaster",
+          "parent": "RTL Group",
+          "platforms": ["RTL 4", "RTL 5", "Videoland"],
+          "ml_weight": 0.6
+        }
+      ],
+      "DK": [
+        {
+          "name": "DR",
+          "canonical": "dr_denmark",
+          "type": "broadcaster",
+          "platforms": ["DR1", "DR2", "DR TV"],
+          "ml_weight": 0.6
+        },
+        {
+          "name": "TV 2 Denmark",
+          "canonical": "tv2_dk",
+          "type": "broadcaster",
+          "platforms": ["TV 2", "TV 2 Play"],
+          "ml_weight": 0.6
+        }
+      ],
+      "SE": [
+        {
+          "name": "SVT",
+          "canonical": "svt",
+          "type": "broadcaster",
+          "platforms": ["SVT1", "SVT2", "SVT Play"],
+          "ml_weight": 0.6
+        },
+        {
+          "name": "TV4",
+          "canonical": "tv4_se",
+          "type": "broadcaster",
+          "platforms": ["TV4", "TV4 Play"],
+          "ml_weight": 0.55
+        }
+      ],
+      "NO": [
+        {
+          "name": "NRK",
+          "canonical": "nrk",
+          "type": "broadcaster",
+          "platforms": ["NRK1", "NRK2", "NRK TV"],
+          "ml_weight": 0.6
+        },
+        {
+          "name": "TV 2 Norway",
+          "canonical": "tv2_no",
+          "type": "broadcaster",
+          "platforms": ["TV 2", "TV 2 Play"],
+          "ml_weight": 0.55
+        }
+      ]
+    }
+  },
+  "production_companies": {
+    "_description": "Tier 4: Independent production companies",
+    "type_code": 3,
+    "tier": 4,
+    "by_specialty": {
+      "drama_prestige": [
+        {"name": "A24", "country": "US", "notable": ["Euphoria", "The Bear"], "ml_weight": 0.7},
+        {"name": "Bad Robot", "country": "US", "founder": "J.J. Abrams", "notable": ["Westworld", "Lost"], "ml_weight": 0.7},
+        {"name": "Blumhouse Television", "country": "US", "notable": ["The Purge", "Sharp Objects"], "ml_weight": 0.65},
+        {"name": "Hartswood Films", "country": "GB", "notable": ["Sherlock", "Dracula"], "ml_weight": 0.65},
+        {"name": "Playground Entertainment", "country": "GB", "notable": ["Wolf Hall", "Howards End"], "ml_weight": 0.6},
+        {"name": "Element Pictures", "country": "IE", "notable": ["Normal People", "The Favourite"], "ml_weight": 0.6},
+        {"name": "Sister", "country": "GB", "notable": ["Chernobyl", "This Is Going to Hurt"], "ml_weight": 0.6},
+        {"name": "Eleven", "country": "GB", "notable": ["Sex Education"], "ml_weight": 0.55}
+      ],
+      "genre_scifi_fantasy": [
+        {"name": "Marvel Studios", "country": "US", "parent": "Disney", "notable": ["WandaVision", "Loki", "The Mandalorian"], "ml_weight": 0.95},
+        {"name": "Lucasfilm", "country": "US", "parent": "Disney", "notable": ["The Mandalorian", "Andor", "Obi-Wan Kenobi"], "ml_weight": 0.9},
+        {"name": "DC Entertainment", "country": "US", "parent": "Warner Bros.", "notable": ["The Flash", "Arrow", "Doom Patrol"], "ml_weight": 0.8},
+        {"name": "Hivemind", "country": "US", "notable": ["The Witcher", "The Expanse"], "ml_weight": 0.55}
+      ],
+      "reality_unscripted": [
+        {"name": "Shed Media", "country": "GB", "subsidiaries": ["Wall to Wall", "Ricochet", "Twenty Twenty"], "notable": ["Who Do You Think You Are?", "Long Lost Family"], "ml_weight": 0.6},
+        {"name": "Hat Trick Productions", "country": "GB", "notable": ["Have I Got News for You", "Outnumbered"], "ml_weight": 0.6},
+        {"name": "Love Productions", "country": "GB", "notable": ["The Great British Bake Off"], "ml_weight": 0.55},
+        {"name": "Raw TV", "country": "GB", "notable": ["Gold Rush", "72 Dangerous Animals"], "ml_weight": 0.55}
+      ],
+      "animation": [
+        {"name": "Toei Animation", "country": "JP", "notable": ["Dragon Ball", "One Piece", "Sailor Moon"], "ml_weight": 0.8},
+        {"name": "ufotable", "country": "JP", "notable": ["Demon Slayer"], "ml_weight": 0.7},
+        {"name": "MAPPA", "country": "JP", "notable": ["Attack on Titan Final", "Jujutsu Kaisen"], "ml_weight": 0.7},
+        {"name": "WIT Studio", "country": "JP", "notable": ["Attack on Titan", "Vinland Saga"], "ml_weight": 0.65},
+        {"name": "Production I.G", "country": "JP", "notable": ["Ghost in the Shell", "Psycho-Pass"], "ml_weight": 0.65},
+        {"name": "Studio Deen", "country": "JP", "notable": ["Seven Deadly Sins"], "ml_weight": 0.55},
+        {"name": "A-1 Pictures", "country": "JP", "notable": ["Sword Art Online", "Kaguya-sama"], "ml_weight": 0.6},
+        {"name": "Pierrot", "country": "JP", "notable": ["Naruto", "Bleach"], "ml_weight": 0.65},
+        {"name": "Aardman Animations", "country": "GB", "notable": ["Wallace and Gromit", "Shaun the Sheep"], "ml_weight": 0.6}
+      ],
+      "documentary": [
+        {"name": "National Geographic", "country": "US", "parent": "Disney", "ml_weight": 0.7},
+        {"name": "Windfall Films", "country": "GB", "ml_weight": 0.5},
+        {"name": "Nutopia", "country": "GB", "notable": ["One Strange Rock", "A Life on Our Planet"], "ml_weight": 0.55}
+      ],
+      "comedy": [
+        {"name": "Big Talk Productions", "country": "GB", "notable": ["Friday Night Dinner", "Spaced"], "ml_weight": 0.55},
+        {"name": "Baby Cow Productions", "country": "GB", "notable": ["Gavin & Stacey", "The Trip"], "ml_weight": 0.55}
+      ]
+    },
+    "notable_us_production_companies": [
+      {"name": "21 Laps Entertainment", "founder": "Shawn Levy", "notable": ["Stranger Things"], "ml_weight": 0.6},
+      {"name": "Berlanti Productions", "founder": "Greg Berlanti", "notable": ["Arrow", "The Flash", "Riverdale"], "ml_weight": 0.65},
+      {"name": "Chuck Lorre Productions", "founder": "Chuck Lorre", "notable": ["The Big Bang Theory", "Two and a Half Men"], "ml_weight": 0.6},
+      {"name": "ShondaLand", "founder": "Shonda Rhimes", "notable": ["Grey's Anatomy", "Scandal", "Bridgerton"], "ml_weight": 0.65},
+      {"name": "Jerry Bruckheimer Television", "founder": "Jerry Bruckheimer", "notable": ["CSI", "Lucifer"], "ml_weight": 0.6},
+      {"name": "Ryan Murphy Productions", "founder": "Ryan Murphy", "notable": ["American Horror Story", "Glee"], "ml_weight": 0.6},
+      {"name": "Kripke Enterprises", "founder": "Eric Kripke", "notable": ["Supernatural", "The Boys"], "ml_weight": 0.55},
+      {"name": "Wolf Entertainment", "founder": "Dick Wolf", "notable": ["Law & Order", "Chicago Fire", "FBI"], "ml_weight": 0.7}
+    ]
+  },
+  "uk_independent_studios_ranked": {
+    "_description": "UK independent TV studios ranked by revenue/output (from Top 100 Independent TV Studios)",
+    "_source": "Top 100 Independant TV Studios.csv",
+    "entities": [
+      {"rank": 1, "name": "All3Media", "subsidiaries": ["Bentley", "Company", "Lime", "Lion", "Maverick", "North One", "Objective", "One Potato Two Potato", "Optomen", "Studio Lambert"]},
+      {"rank": 2, "name": "Shine Group", "subsidiaries": ["Kudos", "Princess", "Dragonfly", "Shine TV"], "note": "Now part of Banijay"},
+      {"rank": 3, "name": "Endemol UK", "subsidiaries": ["Remarkable", "Initial", "Tiger Aspect", "Zeppotron", "Darlow Smithson", "Tigress"], "note": "Now part of Banijay"},
+      {"rank": 4, "name": "Zodiak UK", "subsidiaries": ["RDF", "Bwark", "IWC", "Bullseye", "Lucky Day", "Comedy Unit", "Touchpaper", "Presentable", "The Foundation", "Red House", "Mast Media"], "note": "Now part of Banijay"},
+      {"rank": 5, "name": "IMG Sports Media"},
+      {"rank": 6, "name": "FremantleMedia UK", "subsidiaries": ["Thames", "Boundless", "Retort", "Talkback", "Newman Street"]},
+      {"rank": 7, "name": "Shed Media", "subsidiaries": ["Shed Productions", "Wall to Wall", "Ricochet", "Twenty Twenty", "Yalli", "Renegade", "Watershed"]},
+      {"rank": 8, "name": "Tinopolis", "subsidiaries": ["Mentorn", "Daybreak", "Pioneer", "Sunset+Vine"]},
+      {"rank": 9, "name": "Avalon", "subsidiaries": ["Avalon TV", "Liberty Bell", "Tinderbox", "Topical", "Flame"]},
+      {"rank": 10, "name": "NBC Universal", "subsidiaries": ["Carnival Film & TV", "Monkey"]},
+      {"rank": 11, "name": "Left Bank Pictures"},
+      {"rank": 12, "name": "Twofour"},
+      {"rank": 13, "name": "Hat Trick Productions"},
+      {"rank": 14, "name": "DCD Media", "subsidiaries": ["Prospect", "September", "Rize USA (jv)", "Matchlight (jv)"]},
+      {"rank": 15, "name": "Boom", "subsidiaries": ["Oxford Scientific", "Boomerang", "Indus"]},
+      {"rank": 16, "name": "Argonon", "subsidiaries": ["Leopard Films", "Remedy"]},
+      {"rank": 17, "name": "Impossible Pictures"},
+      {"rank": 18, "name": "Raw TV"},
+      {"rank": 19, "name": "Sony", "subsidiaries": ["Silver River", "Victory", "Gogglebox"]},
+      {"rank": 20, "name": "Nutopia"},
+      {"rank": 21, "name": "Neal Street Productions"},
+      {"rank": 22, "name": "Pulse Films"},
+      {"rank": 23, "name": "Aardman"},
+      {"rank": 24, "name": "Rondo"},
+      {"rank": 25, "name": "Firecracker"},
+      {"rank": 26, "name": "Fresh One"},
+      {"rank": 27, "name": "Red"},
+      {"rank": 28, "name": "Big Talk Productions"},
+      {"rank": 29, "name": "Parthenon"},
+      {"rank": 30, "name": "Zig Zag"},
+      {"rank": 31, "name": "So Television"},
+      {"rank": 32, "name": "Mammoth Screen"},
+      {"rank": 33, "name": "Input Media"},
+      {"rank": 34, "name": "CPL"},
+      {"rank": 35, "name": "Baby Cow Productions"},
+      {"rank": 36, "name": "Atlantic"},
+      {"rank": 37, "name": "Love Productions"},
+      {"rank": 38, "name": "Off the Fence"},
+      {"rank": 39, "name": "Ten Alps", "subsidiaries": ["Blakeway", "Films of Record", "Brook Lapping"]},
+      {"rank": 40, "name": "Hartswood Films"}
+    ]
+  },
+  "ml_lookup_tables": {
+    "_description": "Quick lookup tables optimized for ML feature engineering",
+    "type_to_code": {
+      "major_studio": 1,
+      "super_indie": 2,
+      "production_company": 3,
+      "regional_broadcaster": 4
+    },
+    "tier_weights": {
+      "1": 1.0,
+      "2": 0.85,
+      "3": 0.7,
+      "4": 0.55,
+      "5": 0.4
+    },
+    "country_weights": {
+      "US": 1.0,
+      "GB": 0.85,
+      "CA": 0.6,
+      "AU": 0.5,
+      "DE": 0.55,
+      "FR": 0.5,
+      "JP": 0.6,
+      "KR": 0.55,
+      "CN": 0.65,
+      "IN": 0.5,
+      "BR": 0.4,
+      "MX": 0.35,
+      "ES": 0.4,
+      "IT": 0.4,
+      "NL": 0.3,
+      "other": 0.2
+    },
+    "canonical_name_mapping": {
+      "warner": "warner_bros",
+      "warner bros": "warner_bros",
+      "warner brothers": "warner_bros",
+      "hbo": "warner_bros",
+      "disney": "disney",
+      "abc": "disney",
+      "marvel": "disney",
+      "lucasfilm": "disney",
+      "pixar": "disney",
+      "fx": "disney",
+      "paramount": "paramount",
+      "cbs": "paramount",
+      "mtv": "paramount",
+      "nickelodeon": "paramount",
+      "showtime": "paramount",
+      "nbc": "nbcuniversal",
+      "universal": "nbcuniversal",
+      "peacock": "nbcuniversal",
+      "bravo": "nbcuniversal",
+      "syfy": "nbcuniversal",
+      "sony": "sony_pictures_tv",
+      "amazon": "amazon_studios",
+      "prime video": "amazon_studios",
+      "mgm": "amazon_studios",
+      "apple": "apple_tv",
+      "apple tv+": "apple_tv",
+      "netflix": "netflix",
+      "all3media": "all3media",
+      "all3": "all3media",
+      "lime pictures": "all3media",
+      "studio lambert": "all3media",
+      "banijay": "banijay",
+      "endemol": "banijay",
+      "shine": "banijay",
+      "tiger aspect": "banijay",
+      "fremantle": "fremantle",
+      "thames": "fremantle",
+      "talkback": "fremantle",
+      "itv studios": "itv_studios",
+      "itv": "itv",
+      "granada": "itv_studios",
+      "mammoth screen": "itv_studios",
+      "bbc": "bbc",
+      "bbc studios": "bbc_studios",
+      "channel 4": "channel4",
+      "channel4": "channel4",
+      "c4": "channel4",
+      "sky": "sky_uk",
+      "sky studios": "sky_uk"
+    }
+  },
+  "viewership_data_studios": {
+    "_description": "Studios with viewership data from UK STUDIOS GDHD.csv",
+    "_note": "These studios have quarterly viewing metrics available",
+    "tracked_studios": [
+      "All3Media",
+      "ITV Studios",
+      "Banijay",
+      "Fremantle",
+      "Various"
+    ]
+  }
+}

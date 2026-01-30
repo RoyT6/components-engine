@@ -1,0 +1,185 @@
+{
+  "version": "19.75",
+  "start_time": "2026-01-15T22:16:03.222007",
+  "engine": "STUDIO_ENGINE_V19.75",
+  "steps": [
+    {
+      "step": "GPU_INIT",
+      "timestamp": "2026-01-15T22:16:03.653127",
+      "details": "Initializing GPU/cudf"
+    },
+    {
+      "step": "GPU_INIT",
+      "timestamp": "2026-01-15T22:16:03.653407",
+      "details": "GPU unavailable, using pandas: No module named 'cudf'"
+    },
+    {
+      "step": "LOAD_JSON",
+      "timestamp": "2026-01-15T22:16:03.653421",
+      "details": "Loading all source JSON files"
+    },
+    {
+      "step": "LOAD_JSON",
+      "timestamp": "2026-01-15T22:16:03.654016",
+      "details": "Loaded studio_parent_subsidiaries.json: 9087 chars"
+    },
+    {
+      "step": "LOAD_JSON",
+      "timestamp": "2026-01-15T22:16:03.654464",
+      "details": "Loaded studio_classification_rules.json: 5309 chars"
+    },
+    {
+      "step": "LOAD_JSON",
+      "timestamp": "2026-01-15T22:16:03.655153",
+      "details": "Loaded studio_master_reference.json: 23434 chars"
+    },
+    {
+      "step": "LOAD_JSON",
+      "timestamp": "2026-01-15T22:16:03.655401",
+      "details": "Loaded top 55 studios.json: 2 chars"
+    },
+    {
+      "step": "LOAD_JSON",
+      "timestamp": "2026-01-15T22:16:03.655631",
+      "details": "Loaded top 50 most successful tv studios.json: 2 chars"
+    },
+    {
+      "step": "LOAD_JSON",
+      "timestamp": "2026-01-15T22:16:03.665209",
+      "details": "Loaded tv_studios_views.json: 478984 chars"
+    },
+    {
+      "step": "LOAD_JSON",
+      "timestamp": "2026-01-15T22:16:03.667808",
+      "details": "Loaded tv_film_production_companies.json: 93947 chars"
+    },
+    {
+      "step": "BUILD_LOOKUP",
+      "timestamp": "2026-01-15T22:16:03.667824",
+      "details": "Building master studio lookup tables"
+    },
+    {
+      "step": "BUILD_LOOKUP",
+      "timestamp": "2026-01-15T22:16:03.667887",
+      "details": "Master reference: 50 studios"
+    },
+    {
+      "step": "BUILD_LOOKUP",
+      "timestamp": "2026-01-15T22:16:03.667944",
+      "details": "Parent-subsidiary map: 10 parents"
+    },
+    {
+      "step": "BUILD_LOOKUP",
+      "timestamp": "2026-01-15T22:16:03.668446",
+      "details": "Production companies: 793"
+    },
+    {
+      "step": "BUILD_LOOKUP",
+      "timestamp": "2026-01-15T22:16:03.668475",
+      "details": "Total lookup entries: 978"
+    },
+    {
+      "step": "LOAD_BFD",
+      "timestamp": "2026-01-15T22:16:03.668495",
+      "details": "Loading Cranberry_BFD_V19.60.parquet"
+    },
+    {
+      "step": "LOAD_BFD",
+      "timestamp": "2026-01-15T22:16:09.597536",
+      "details": "Loaded: 768,641 rows x 1719 columns"
+    },
+    {
+      "step": "ADD_COLS",
+      "timestamp": "2026-01-15T22:16:09.597601",
+      "details": "Adding new studio classification columns"
+    },
+    {
+      "step": "ADD_COLS",
+      "timestamp": "2026-01-15T22:16:09.612099",
+      "details": "Added 8 new columns: ['studio_type_v2', 'production_company_canonical', 'production_company_type_v2', 'studio_movies_count', 'studio_domestic_box_office', 'studio_worldwide_box_office', 'studio_rank', 'is_revenue_customer']"
+    },
+    {
+      "step": "ENRICH_BFD",
+      "timestamp": "2026-01-15T22:16:09.612127",
+      "details": "Enriching BFD with studio classifications"
+    },
+    {
+      "step": "ENRICH_BFD",
+      "timestamp": "2026-01-15T22:16:09.612200",
+      "details": "Processing batch 1/16 (rows 0-50,000)"
+    },
+    {
+      "step": "ENRICH_BFD",
+      "timestamp": "2026-01-15T22:16:28.031165",
+      "details": "Processing batch 6/16 (rows 250,000-300,000)"
+    },
+    {
+      "step": "ENRICH_BFD",
+      "timestamp": "2026-01-15T22:16:46.458905",
+      "details": "Processing batch 11/16 (rows 500,000-550,000)"
+    },
+    {
+      "step": "ENRICH_BFD",
+      "timestamp": "2026-01-15T22:17:04.618837",
+      "details": "Processing batch 16/16 (rows 750,000-768,641)"
+    },
+    {
+      "step": "ENRICH_BFD",
+      "timestamp": "2026-01-15T22:17:05.953930",
+      "details": "Enriched 768,641 rows with studio data"
+    },
+    {
+      "step": "LOAD_STAR",
+      "timestamp": "2026-01-15T22:17:05.953996",
+      "details": "Loading Cranberry_Star_Schema_V19.50.parquet"
+    },
+    {
+      "step": "LOAD_STAR",
+      "timestamp": "2026-01-15T22:17:41.332605",
+      "details": "Loaded: 204,192,985 rows x 4 columns"
+    },
+    {
+      "step": "SAVE_BFD",
+      "timestamp": "2026-01-15T22:17:41.332680",
+      "details": "Saving Cranberry_BFD_V19.75.parquet"
+    },
+    {
+      "step": "SAVE_BFD",
+      "timestamp": "2026-01-15T22:18:29.252302",
+      "details": "Saved: 768,641 rows x 1727 cols (2.63 GB)"
+    },
+    {
+      "step": "SAVE_STAR",
+      "timestamp": "2026-01-15T22:18:29.252370",
+      "details": "Saving Cranberry_Star_Schema_V19.75.parquet"
+    },
+    {
+      "step": "SAVE_STAR",
+      "timestamp": "2026-01-15T22:20:12.701983",
+      "details": "Saved: 204,192,985 rows x 4 cols (0.81 GB)"
+    }
+  ],
+  "statistics": {
+    "studio_lookup_entries": 978,
+    "studio_types_mapped": 868,
+    "studio_parents_mapped": 136,
+    "bfd_original_rows": 768641,
+    "bfd_original_cols": 1719,
+    "bfd_rows_enriched": 768641,
+    "star_original_rows": 204192985,
+    "star_original_cols": 4,
+    "bfd_output_rows": 768641,
+    "bfd_output_cols": 1727,
+    "bfd_output_size_gb": 2.63,
+    "star_output_rows": 204192985,
+    "star_output_cols": 4,
+    "star_output_size_gb": 0.81
+  },
+  "errors": [
+    "Failed to load top 55 studios.json: Expecting value: line 1 column 1 (char 0)",
+    "Failed to load top 50 most successful tv studios.json: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "gpu_used": false,
+  "end_time": "2026-01-15T22:20:12.702028",
+  "success": true
+}

@@ -1,0 +1,68 @@
+{
+  "_metadata": {
+    "component": "regional_aggregates",
+    "version": "1.01",
+    "created": "2026-01-20",
+    "purpose": "Regional groupings with Netflix Q4 2025 revenue data"
+  },
+  "regions": {
+    "north_america": {
+      "weight_percent": 39.3,
+      "countries": ["us", "ca"],
+      "netflix_Q4_2025": {
+        "region_name": "US_Canada",
+        "revenue_B": 5.34,
+        "yoy_growth_pct": 18,
+        "share_of_total_pct": 44.3
+      }
+    },
+    "europe": {
+      "weight_percent": 21.5,
+      "countries": ["gb", "de", "fr", "es", "it", "nl", "se", "ie", "ru", "tr"],
+      "netflix_Q4_2025": {
+        "region_name": "EMEA",
+        "revenue_B": 3.87,
+        "yoy_growth_pct": 18,
+        "share_of_total_pct": 32.1
+      }
+    },
+    "asia_pacific": {
+      "weight_percent": 26.7,
+      "countries": ["cn", "in", "jp", "kr", "sg", "hk"],
+      "netflix_Q4_2025": {
+        "region_name": "APAC",
+        "revenue_B": 1.42,
+        "yoy_growth_pct": 17,
+        "share_of_total_pct": 11.8
+      }
+    },
+    "latin_america": {
+      "weight_percent": 8.0,
+      "countries": ["br", "mx"],
+      "netflix_Q4_2025": {
+        "region_name": "LATAM",
+        "revenue_B": 1.41,
+        "yoy_growth_pct": 15,
+        "share_of_total_pct": 11.7
+      }
+    },
+    "oceania": {
+      "weight_percent": 2.5,
+      "countries": ["au"],
+      "notes": "80% viewing surge 2025"
+    },
+    "rest_of_world": {
+      "weight_percent": 0.5,
+      "countries": ["row"],
+      "notes": "Africa 273% surge, Middle East emerging"
+    }
+  },
+  "regions_array": [
+    {"region": "north_america", "weight": 39.3, "netflix_revenue_B": 5.34},
+    {"region": "europe", "weight": 21.5, "netflix_revenue_B": 3.87},
+    {"region": "asia_pacific", "weight": 26.7, "netflix_revenue_B": 1.42},
+    {"region": "latin_america", "weight": 8.0, "netflix_revenue_B": 1.41},
+    {"region": "oceania", "weight": 2.5, "netflix_revenue_B": null},
+    {"region": "rest_of_world", "weight": 0.5, "netflix_revenue_B": null}
+  ]
+}

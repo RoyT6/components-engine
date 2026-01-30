@@ -1,0 +1,393 @@
+{
+  "_schema_metadata": {
+    "name": "Cranberry_Persons",
+    "version": "1.00",
+    "type": "dimension_table",
+    "description": "Person/Talent dimension table for the Cranberry Star Schema - contains all actors, directors, writers, producers with unique IMDB nm IDs",
+    "created": "2026-01-15",
+    "author": "Framecore Inc",
+    "parent_schema": "ALGO_80_cranberry_schema_v80.00.json",
+    "architecture": "star_schema_extension"
+  },
+
+  "_table_info": {
+    "filename": "Cranberry_Persons_V1.00.parquet",
+    "estimated_rows": "500,000 - 2,000,000",
+    "primary_key": "person_id",
+    "foreign_key_references": "Cranberry_Title_Credits.person_id",
+    "storage_format": "parquet",
+    "compression": "snappy"
+  },
+
+  "_data_sources": {
+    "primary": {
+      "name": "IMDB Datasets",
+      "url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+      "update_frequency": "daily",
+      "fields_used": ["nconst", "primaryName", "birthYear", "deathYear", "primaryProfession", "knownForTitles"]
+    },
+    "secondary": {
+      "name": "TMDB API",
+      "endpoint": "https://api.themoviedb.org/3/person/{person_id}",
+      "update_frequency": "weekly",
+      "fields_used": ["id", "name", "also_known_as", "birthday", "deathday", "place_of_birth", "biography", "popularity", "profile_path", "imdb_id"]
+    },
+    "social": {
+      "name": "Instagram Statistics API (RapidAPI)",
+      "endpoint": "instagram-statistics-api.p.rapidapi.com",
+      "update_frequency": "weekly",
+      "fields_used": ["followers", "engagement_rate", "posts_count"]
+    }
+  },
+
+  "columns": {
+    "person_id": {
+      "dtype": "string",
+      "nullable": false,
+      "primary_key": true,
+      "description": "IMDB person ID (nm followed by 7-8 digits)",
+      "format": "nm[0-9]{7,8}",
+      "example": "nm0001667",
+      "source": "IMDB name.basics.tsv (nconst)"
+    },
+    "tmdb_id": {
+      "dtype": "int64",
+      "nullable": true,
+      "description": "TMDB person ID for API lookups",
+      "example": 17419,
+      "source": "TMDB API"
+    },
+    "person_name": {
+      "dtype": "string",
+      "nullable": false,
+      "description": "Primary display name",
+      "example": "Jean Smart",
+      "source": "IMDB name.basics.tsv (primaryName)"
+    },
+    "also_known_as": {
+      "dtype": "list<string>",
+      "nullable": true,
+      "description": "Alternative names, aliases, birth names",
+      "example": ["Jean Elizabeth Smart", "Jean Phyllis Smart"],
+      "source": "TMDB API (also_known_as)"
+    },
+    "birth_date": {
+      "dtype": "date",
+      "nullable": true,
+      "description": "Date of birth",
+      "format": "YYYY-MM-DD",
+      "example": "1951-09-13",
+      "source": "TMDB API (birthday) or IMDB (birthYear)"
+    },
+    "birth_year": {
+      "dtype": "int16",
+      "nullable": true,
+      "description": "Year of birth (from IMDB when full date unavailable)",
+      "example": 1951,
+      "source": "IMDB name.basics.tsv (birthYear)"
+    },
+    "death_date": {
+      "dtype": "date",
+      "nullable": true,
+      "description": "Date of death (null if alive)",
+      "format": "YYYY-MM-DD",
+      "example": null,
+      "source": "TMDB API (deathday) or IMDB (deathYear)"
+    },
+    "death_year": {
+      "dtype": "int16",
+      "nullable": true,
+      "description": "Year of death (null if alive)",
+      "example": null,
+      "source": "IMDB name.basics.tsv (deathYear)"
+    },
+    "place_of_birth": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Birthplace location",
+      "example": "Seattle, Washington, USA",
+      "source": "TMDB API (place_of_birth)"
+    },
+    "gender": {
+      "dtype": "int8",
+      "nullable": true,
+      "description": "Gender code: 0=not specified, 1=female, 2=male, 3=non-binary",
+      "example": 1,
+      "source": "TMDB API (gender)"
+    },
+    "known_for_department": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Primary profession/department",
+      "enum": ["Acting", "Directing", "Writing", "Production", "Camera", "Editing", "Sound", "Art", "Costume & Make-Up", "Crew", "Visual Effects", "Lighting"],
+      "example": "Acting",
+      "source": "TMDB API or IMDB primaryProfession"
+    },
+    "primary_professions": {
+      "dtype": "list<string>",
+      "nullable": true,
+      "description": "List of professions from IMDB",
+      "example": ["actress", "producer", "soundtrack"],
+      "source": "IMDB name.basics.tsv (primaryProfession)"
+    },
+    "known_for_titles": {
+      "dtype": "list<string>",
+      "nullable": true,
+      "description": "IMDB title IDs this person is known for",
+      "example": ["tt0115167", "tt5421602", "tt1606375"],
+      "source": "IMDB name.basics.tsv (knownForTitles)"
+    },
+    "biography": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Brief biography text",
+      "max_length": 10000,
+      "source": "TMDB API (biography)"
+    },
+    "profile_path": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "TMDB profile image path",
+      "example": "/jVhe8nP3CKl7qxsjBLkWH5HzOiv.jpg",
+      "source": "TMDB API (profile_path)",
+      "note": "Full URL: https://image.tmdb.org/t/p/w500{profile_path}"
+    },
+    "homepage": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Official website URL",
+      "source": "TMDB API (homepage)"
+    },
+    "popularity_tmdb": {
+      "dtype": "float32",
+      "nullable": true,
+      "description": "TMDB popularity score (0-1000+)",
+      "example": 42.567,
+      "source": "TMDB API (popularity)"
+    },
+    "instagram_handle": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Instagram username (without @)",
+      "example": "jeansmart",
+      "source": "Manual curation / Social API"
+    },
+    "twitter_handle": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Twitter/X username (without @)",
+      "example": "JeanSmart",
+      "source": "Manual curation / Social API"
+    },
+    "tiktok_handle": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "TikTok username",
+      "example": null,
+      "source": "Manual curation / Social API"
+    },
+    "youtube_channel": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "YouTube channel ID or handle",
+      "source": "Manual curation / Social API"
+    },
+    "social_followers_instagram": {
+      "dtype": "int64",
+      "nullable": true,
+      "description": "Instagram follower count",
+      "example": 125000,
+      "source": "Instagram Statistics API"
+    },
+    "social_followers_twitter": {
+      "dtype": "int64",
+      "nullable": true,
+      "description": "Twitter/X follower count",
+      "example": 89000,
+      "source": "Social API"
+    },
+    "social_followers_tiktok": {
+      "dtype": "int64",
+      "nullable": true,
+      "description": "TikTok follower count",
+      "example": null,
+      "source": "Social API"
+    },
+    "social_followers_total": {
+      "dtype": "int64",
+      "nullable": true,
+      "description": "Total followers across all platforms",
+      "example": 214000,
+      "source": "Computed (sum of all platform followers)"
+    },
+    "social_engagement_rate": {
+      "dtype": "float32",
+      "nullable": true,
+      "description": "Average engagement rate across platforms (0-100%)",
+      "example": 3.2,
+      "source": "Computed from Social APIs"
+    },
+    "fake_follower_pct": {
+      "dtype": "float32",
+      "nullable": true,
+      "description": "Estimated percentage of fake/bot followers (0-100%)",
+      "example": 5.2,
+      "source": "Social audit tools"
+    },
+    "star_power_score": {
+      "dtype": "float32",
+      "nullable": true,
+      "description": "Computed star power score (0-10 scale)",
+      "formula": "log10(social_followers_total * (1 - fake_follower_pct/100) * social_engagement_rate) / 3",
+      "example": 7.5,
+      "source": "Computed"
+    },
+    "award_wins": {
+      "dtype": "int32",
+      "nullable": true,
+      "description": "Total major award wins (Oscar, Emmy, Golden Globe, SAG, BAFTA)",
+      "example": 4,
+      "source": "Manual curation"
+    },
+    "award_nominations": {
+      "dtype": "int32",
+      "nullable": true,
+      "description": "Total major award nominations",
+      "example": 12,
+      "source": "Manual curation"
+    },
+    "emmy_wins": {
+      "dtype": "int16",
+      "nullable": true,
+      "description": "Emmy award wins",
+      "example": 3,
+      "source": "Manual curation"
+    },
+    "oscar_wins": {
+      "dtype": "int16",
+      "nullable": true,
+      "description": "Academy Award wins",
+      "example": 0,
+      "source": "Manual curation"
+    },
+    "total_title_appearances": {
+      "dtype": "int32",
+      "nullable": true,
+      "description": "Total number of titles this person appears in (in BFD)",
+      "example": 156,
+      "source": "Computed from Title_Credits"
+    },
+    "total_views_contributed": {
+      "dtype": "int64",
+      "nullable": true,
+      "description": "Sum of views for all titles this person appears in",
+      "example": 2500000000,
+      "source": "Computed from BFD views"
+    },
+    "avg_title_views": {
+      "dtype": "float64",
+      "nullable": true,
+      "description": "Average views per title appearance",
+      "example": 16025641,
+      "source": "Computed (total_views_contributed / total_title_appearances)"
+    },
+    "top_genre": {
+      "dtype": "string",
+      "nullable": true,
+      "description": "Most frequent genre this person works in",
+      "example": "Comedy",
+      "source": "Computed from Title_Credits + BFD genres"
+    },
+    "career_start_year": {
+      "dtype": "int16",
+      "nullable": true,
+      "description": "Year of first credited work",
+      "example": 1975,
+      "source": "Computed from Title_Credits"
+    },
+    "last_active_year": {
+      "dtype": "int16",
+      "nullable": true,
+      "description": "Year of most recent credited work",
+      "example": 2025,
+      "source": "Computed from Title_Credits"
+    },
+    "is_active": {
+      "dtype": "bool",
+      "nullable": true,
+      "description": "Whether person has credited work in last 3 years",
+      "example": true,
+      "source": "Computed"
+    },
+    "created_at": {
+      "dtype": "datetime64[ns]",
+      "nullable": false,
+      "description": "Record creation timestamp",
+      "source": "System"
+    },
+    "updated_at": {
+      "dtype": "datetime64[ns]",
+      "nullable": false,
+      "description": "Record last update timestamp",
+      "source": "System"
+    },
+    "data_quality_score": {
+      "dtype": "float32",
+      "nullable": true,
+      "description": "Completeness score (0-100%) based on filled fields",
+      "example": 85.5,
+      "source": "Computed"
+    }
+  },
+
+  "indexes": {
+    "primary": "person_id",
+    "secondary": ["tmdb_id", "person_name"],
+    "search": ["person_name", "also_known_as"]
+  },
+
+  "validation_rules": {
+    "person_id_format": {
+      "rule": "must match pattern nm[0-9]{7,8}",
+      "example_valid": "nm0001667",
+      "example_invalid": "1667"
+    },
+    "star_power_range": {
+      "rule": "0 <= star_power_score <= 10",
+      "action_on_violation": "clip to range"
+    },
+    "social_engagement_range": {
+      "rule": "0 <= social_engagement_rate <= 100",
+      "action_on_violation": "clip to range"
+    }
+  },
+
+  "relationships": {
+    "to_title_credits": {
+      "type": "one_to_many",
+      "foreign_table": "Cranberry_Title_Credits",
+      "join_key": "person_id",
+      "description": "One person can have many title credits"
+    },
+    "to_bfd": {
+      "type": "many_to_many",
+      "through_table": "Cranberry_Title_Credits",
+      "join_path": "Persons.person_id -> Title_Credits.person_id -> Title_Credits.fc_uid -> BFD.fc_uid",
+      "description": "Many persons can appear in many titles"
+    }
+  },
+
+  "sample_queries": {
+    "get_person_by_id": "SELECT * FROM Cranberry_Persons WHERE person_id = 'nm0001667'",
+    "top_star_power": "SELECT person_name, star_power_score FROM Cranberry_Persons ORDER BY star_power_score DESC LIMIT 100",
+    "active_in_genre": "SELECT p.* FROM Cranberry_Persons p JOIN Cranberry_Title_Credits tc ON p.person_id = tc.person_id JOIN Cranberry_BFD b ON tc.fc_uid = b.fc_uid WHERE b.genre_primary = 'Comedy' AND p.is_active = true",
+    "person_filmography": "SELECT b.title, b.start_year, tc.role_type, tc.character_name FROM Cranberry_Title_Credits tc JOIN Cranberry_BFD b ON tc.fc_uid = b.fc_uid WHERE tc.person_id = 'nm0001667' ORDER BY b.start_year DESC"
+  },
+
+  "etl_notes": {
+    "imdb_load": "Load from name.basics.tsv.gz first for base person_id and names",
+    "tmdb_enrichment": "Enrich with TMDB API for photos, bios, social links",
+    "social_collection": "Weekly collection via Instagram Statistics API for top 10K persons",
+    "deduplication": "Use person_id (nm ID) as canonical key - no duplicates allowed"
+  }
+}

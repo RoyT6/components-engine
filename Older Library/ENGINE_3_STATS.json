@@ -1,0 +1,14 @@
+{
+  "components_loaded": 69,
+  "country_weights": 18,
+  "platform_weights": 48,
+  "genre_decay": 18,
+  "streaming_lookups": 23,
+  "studio_weights": 135,
+  "training_records": 139120,
+  "abstract_signals": 77,
+  "output_rows": 768641,
+  "views_total": 161279995322.0,
+  "views_mean": 209824.86664385584,
+  "timestamp": "2026-01-13T14:12:25.971721"
+}

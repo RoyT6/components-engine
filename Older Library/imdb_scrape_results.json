@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-01-20T11:14:10.673936",
+  "total_to_process": 20,
+  "fixed_premiere": 1,
+  "fixed_finale": 1,
+  "errors": 19,
+  "completed_at": "2026-01-20T11:15:00.697413",
+  "sample_corrections": [
+    {
+      "fc_uid": "tt0158429_s1",
+      "imdb_id": "tt0158429",
+      "season": 1,
+      "old_premiere": "2018-01-01",
+      "old_finale": null,
+      "new_premiere": "2018-07-31",
+      "new_finale": "2018-07-31",
+      "episode_count": 1,
+      "premiere_fixed": true,
+      "finale_fixed": true
+    }
+  ]
+}

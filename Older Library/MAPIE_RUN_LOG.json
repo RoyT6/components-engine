@@ -1,0 +1,21 @@
+{
+  "run_timestamp": "2026-01-16T22:19:11.151685",
+  "previous_version": "19.86",
+  "new_version": "19.87",
+  "input_file": "/mnt/c/Users/RoyT6/Downloads/Cranberry_BFD_V19.86.parquet",
+  "output_files": {
+    "bfd": "/mnt/c/Users/RoyT6/Downloads/Cranberry_BFD_MAPIE_RUN_20260116_V19.87.parquet",
+    "star_schema": "/mnt/c/Users/RoyT6/Downloads/Cranberry_Star_Schema_MAPIE_RUN_20260116_V19.87.parquet"
+  },
+  "stats": {
+    "bfd_rows": 765759,
+    "bfd_columns": 1714,
+    "star_rows": 117926886,
+    "views_computed_total": 661472805297,
+    "views_computed_mean": 863813,
+    "star_views_total": 683353135507,
+    "countries": 18,
+    "platforms": 154
+  },
+  "runtime_seconds": 592.7606847286224
+}

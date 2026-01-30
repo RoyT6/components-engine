@@ -1,0 +1,123 @@
+{
+  "version": "1.0.0",
+  "timestamp": "2026-01-24T16:12:30.613998",
+  "input_file": "C:\\Users\\RoyT6\\Downloads\\BFD_V26.01.parquet",
+  "output_file": "C:\\Users\\RoyT6\\Downloads\\BFD_V26.02.parquet",
+  "statistics": {
+    "total_rows": 765862,
+    "rows_with_studio": 335350,
+    "enriched_canonical": 45376,
+    "enriched_country": 3,
+    "enriched_parent": 38309,
+    "already_had_canonical": 0,
+    "no_match_found": 289974,
+    "missing_uids_added": 2
+  },
+  "log": [
+    {
+      "timestamp": "2026-01-24T16:09:43.656147",
+      "level": "INFO",
+      "message": "============================================================"
+    },
+    {
+      "timestamp": "2026-01-24T16:09:43.656172",
+      "level": "INFO",
+      "message": "STUDIO ENRICHMENT ENGINE V1.0.0"
+    },
+    {
+      "timestamp": "2026-01-24T16:09:43.656177",
+      "level": "INFO",
+      "message": "============================================================"
+    },
+    {
+      "timestamp": "2026-01-24T16:09:43.656182",
+      "level": "INFO",
+      "message": "Loading reference files..."
+    },
+    {
+      "timestamp": "2026-01-24T16:09:43.656834",
+      "level": "INFO",
+      "message": "Loaded master reference: 50 studios"
+    },
+    {
+      "timestamp": "2026-01-24T16:09:43.657163",
+      "level": "INFO",
+      "message": "Loaded parent-subsidiaries: 30 alias mappings"
+    },
+    {
+      "timestamp": "2026-01-24T16:09:43.657173",
+      "level": "INFO",
+      "message": "Building lookup tables..."
+    },
+    {
+      "timestamp": "2026-01-24T16:09:43.657265",
+      "level": "INFO",
+      "message": "Built lookup tables: 50 canonical, 78 aliases, 101 parent mappings"
+    },
+    {
+      "timestamp": "2026-01-24T16:09:43.657281",
+      "level": "INFO",
+      "message": "Loading BFD: C:\\Users\\RoyT6\\Downloads\\BFD_V26.01.parquet"
+    },
+    {
+      "timestamp": "2026-01-24T16:09:49.817566",
+      "level": "INFO",
+      "message": "Loaded: 765,860 rows x 2,299 columns"
+    },
+    {
+      "timestamp": "2026-01-24T16:09:49.817690",
+      "level": "INFO",
+      "message": "Checking for missing fc_uids..."
+    },
+    {
+      "timestamp": "2026-01-24T16:09:54.154763",
+      "level": "INFO",
+      "message": "Found 2 missing fc_uids: ['tt31124565_s1', 'tt31124565_s2']"
+    },
+    {
+      "timestamp": "2026-01-24T16:10:14.083050",
+      "level": "INFO",
+      "message": "Added 2 missing records"
+    },
+    {
+      "timestamp": "2026-01-24T16:10:14.763188",
+      "level": "INFO",
+      "message": "Starting enrichment..."
+    },
+    {
+      "timestamp": "2026-01-24T16:10:18.209049",
+      "level": "INFO",
+      "message": "Processing 335,350 rows with studio data..."
+    },
+    {
+      "timestamp": "2026-01-24T16:11:00.293745",
+      "level": "INFO",
+      "message": "Processed batch 5/7 (36,613 canonical, 30,856 parent)"
+    },
+    {
+      "timestamp": "2026-01-24T16:11:12.868180",
+      "level": "INFO",
+      "message": "Processed batch 7/7 (45,376 canonical, 38,309 parent)"
+    },
+    {
+      "timestamp": "2026-01-24T16:11:12.868203",
+      "level": "INFO",
+      "message": "Enrichment complete: 45,376 canonical, 3 country, 38,309 parent, 289,974 no match"
+    },
+    {
+      "timestamp": "2026-01-24T16:11:14.090491",
+      "level": "INFO",
+      "message": "Fixing data type issues..."
+    },
+    {
+      "timestamp": "2026-01-24T16:11:14.591584",
+      "level": "INFO",
+      "message": "Saving to: C:\\Users\\RoyT6\\Downloads\\BFD_V26.02.parquet"
+    },
+    {
+      "timestamp": "2026-01-24T16:12:30.613934",
+      "level": "INFO",
+      "message": "Saved: 765,862 rows x 2,299 columns (4.05 GB)"
+    }
+  ]
+}

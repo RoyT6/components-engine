@@ -1,0 +1,217 @@
+{
+  "_metadata": {
+    "component": "platform_financials",
+    "version": "1.01",
+    "created": "2026-01-20",
+    "data_as_of": "2026-01-20",
+    "purpose": "Latest quarterly financial data by streaming platform",
+    "sources": {
+      "Netflix": "https://www.cnbc.com/2026/01/20/netflix-nflx-earnings-q4-2025.html",
+      "Disney": "https://thewaltdisneycompany.com/the-walt-disney-company-reports-fourth-quarter-and-full-year-earnings-for-fiscal-2025/",
+      "Max_HBO": "https://www.cnbc.com/2025/02/27/warner-bros-discovery-wbd-q4-2024-earnings.html",
+      "Paramount": "https://variety.com/2025/tv/news/paramount-5-6-million-subcribers-q4-loss-operating-costs-1236321554/",
+      "AppleTV": "https://www.apple.com/newsroom/2026/01/2025-marked-a-record-breaking-year-for-apple-services/",
+      "Peacock": "https://www.hollywoodreporter.com/business/business-news/comcast-first-quarter-earnings-1236199684/"
+    }
+  },
+  "platforms": {
+    "Netflix": {
+      "report_period": "Q4 2025",
+      "reported_date": "2026-01-20",
+      "subscribers": {
+        "total_M": 325,
+        "net_adds_q4_M": 24,
+        "yoy_growth_pct": 7.8
+      },
+      "financials": {
+        "revenue_B": 12.05,
+        "yoy_revenue_growth_pct": 18,
+        "net_income_B": 2.42,
+        "eps_usd": 0.56,
+        "operating_margin_pct": 29.5
+      },
+      "regional_revenue_Q4": {
+        "US_Canada": {
+          "revenue_B": 5.34,
+          "yoy_growth_pct": 18,
+          "share_of_total_pct": 44.3
+        },
+        "EMEA": {
+          "revenue_B": 3.87,
+          "yoy_growth_pct": 18,
+          "share_of_total_pct": 32.1
+        },
+        "LATAM": {
+          "revenue_B": 1.41,
+          "yoy_growth_pct": 15,
+          "share_of_total_pct": 11.7
+        },
+        "APAC": {
+          "revenue_B": 1.42,
+          "yoy_growth_pct": 17,
+          "share_of_total_pct": 11.8
+        }
+      },
+      "full_year_2025": {
+        "revenue_B": 45.2,
+        "yoy_growth_pct": 16,
+        "operating_margin_pct": 29.5
+      },
+      "ad_tier": {
+        "mau_M": 190,
+        "full_year_ad_revenue_B": 1.5,
+        "yoy_growth_multiple": 2.5
+      },
+      "guidance_2026": {
+        "revenue_range_B": {"low": 50.7, "high": 51.7},
+        "ad_revenue_growth": "rough doubling"
+      },
+      "major_news": "Pending $72-83B acquisition of Warner Bros. Discovery"
+    },
+    "Disney_DTC": {
+      "report_period": "Q4 FY2025",
+      "reported_date": "2025-11-13",
+      "subscribers": {
+        "disney_plus_M": 124.6,
+        "hulu_M": 52,
+        "espn_plus_M": 19.4,
+        "combined_dtc_M": 196
+      },
+      "financials": {
+        "dtc_revenue_B": 6.2,
+        "yoy_revenue_growth_pct": 8,
+        "dtc_operating_margin_pct": 5.3
+      },
+      "arpu": {
+        "disney_plus_us_canada_usd": 7.99,
+        "disney_plus_international_usd": 7.19,
+        "hulu_svod_only_usd": 14.50
+      },
+      "guidance_FY2026": {
+        "dtc_operating_margin_target_pct": 10,
+        "content_spend_B": 24
+      },
+      "notes": "No longer reporting quarterly sub numbers after Q3 FY25. JioHotstar merger in India."
+    },
+    "Max_HBO": {
+      "report_period": "Q3 2025",
+      "reported_date": "2025-11",
+      "subscribers": {
+        "total_M": 128,
+        "net_adds_M": 2.3
+      },
+      "financials": {
+        "streaming_revenue_B": 2.6,
+        "streaming_ebitda_M": 345,
+        "yoy_ebitda_growth_pct": 19
+      },
+      "arpu": {
+        "global_usd": 6.64,
+        "domestic_usd": 10.40,
+        "yoy_arpu_change_pct": -16
+      },
+      "guidance_2026": {
+        "target_subs_M": 150
+      },
+      "notes": "Netflix acquisition pending ($72B). Expanding in lower-ARPU international markets."
+    },
+    "Paramount_Plus": {
+      "report_period": "Q4 2024",
+      "reported_date": "2025-02",
+      "subscribers": {
+        "total_M": 77.5,
+        "q4_net_adds_M": 5.6,
+        "fy_net_adds_M": 10
+      },
+      "financials": {
+        "q4_revenue_B": 1.56,
+        "yoy_revenue_growth_pct": 16,
+        "full_year_revenue_B": 5.9,
+        "fy_yoy_growth_pct": 33
+      },
+      "ad_tier": {
+        "essential_tier_pct": 60,
+        "ad_revenue_q4_M": 574,
+        "subscription_revenue_q4_B": 1.437
+      },
+      "engagement": {
+        "watch_time_growth_yoy_pct": 20,
+        "churn_improvement_bps": 100
+      },
+      "guidance_2025": {
+        "domestic_profitability": "on track"
+      },
+      "notes": "Strongest sub growth quarter in 2 years. Skydance merger pending."
+    },
+    "Apple_TV_Plus": {
+      "report_period": "FY Q4 2025",
+      "reported_date": "2026-01",
+      "subscribers": {
+        "estimated_M": 50,
+        "official_statement": "Significantly more than 45 million"
+      },
+      "engagement": {
+        "december_2025_hours_growth_yoy_pct": 36,
+        "record_monthly_engagement": true,
+        "growth_regions": ["Europe", "Latin America", "US"]
+      },
+      "services_segment": {
+        "yoy_growth_pct": 15,
+        "gross_margin_pct": 75
+      },
+      "growth_drivers": [
+        "F1 exclusive rights starting 2026",
+        "MLS all matches included",
+        "Apple TV + Peacock bundle"
+      ],
+      "notes": "Apple does not disclose Apple TV+ specific revenue. Record engagement Dec 2025."
+    },
+    "Peacock": {
+      "report_period": "Q3 2025",
+      "reported_date": "2025-10",
+      "subscribers": {
+        "total_M": 41,
+        "status": "Plateaued at 41M for 3 consecutive quarters"
+      },
+      "financials": {
+        "q3_loss_M": 217,
+        "q1_2025_revenue_B": 1.2,
+        "full_year_2024_revenue_B": 4.9,
+        "fy_yoy_revenue_growth_pct": 49
+      },
+      "profitability": {
+        "status": "not yet profitable",
+        "expected_profitability_year": 2026
+      },
+      "growth_drivers": [
+        "2026 Milan Winter Olympics",
+        "NBA 11-year deal ($2.45B/year)",
+        "Amazon Channels distribution",
+        "Walmart+ bundle",
+        "Apple TV bundle"
+      ],
+      "notes": "Stuck at 41M subs. NBA and Olympics expected to drive 2026 growth."
+    }
+  },
+  "platform_rankings_by_subs": [
+    {"rank": 1, "platform": "Netflix", "subs_M": 325},
+    {"rank": 2, "platform": "Amazon Prime Video", "subs_M": 200},
+    {"rank": 3, "platform": "Disney+", "subs_M": 124.6},
+    {"rank": 4, "platform": "Max/HBO", "subs_M": 128},
+    {"rank": 5, "platform": "Paramount+", "subs_M": 77.5},
+    {"rank": 6, "platform": "Hulu", "subs_M": 52},
+    {"rank": 7, "platform": "Apple TV+", "subs_M": 50},
+    {"rank": 8, "platform": "Peacock", "subs_M": 41}
+  ],
+  "china_local_platforms": [
+    {"platform": "Tencent Video", "subs_M": 117},
+    {"platform": "iQIYI", "subs_M": 101},
+    {"platform": "Youku", "subs_M": 50},
+    {"platform": "Bilibili", "subs_M": 30}
+  ],
+  "india_local_platforms": [
+    {"platform": "JioHotstar", "subs_M": 100},
+    {"platform": "SonyLIV", "subs_M": 33},
+    {"platform": "Zee5", "subs_M": 6.5}
+  ]
+}

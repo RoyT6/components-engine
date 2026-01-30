@@ -1,0 +1,111 @@
+{
+  "description": "Netflix Half-Year to Quarter Weighting Table for Parsing Views",
+  "source": "Netflix Quarterly Financial Reports (Q4-2024)",
+  "methodology": "Weights derived from global paid memberships as proxy for viewing activity",
+  "years": {
+    "2023": {
+      "H1_weights": {
+        "Q1": 0.4937,
+        "Q2": 0.5063
+      },
+      "H2_weights": {
+        "Q3": 0.4871,
+        "Q4": 0.5129
+      }
+    },
+    "2024": {
+      "H1_weights": {
+        "Q1": 0.4926,
+        "Q2": 0.5074
+      },
+      "H2_weights": {
+        "Q3": 0.4838,
+        "Q4": 0.5162
+      }
+    },
+    "2025": {
+      "H1_weights": {
+        "Q1": 0.4931,
+        "Q2": 0.5069
+      },
+      "H2_weights": {
+        "Q3": 0.4843,
+        "Q4": 0.5157
+      }
+    }
+  },
+  "weights": [
+    {
+      "half_year": "H1_2023",
+      "quarter": "Q1_2023",
+      "metric": "views_global",
+      "weight": 0.4937
+    },
+    {
+      "half_year": "H1_2023",
+      "quarter": "Q2_2023",
+      "metric": "views_global",
+      "weight": 0.5063
+    },
+    {
+      "half_year": "H2_2023",
+      "quarter": "Q3_2023",
+      "metric": "views_global",
+      "weight": 0.4871
+    },
+    {
+      "half_year": "H2_2023",
+      "quarter": "Q4_2023",
+      "metric": "views_global",
+      "weight": 0.5129
+    },
+    {
+      "half_year": "H1_2024",
+      "quarter": "Q1_2024",
+      "metric": "views_global",
+      "weight": 0.4926
+    },
+    {
+      "half_year": "H1_2024",
+      "quarter": "Q2_2024",
+      "metric": "views_global",
+      "weight": 0.5074
+    },
+    {
+      "half_year": "H2_2024",
+      "quarter": "Q3_2024",
+      "metric": "views_global",
+      "weight": 0.4838
+    },
+    {
+      "half_year": "H2_2024",
+      "quarter": "Q4_2024",
+      "metric": "views_global",
+      "weight": 0.5162
+    },
+    {
+      "half_year": "H1_2025",
+      "quarter": "Q1_2025",
+      "metric": "views_global",
+      "weight": 0.4931
+    },
+    {
+      "half_year": "H1_2025",
+      "quarter": "Q2_2025",
+      "metric": "views_global",
+      "weight": 0.5069
+    },
+    {
+      "half_year": "H2_2025",
+      "quarter": "Q3_2025",
+      "metric": "views_global",
+      "weight": 0.4843
+    },
+    {
+      "half_year": "H2_2025",
+      "quarter": "Q4_2025",
+      "metric": "views_global",
+      "weight": 0.5157
+    }
+  ]
+}

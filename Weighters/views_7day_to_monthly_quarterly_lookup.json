@@ -1,0 +1,163 @@
+{
+  "version": "1.0",
+  "created": "2026-01-21",
+  "description": "Lookup table for extrapolating 7-day Netflix views to monthly (30-day) and quarterly (90-day) estimates",
+  "validation": {
+    "monthly_MAPE": 20.27,
+    "monthly_median_APE": 17.95,
+    "validation_sample_size": 148,
+    "data_source": "views_7days_in 2024_films.csv"
+  },
+  "formula": {
+    "base": "T(d) = A * exp(-lambda * d) + B",
+    "integral": "Cumulative_T = (A/lambda) * (1 - exp(-lambda*T)) + B*T",
+    "multiplier_calculation": "views_30d / views_7d or views_90d / views_7d"
+  },
+  "genre_multipliers": {
+    "news": {
+      "monthly": 2.18,
+      "quarterly": 2.60,
+      "halflife_days": 9,
+      "notes": "Fastest decay - time-sensitive content"
+    },
+    "talk_show": {
+      "monthly": 2.42,
+      "quarterly": 3.10,
+      "halflife_days": 11
+    },
+    "sports": {
+      "monthly": 2.83,
+      "quarterly": 4.17,
+      "halflife_days": 15
+    },
+    "horror": {
+      "monthly": 3.06,
+      "quarterly": 5.00,
+      "halflife_days": 19
+    },
+    "music": {
+      "monthly": 3.22,
+      "quarterly": 5.69,
+      "halflife_days": 22
+    },
+    "action": {
+      "monthly": 3.27,
+      "quarterly": 5.81,
+      "halflife_days": 24,
+      "notes": "Default genre for unknown titles"
+    },
+    "thriller": {
+      "monthly": 3.31,
+      "quarterly": 6.00,
+      "halflife_days": 25
+    },
+    "romance": {
+      "monthly": 3.44,
+      "quarterly": 6.64,
+      "halflife_days": 29
+    },
+    "sci_fi": {
+      "monthly": 3.52,
+      "quarterly": 7.06,
+      "halflife_days": 32
+    },
+    "mystery": {
+      "monthly": 3.54,
+      "quarterly": 7.13,
+      "halflife_days": 33
+    },
+    "drama_serial": {
+      "monthly": 3.59,
+      "quarterly": 7.38,
+      "halflife_days": 36
+    },
+    "fantasy": {
+      "monthly": 3.59,
+      "quarterly": 7.49,
+      "halflife_days": 35
+    },
+    "crime": {
+      "monthly": 3.64,
+      "quarterly": 7.67,
+      "halflife_days": 39
+    },
+    "comedy": {
+      "monthly": 3.68,
+      "quarterly": 7.91,
+      "halflife_days": 41
+    },
+    "kids_animation": {
+      "monthly": 3.93,
+      "quarterly": 9.86,
+      "halflife_days": 50,
+      "notes": "Slow decay - rewatch value"
+    },
+    "documentary": {
+      "monthly": 3.93,
+      "quarterly": 9.74,
+      "halflife_days": 63
+    },
+    "family": {
+      "monthly": 3.96,
+      "quarterly": 10.01,
+      "halflife_days": 58
+    },
+    "reality_tv": {
+      "monthly": 4.01,
+      "quarterly": 10.28,
+      "halflife_days": 77,
+      "notes": "Slowest decay - episodic engagement"
+    }
+  },
+  "magnitude_adjustment": {
+    "description": "Blockbusters with high week-1 views decay faster due to marketing front-loading",
+    "application": "final_multiplier = base_multiplier * adjustment",
+    "tiers": [
+      {
+        "threshold_views": 30000000,
+        "label": "Mega-blockbuster (30M+)",
+        "adjustment": 0.60
+      },
+      {
+        "threshold_views": 20000000,
+        "label": "Major blockbuster (20M-30M)",
+        "adjustment": 0.70
+      },
+      {
+        "threshold_views": 10000000,
+        "label": "Strong release (10M-20M)",
+        "adjustment": 0.80
+      },
+      {
+        "threshold_views": 5000000,
+        "label": "Moderate release (5M-10M)",
+        "adjustment": 0.90
+      },
+      {
+        "threshold_views": 0,
+        "label": "Standard release (<5M)",
+        "adjustment": 1.00
+      }
+    ]
+  },
+  "usage_example": {
+    "input": {
+      "title": "Atlas",
+      "views_7d": 31600000,
+      "genre": "action"
+    },
+    "calculation": {
+      "base_monthly_multiplier": 3.27,
+      "magnitude_adjustment": 0.60,
+      "final_monthly_multiplier": 1.96,
+      "views_monthly": 61936000,
+      "views_quarterly": 110206627
+    }
+  },
+  "known_limitations": [
+    "Titles with viral growth (e.g., KPop Demon Hunters) may be significantly underestimated",
+    "Catalog/evergreen content (Super Mario, Shrek) shows unpredictable long-tail patterns",
+    "Genre inference from title keywords is approximate - use TMDB API for better accuracy",
+    "Week-to-week MAPE is high (59%) due to individual title variance; monthly aggregation is more reliable"
+  ]
+}

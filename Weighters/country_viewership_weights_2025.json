@@ -1,0 +1,228 @@
+{
+  "_metadata": {
+    "version": "1.0",
+    "created": "2026-01-09",
+    "purpose": "Country weighting percentages for distributing global views data",
+    "methodology": "Synthesized from: market revenue share, subscriber base, streaming penetration, Simon-Kucher 2024 Global Streaming Study",
+    "total_weight": 100.0,
+    "confidence_levels": {
+      "high": "Multiple corroborating sources",
+      "medium": "Derived from regional data + platform presence",
+      "low": "Extrapolated from limited data"
+    },
+    "usage": "weights[country_code].weight_percent to distribute global views"
+  },
+
+  "weights": {
+    "US": {
+      "country_name": "United States",
+      "region": "North America",
+      "weight_percent": 37.0,
+      "confidence": "high",
+      "sources": ["Statista market revenue $47.89B (2025)", "GrandView NA 31-40% share", "Nielsen streaming data"],
+      "notes": "Largest single market. 51% paid subscription rate (Simon-Kucher). 20+ streaming services."
+    },
+    "CN": {
+      "country_name": "China",
+      "region": "Asia-Pacific",
+      "weight_percent": 12.5,
+      "confidence": "high",
+      "sources": ["Tencent Video 117M subs", "iQIYI 101.1M subs", "Simon-Kucher study"],
+      "notes": "Dominated by local platforms. Only 17% paid subscription rate. 218M+ local platform subscribers."
+    },
+    "IN": {
+      "country_name": "India",
+      "region": "Asia-Pacific",
+      "weight_percent": 8.0,
+      "confidence": "medium",
+      "sources": ["Hotstar 35.9M subs", "SonyLIV 33.3M subs", "JioCinema 10M subs", "Zee5 6.5M subs"],
+      "notes": "Fast-growing market. Mix of global (Netflix, Prime) and local platforms. High mobile streaming."
+    },
+    "GB": {
+      "country_name": "United Kingdom",
+      "region": "Europe",
+      "weight_percent": 6.5,
+      "confidence": "high",
+      "sources": ["BARB UK data", "Simon-Kucher study", "Uswitch statistics"],
+      "notes": "Mature market. 53% paid subscription rate. Strong BBC iPlayer presence. 17 major services."
+    },
+    "BR": {
+      "country_name": "Brazil",
+      "region": "Latin America",
+      "weight_percent": 5.0,
+      "confidence": "medium",
+      "sources": ["Globoplay 8M subs", "Simon-Kucher study (55% paid rate)"],
+      "notes": "Largest LATAM market. Strong local platform (Globoplay). 14 major streaming services."
+    },
+    "DE": {
+      "country_name": "Germany",
+      "region": "Europe",
+      "weight_percent": 4.5,
+      "confidence": "medium",
+      "sources": ["Simon-Kucher study (60% paid rate)", "RTL Plus 6.8M subs"],
+      "notes": "Largest European market by population. High infrastructure quality."
+    },
+    "JP": {
+      "country_name": "Japan",
+      "region": "Asia-Pacific",
+      "weight_percent": 4.0,
+      "confidence": "medium",
+      "sources": ["Simon-Kucher study", "TVer dominance"],
+      "notes": "32% paid, 48% free streaming. Strong local platforms (TVer). Unique anime/content preferences."
+    },
+    "FR": {
+      "country_name": "France",
+      "region": "Europe",
+      "weight_percent": 3.5,
+      "confidence": "medium",
+      "sources": ["Canal+ dominance", "19 streaming services"],
+      "notes": "Strong local player (Canal+). Regulatory protections for French content."
+    },
+    "CA": {
+      "country_name": "Canada",
+      "region": "North America",
+      "weight_percent": 3.5,
+      "confidence": "medium",
+      "sources": ["Similar penetration to US", "Amazon Prime leads"],
+      "notes": "High streaming penetration. Often follows US trends."
+    },
+    "MX": {
+      "country_name": "Mexico",
+      "region": "Latin America",
+      "weight_percent": 3.0,
+      "confidence": "medium",
+      "sources": ["Simon-Kucher study (53% paid rate)", "Vix presence"],
+      "notes": "Second largest LATAM market. Growing rapidly."
+    },
+    "AU": {
+      "country_name": "Australia",
+      "region": "Oceania",
+      "weight_percent": 2.5,
+      "confidence": "medium",
+      "sources": ["Simon-Kucher study (62% paid rate)", "Statista Oceania surge"],
+      "notes": "High paid subscription rate. Strong Stan local platform."
+    },
+    "ES": {
+      "country_name": "Spain",
+      "region": "Europe",
+      "weight_percent": 2.0,
+      "confidence": "medium",
+      "sources": ["Simon-Kucher study (57% paid rate)"],
+      "notes": "Growing market with DAZN sports dominance."
+    },
+    "IT": {
+      "country_name": "Italy",
+      "region": "Europe",
+      "weight_percent": 2.0,
+      "confidence": "medium",
+      "sources": ["RaiPlay local platform", "Amazon Prime presence"],
+      "notes": "Strong local public broadcaster. Growing streaming adoption."
+    },
+    "KR": {
+      "country_name": "South Korea",
+      "region": "Asia-Pacific",
+      "weight_percent": 1.8,
+      "confidence": "medium",
+      "sources": ["Coupang Play local dominance", "Netflix K-content"],
+      "notes": "K-content production hub. Strong local platforms."
+    },
+    "NL": {
+      "country_name": "Netherlands",
+      "region": "Europe",
+      "weight_percent": 1.0,
+      "confidence": "medium",
+      "sources": ["Simon-Kucher study (42% paid rate)", "Videoland local"],
+      "notes": "Lower paid rate but high internet penetration."
+    },
+    "SE": {
+      "country_name": "Sweden",
+      "region": "Europe",
+      "weight_percent": 0.7,
+      "confidence": "high",
+      "sources": ["Simon-Kucher study (68% paid rate)"],
+      "notes": "Highest paid subscription rate globally. Small but valuable market."
+    },
+    "SG": {
+      "country_name": "Singapore",
+      "region": "Asia-Pacific",
+      "weight_percent": 0.5,
+      "confidence": "medium",
+      "sources": ["Simon-Kucher study (43% paid rate)"],
+      "notes": "Small but high-value market. Regional hub for SEA content."
+    },
+    "ROW": {
+      "country_name": "Rest of World",
+      "region": "Mixed",
+      "weight_percent": 2.0,
+      "confidence": "low",
+      "sources": ["Aggregated from remaining markets"],
+      "notes": "Includes: Africa (high growth surge), Middle East (Shahid 5M), SEA, Eastern Europe, LATAM remainder"
+    }
+  },
+
+  "regional_aggregates": {
+    "North_America": {
+      "weight_percent": 40.5,
+      "countries": ["US", "CA"],
+      "notes": "Dominated by US market"
+    },
+    "Europe": {
+      "weight_percent": 20.2,
+      "countries": ["GB", "DE", "FR", "ES", "IT", "NL", "SE"],
+      "notes": "Fragmented by language/regulation"
+    },
+    "Asia_Pacific": {
+      "weight_percent": 26.8,
+      "countries": ["CN", "IN", "JP", "KR", "SG"],
+      "notes": "High growth, local platforms dominate"
+    },
+    "Latin_America": {
+      "weight_percent": 8.0,
+      "countries": ["BR", "MX"],
+      "notes": "Fast growing with local+global mix"
+    },
+    "Rest_of_World": {
+      "weight_percent": 4.5,
+      "countries": ["AU", "ROW"],
+      "notes": "Oceania + Africa + Middle East"
+    }
+  },
+
+  "platform_adjustments": {
+    "_description": "Optional multipliers when distributing platform-specific global views",
+    "Netflix": {
+      "US": 1.1,
+      "IN": 0.9,
+      "CN": 0.0,
+      "notes": "Netflix not available in China"
+    },
+    "Amazon_Prime": {
+      "US": 0.95,
+      "IN": 1.3,
+      "CN": 0.0,
+      "notes": "Strong in India"
+    },
+    "Disney_Plus": {
+      "US": 1.2,
+      "IN": 1.4,
+      "CN": 0.0,
+      "notes": "Hotstar integration in India"
+    },
+    "Tencent_Video": {
+      "CN": 5.0,
+      "default": 0.0,
+      "notes": "China-only platform"
+    },
+    "iQIYI": {
+      "CN": 5.0,
+      "default": 0.0,
+      "notes": "China-only platform"
+    }
+  },
+
+  "usage_example": {
+    "scenario": "Distribute 1,000,000 global views across countries",
+    "code": "views_us = global_views * (weights['US']['weight_percent'] / 100)  # = 370,000",
+    "formula": "country_views = global_views * (weight_percent / 100) * platform_adjustment.get(platform, 1.0)"
+  }
+}

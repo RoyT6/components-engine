@@ -1,0 +1,1404 @@
+{
+  "_metadata": {
+    "name": "WEATHER_STREAMING_REFERENCE",
+    "version": "1.00",
+    "description": "Master reference table correlating weather patterns with streaming viewing behavior across 22 countries",
+    "schema_compliance": "SCHEMA_V25.00",
+    "algo_integration": "ALGO 95.2/95.4",
+    "created_date": "2026-01-20",
+    "data_sources": [
+      "Meteostat API (real-time weather)",
+      "Global Weather History API (historical)",
+      "nScreenMedia seasonal research",
+      "Nielsen TV viewing metrics",
+      "Samsung/Comcast holiday viewing data",
+      "PMC Netherlands weather-TV study",
+      "MNTN Research CTV summer trends",
+      "Statista regional streaming data",
+      "PlumResearch Latin America streaming",
+      "OzTAM Australian viewing metrics"
+    ],
+    "api_keys": {
+      "meteostat_rapidapi": "2e5f1ffd8dmsh65f83d24ed46b1cp18bd77jsn16c55b9c022f",
+      "weather_history_rapidapi": "2e5f1ffd8dmsh65f83d24ed46b1cp18bd77jsn16c55b9c022f"
+    },
+    "notes": [
+      "Weather modifiers are multiplicative factors applied to baseline views",
+      "Temperature ranges are in Celsius",
+      "Precipitation measured in mm",
+      "All 22 countries from SCHEMA_V25.00 included",
+      "Hemisphere inversions handled per country"
+    ]
+  },
+  "_weather_modifier_formula": {
+    "description": "Formula for calculating weather-adjusted views",
+    "formula": "adjusted_views = base_views * weather_modifier * seasonal_modifier * content_boost",
+    "variables": {
+      "base_views": "ML-predicted views from ALGO 95.2",
+      "weather_modifier": "From weather_patterns[condition].viewing_modifier",
+      "seasonal_modifier": "From seasonal_patterns[season].modifier",
+      "content_boost": "From preferred_content_by_weather if content matches"
+    }
+  },
+  "_global_weather_patterns": {
+    "description": "Universal weather-to-viewing correlations applicable across all markets",
+    "source": "PMC Netherlands 1996-2005 study, Nielsen, Samsung",
+    "patterns": {
+      "cold_temperature": {
+        "threshold_celsius": 5,
+        "effect": "increase",
+        "viewing_modifier": 1.08,
+        "notes": "Colder days drive 8% more viewing on average"
+      },
+      "hot_temperature": {
+        "threshold_celsius": 30,
+        "effect": "decrease",
+        "viewing_modifier": 0.92,
+        "notes": "Hot weather reduces indoor viewing by 8%"
+      },
+      "precipitation_rain": {
+        "threshold_mm": 5,
+        "effect": "increase",
+        "viewing_modifier": 1.12,
+        "notes": "Rainy days increase viewing, especially mobile streaming"
+      },
+      "precipitation_snow": {
+        "threshold_mm": 10,
+        "effect": "strong_increase",
+        "viewing_modifier": 1.31,
+        "notes": "Blizzards can increase streaming by 31% (Chicago study)"
+      },
+      "overcast_cloudy": {
+        "cloud_cover_pct": 70,
+        "effect": "increase",
+        "viewing_modifier": 1.06,
+        "notes": "Cloudy days correlate with higher TV consumption"
+      },
+      "sunny_clear": {
+        "effect": "decrease",
+        "viewing_modifier": 0.94,
+        "notes": "Clear sunny days reduce indoor viewing by 6%"
+      },
+      "windy": {
+        "threshold_kmh": 30,
+        "effect": "slight_increase",
+        "viewing_modifier": 1.04,
+        "notes": "Strong winds keep people indoors"
+      },
+      "extreme_weather": {
+        "types": ["hurricane", "typhoon", "tornado_warning", "flood_alert"],
+        "effect": "strong_increase",
+        "viewing_modifier": 1.40,
+        "notes": "Extreme weather events drive significant viewing spikes"
+      }
+    }
+  },
+  "countries": {
+    "us": {
+      "iso_code": "US",
+      "name": "United States",
+      "region": "north_america",
+      "hemisphere": "northern",
+      "timezone_range": "UTC-10 to UTC-5",
+      "climate_zones": ["tropical", "arid", "temperate", "continental"],
+      "market_data": {
+        "revenue_billion_usd": 47.89,
+        "market_share_pct": 37,
+        "streaming_penetration_pct": 85,
+        "avg_daily_viewing_hours": 4.2,
+        "top_platforms": ["Netflix", "Amazon Prime", "Disney+", "Hulu", "Max"]
+      },
+      "weather_patterns": {
+        "winter_storm": {
+          "months": [12, 1, 2, 3],
+          "viewing_modifier": 1.31,
+          "primary_regions": ["Northeast", "Midwest", "Mountain West"],
+          "device_preference": "smart_tv",
+          "notes": "Major blizzards create 31% viewing spike"
+        },
+        "summer_heat": {
+          "months": [6, 7, 8],
+          "viewing_modifier": 0.82,
+          "session_length_modifier": 0.82,
+          "notes": "Summer viewing sessions drop 18% vs winter"
+        },
+        "hurricane_season": {
+          "months": [6, 7, 8, 9, 10, 11],
+          "viewing_modifier": 1.35,
+          "affected_regions": ["Florida", "Gulf Coast", "East Coast"],
+          "notes": "Hurricane warnings drive significant streaming spikes"
+        },
+        "rainy_day": {
+          "viewing_modifier": 1.12,
+          "device_preference": "mobile",
+          "notes": "Rainstorms increase mobile streaming"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.19, "reason": "Holiday viewing peak +19%"},
+        "spring": {"modifier": 0.95, "reason": "Outdoor activities resume"},
+        "summer": {"modifier": 0.85, "reason": "Vacation season, outdoor focus"},
+        "fall": {"modifier": 1.05, "reason": "New season premieres, school starts"}
+      },
+      "holiday_viewing": {
+        "thanksgiving_week": {"modifier": 1.11, "source": "Samsung"},
+        "christmas_week": {"modifier": 1.19, "source": "Samsung"},
+        "new_years": {"modifier": 1.08},
+        "july_4th": {"modifier": 0.90, "notes": "Outdoor celebrations"}
+      },
+      "preferred_content_by_weather": {
+        "snow_storm": ["drama", "thriller", "holiday_movies", "binge_series"],
+        "rainy": ["comfort_shows", "comedy", "documentaries"],
+        "sunny_hot": ["light_comedy", "reality_tv", "short_form"],
+        "hurricane": ["news", "disaster_movies", "family_movies"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "severe_winter": 5.5,
+        "mild_winter": 4.5,
+        "rainy": 4.8,
+        "sunny_summer": 3.2,
+        "hurricane_lockdown": 6.0
+      }
+    },
+    "cn": {
+      "iso_code": "CN",
+      "name": "China",
+      "region": "asia_pacific",
+      "hemisphere": "northern",
+      "timezone": "UTC+8",
+      "climate_zones": ["tropical", "subtropical", "temperate", "continental", "highland"],
+      "market_data": {
+        "streaming_platforms": ["iQIYI", "Youku", "Tencent Video", "Bilibili", "Mango TV"],
+        "market_size_billion_usd": 18.5,
+        "avg_daily_viewing_hours": 3.8,
+        "streaming_penetration_pct": 72
+      },
+      "weather_patterns": {
+        "monsoon_season": {
+          "months": [5, 6, 7, 8, 9],
+          "viewing_modifier": 1.18,
+          "primary_regions": ["South China", "Yangtze River Delta", "Pearl River Delta"],
+          "notes": "Heavy monsoon rains drive indoor entertainment; 2020 Meiyu caused catastrophic flooding"
+        },
+        "winter_cold": {
+          "months": [12, 1, 2],
+          "viewing_modifier": 1.15,
+          "primary_regions": ["Northern China", "Northeast"],
+          "notes": "Severe cold in northern regions increases home viewing"
+        },
+        "spring_festival": {
+          "months": [1, 2],
+          "viewing_modifier": 1.35,
+          "notes": "Chinese New Year creates massive viewing spike"
+        },
+        "summer_typhoon": {
+          "months": [7, 8, 9, 10],
+          "viewing_modifier": 1.25,
+          "affected_regions": ["Guangdong", "Fujian", "Zhejiang", "Taiwan"],
+          "notes": "Typhoon warnings drive indoor streaming"
+        },
+        "air_pollution": {
+          "aqi_threshold": 150,
+          "viewing_modifier": 1.10,
+          "notes": "High AQI days increase indoor entertainment"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.15, "reason": "Cold weather, holiday period"},
+        "spring": {"modifier": 1.35, "reason": "Spring Festival peak"},
+        "summer": {"modifier": 0.95, "reason": "Vacation but monsoon increases viewing"},
+        "fall": {"modifier": 1.02, "reason": "Golden Week holiday boost"}
+      },
+      "preferred_content_by_weather": {
+        "monsoon_rain": ["drama", "romance", "historical_drama", "anime"],
+        "cold_winter": ["variety_shows", "historical_drama", "action"],
+        "typhoon": ["news", "family_entertainment", "short_video"],
+        "smog_day": ["comedy", "variety", "reality_shows"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "heavy_rain": 4.5,
+        "cold_winter": 4.2,
+        "typhoon_warning": 5.0,
+        "spring_festival": 6.0,
+        "clear_summer": 3.0
+      }
+    },
+    "in": {
+      "iso_code": "IN",
+      "name": "India",
+      "region": "asia_pacific",
+      "hemisphere": "northern",
+      "timezone": "UTC+5:30",
+      "climate_zones": ["tropical", "subtropical", "arid", "alpine"],
+      "market_data": {
+        "streaming_platforms": ["Disney+ Hotstar", "Netflix", "Amazon Prime", "Jio Cinema", "Zee5", "SonyLIV"],
+        "avg_daily_viewing_hours": 3.2,
+        "streaming_growth_rate_pct": 24,
+        "mobile_streaming_share_pct": 78
+      },
+      "weather_patterns": {
+        "monsoon_season": {
+          "months": [6, 7, 8, 9],
+          "viewing_modifier": 1.22,
+          "notes": "Southwest monsoon brings heavy rains; major indoor entertainment driver"
+        },
+        "summer_heat": {
+          "months": [4, 5, 6],
+          "viewing_modifier": 1.08,
+          "notes": "Extreme heat (40C+) keeps people indoors with AC and streaming"
+        },
+        "winter_mild": {
+          "months": [11, 12, 1, 2],
+          "viewing_modifier": 1.05,
+          "notes": "Mild winter; cricket season affects viewing"
+        },
+        "festival_season": {
+          "months": [10, 11],
+          "viewing_modifier": 1.28,
+          "notes": "Diwali season creates major streaming spike"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.05, "reason": "Pleasant weather but outdoor activities"},
+        "summer": {"modifier": 1.08, "reason": "Heat drives indoor AC viewing"},
+        "monsoon": {"modifier": 1.22, "reason": "Rains keep people indoors"},
+        "post_monsoon": {"modifier": 1.15, "reason": "Festival season"}
+      },
+      "preferred_content_by_weather": {
+        "monsoon": ["bollywood", "drama", "cricket", "family_entertainment"],
+        "extreme_heat": ["comedy", "short_form", "mobile_optimized"],
+        "festival_season": ["mythological", "family_movies", "new_releases"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "monsoon_heavy": 4.2,
+        "extreme_heat": 3.8,
+        "pleasant_winter": 3.0,
+        "festival_period": 4.5
+      }
+    },
+    "gb": {
+      "iso_code": "GB",
+      "name": "United Kingdom",
+      "region": "europe",
+      "hemisphere": "northern",
+      "timezone": "UTC+0/UTC+1",
+      "climate_zones": ["temperate_maritime"],
+      "market_data": {
+        "allocation_weight_pct": 6.5,
+        "streaming_penetration_pct": 82,
+        "avg_daily_viewing_hours": 4.1,
+        "top_platforms": ["Netflix", "Amazon Prime", "Disney+", "BBC iPlayer", "ITVX", "Sky"]
+      },
+      "weather_patterns": {
+        "typical_overcast": {
+          "months": [1, 2, 3, 10, 11, 12],
+          "viewing_modifier": 1.10,
+          "notes": "Frequent cloud cover and drizzle drive consistent indoor viewing"
+        },
+        "winter_cold_rain": {
+          "months": [11, 12, 1, 2],
+          "viewing_modifier": 1.15,
+          "notes": "Cold, wet winters increase home entertainment"
+        },
+        "summer_mild": {
+          "months": [6, 7, 8],
+          "viewing_modifier": 0.92,
+          "notes": "Mild summers with longer daylight reduce evening viewing"
+        },
+        "autumn_storms": {
+          "months": [9, 10, 11],
+          "viewing_modifier": 1.12,
+          "notes": "Atlantic storms increase indoor viewing"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.15, "reason": "Cold, dark evenings"},
+        "spring": {"modifier": 0.98, "reason": "Improving weather"},
+        "summer": {"modifier": 0.88, "reason": "Long daylight hours, outdoor activities"},
+        "autumn": {"modifier": 1.08, "reason": "New TV season, darkening evenings"}
+      },
+      "holiday_viewing": {
+        "christmas_week": {"modifier": 1.22, "notes": "Major viewing period"},
+        "boxing_day": {"modifier": 1.25, "notes": "Traditional TV viewing day"},
+        "new_years": {"modifier": 1.10}
+      },
+      "preferred_content_by_weather": {
+        "rainy_overcast": ["british_drama", "crime", "period_drama", "documentaries"],
+        "cold_winter": ["cozy_drama", "comedy", "christmas_specials"],
+        "sunny_rare": ["light_entertainment", "sports"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "typical_grey": 4.5,
+        "cold_rainy": 5.0,
+        "rare_sunny": 3.2,
+        "christmas_period": 5.5
+      }
+    },
+    "br": {
+      "iso_code": "BR",
+      "name": "Brazil",
+      "region": "latin_america",
+      "hemisphere": "southern",
+      "timezone_range": "UTC-5 to UTC-3",
+      "climate_zones": ["tropical", "equatorial", "subtropical", "semi_arid"],
+      "market_data": {
+        "netflix_viewers_million": 63,
+        "netflix_hours_viewed_billion": 2.8,
+        "top_platforms": ["Netflix", "Globoplay", "Amazon Prime", "Disney+", "HBO Max"],
+        "avg_daily_viewing_hours": 3.5
+      },
+      "weather_patterns": {
+        "rainy_season": {
+          "months": [10, 11, 12, 1, 2, 3],
+          "viewing_modifier": 1.15,
+          "notes": "Wet season varies by region; drives indoor entertainment"
+        },
+        "winter_south": {
+          "months": [6, 7, 8],
+          "viewing_modifier": 1.12,
+          "regions": ["South", "Southeast"],
+          "notes": "Cold winter in southern regions increases viewing"
+        },
+        "summer_heat": {
+          "months": [12, 1, 2],
+          "viewing_modifier": 0.90,
+          "notes": "Beach culture and outdoor activities reduce viewing"
+        },
+        "carnival_season": {
+          "months": [2, 3],
+          "viewing_modifier": 0.85,
+          "notes": "Carnival period reduces home viewing"
+        }
+      },
+      "seasonal_patterns": {
+        "summer_dec_feb": {"modifier": 0.88, "reason": "Beach season, outdoor focus"},
+        "autumn_mar_may": {"modifier": 1.02, "reason": "Moderate weather"},
+        "winter_jun_aug": {"modifier": 1.10, "reason": "Cooler weather in south"},
+        "spring_sep_nov": {"modifier": 0.98, "reason": "Warming weather"}
+      },
+      "preferred_content_by_weather": {
+        "rainy_season": ["telenovela", "drama", "reality_shows", "movies"],
+        "cold_winter_south": ["thriller", "crime", "international_drama"],
+        "hot_summer": ["comedy", "light_entertainment", "music_content"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "rainy_day": 4.2,
+        "cold_southern_winter": 4.0,
+        "hot_beach_weather": 2.8,
+        "carnival_week": 2.0
+      }
+    },
+    "de": {
+      "iso_code": "DE",
+      "name": "Germany",
+      "region": "europe",
+      "hemisphere": "northern",
+      "timezone": "UTC+1/UTC+2",
+      "climate_zones": ["temperate_continental", "temperate_oceanic"],
+      "market_data": {
+        "netflix_ad_tier_growth_pct": 44,
+        "period": "Nov 2024 - Apr 2025",
+        "top_platforms": ["Netflix", "Amazon Prime", "Disney+", "WOW", "RTL+", "Joyn"],
+        "avg_daily_viewing_hours": 3.8
+      },
+      "weather_patterns": {
+        "winter_cold": {
+          "months": [12, 1, 2],
+          "viewing_modifier": 1.18,
+          "notes": "Cold Central European winters drive significant viewing increase"
+        },
+        "grey_autumn": {
+          "months": [10, 11],
+          "viewing_modifier": 1.12,
+          "notes": "Overcast autumn days increase home entertainment"
+        },
+        "summer_heatwave": {
+          "months": [6, 7, 8],
+          "viewing_modifier": 0.88,
+          "notes": "Heatwaves rare but reduce viewing; Germans favor outdoor activities"
+        },
+        "rainy_periods": {
+          "viewing_modifier": 1.10,
+          "notes": "Regular rain throughout year boosts viewing"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.18, "reason": "Dark, cold winters"},
+        "spring": {"modifier": 0.95, "reason": "Outdoor activities resume"},
+        "summer": {"modifier": 0.85, "reason": "Vacation season, outdoor focus"},
+        "autumn": {"modifier": 1.08, "reason": "Darkening evenings"}
+      },
+      "preferred_content_by_weather": {
+        "cold_winter": ["crime", "thriller", "german_drama", "documentaries"],
+        "rainy": ["drama", "international_series", "true_crime"],
+        "summer": ["comedy", "light_entertainment", "sports"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "cold_winter": 4.5,
+        "grey_autumn": 4.2,
+        "rainy": 4.0,
+        "sunny_summer": 2.8
+      }
+    },
+    "jp": {
+      "iso_code": "JP",
+      "name": "Japan",
+      "region": "asia_pacific",
+      "hemisphere": "northern",
+      "timezone": "UTC+9",
+      "climate_zones": ["subtropical", "temperate", "continental"],
+      "market_data": {
+        "top_platforms": ["Netflix", "Amazon Prime", "U-NEXT", "Hulu Japan", "Disney+", "ABEMA"],
+        "anime_completion_rate_pct": 90,
+        "avg_daily_viewing_hours": 3.2
+      },
+      "weather_patterns": {
+        "tsuyu_rainy_season": {
+          "months": [6, 7],
+          "viewing_modifier": 1.20,
+          "notes": "Tsuyu (plum rain) season drives significant indoor viewing"
+        },
+        "typhoon_season": {
+          "months": [8, 9, 10],
+          "viewing_modifier": 1.25,
+          "notes": "Typhoon warnings create viewing spikes"
+        },
+        "winter_cold": {
+          "months": [12, 1, 2],
+          "viewing_modifier": 1.12,
+          "notes": "Cold winters increase home entertainment"
+        },
+        "summer_humid": {
+          "months": [7, 8],
+          "viewing_modifier": 1.05,
+          "notes": "Humid heat keeps people in AC; Obon holiday viewing"
+        },
+        "golden_week": {
+          "months": [4, 5],
+          "viewing_modifier": 0.90,
+          "notes": "Major holiday period with travel"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.12, "reason": "Cold weather, year-end holidays"},
+        "spring": {"modifier": 0.95, "reason": "Cherry blossom season, outdoor activities"},
+        "summer": {"modifier": 1.08, "reason": "Rainy season and heat keep people indoors"},
+        "autumn": {"modifier": 1.05, "reason": "Typhoon season"}
+      },
+      "preferred_content_by_weather": {
+        "rainy_tsuyu": ["anime", "drama", "variety_shows"],
+        "typhoon": ["news", "anime", "family_content"],
+        "cold_winter": ["drama", "anime", "year_end_specials"],
+        "humid_summer": ["anime", "horror", "light_entertainment"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "tsuyu_rain": 4.0,
+        "typhoon_day": 4.5,
+        "cold_winter": 3.8,
+        "golden_week": 2.5
+      }
+    },
+    "fr": {
+      "iso_code": "FR",
+      "name": "France",
+      "region": "europe",
+      "hemisphere": "northern",
+      "timezone": "UTC+1/UTC+2",
+      "climate_zones": ["oceanic", "mediterranean", "continental"],
+      "market_data": {
+        "top_platforms": ["Netflix", "Amazon Prime", "Disney+", "Canal+", "TF1+", "France.tv"],
+        "avg_daily_viewing_hours": 3.6
+      },
+      "weather_patterns": {
+        "winter_cold": {
+          "months": [12, 1, 2],
+          "viewing_modifier": 1.15,
+          "notes": "Cold winters drive indoor viewing"
+        },
+        "autumn_rain": {
+          "months": [10, 11],
+          "viewing_modifier": 1.10,
+          "notes": "Rainy autumn increases home entertainment"
+        },
+        "summer_vacation": {
+          "months": [7, 8],
+          "viewing_modifier": 0.80,
+          "notes": "August vacation exodus significantly reduces viewing"
+        },
+        "mediterranean_summer": {
+          "regions": ["South"],
+          "months": [6, 7, 8],
+          "viewing_modifier": 0.85,
+          "notes": "Beach culture reduces viewing in southern regions"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.15, "reason": "Cold, dark evenings"},
+        "spring": {"modifier": 0.98, "reason": "Improving weather"},
+        "summer": {"modifier": 0.78, "reason": "Major vacation culture"},
+        "autumn": {"modifier": 1.08, "reason": "Return from vacation, new content"}
+      },
+      "preferred_content_by_weather": {
+        "cold_winter": ["french_drama", "crime", "comedy", "documentaries"],
+        "rainy": ["drama", "thriller", "arthouse"],
+        "summer": ["light_comedy", "reality_tv"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "cold_winter": 4.2,
+        "rainy_autumn": 4.0,
+        "august_vacation": 2.2,
+        "mild_spring": 3.2
+      }
+    },
+    "ca": {
+      "iso_code": "CA",
+      "name": "Canada",
+      "region": "north_america",
+      "hemisphere": "northern",
+      "timezone_range": "UTC-8 to UTC-3:30",
+      "climate_zones": ["continental", "subarctic", "temperate_oceanic"],
+      "market_data": {
+        "top_platforms": ["Netflix", "Amazon Prime", "Disney+", "Crave", "Apple TV+"],
+        "avg_daily_viewing_hours": 4.0,
+        "streaming_penetration_pct": 78
+      },
+      "weather_patterns": {
+        "severe_winter": {
+          "months": [12, 1, 2, 3],
+          "viewing_modifier": 1.28,
+          "notes": "Harsh Canadian winters drive significant indoor viewing"
+        },
+        "winter_storms": {
+          "viewing_modifier": 1.35,
+          "notes": "Blizzards and ice storms create major viewing spikes"
+        },
+        "summer_short": {
+          "months": [6, 7, 8],
+          "viewing_modifier": 0.85,
+          "notes": "Short summer maximizes outdoor time"
+        },
+        "autumn_cold": {
+          "months": [10, 11],
+          "viewing_modifier": 1.10,
+          "notes": "Early cold drives viewing increase"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.25, "reason": "Severe cold, long indoor periods"},
+        "spring": {"modifier": 0.95, "reason": "Thaw and outdoor emergence"},
+        "summer": {"modifier": 0.82, "reason": "Maximize short warm season"},
+        "autumn": {"modifier": 1.08, "reason": "Early cold onset"}
+      },
+      "preferred_content_by_weather": {
+        "severe_winter": ["drama", "hockey", "thriller", "binge_series"],
+        "blizzard": ["movies", "comfort_shows", "family_content"],
+        "summer": ["sports", "outdoor_reality", "light_entertainment"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "severe_winter": 5.2,
+        "blizzard_day": 6.0,
+        "summer": 3.0,
+        "autumn": 4.2
+      }
+    },
+    "mx": {
+      "iso_code": "MX",
+      "name": "Mexico",
+      "region": "latin_america",
+      "hemisphere": "northern",
+      "timezone_range": "UTC-8 to UTC-5",
+      "climate_zones": ["tropical", "arid", "temperate"],
+      "market_data": {
+        "netflix_viewers_million": 50,
+        "netflix_hours_viewed_billion": 2.1,
+        "top_platforms": ["Netflix", "Amazon Prime", "Disney+", "Vix", "Claro Video", "HBO Max"],
+        "avg_daily_viewing_hours": 3.4
+      },
+      "weather_patterns": {
+        "rainy_season": {
+          "months": [6, 7, 8, 9, 10],
+          "viewing_modifier": 1.15,
+          "notes": "Summer rainy season drives indoor entertainment"
+        },
+        "hurricane_season": {
+          "months": [6, 7, 8, 9, 10, 11],
+          "viewing_modifier": 1.30,
+          "affected_regions": ["Yucatan", "Gulf Coast", "Pacific Coast"],
+          "notes": "Hurricane warnings drive viewing spikes"
+        },
+        "dry_winter": {
+          "months": [11, 12, 1, 2, 3, 4, 5],
+          "viewing_modifier": 0.95,
+          "notes": "Dry season with pleasant outdoor weather"
+        },
+        "dia_de_muertos": {
+          "months": [10, 11],
+          "viewing_modifier": 1.12,
+          "notes": "Holiday period increases family viewing"
+        }
+      },
+      "seasonal_patterns": {
+        "winter_dry": {"modifier": 0.95, "reason": "Pleasant outdoor weather"},
+        "spring_hot": {"modifier": 0.98, "reason": "Hot but dry"},
+        "summer_wet": {"modifier": 1.12, "reason": "Rainy season drives indoor viewing"},
+        "autumn_hurricane": {"modifier": 1.08, "reason": "Hurricane season"}
+      },
+      "preferred_content_by_weather": {
+        "rainy_season": ["telenovela", "drama", "comedy", "movies"],
+        "hurricane": ["news", "family_entertainment", "movies"],
+        "dry_season": ["sports", "light_entertainment", "reality"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "rainy_afternoon": 4.2,
+        "hurricane_warning": 5.0,
+        "dry_pleasant": 3.0,
+        "holiday_period": 4.0
+      }
+    },
+    "au": {
+      "iso_code": "AU",
+      "name": "Australia",
+      "region": "oceania",
+      "hemisphere": "southern",
+      "timezone_range": "UTC+8 to UTC+11",
+      "climate_zones": ["tropical", "arid", "subtropical", "temperate"],
+      "market_data": {
+        "daily_viewing_hours": 2.45,
+        "daily_viewing_minutes": 147,
+        "netflix_market_share_pct": 8.5,
+        "top_platforms": ["Netflix", "Stan", "Binge", "Paramount+", "Disney+", "Amazon Prime"],
+        "surge_pct": 80
+      },
+      "weather_patterns": {
+        "winter_june_aug": {
+          "viewing_modifier": 1.15,
+          "notes": "Southern hemisphere winter; cold in south increases viewing"
+        },
+        "summer_dec_feb": {
+          "viewing_modifier": 0.85,
+          "notes": "Beach culture, outdoor focus; Christmas is summer"
+        },
+        "bushfire_season": {
+          "months": [11, 12, 1, 2],
+          "viewing_modifier": 1.20,
+          "notes": "Extreme heat and bushfire warnings keep people indoors"
+        },
+        "wet_season_north": {
+          "months": [11, 12, 1, 2, 3, 4],
+          "viewing_modifier": 1.18,
+          "regions": ["Northern Territory", "Queensland"],
+          "notes": "Tropical wet season drives indoor viewing"
+        }
+      },
+      "seasonal_patterns": {
+        "summer_dec_feb": {"modifier": 0.85, "reason": "Beach and outdoor season"},
+        "autumn_mar_may": {"modifier": 1.05, "reason": "Cooling weather"},
+        "winter_jun_aug": {"modifier": 1.15, "reason": "Cold weather, indoor focus"},
+        "spring_sep_nov": {"modifier": 0.95, "reason": "Improving weather"}
+      },
+      "preferred_content_by_weather": {
+        "winter": ["drama", "crime", "australian_content", "sports"],
+        "summer_heat": ["light_entertainment", "comedy", "reality"],
+        "bushfire_smoke": ["news", "documentaries", "family_content"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "cold_winter": 3.2,
+        "hot_summer": 2.0,
+        "rainy_day": 3.5,
+        "bushfire_warning": 3.8
+      }
+    },
+    "es": {
+      "iso_code": "ES",
+      "name": "Spain",
+      "region": "europe",
+      "hemisphere": "northern",
+      "timezone": "UTC+1/UTC+2",
+      "climate_zones": ["mediterranean", "oceanic", "semi_arid"],
+      "market_data": {
+        "top_platforms": ["Netflix", "Amazon Prime", "Disney+", "HBO Max", "Movistar+"],
+        "avg_daily_viewing_hours": 3.4
+      },
+      "weather_patterns": {
+        "winter_mild": {
+          "months": [12, 1, 2],
+          "viewing_modifier": 1.10,
+          "notes": "Mild Mediterranean winter still increases viewing"
+        },
+        "summer_hot": {
+          "months": [7, 8],
+          "viewing_modifier": 0.82,
+          "notes": "Hot summers, siesta culture, beach focus"
+        },
+        "autumn_rain": {
+          "months": [10, 11],
+          "viewing_modifier": 1.08,
+          "notes": "Autumn rains increase viewing"
+        },
+        "calima_dust": {
+          "viewing_modifier": 1.15,
+          "regions": ["Canary Islands", "South"],
+          "notes": "Saharan dust events keep people indoors"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.10, "reason": "Shorter days, cooler weather"},
+        "spring": {"modifier": 0.98, "reason": "Improving weather"},
+        "summer": {"modifier": 0.80, "reason": "Beach culture, late outdoor dining"},
+        "autumn": {"modifier": 1.05, "reason": "Return from vacation"}
+      },
+      "preferred_content_by_weather": {
+        "winter": ["spanish_drama", "crime", "comedy"],
+        "rainy": ["drama", "movies", "documentaries"],
+        "summer": ["light_entertainment", "reality", "sports"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "mild_winter": 4.0,
+        "hot_summer": 2.5,
+        "rainy_autumn": 3.8,
+        "dust_event": 4.2
+      }
+    },
+    "it": {
+      "iso_code": "IT",
+      "name": "Italy",
+      "region": "europe",
+      "hemisphere": "northern",
+      "timezone": "UTC+1/UTC+2",
+      "climate_zones": ["mediterranean", "alpine", "continental"],
+      "market_data": {
+        "top_platforms": ["Netflix", "Amazon Prime", "Disney+", "NOW TV", "RaiPlay"],
+        "avg_daily_viewing_hours": 3.5
+      },
+      "weather_patterns": {
+        "winter_north": {
+          "months": [12, 1, 2],
+          "viewing_modifier": 1.15,
+          "regions": ["North Italy", "Alps"],
+          "notes": "Cold northern winters drive indoor viewing"
+        },
+        "summer_hot": {
+          "months": [7, 8],
+          "viewing_modifier": 0.82,
+          "notes": "Hot summers, Ferragosto vacation exodus"
+        },
+        "autumn_rain": {
+          "months": [10, 11],
+          "viewing_modifier": 1.10,
+          "notes": "Autumn rains increase viewing"
+        },
+        "scirocco_wind": {
+          "viewing_modifier": 1.12,
+          "notes": "Hot African wind makes outdoor activities unpleasant"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.12, "reason": "Cold in north, cooler in south"},
+        "spring": {"modifier": 0.95, "reason": "Improving weather"},
+        "summer": {"modifier": 0.78, "reason": "Major vacation culture"},
+        "autumn": {"modifier": 1.08, "reason": "Return from vacation"}
+      },
+      "preferred_content_by_weather": {
+        "cold_winter": ["italian_drama", "crime", "comedy", "football"],
+        "rainy": ["drama", "movies", "documentaries"],
+        "summer": ["light_comedy", "reality", "sports"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "cold_northern_winter": 4.2,
+        "hot_summer": 2.5,
+        "august_vacation": 2.0,
+        "rainy_autumn": 4.0
+      }
+    },
+    "kr": {
+      "iso_code": "KR",
+      "name": "South Korea",
+      "region": "asia_pacific",
+      "hemisphere": "northern",
+      "timezone": "UTC+9",
+      "climate_zones": ["continental", "subtropical"],
+      "market_data": {
+        "top_platforms": ["Netflix", "Wavve", "Tving", "Coupang Play", "Disney+", "Watcha"],
+        "avg_daily_viewing_hours": 3.5,
+        "k_drama_global_impact": "high"
+      },
+      "weather_patterns": {
+        "jangma_monsoon": {
+          "months": [6, 7, 8],
+          "viewing_modifier": 1.22,
+          "notes": "Jangma (monsoon) creates significant indoor viewing"
+        },
+        "winter_cold": {
+          "months": [12, 1, 2],
+          "viewing_modifier": 1.18,
+          "notes": "Cold Siberian winters drive home entertainment"
+        },
+        "typhoon_season": {
+          "months": [8, 9, 10],
+          "viewing_modifier": 1.20,
+          "notes": "Typhoon warnings increase streaming"
+        },
+        "fine_dust": {
+          "aqi_threshold": 100,
+          "viewing_modifier": 1.12,
+          "months": [3, 4, 5],
+          "notes": "Yellow dust season keeps people indoors"
+        },
+        "chuseok": {
+          "months": [9, 10],
+          "viewing_modifier": 1.15,
+          "notes": "Major holiday increases family viewing"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.18, "reason": "Severe cold"},
+        "spring": {"modifier": 1.05, "reason": "Fine dust season"},
+        "summer": {"modifier": 1.15, "reason": "Monsoon season"},
+        "autumn": {"modifier": 1.02, "reason": "Pleasant but typhoons"}
+      },
+      "preferred_content_by_weather": {
+        "monsoon": ["k_drama", "variety_shows", "movies"],
+        "cold_winter": ["k_drama", "variety_shows", "romance"],
+        "fine_dust": ["indoor_content", "drama", "entertainment"],
+        "typhoon": ["news", "drama", "family_content"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "monsoon_rain": 4.5,
+        "cold_winter": 4.2,
+        "fine_dust_day": 4.0,
+        "typhoon_day": 5.0
+      }
+    },
+    "nl": {
+      "iso_code": "NL",
+      "name": "Netherlands",
+      "region": "europe",
+      "hemisphere": "northern",
+      "timezone": "UTC+1/UTC+2",
+      "climate_zones": ["temperate_oceanic"],
+      "market_data": {
+        "top_platforms": ["Netflix", "Videoland", "Disney+", "Amazon Prime", "NPO Start"],
+        "avg_daily_viewing_hours": 3.8,
+        "research_reference": "PMC Weather-TV Study 1996-2005"
+      },
+      "weather_patterns": {
+        "typical_grey": {
+          "months": [10, 11, 12, 1, 2, 3],
+          "viewing_modifier": 1.12,
+          "notes": "Frequent overcast increases TV viewing consistently"
+        },
+        "winter_cold": {
+          "months": [12, 1, 2],
+          "viewing_modifier": 1.15,
+          "notes": "Cold winters drive indoor entertainment"
+        },
+        "summer_mild": {
+          "months": [6, 7, 8],
+          "viewing_modifier": 0.90,
+          "notes": "Mild summers favor outdoor activities"
+        },
+        "rainy_windy": {
+          "viewing_modifier": 1.08,
+          "notes": "Regular rain and wind increase viewing"
+        },
+        "research_finding": {
+          "note": "Academic study confirmed colder, cloudier, windier days = more TV viewing",
+          "source": "PMC/NCBI"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.15, "reason": "Cold, dark, grey"},
+        "spring": {"modifier": 0.95, "reason": "Improving weather"},
+        "summer": {"modifier": 0.88, "reason": "Outdoor activities, cycling"},
+        "autumn": {"modifier": 1.08, "reason": "Darkening, cooling"}
+      },
+      "preferred_content_by_weather": {
+        "grey_rainy": ["drama", "crime", "dutch_content", "documentaries"],
+        "cold_winter": ["comfort_shows", "drama", "comedy"],
+        "summer": ["light_entertainment", "sports", "reality"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "grey_overcast": 4.2,
+        "cold_winter": 4.5,
+        "rainy_windy": 4.3,
+        "sunny_summer": 3.0
+      }
+    },
+    "se": {
+      "iso_code": "SE",
+      "name": "Sweden",
+      "region": "europe",
+      "hemisphere": "northern",
+      "timezone": "UTC+1/UTC+2",
+      "climate_zones": ["subarctic", "continental", "temperate_oceanic"],
+      "market_data": {
+        "streaming_penetration_pct": 78,
+        "svod_access_pct": 78,
+        "top_platforms": ["Netflix", "Viaplay", "Disney+", "Amazon Prime", "SVT Play"],
+        "avg_daily_viewing_hours": 4.2,
+        "nordic_leader": true
+      },
+      "weather_patterns": {
+        "polar_winter": {
+          "months": [11, 12, 1, 2],
+          "viewing_modifier": 1.30,
+          "notes": "Dark polar winters drive massive indoor viewing"
+        },
+        "short_summer": {
+          "months": [6, 7],
+          "viewing_modifier": 0.75,
+          "notes": "Midnight sun creates outdoor focus"
+        },
+        "autumn_dark": {
+          "months": [9, 10, 11],
+          "viewing_modifier": 1.20,
+          "notes": "Rapidly darkening days increase viewing"
+        },
+        "spring_light": {
+          "months": [3, 4, 5],
+          "viewing_modifier": 0.92,
+          "notes": "Increasing daylight reduces evening viewing"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.30, "reason": "Dark polar nights, extreme cold"},
+        "spring": {"modifier": 0.90, "reason": "Light returning, outdoor emergence"},
+        "summer": {"modifier": 0.72, "reason": "Midnight sun, outdoor maximum"},
+        "autumn": {"modifier": 1.18, "reason": "Darkening days"}
+      },
+      "preferred_content_by_weather": {
+        "dark_winter": ["nordic_noir", "crime", "drama", "documentaries"],
+        "cold_snow": ["cozy_drama", "crime", "family_content"],
+        "summer": ["light_entertainment", "sports", "outdoor_reality"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "polar_night": 5.5,
+        "winter_snow": 5.0,
+        "midnight_sun": 2.5,
+        "autumn_dark": 4.8
+      }
+    },
+    "sg": {
+      "iso_code": "SG",
+      "name": "Singapore",
+      "region": "asia_pacific",
+      "hemisphere": "equatorial",
+      "timezone": "UTC+8",
+      "climate_zones": ["tropical_rainforest"],
+      "market_data": {
+        "top_platforms": ["Netflix", "Disney+", "Amazon Prime", "meWATCH", "Viu"],
+        "avg_daily_viewing_hours": 3.0,
+        "streaming_penetration_pct": 72
+      },
+      "weather_patterns": {
+        "monsoon_northeast": {
+          "months": [11, 12, 1, 2],
+          "viewing_modifier": 1.15,
+          "notes": "Northeast monsoon brings heavy afternoon rain"
+        },
+        "monsoon_southwest": {
+          "months": [6, 7, 8],
+          "viewing_modifier": 1.12,
+          "notes": "Southwest monsoon brings lighter rain"
+        },
+        "inter_monsoon": {
+          "months": [3, 4, 5, 9, 10],
+          "viewing_modifier": 1.08,
+          "notes": "Transitional periods with thunderstorms"
+        },
+        "haze_season": {
+          "months": [8, 9, 10],
+          "viewing_modifier": 1.15,
+          "notes": "Transboundary haze keeps people indoors"
+        },
+        "year_round_heat": {
+          "viewing_modifier": 1.02,
+          "notes": "Consistent 30C+ heat favors AC indoor activities"
+        }
+      },
+      "seasonal_patterns": {
+        "ne_monsoon": {"modifier": 1.15, "reason": "Heavy afternoon rains"},
+        "sw_monsoon": {"modifier": 1.10, "reason": "Lighter rains"},
+        "inter_monsoon": {"modifier": 1.05, "reason": "Thunderstorms"},
+        "haze_period": {"modifier": 1.15, "reason": "Air quality concerns"}
+      },
+      "preferred_content_by_weather": {
+        "rainy_afternoon": ["drama", "k_drama", "movies", "anime"],
+        "haze": ["indoor_content", "drama", "variety"],
+        "hot_day": ["light_entertainment", "comedy", "short_form"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "monsoon_rain": 3.5,
+        "haze_day": 3.8,
+        "typical_hot": 3.0,
+        "public_holiday": 4.2
+      }
+    },
+    "hk": {
+      "iso_code": "HK",
+      "name": "Hong Kong",
+      "region": "asia_pacific",
+      "hemisphere": "northern",
+      "timezone": "UTC+8",
+      "climate_zones": ["subtropical"],
+      "market_data": {
+        "top_platforms": ["Netflix", "Disney+", "Amazon Prime", "myTV SUPER", "Viu", "ViuTV"],
+        "avg_daily_viewing_hours": 3.2
+      },
+      "weather_patterns": {
+        "typhoon_season": {
+          "months": [5, 6, 7, 8, 9, 10, 11],
+          "viewing_modifier": 1.30,
+          "notes": "Typhoon signals (T8+) create major viewing spikes; offices close"
+        },
+        "hot_humid_summer": {
+          "months": [6, 7, 8, 9],
+          "viewing_modifier": 1.05,
+          "notes": "Heat drives AC indoor activities"
+        },
+        "mild_winter": {
+          "months": [12, 1, 2],
+          "viewing_modifier": 1.08,
+          "notes": "Cool weather increases home viewing"
+        },
+        "rainy_season": {
+          "months": [4, 5, 6, 7, 8, 9],
+          "viewing_modifier": 1.12,
+          "notes": "Heavy rain periods increase viewing"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.08, "reason": "Cool, pleasant for staying in"},
+        "spring": {"modifier": 1.02, "reason": "Humid, some rain"},
+        "summer": {"modifier": 1.10, "reason": "Heat and typhoons"},
+        "autumn": {"modifier": 0.98, "reason": "Best outdoor weather"}
+      },
+      "preferred_content_by_weather": {
+        "typhoon": ["cantopop", "tvb_drama", "movies", "news"],
+        "hot_summer": ["drama", "variety", "movies"],
+        "mild_winter": ["drama", "crime", "documentaries"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "typhoon_t8": 6.0,
+        "hot_humid": 3.5,
+        "rainy": 3.8,
+        "cool_winter": 3.5
+      }
+    },
+    "ie": {
+      "iso_code": "IE",
+      "name": "Ireland",
+      "region": "europe",
+      "hemisphere": "northern",
+      "timezone": "UTC+0/UTC+1",
+      "climate_zones": ["temperate_oceanic"],
+      "market_data": {
+        "top_platforms": ["Netflix", "Amazon Prime", "Disney+", "NOW TV", "RTÉ Player"],
+        "avg_daily_viewing_hours": 4.0
+      },
+      "weather_patterns": {
+        "typical_rain": {
+          "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+          "viewing_modifier": 1.08,
+          "notes": "Frequent rain year-round drives consistent indoor viewing"
+        },
+        "winter_storms": {
+          "months": [11, 12, 1, 2],
+          "viewing_modifier": 1.18,
+          "notes": "Atlantic storms increase home entertainment"
+        },
+        "summer_mild": {
+          "months": [6, 7, 8],
+          "viewing_modifier": 0.92,
+          "notes": "Mild summers with longer days reduce viewing"
+        },
+        "grey_overcast": {
+          "viewing_modifier": 1.10,
+          "notes": "Frequent overcast drives TV consumption"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.18, "reason": "Dark, wet, stormy"},
+        "spring": {"modifier": 1.02, "reason": "Still rainy but improving"},
+        "summer": {"modifier": 0.90, "reason": "Longer days, less rain"},
+        "autumn": {"modifier": 1.10, "reason": "Darkening, wetter"}
+      },
+      "preferred_content_by_weather": {
+        "rainy": ["irish_drama", "crime", "comedy", "documentaries"],
+        "winter_storm": ["cozy_drama", "family_content", "movies"],
+        "summer": ["light_entertainment", "sports", "reality"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "typical_rainy": 4.2,
+        "winter_storm": 4.8,
+        "summer_mild": 3.2,
+        "grey_day": 4.0
+      }
+    },
+    "ru": {
+      "iso_code": "RU",
+      "name": "Russia",
+      "region": "europe_asia",
+      "hemisphere": "northern",
+      "timezone_range": "UTC+2 to UTC+12",
+      "climate_zones": ["subarctic", "continental", "semi_arid", "tundra"],
+      "market_data": {
+        "top_platforms": ["Kinopoisk HD", "Okko", "Wink", "ivi", "Premier", "START"],
+        "avg_daily_viewing_hours": 3.8
+      },
+      "weather_patterns": {
+        "severe_winter": {
+          "months": [11, 12, 1, 2, 3],
+          "viewing_modifier": 1.35,
+          "notes": "Severe Russian winters drive major indoor viewing"
+        },
+        "polar_regions": {
+          "viewing_modifier": 1.45,
+          "regions": ["Siberia", "Far East", "Arctic"],
+          "notes": "Extreme cold in polar regions maximizes indoor entertainment"
+        },
+        "short_summer": {
+          "months": [6, 7, 8],
+          "viewing_modifier": 0.80,
+          "notes": "Short summer maximizes outdoor activities"
+        },
+        "spring_thaw": {
+          "months": [4, 5],
+          "viewing_modifier": 0.92,
+          "notes": "Thaw and improving weather reduce viewing"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.35, "reason": "Extreme cold, long nights"},
+        "spring": {"modifier": 0.90, "reason": "Thaw, outdoor emergence"},
+        "summer": {"modifier": 0.78, "reason": "Short warm season"},
+        "autumn": {"modifier": 1.10, "reason": "Early cold onset"}
+      },
+      "preferred_content_by_weather": {
+        "severe_winter": ["russian_drama", "crime", "war_films", "historical"],
+        "cold_night": ["drama", "movies", "comedy"],
+        "summer": ["light_entertainment", "sports", "travel"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "severe_winter": 5.5,
+        "polar_night": 6.5,
+        "short_summer": 2.5,
+        "autumn_cold": 4.2
+      }
+    },
+    "tr": {
+      "iso_code": "TR",
+      "name": "Turkey",
+      "region": "europe_asia",
+      "hemisphere": "northern",
+      "timezone": "UTC+3",
+      "climate_zones": ["mediterranean", "continental", "semi_arid"],
+      "market_data": {
+        "top_platforms": ["Netflix", "BluTV", "Exxen", "Disney+", "Gain", "TOD"],
+        "avg_daily_viewing_hours": 4.0,
+        "turkish_drama_global_export": "high"
+      },
+      "weather_patterns": {
+        "winter_varied": {
+          "months": [12, 1, 2],
+          "viewing_modifier": 1.15,
+          "notes": "Cold continental winters in central/east, mild on coasts"
+        },
+        "summer_hot": {
+          "months": [7, 8],
+          "viewing_modifier": 0.88,
+          "notes": "Hot Mediterranean summers reduce viewing"
+        },
+        "rainy_autumn": {
+          "months": [10, 11],
+          "viewing_modifier": 1.10,
+          "notes": "Autumn rains increase home viewing"
+        },
+        "ramadan_period": {
+          "viewing_modifier": 1.25,
+          "notes": "Ramadan evenings create major TV viewing peak"
+        }
+      },
+      "seasonal_patterns": {
+        "winter": {"modifier": 1.15, "reason": "Cold in interior"},
+        "spring": {"modifier": 0.98, "reason": "Improving weather"},
+        "summer": {"modifier": 0.85, "reason": "Beach season, outdoor dining"},
+        "autumn": {"modifier": 1.08, "reason": "Cooling weather"}
+      },
+      "preferred_content_by_weather": {
+        "cold_winter": ["turkish_drama", "comedy", "historical"],
+        "rainy": ["drama", "movies", "variety"],
+        "ramadan": ["religious_content", "family_drama", "comedy"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "cold_winter": 4.5,
+        "hot_summer": 3.0,
+        "ramadan_evening": 5.0,
+        "rainy_day": 4.2
+      }
+    },
+    "row": {
+      "iso_code": "ROW",
+      "name": "Rest of World",
+      "region": "global",
+      "hemisphere": "mixed",
+      "allocation_weight_pct": 2,
+      "description": "Aggregate for markets outside primary 21 countries",
+      "market_data": {
+        "includes": "All countries not specifically listed",
+        "growth_regions": ["Africa (273% surge)", "Middle East", "Southeast Asia"],
+        "avg_daily_viewing_hours": 2.8
+      },
+      "weather_patterns": {
+        "tropical_rain": {
+          "viewing_modifier": 1.15,
+          "notes": "Tropical regions see increased viewing during monsoons"
+        },
+        "desert_heat": {
+          "viewing_modifier": 1.08,
+          "notes": "Extreme heat in desert regions drives AC indoor activities"
+        },
+        "temperate_winter": {
+          "viewing_modifier": 1.10,
+          "notes": "Winter increases viewing in temperate zones"
+        },
+        "default": {
+          "viewing_modifier": 1.00,
+          "notes": "Baseline when specific weather data unavailable"
+        }
+      },
+      "seasonal_patterns": {
+        "northern_winter": {"modifier": 1.10, "hemisphere": "northern"},
+        "southern_winter": {"modifier": 1.10, "hemisphere": "southern"},
+        "tropical_wet": {"modifier": 1.12, "zones": "tropical"},
+        "default": {"modifier": 1.00}
+      },
+      "preferred_content_by_weather": {
+        "general": ["local_content", "hollywood", "bollywood", "k_drama", "turkish_drama"]
+      },
+      "avg_viewing_hours_by_weather": {
+        "default": 2.8,
+        "rainy_season": 3.2,
+        "extreme_heat": 3.0
+      }
+    }
+  },
+  "_api_integration": {
+    "meteostat": {
+      "endpoint": "https://meteostat.p.rapidapi.com/point/daily",
+      "headers": {
+        "x-rapidapi-key": "2e5f1ffd8dmsh65f83d24ed46b1cp18bd77jsn16c55b9c022f",
+        "x-rapidapi-host": "meteostat.p.rapidapi.com"
+      },
+      "parameters": {
+        "lat": "latitude",
+        "lon": "longitude",
+        "start": "YYYY-MM-DD",
+        "end": "YYYY-MM-DD"
+      },
+      "response_fields": {
+        "tavg": "average_temperature_celsius",
+        "tmin": "minimum_temperature_celsius",
+        "tmax": "maximum_temperature_celsius",
+        "prcp": "precipitation_mm",
+        "snow": "snowfall_mm",
+        "wspd": "wind_speed_kmh",
+        "pres": "pressure_hpa"
+      },
+      "usage": "Real-time and historical weather for views adjustment"
+    },
+    "global_weather_history": {
+      "endpoint": "https://global-weather-history.p.rapidapi.com/weather/history",
+      "headers": {
+        "x-rapidapi-key": "2e5f1ffd8dmsh65f83d24ed46b1cp18bd77jsn16c55b9c022f",
+        "x-rapidapi-host": "global-weather-history.p.rapidapi.com"
+      },
+      "usage": "Historical weather correlation analysis"
+    }
+  },
+  "_usage_instructions": {
+    "algo_integration": {
+      "step_1": "Fetch current/historical weather for target country using Meteostat API",
+      "step_2": "Match weather conditions to country.weather_patterns",
+      "step_3": "Apply viewing_modifier to base ML-predicted views",
+      "step_4": "Apply seasonal_patterns modifier based on current date",
+      "step_5": "Apply content_boost if content genre matches preferred_content_by_weather",
+      "formula": "adjusted_views = base_views * weather_modifier * seasonal_modifier * (1 + content_boost)"
+    },
+    "example_calculation": {
+      "country": "us",
+      "base_views": 1000000,
+      "weather_condition": "winter_storm",
+      "weather_modifier": 1.31,
+      "season": "winter",
+      "seasonal_modifier": 1.19,
+      "content_genre": "drama",
+      "content_boost": 0.05,
+      "calculation": "1000000 * 1.31 * 1.19 * 1.05 = 1,636,395",
+      "adjusted_views": 1636395
+    }
+  },
+  "_content_topic_matrix": {
+    "description": "Content preferences by weather condition across regions",
+    "cold_weather": {
+      "universal": ["drama", "thriller", "crime", "documentary"],
+      "regional_variations": {
+        "us": ["holiday_movies", "binge_series"],
+        "gb": ["british_drama", "period_drama"],
+        "de": ["german_crime", "thriller"],
+        "se": ["nordic_noir"],
+        "jp": ["anime", "year_end_specials"],
+        "kr": ["k_drama", "variety_shows"]
+      }
+    },
+    "rainy_weather": {
+      "universal": ["comfort_shows", "drama", "movies"],
+      "regional_variations": {
+        "us": ["comedy", "documentaries"],
+        "in": ["bollywood", "cricket"],
+        "br": ["telenovela"],
+        "sg": ["k_drama", "anime"]
+      }
+    },
+    "hot_weather": {
+      "universal": ["light_comedy", "reality_tv", "short_form"],
+      "regional_variations": {
+        "au": ["light_entertainment", "sports"],
+        "es": ["reality", "sports"],
+        "tr": ["light_drama", "comedy"]
+      }
+    },
+    "extreme_weather": {
+      "universal": ["news", "family_movies", "comfort_content"],
+      "event_types": {
+        "hurricane": ["news", "disaster_movies"],
+        "typhoon": ["news", "family_content"],
+        "blizzard": ["movies", "binge_series"]
+      }
+    }
+  },
+  "_validation_rules": {
+    "rule_1": {
+      "name": "modifier_range_check",
+      "description": "All viewing modifiers must be between 0.5 and 2.0",
+      "min": 0.5,
+      "max": 2.0
+    },
+    "rule_2": {
+      "name": "country_completeness",
+      "description": "All 22 countries from SCHEMA_V25.00 must be present",
+      "required_countries": ["us", "cn", "in", "gb", "br", "de", "jp", "fr", "ca", "mx", "au", "es", "it", "kr", "nl", "se", "sg", "hk", "ie", "ru", "tr", "row"]
+    },
+    "rule_3": {
+      "name": "seasonal_coverage",
+      "description": "Each country must have all 4 seasonal modifiers",
+      "required_seasons": ["winter", "spring", "summer", "autumn"]
+    },
+    "rule_4": {
+      "name": "hemisphere_consistency",
+      "description": "Southern hemisphere countries have inverted seasons",
+      "southern_countries": ["br", "au"],
+      "inversion_rule": "Dec-Feb is summer, Jun-Aug is winter"
+    }
+  }
+}

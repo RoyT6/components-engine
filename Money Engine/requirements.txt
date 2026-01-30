@@ -1,0 +1,31 @@
+# VDB Money Engine - Python Dependencies
+# For Replit deployment
+
+# Core
+python-dateutil>=2.8.2
+
+# API Framework
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.5.0
+
+# ML/Analytics (optional - for advanced models)
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Optional: XGBoost for advanced revenue prediction
+# xgboost>=2.0.0
+
+# Optional: PyTorch for LSTM forecasting
+# torch>=2.0.0
+
+# HTTP Client
+httpx>=0.26.0
+aiohttp>=3.9.0
+
+# Data Serialization
+orjson>=3.9.0
+
+# Environment
+python-dotenv>=1.0.0

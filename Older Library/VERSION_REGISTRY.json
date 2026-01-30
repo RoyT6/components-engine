@@ -1,0 +1,90 @@
+{
+  "_title": "ViewerDBX Version Registry",
+  "_description": "Documents all version numbers used in the system and what they track",
+  "_updated": "2026-01-16",
+
+  "versions": {
+    "DB_FILE_VERSION": {
+      "current": "19.83",
+      "description": "Database file version - embedded in parquet filenames",
+      "tracks": "Iterations/updates to data content in BFD and Star Schema files",
+      "files_affected": [
+        "Cranberry_BFD_V{version}.parquet",
+        "Cranberry_Star_Schema_V{version}.parquet"
+      ],
+      "managed_by": "GPU Enablement/db_config.py",
+      "increments_when": "Data content changes (new titles, updated views, schema additions)"
+    },
+
+    "SCHEMA_VERSION": {
+      "current": "80.00",
+      "description": "Column definition schema version",
+      "tracks": "Structure and definitions of columns in the BFD",
+      "files_affected": [
+        "Schema/ALGO_80_cranberry_schema_v{version}.json"
+      ],
+      "managed_by": "Schema directory",
+      "increments_when": "Column definitions change (new columns, renamed columns, type changes)"
+    },
+
+    "ALGO_VERSION": {
+      "current": "80.00",
+      "description": "FC-ALGO-80 algorithm specification version",
+      "tracks": "ML pipeline logic, formulas, phase structure",
+      "files_affected": [
+        "FC-ALGO-80.md",
+        "algo80_staged_runner.py"
+      ],
+      "managed_by": "ALGO Engine directory",
+      "increments_when": "Algorithm logic changes (new phases, formula updates, model changes)"
+    },
+
+    "MAPIE_VERSION": {
+      "current": "18.00",
+      "description": "MAPE Improvement Engine version",
+      "tracks": "MAPIE engine logic and 4 sub-engines",
+      "files_affected": [
+        "MAPIE/MAPIE_DAILY_RUNNER.py",
+        "MAPIE/ENGINE_*.py"
+      ],
+      "managed_by": "MAPIE directory",
+      "increments_when": "MAPIE logic changes (engine updates, new validation rules)"
+    },
+
+    "TOPOLOGY_VERSION": {
+      "current": "8.0",
+      "description": "Platform Engine & Topology document version",
+      "tracks": "System architecture, data flow, component relationships",
+      "files_affected": [
+        "Schema/ViewerDBX Platform Engine & Topology v{version}.pdf"
+      ],
+      "managed_by": "Schema directory",
+      "increments_when": "Architecture changes (new engines, data flow changes)"
+    },
+
+    "CLAUDE_MD_VERSION": {
+      "current": "19.83",
+      "description": "CLAUDE.md instruction document version",
+      "tracks": "Claude Code instructions and session rules",
+      "files_affected": [
+        "CLAUDE.md",
+        ".claude/CLAUDE.md"
+      ],
+      "managed_by": "Root directory",
+      "increments_when": "Instructions or rules change"
+    }
+  },
+
+  "version_relationships": {
+    "DB_FILE_VERSION": "Should match CLAUDE_MD_VERSION for consistency",
+    "SCHEMA_VERSION": "Should match ALGO_VERSION (both 80.00)",
+    "TOPOLOGY_VERSION": "Independent - documents overall architecture"
+  },
+
+  "anti_confusion_notes": [
+    "DB_FILE_VERSION (19.83) != SCHEMA_VERSION (80.00) - these track different things",
+    "ALGO_VERSION and SCHEMA_VERSION are aligned (both 80.00) because schema defines ALGO columns",
+    "MAPIE_VERSION (18.00) is independent - tracks MAPIE engine iterations",
+    "Parquet files contain data versioned by DB_FILE_VERSION, structured by SCHEMA_VERSION"
+  ]
+}

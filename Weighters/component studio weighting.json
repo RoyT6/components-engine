@@ -1,0 +1,623 @@
+{
+  "_metadata": {
+    "name": "FC_STUDIO_WEIGHTS",
+    "version": "1.0.0",
+    "description": "Studio/Production Company success multipliers for ALGO-65.6 S_i factor",
+    "source": "top 50 most successful tv studios.json (Jan 2026 rankings)",
+    "last_updated": "2026-01-09",
+    "formula": "S_i = max(studio_weight for each studio in title.studios)",
+    "total_studios": 55
+  },
+  "tiers": {
+    "tier_1_elite": {
+      "description": "Rank 1-3: Dominated awards, highest critical acclaim",
+      "multiplier_range": "1.28-1.35",
+      "studios": ["HBO", "Max", "Netflix", "Apple TV+"]
+    },
+    "tier_2_major": {
+      "description": "Rank 4-10: Major studios with consistent hits",
+      "multiplier_range": "1.12-1.24",
+      "studios": ["Warner Bros.", "Disney+", "Amazon MGM", "A24", "FX", "Universal", "Sony Pictures TV"]
+    },
+    "tier_3_strong": {
+      "description": "Rank 11-20: Strong production houses",
+      "multiplier_range": "1.05-1.12",
+      "studios": ["Legendary Entertainment", "Kilter Films", "Lucasfilm", "3 Arts Entertainment", "Paramount Pictures", "Plan B Entertainment", "Scott Free Productions", "Lionsgate", "Blumhouse Productions", "Searchlight Pictures"]
+    },
+    "tier_4_established": {
+      "description": "Rank 21-35: Established quality producers",
+      "multiplier_range": "1.02-1.05",
+      "studios": ["New Regency Productions", "Working Title Films", "LuckyChap", "21 Laps Entertainment", "Appian Way", "Fifth Season", "Anonymous Content", "Neon", "Chernin Entertainment", "Berlanti Productions", "Gotham Group", "Temple Hill Entertainment", "FilmNation Entertainment", "Entertainment 360", "Sister Pictures"]
+    },
+    "tier_5_quality_indie": {
+      "description": "Rank 36-55: Quality indies and specialists",
+      "multiplier_range": "1.00-1.02",
+      "studios": ["All3Media", "BBC", "Fremantle", "Banijay", "XYZ Films", "Echo Lake Entertainment", "42", "Zero Gravity Management", "Insight Management", "Circle Management", "Sugar23", "Industry Entertainment", "Vertical Entertainment", "Mosaic", "101 Studios", "Kreativ Media Partners", "Kaplan Perrone Entertainment", "Wonder Street", "KEY Talent Management", "Venture Entertainment Partners"]
+    }
+  },
+  "studios": {
+    "HBO": {
+      "rank": 1,
+      "weight": 1.35,
+      "tier": 1,
+      "aliases": ["HBO Max", "Max", "HBO Films", "HBO Entertainment"],
+      "key_titles": ["The Pitt", "The Penguin", "Game of Thrones", "Succession"],
+      "notes": "Dominated Jan 2026 awards"
+    },
+    "Netflix": {
+      "rank": 2,
+      "weight": 1.32,
+      "tier": 1,
+      "aliases": ["Netflix Studios", "Netflix Animation"],
+      "key_titles": ["Blue Eye Samurai", "One Piece", "Stranger Things", "Wednesday"],
+      "notes": "Unmatched volume and high ratings across genres"
+    },
+    "Apple TV+": {
+      "rank": 3,
+      "weight": 1.28,
+      "tier": 1,
+      "aliases": ["Apple Studios", "Apple Original Films"],
+      "key_titles": ["The Studio", "Pluribus", "Severance", "Ted Lasso"],
+      "notes": "Quality King of 2026 - swept Critics Choice Awards"
+    },
+    "Warner Bros.": {
+      "rank": 4,
+      "weight": 1.24,
+      "tier": 2,
+      "aliases": ["Warner Bros. Pictures", "Warner Bros. Television", "WB", "Warner"],
+      "key_titles": ["Dune: Part Two", "Superman", "One Battle After Another"],
+      "notes": "Cinema's heavy hitter - Best Picture/Director Jan 2026"
+    },
+    "Disney+": {
+      "rank": 5,
+      "weight": 1.22,
+      "tier": 2,
+      "aliases": ["Disney", "Walt Disney Pictures", "Disney Television Studios", "Disney+"],
+      "key_titles": ["Deadpool & Wolverine", "Ahsoka", "Zootopia 2"],
+      "notes": "Box office dominance - Zootopia 2 ($1.5B)"
+    },
+    "Amazon MGM": {
+      "rank": 6,
+      "weight": 1.20,
+      "tier": 2,
+      "aliases": ["Amazon Studios", "Amazon Prime Video", "Prime Video", "MGM", "MGM Television"],
+      "key_titles": ["Fallout", "The Mighty Nein", "The Boys"],
+      "notes": "High-utility hits with niche-to-mainstream conversion"
+    },
+    "A24": {
+      "rank": 7,
+      "weight": 1.18,
+      "tier": 2,
+      "aliases": ["A24 Films"],
+      "key_titles": ["Beef", "Marty Supreme", "Everything Everywhere All at Once"],
+      "notes": "Indie-turned-major power - Best Actor Jan 2026"
+    },
+    "FX": {
+      "rank": 8,
+      "weight": 1.16,
+      "tier": 2,
+      "aliases": ["FX Networks", "FX Productions", "FXX"],
+      "key_titles": ["Shogun", "The Bear", "Fargo"],
+      "notes": "High prestige-to-volume ratio - Shogun 9.3 rating"
+    },
+    "Universal": {
+      "rank": 9,
+      "weight": 1.14,
+      "tier": 2,
+      "aliases": ["Universal Pictures", "Universal Television", "NBCUniversal"],
+      "key_titles": ["Day of the Jackal", "Wicked: For Good", "Oppenheimer"],
+      "notes": "Strong thriller and family presence"
+    },
+    "Sony Pictures TV": {
+      "rank": 10,
+      "weight": 1.12,
+      "tier": 2,
+      "aliases": ["Sony Pictures Television", "Sony Pictures", "Columbia Pictures", "Sony"],
+      "key_titles": ["The Last of Us", "The Boys", "Pluribus"],
+      "notes": "Essential co-production partner for biggest hits"
+    },
+    "Legendary Entertainment": {
+      "rank": 11,
+      "weight": 1.12,
+      "tier": 3,
+      "aliases": ["Legendary Pictures", "Legendary"],
+      "key_titles": ["Dune: Part Two", "Godzilla vs Kong"],
+      "notes": "Co-lead on Dune: Part Two (8.6)"
+    },
+    "Kilter Films": {
+      "rank": 12,
+      "weight": 1.11,
+      "tier": 3,
+      "aliases": [],
+      "key_titles": ["Fallout"],
+      "notes": "The force behind Fallout (8.3)"
+    },
+    "Lucasfilm": {
+      "rank": 13,
+      "weight": 1.10,
+      "tier": 3,
+      "aliases": ["Lucasfilm Ltd."],
+      "key_titles": ["Star Wars", "Ahsoka", "The Mandalorian"],
+      "notes": "Steady franchise votes via Star Wars"
+    },
+    "3 Arts Entertainment": {
+      "rank": 14,
+      "weight": 1.09,
+      "tier": 3,
+      "aliases": ["3Arts"],
+      "key_titles": ["Blue Eye Samurai"],
+      "notes": "Animation prestige"
+    },
+    "Paramount Pictures": {
+      "rank": 15,
+      "weight": 1.08,
+      "tier": 3,
+      "aliases": ["Paramount", "Paramount Television Studios", "Paramount+"],
+      "key_titles": ["Mission: Impossible", "Top Gun: Maverick"],
+      "notes": "Action reliability"
+    },
+    "Plan B Entertainment": {
+      "rank": 16,
+      "weight": 1.08,
+      "tier": 3,
+      "aliases": ["Plan B"],
+      "key_titles": ["F1"],
+      "notes": "High-profile success with F1 movie"
+    },
+    "Scott Free Productions": {
+      "rank": 17,
+      "weight": 1.07,
+      "tier": 3,
+      "aliases": ["Scott Free"],
+      "key_titles": ["Gladiator II", "The Last Duel"],
+      "notes": "Legacy quality - Ridley Scott"
+    },
+    "Lionsgate": {
+      "rank": 18,
+      "weight": 1.06,
+      "tier": 3,
+      "aliases": ["Lionsgate Films", "Lionsgate Television"],
+      "key_titles": ["The Housemaid", "John Wick"],
+      "notes": "Mid-budget genre consistency"
+    },
+    "Blumhouse Productions": {
+      "rank": 19,
+      "weight": 1.06,
+      "tier": 3,
+      "aliases": ["Blumhouse", "Blumhouse Television"],
+      "key_titles": ["M3GAN", "Five Nights at Freddy's", "Get Out"],
+      "notes": "Dominant in horror ROI and audience votes"
+    },
+    "Searchlight Pictures": {
+      "rank": 20,
+      "weight": 1.05,
+      "tier": 3,
+      "aliases": ["Searchlight", "Fox Searchlight"],
+      "key_titles": ["Poor Things", "The Shape of Water"],
+      "notes": "Disney's prestige arm for award-season indies"
+    },
+    "New Regency Productions": {
+      "rank": 21,
+      "weight": 1.05,
+      "tier": 4,
+      "aliases": ["New Regency", "Regency Enterprises"],
+      "key_titles": ["The Revenant", "Bohemian Rhapsody"],
+      "notes": "High-concept cinematic quality"
+    },
+    "Working Title Films": {
+      "rank": 22,
+      "weight": 1.04,
+      "tier": 4,
+      "aliases": ["Working Title"],
+      "key_titles": ["Pride & Prejudice", "Darkest Hour"],
+      "notes": "Consistent UK-based critical darlings"
+    },
+    "LuckyChap": {
+      "rank": 23,
+      "weight": 1.04,
+      "tier": 4,
+      "aliases": ["LuckyChap Entertainment"],
+      "key_titles": ["Barbie", "I, Tonya"],
+      "notes": "High industry heat following Barbie"
+    },
+    "21 Laps Entertainment": {
+      "rank": 24,
+      "weight": 1.03,
+      "tier": 4,
+      "aliases": ["21 Laps"],
+      "key_titles": ["Stranger Things", "Arrival"],
+      "notes": "High hit-rate for Netflix/Disney+ content"
+    },
+    "Appian Way": {
+      "rank": 25,
+      "weight": 1.03,
+      "tier": 4,
+      "aliases": ["Appian Way Productions"],
+      "key_titles": ["One Battle After Another", "Killers of the Flower Moon"],
+      "notes": "Prestigious projects - DiCaprio"
+    },
+    "Fifth Season": {
+      "rank": 26,
+      "weight": 1.02,
+      "tier": 4,
+      "aliases": ["Fifth Season (Endeavor Content)"],
+      "key_titles": ["Severance", "Normal People"],
+      "notes": "Premium TV production"
+    },
+    "Anonymous Content": {
+      "rank": 27,
+      "weight": 1.02,
+      "tier": 4,
+      "aliases": [],
+      "key_titles": ["True Detective", "Mr. Robot"],
+      "notes": "Prestige TV legacy"
+    },
+    "Neon": {
+      "rank": 28,
+      "weight": 1.02,
+      "tier": 4,
+      "aliases": ["Neon Films"],
+      "key_titles": ["Parasite", "Longlegs"],
+      "notes": "Main rival to A24 for international/festival hits"
+    },
+    "Chernin Entertainment": {
+      "rank": 29,
+      "weight": 1.01,
+      "tier": 4,
+      "aliases": ["Chernin"],
+      "key_titles": ["Planet of the Apes", "Ford v Ferrari"],
+      "notes": "Large-scale streaming and theatrical deals"
+    },
+    "Berlanti Productions": {
+      "rank": 30,
+      "weight": 1.01,
+      "tier": 4,
+      "aliases": ["Berlanti"],
+      "key_titles": ["Arrowverse", "You"],
+      "notes": "High volume and reliability in TV"
+    },
+    "Gotham Group": {
+      "rank": 31,
+      "weight": 1.02,
+      "tier": 5,
+      "aliases": [],
+      "key_titles": ["Fallout"],
+      "notes": "Integral to Fallout success"
+    },
+    "Temple Hill Entertainment": {
+      "rank": 32,
+      "weight": 1.02,
+      "tier": 5,
+      "aliases": ["Temple Hill"],
+      "key_titles": ["Twilight", "The Fault in Our Stars"],
+      "notes": "Leaders in YA and literary adaptations"
+    },
+    "FilmNation Entertainment": {
+      "rank": 33,
+      "weight": 1.02,
+      "tier": 5,
+      "aliases": ["FilmNation"],
+      "key_titles": ["Arrival", "The Big Sick"],
+      "notes": "Key player in international sales/indie quality"
+    },
+    "Entertainment 360": {
+      "rank": 34,
+      "weight": 1.01,
+      "tier": 5,
+      "aliases": ["Entertainment360"],
+      "key_titles": [],
+      "notes": "Top-tier talent management with production arms"
+    },
+    "Sister Pictures": {
+      "rank": 35,
+      "weight": 1.01,
+      "tier": 5,
+      "aliases": ["Sister"],
+      "key_titles": ["The Crown", "Adolescence"],
+      "notes": "High-end drama"
+    },
+    "All3Media": {
+      "rank": 36,
+      "weight": 1.01,
+      "tier": 5,
+      "aliases": [],
+      "key_titles": ["Fleabag", "Midsomer Murders"],
+      "notes": "Diverse output across UK and US markets"
+    },
+    "BBC": {
+      "rank": 37,
+      "weight": 1.05,
+      "tier": 5,
+      "aliases": ["BBC Studios", "BBC Films", "BBC One", "BBC Two"],
+      "key_titles": ["Doctor Who", "Sherlock", "Planet Earth"],
+      "notes": "Unrivaled legacy and consistency in high-quality drama"
+    },
+    "Fremantle": {
+      "rank": 38,
+      "weight": 1.03,
+      "tier": 5,
+      "aliases": ["FremantleMedia", "Fremantle North America"],
+      "key_titles": ["American Idol", "The Talent"],
+      "notes": "Global format leaders and increasing prestige film presence"
+    },
+    "Banijay": {
+      "rank": 39,
+      "weight": 1.02,
+      "tier": 5,
+      "aliases": ["Banijay Group", "Endemol Shine"],
+      "key_titles": ["Big Brother", "MasterChef", "Black Mirror"],
+      "notes": "World's largest unscripted/reality production house"
+    },
+    "XYZ Films": {
+      "rank": 40,
+      "weight": 1.01,
+      "tier": 5,
+      "aliases": ["XYZ"],
+      "key_titles": ["The Raid", "Mandy"],
+      "notes": "Authority on elevated genre and international action"
+    },
+    "Echo Lake Entertainment": {
+      "rank": 41,
+      "weight": 1.01,
+      "tier": 5,
+      "aliases": ["Echo Lake"],
+      "key_titles": ["The Great"],
+      "notes": "Success with talent-led hits"
+    },
+    "42": {
+      "rank": 42,
+      "weight": 1.01,
+      "tier": 5,
+      "aliases": ["42 Management"],
+      "key_titles": [],
+      "notes": "UK/US management company with massive production growth"
+    },
+    "Zero Gravity Management": {
+      "rank": 43,
+      "weight": 1.01,
+      "tier": 5,
+      "aliases": ["Zero Gravity"],
+      "key_titles": ["Ozark"],
+      "notes": "Powerhouse behind hits like Ozark"
+    },
+    "Insight Management": {
+      "rank": 44,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": ["Insight Management & Production"],
+      "key_titles": ["The Crown"],
+      "notes": "Integral to The Crown"
+    },
+    "Circle Management": {
+      "rank": 45,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": ["Circle Management + Production"],
+      "key_titles": [],
+      "notes": "Specializing in award-winning narratives"
+    },
+    "Sugar23": {
+      "rank": 46,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": [],
+      "key_titles": ["13 Reasons Why"],
+      "notes": "Modern, fast-growing multi-media production"
+    },
+    "Industry Entertainment": {
+      "rank": 47,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": [],
+      "key_titles": [],
+      "notes": "Strong management/production crossover"
+    },
+    "Vertical Entertainment": {
+      "rank": 48,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": ["Vertical"],
+      "key_titles": [],
+      "notes": "Leaders in successful VOD and mid-tier distribution"
+    },
+    "Mosaic": {
+      "rank": 49,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": ["Mosaic Media Group"],
+      "key_titles": [],
+      "notes": "Key player in high-end comedy and talent packaging"
+    },
+    "101 Studios": {
+      "rank": 50,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": [],
+      "key_titles": ["Yellowstone", "1883", "1923"],
+      "notes": "Backbone of Sheriff Country / Sheridan universe"
+    },
+    "Kreativ Media Partners": {
+      "rank": 51,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": ["Kreativ"],
+      "key_titles": [],
+      "notes": "Specialized high-end talent and production"
+    },
+    "Kaplan Perrone Entertainment": {
+      "rank": 52,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": ["Kaplan/Perrone"],
+      "key_titles": [],
+      "notes": "High-level script and talent development"
+    },
+    "Wonder Street": {
+      "rank": 53,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": [],
+      "key_titles": [],
+      "notes": "Strong growth in premium streaming series"
+    },
+    "KEY Talent Management": {
+      "rank": 54,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": ["KEY Talent"],
+      "key_titles": ["Wednesday"],
+      "notes": "Crucial to Wednesday and Netflix talent pipeline"
+    },
+    "Venture Entertainment Partners": {
+      "rank": 55,
+      "weight": 1.00,
+      "tier": 5,
+      "aliases": ["Venture Entertainment"],
+      "key_titles": [],
+      "notes": "Focused on high-brow auteur cinema"
+    }
+  },
+  "weight_lookup": {
+    "HBO": 1.35,
+    "HBO Max": 1.35,
+    "Max": 1.35,
+    "HBO Films": 1.35,
+    "HBO Entertainment": 1.35,
+    "Netflix": 1.32,
+    "Netflix Studios": 1.32,
+    "Netflix Animation": 1.32,
+    "Apple TV+": 1.28,
+    "Apple Studios": 1.28,
+    "Apple Original Films": 1.28,
+    "Warner Bros.": 1.24,
+    "Warner Bros. Pictures": 1.24,
+    "Warner Bros. Television": 1.24,
+    "WB": 1.24,
+    "Warner": 1.24,
+    "Disney+": 1.22,
+    "Disney": 1.22,
+    "Walt Disney Pictures": 1.22,
+    "Disney Television Studios": 1.22,
+    "Amazon MGM": 1.20,
+    "Amazon Studios": 1.20,
+    "Amazon Prime Video": 1.20,
+    "Prime Video": 1.20,
+    "MGM": 1.20,
+    "MGM Television": 1.20,
+    "A24": 1.18,
+    "A24 Films": 1.18,
+    "FX": 1.16,
+    "FX Networks": 1.16,
+    "FX Productions": 1.16,
+    "FXX": 1.16,
+    "Universal": 1.14,
+    "Universal Pictures": 1.14,
+    "Universal Television": 1.14,
+    "NBCUniversal": 1.14,
+    "Sony Pictures TV": 1.12,
+    "Sony Pictures Television": 1.12,
+    "Sony Pictures": 1.12,
+    "Columbia Pictures": 1.12,
+    "Sony": 1.12,
+    "Legendary Entertainment": 1.12,
+    "Legendary Pictures": 1.12,
+    "Legendary": 1.12,
+    "Kilter Films": 1.11,
+    "Lucasfilm": 1.10,
+    "Lucasfilm Ltd.": 1.10,
+    "3 Arts Entertainment": 1.09,
+    "3Arts": 1.09,
+    "Paramount Pictures": 1.08,
+    "Paramount": 1.08,
+    "Paramount Television Studios": 1.08,
+    "Paramount+": 1.08,
+    "Plan B Entertainment": 1.08,
+    "Plan B": 1.08,
+    "Scott Free Productions": 1.07,
+    "Scott Free": 1.07,
+    "Lionsgate": 1.06,
+    "Lionsgate Films": 1.06,
+    "Lionsgate Television": 1.06,
+    "Blumhouse Productions": 1.06,
+    "Blumhouse": 1.06,
+    "Blumhouse Television": 1.06,
+    "Searchlight Pictures": 1.05,
+    "Searchlight": 1.05,
+    "Fox Searchlight": 1.05,
+    "New Regency Productions": 1.05,
+    "New Regency": 1.05,
+    "Regency Enterprises": 1.05,
+    "BBC": 1.05,
+    "BBC Studios": 1.05,
+    "BBC Films": 1.05,
+    "BBC One": 1.05,
+    "BBC Two": 1.05,
+    "Working Title Films": 1.04,
+    "Working Title": 1.04,
+    "LuckyChap": 1.04,
+    "LuckyChap Entertainment": 1.04,
+    "21 Laps Entertainment": 1.03,
+    "21 Laps": 1.03,
+    "Appian Way": 1.03,
+    "Appian Way Productions": 1.03,
+    "Fremantle": 1.03,
+    "FremantleMedia": 1.03,
+    "Fremantle North America": 1.03,
+    "Fifth Season": 1.02,
+    "Anonymous Content": 1.02,
+    "Neon": 1.02,
+    "Neon Films": 1.02,
+    "Gotham Group": 1.02,
+    "Temple Hill Entertainment": 1.02,
+    "Temple Hill": 1.02,
+    "FilmNation Entertainment": 1.02,
+    "FilmNation": 1.02,
+    "Banijay": 1.02,
+    "Banijay Group": 1.02,
+    "Endemol Shine": 1.02,
+    "Chernin Entertainment": 1.01,
+    "Chernin": 1.01,
+    "Berlanti Productions": 1.01,
+    "Berlanti": 1.01,
+    "Entertainment 360": 1.01,
+    "Entertainment360": 1.01,
+    "Sister Pictures": 1.01,
+    "Sister": 1.01,
+    "All3Media": 1.01,
+    "XYZ Films": 1.01,
+    "XYZ": 1.01,
+    "Echo Lake Entertainment": 1.01,
+    "Echo Lake": 1.01,
+    "42": 1.01,
+    "42 Management": 1.01,
+    "Zero Gravity Management": 1.01,
+    "Zero Gravity": 1.01,
+    "Insight Management": 1.00,
+    "Insight Management & Production": 1.00,
+    "Circle Management": 1.00,
+    "Circle Management + Production": 1.00,
+    "Sugar23": 1.00,
+    "Industry Entertainment": 1.00,
+    "Vertical Entertainment": 1.00,
+    "Vertical": 1.00,
+    "Mosaic": 1.00,
+    "Mosaic Media Group": 1.00,
+    "101 Studios": 1.00,
+    "Kreativ Media Partners": 1.00,
+    "Kreativ": 1.00,
+    "Kaplan Perrone Entertainment": 1.00,
+    "Kaplan/Perrone": 1.00,
+    "Wonder Street": 1.00,
+    "KEY Talent Management": 1.00,
+    "KEY Talent": 1.00,
+    "Venture Entertainment Partners": 1.00,
+    "Venture Entertainment": 1.00,
+    "default": 0.95
+  },
+  "usage_notes": {
+    "integration": "S_i = max(weight_lookup.get(studio, 0.95) for studio in title.production_companies)",
+    "formula_position": "views = base_pred x ... x S_i (studio multiplier)",
+    "column_source": "production_companies column in ViewerDBX (comma-separated list)",
+    "fallback": "Unknown studios default to 0.95 (5% penalty vs baseline)"
+  }
+}

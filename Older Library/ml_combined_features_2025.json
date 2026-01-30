@@ -1,0 +1,432 @@
+{
+  "metadata": {
+    "description": "Combined ML Features: UK Market + Global Platform Financials for ALGO-80",
+    "version": "2025-Q4",
+    "sources": [
+      "ml_gb_features_2025.csv",
+      "ml_financial_features_2025.csv"
+    ],
+    "generated_date": "2026-01-12",
+    "total_gb_features": 55,
+    "total_platform_records": 30
+  },
+  "uk_features": {
+    "market_size": {
+      "uk_svod_households": {"value": 20.5, "unit": "millions", "source": "BARB", "data_date": "2025-Q3"},
+      "uk_svod_penetration": {"value": 69.5, "unit": "percent", "source": "BARB", "data_date": "2025-Q3"},
+      "uk_total_subscriptions": {"value": 52.0, "unit": "millions", "source": "industry", "data_date": "2025-Q3"},
+      "uk_households_2plus_services": {"value": 14.1, "unit": "millions", "source": "BARB", "data_date": "2025-Q1"},
+      "uk_svod_market_value": {"value": 4.81, "unit": "billions_usd", "source": "Statista", "data_date": "2025"},
+      "uk_entertainment_market": {"value": 11.4, "unit": "billions_gbp", "source": "Futuresource", "data_date": "2025"},
+      "uk_svod_market_share": {"value": 40.0, "unit": "percent", "source": "Futuresource", "data_date": "2025"},
+      "uk_pay_tv_market_share": {"value": 45.0, "unit": "percent", "source": "Futuresource", "data_date": "2025"}
+    },
+    "growth": {
+      "uk_svod_cagr_2025_2029": {"value": 6.07, "unit": "percent", "source": "Statista", "data_date": "2025"},
+      "uk_netflix_qoq_growth": {"value": 1.15, "unit": "percent", "source": "BARB", "data_date": "2025-Q2"},
+      "uk_disney_qoq_growth": {"value": -3.95, "unit": "percent", "source": "BARB", "data_date": "2025-Q1"},
+      "uk_itvx_digital_ad_growth": {"value": 12.0, "unit": "percent", "source": "ITV", "data_date": "2025"},
+      "uk_paramount_qoq_growth": {"value": 16.0, "unit": "percent", "source": "BARB", "data_date": "2024-Q4"},
+      "uk_paramount_yoy_growth": {"value": 19.0, "unit": "percent", "source": "BARB", "data_date": "2024-Q4"}
+    },
+    "platform": {
+      "uk_netflix_households": {"value": 17.6, "unit": "millions", "source": "BARB", "data_date": "2025-Q2"},
+      "uk_netflix_penetration": {"value": 59.5, "unit": "percent", "source": "BARB", "data_date": "2025-Q2"},
+      "uk_netflix_market_share": {"value": 27.0, "unit": "percent", "source": "industry", "data_date": "2025"},
+      "uk_netflix_ad_tier": {"value": 35.0, "unit": "percent", "source": "BARB", "data_date": "2025-Q3"},
+      "uk_prime_households": {"value": 13.6, "unit": "millions", "source": "BARB", "data_date": "2025-Q2"},
+      "uk_prime_penetration": {"value": 46.0, "unit": "percent", "source": "BARB", "data_date": "2025-Q2"},
+      "uk_prime_ad_tier": {"value": 87.0, "unit": "percent", "source": "BARB", "data_date": "2025-Q3"},
+      "uk_disney_households": {"value": 7.5, "unit": "millions", "source": "BARB", "data_date": "2025-Q1"},
+      "uk_disney_penetration": {"value": 25.4, "unit": "percent", "source": "BARB", "data_date": "2025-Q1"},
+      "uk_disney_market_share": {"value": 25.0, "unit": "percent", "source": "industry", "data_date": "2025"},
+      "uk_disney_ad_tier": {"value": 30.0, "unit": "percent", "source": "BARB", "data_date": "2025-Q3"},
+      "uk_itvx_reach": {"value": 49.0, "unit": "percent", "source": "Ofcom", "data_date": "2025"}
+    },
+    "churn": {
+      "uk_churn_12m": {"value": 28.0, "unit": "percent", "source": "Barclays", "data_date": "2025"},
+      "uk_churn_single_cancel": {"value": 16.0, "unit": "percent", "source": "Barclays", "data_date": "2025"},
+      "uk_churn_multi_cancel": {"value": 12.0, "unit": "percent", "source": "Barclays", "data_date": "2025"},
+      "uk_plan_cancel_tv_12m": {"value": 22.0, "unit": "percent", "source": "research", "data_date": "2025"},
+      "uk_cancel_reason_cost": {"value": 34.0, "unit": "percent", "source": "research", "data_date": "2025"}
+    },
+    "spend": {
+      "uk_avg_streaming_spend": {"value": 175.0, "unit": "gbp_annual", "source": "Barclays", "data_date": "2025"}
+    },
+    "cinema": {
+      "uk_box_office_2025": {"value": 1.07, "unit": "billions_gbp", "source": "Comscore", "data_date": "2025"},
+      "uk_box_office_yoy": {"value": 1.0, "unit": "percent", "source": "Comscore", "data_date": "2025"},
+      "uk_admissions": {"value": 123.5, "unit": "millions", "source": "Comscore", "data_date": "2025"},
+      "uk_admissions_yoy": {"value": -2.4, "unit": "percent", "source": "Comscore", "data_date": "2025"},
+      "uk_vs_2019_pandemic": {"value": -21.0, "unit": "percent", "source": "Comscore", "data_date": "2025"}
+    },
+    "production": {
+      "uk_production_spend_q1": {"value": 1.17, "unit": "billions_gbp", "source": "BFI", "data_date": "2025-Q1"},
+      "uk_production_yoy_growth": {"value": 174.0, "unit": "percent", "source": "BFI", "data_date": "2025-Q1"},
+      "uk_inward_investment_share": {"value": 86.0, "unit": "percent", "source": "BFI", "data_date": "2025-Q1"},
+      "uk_production_2024": {"value": 5.6, "unit": "billions_gbp", "source": "BFI", "data_date": "2024"}
+    },
+    "tax": {
+      "uk_hetv_tax_relief_gross": {"value": 34.0, "unit": "percent", "source": "HMRC", "data_date": "2025"},
+      "uk_hetv_tax_relief_net": {"value": 25.5, "unit": "percent", "source": "HMRC", "data_date": "2025"},
+      "uk_vfx_tax_relief_net": {"value": 29.25, "unit": "percent", "source": "HMRC", "data_date": "2025"}
+    },
+    "advertising": {
+      "uk_tv_ad_market": {"value": 4.84, "unit": "billions_gbp", "source": "industry", "data_date": "2025"}
+    },
+    "broadcaster": {
+      "itv_9m_revenue": {"value": 2.79, "unit": "billions_gbp", "source": "ITV", "data_date": "2025"},
+      "itv_9m_revenue_yoy": {"value": 2.0, "unit": "percent", "source": "ITV", "data_date": "2025"},
+      "itv_h1_ebita": {"value": 146.0, "unit": "millions_gbp", "source": "ITV", "data_date": "2025"},
+      "itv_h1_ebita_yoy": {"value": -31.0, "unit": "percent", "source": "ITV", "data_date": "2025"},
+      "itv_studios_growth": {"value": 11.0, "unit": "percent", "source": "ITV", "data_date": "2025"},
+      "itv_q4_ad_forecast": {"value": -9.0, "unit": "percent", "source": "ITV", "data_date": "2025"},
+      "itv_sky_sale_value": {"value": 1.6, "unit": "billions_gbp", "source": "reports", "data_date": "2025"}
+    },
+    "algo_feature": {
+      "uk_abs_sub_growth_region": {"value": 0.06, "unit": "signal", "source": "calculated", "data_date": "2025-Q4"},
+      "uk_market_saturation_score": {"value": 0.85, "unit": "score_0_1", "source": "calculated", "data_date": "2025-Q4"}
+    }
+  },
+  "platform_financials": {
+    "netflix": {
+      "global": {
+        "country_code": "GLOBAL",
+        "subscribers_millions": 301.6,
+        "yoy_growth_pct": 8,
+        "arpu_usd": 11.49,
+        "revenue_billions_usd": 45.1,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.06,
+        "market_saturation_score": 0.7,
+        "data_date": "2025-Q4"
+      },
+      "ucan": {
+        "country_code": "US",
+        "subscribers_millions": 91.7,
+        "penetration_pct": 30.4,
+        "arpu_usd": 14.5,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.03,
+        "market_saturation_score": 0.9,
+        "data_date": "2025-Q4"
+      },
+      "emea": {
+        "country_code": "EMEA",
+        "subscribers_millions": 101.2,
+        "penetration_pct": 33.84,
+        "arpu_usd": 10.5,
+        "churn_pct": 4.8,
+        "abs_sub_growth_region": 0.07,
+        "market_saturation_score": 0.7,
+        "data_date": "2025-Q4"
+      },
+      "latam": {
+        "country_code": "LATAM",
+        "subscribers_millions": 53.1,
+        "penetration_pct": 17.6,
+        "arpu_usd": 7.5,
+        "churn_pct": 6.2,
+        "abs_sub_growth_region": 0.06,
+        "market_saturation_score": 0.5,
+        "data_date": "2025-Q4"
+      },
+      "apac": {
+        "country_code": "APAC",
+        "subscribers_millions": 54.8,
+        "penetration_pct": 18.16,
+        "arpu_usd": 8,
+        "churn_pct": 5,
+        "abs_sub_growth_region": 0.12,
+        "market_saturation_score": 0.3,
+        "data_date": "2025-Q4"
+      },
+      "gb": {
+        "country_code": "UK",
+        "subscribers_millions": 17.6,
+        "penetration_pct": 59.5,
+        "market_share_pct": 27,
+        "ad_tier_pct": 35,
+        "qoq_growth_pct": 1.15,
+        "churn_pct": 4.8,
+        "abs_sub_growth_region": 0.06,
+        "market_saturation_score": 0.85,
+        "data_date": "2025-Q4"
+      }
+    },
+    "disney_plus": {
+      "global": {
+        "country_code": "GLOBAL",
+        "subscribers_millions": 195.7,
+        "qoq_growth_pct": 1,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.01,
+        "market_saturation_score": 0.6,
+        "data_date": "2025-Q4"
+      },
+      "north_america": {
+        "country_code": "US",
+        "subscribers_millions": 88.1,
+        "penetration_pct": 45,
+        "qoq_growth_pct": -2,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.03,
+        "market_saturation_score": 0.85,
+        "data_date": "2025-Q4"
+      },
+      "emea": {
+        "country_code": "EMEA",
+        "subscribers_millions": 54.8,
+        "penetration_pct": 28,
+        "qoq_growth_pct": 3,
+        "churn_pct": 4.8,
+        "abs_sub_growth_region": 0.07,
+        "market_saturation_score": 0.6,
+        "data_date": "2025-Q4"
+      },
+      "latam": {
+        "country_code": "LATAM",
+        "subscribers_millions": 29.4,
+        "penetration_pct": 15,
+        "qoq_growth_pct": 4,
+        "churn_pct": 6.2,
+        "abs_sub_growth_region": 0.06,
+        "market_saturation_score": 0.4,
+        "data_date": "2025-Q4"
+      },
+      "apac": {
+        "country_code": "APAC",
+        "subscribers_millions": 23.5,
+        "penetration_pct": 12,
+        "qoq_growth_pct": 6,
+        "churn_pct": 5,
+        "abs_sub_growth_region": 0.12,
+        "market_saturation_score": 0.3,
+        "data_date": "2025-Q4"
+      },
+      "gb": {
+        "country_code": "UK",
+        "subscribers_millions": 7.5,
+        "penetration_pct": 25.4,
+        "market_share_pct": 25,
+        "ad_tier_pct": 30,
+        "qoq_growth_pct": -3.95,
+        "churn_pct": 4.8,
+        "abs_sub_growth_region": 0.06,
+        "market_saturation_score": 0.8,
+        "data_date": "2025-Q4"
+      }
+    },
+    "max": {
+      "global": {
+        "country_code": "GLOBAL",
+        "subscribers_millions": 128,
+        "qoq_growth_pct": 9,
+        "arpu_usd": 8.04,
+        "revenue_billions_usd": 10.4,
+        "profit_billions_usd": 1.3,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.09,
+        "market_saturation_score": 0.5,
+        "data_date": "2025-Q4"
+      },
+      "domestic": {
+        "country_code": "US",
+        "subscribers_millions": 74.2,
+        "penetration_pct": 58,
+        "qoq_growth_pct": 5,
+        "arpu_usd": 8.04,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.03,
+        "market_saturation_score": 0.8,
+        "data_date": "2025-Q4"
+      },
+      "international": {
+        "country_code": "INTL",
+        "subscribers_millions": 53.8,
+        "penetration_pct": 42,
+        "qoq_growth_pct": 15,
+        "arpu_usd": 6.5,
+        "churn_pct": 5,
+        "abs_sub_growth_region": 0.1,
+        "market_saturation_score": 0.4,
+        "data_date": "2025-Q4"
+      }
+    },
+    "paramount_plus": {
+      "global": {
+        "country_code": "GLOBAL",
+        "subscribers_millions": 79.1,
+        "qoq_growth_pct": 6,
+        "profit_billions_usd": 0.34,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.06,
+        "market_saturation_score": 0.5,
+        "data_date": "2025-Q4"
+      },
+      "north_america": {
+        "country_code": "US",
+        "subscribers_millions": 51.4,
+        "penetration_pct": 65,
+        "qoq_growth_pct": 4,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.04,
+        "market_saturation_score": 0.7,
+        "data_date": "2025-Q4"
+      },
+      "international": {
+        "country_code": "INTL",
+        "subscribers_millions": 27.7,
+        "penetration_pct": 35,
+        "qoq_growth_pct": 10,
+        "churn_pct": 5,
+        "abs_sub_growth_region": 0.1,
+        "market_saturation_score": 0.4,
+        "data_date": "2025-Q4"
+      },
+      "gb": {
+        "country_code": "UK",
+        "qoq_growth_pct": 16,
+        "yoy_growth_pct": 19,
+        "churn_pct": 4.8,
+        "abs_sub_growth_region": 0.06,
+        "market_saturation_score": 0.6,
+        "data_date": "2025-Q4"
+      }
+    },
+    "amazon_prime": {
+      "global": {
+        "country_code": "GLOBAL",
+        "subscribers_millions": 230,
+        "qoq_growth_pct": 5,
+        "revenue_billions_usd": 17,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.05,
+        "market_saturation_score": 0.6,
+        "data_date": "2025-Q4"
+      },
+      "north_america": {
+        "country_code": "US",
+        "subscribers_millions": 110.4,
+        "penetration_pct": 48,
+        "qoq_growth_pct": 3,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.03,
+        "market_saturation_score": 0.85,
+        "data_date": "2025-Q4"
+      },
+      "emea": {
+        "country_code": "EMEA",
+        "subscribers_millions": 64.4,
+        "penetration_pct": 28,
+        "qoq_growth_pct": 6,
+        "churn_pct": 4.8,
+        "abs_sub_growth_region": 0.07,
+        "market_saturation_score": 0.6,
+        "data_date": "2025-Q4"
+      },
+      "apac": {
+        "country_code": "APAC",
+        "subscribers_millions": 36.8,
+        "penetration_pct": 16,
+        "qoq_growth_pct": 12,
+        "churn_pct": 5,
+        "abs_sub_growth_region": 0.12,
+        "market_saturation_score": 0.3,
+        "data_date": "2025-Q4"
+      },
+      "gb": {
+        "country_code": "UK",
+        "subscribers_millions": 13.6,
+        "penetration_pct": 46,
+        "ad_tier_pct": 87,
+        "churn_pct": 4.8,
+        "abs_sub_growth_region": 0.06,
+        "market_saturation_score": 0.8,
+        "data_date": "2025-Q4"
+      }
+    },
+    "apple_tv": {
+      "global": {
+        "country_code": "GLOBAL",
+        "subscribers_millions": 45,
+        "qoq_growth_pct": 8,
+        "profit_billions_usd": -1,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.08,
+        "market_saturation_score": 0.4,
+        "data_date": "2025-Q4"
+      },
+      "north_america": {
+        "country_code": "US",
+        "subscribers_millions": 24.8,
+        "penetration_pct": 55,
+        "qoq_growth_pct": 5,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.03,
+        "market_saturation_score": 0.7,
+        "data_date": "2025-Q4"
+      },
+      "emea": {
+        "country_code": "EMEA",
+        "subscribers_millions": 11.3,
+        "penetration_pct": 25,
+        "qoq_growth_pct": 10,
+        "churn_pct": 4.8,
+        "abs_sub_growth_region": 0.07,
+        "market_saturation_score": 0.5,
+        "data_date": "2025-Q4"
+      },
+      "apac": {
+        "country_code": "APAC",
+        "subscribers_millions": 6.8,
+        "penetration_pct": 15,
+        "qoq_growth_pct": 15,
+        "churn_pct": 5,
+        "abs_sub_growth_region": 0.12,
+        "market_saturation_score": 0.3,
+        "data_date": "2025-Q4"
+      }
+    },
+    "peacock": {
+      "us": {
+        "country_code": "US",
+        "subscribers_millions": 41,
+        "penetration_pct": 100,
+        "qoq_growth_pct": 12,
+        "profit_billions_usd": -0.215,
+        "churn_pct": 5.5,
+        "abs_sub_growth_region": 0.03,
+        "market_saturation_score": 0.6,
+        "data_date": "2025-Q4"
+      }
+    },
+    "itvx": {
+      "gb": {
+        "country_code": "UK",
+        "penetration_pct": 49,
+        "abs_sub_growth_region": 0.06,
+        "market_saturation_score": 0.7,
+        "data_date": "2025-Q4"
+      }
+    }
+  },
+  "abs_sub_growth_lookup": {
+    "GLOBAL": 0.06,
+    "US": 0.03,
+    "UK": 0.06,
+    "EMEA": 0.07,
+    "LATAM": 0.06,
+    "APAC": 0.12,
+    "INTL": 0.1
+  },
+  "market_saturation_lookup": {
+    "GLOBAL": 0.6,
+    "US": 0.85,
+    "UK": 0.85,
+    "EMEA": 0.65,
+    "LATAM": 0.45,
+    "APAC": 0.3,
+    "INTL": 0.4
+  }
+}

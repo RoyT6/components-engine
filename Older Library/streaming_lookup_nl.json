@@ -1,0 +1,5956 @@
+{
+  "metadata": {
+    "country_group": "nl",
+    "country_codes": [
+      "nl"
+    ],
+    "country_name": "Netherlands",
+    "region": "Europe",
+    "total_platforms": 6,
+    "total_titles": 591,
+    "source": "streaming_top500_tv_shows_20260105_154123.json",
+    "generated": "2026-01-11"
+  },
+  "platforms": {
+    "apple": {
+      "title_count": 28,
+      "titles": [
+        {
+          "imdb_id": "tt35590630",
+          "tmdb_id": "tv/283197",
+          "title": "American Murder: Gabby Petito",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19500224",
+          "tmdb_id": "tv/197373",
+          "title": "Based on a True Story",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|Horror",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1316554",
+          "tmdb_id": "tv/50712",
+          "title": "Black Butler",
+          "show_type": "series",
+          "first_air_year": 2008,
+          "genres": "Action|Animation|Comedy",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4655480",
+          "tmdb_id": "tv/62650",
+          "title": "Chicago Med",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Drama",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32132630",
+          "tmdb_id": "tv/252000",
+          "title": "Down Cemetery Road",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Thriller",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt20782190",
+          "tmdb_id": "tv/258902",
+          "title": "English Teacher",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0804484",
+          "tmdb_id": "tv/93740",
+          "title": "Foundation",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Science Fiction",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31806048",
+          "tmdb_id": "tv/248937",
+          "title": "Hostage",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Thriller",
+          "rating": 65,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4728568",
+          "tmdb_id": "tv/62745",
+          "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Action|Adventure|Animation",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13911628",
+          "tmdb_id": "tv/117303",
+          "title": "Lessons in Chemistry",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31019484",
+          "tmdb_id": "tv/244243",
+          "title": "Missing You",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 60,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15875168",
+          "tmdb_id": "tv/201124",
+          "title": "Mo",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8323628",
+          "tmdb_id": "tv/199001",
+          "title": "My Life with the Walter Boys",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Romance",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt22202452",
+          "tmdb_id": "tv/225171",
+          "title": "Pluribus",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Science Fiction",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11761194",
+          "tmdb_id": "tv/119845",
+          "title": "Power Book IV: Force",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33473000",
+          "tmdb_id": "tv/255251",
+          "title": "Sean Combs: The Reckoning",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11280740",
+          "tmdb_id": "tv/95396",
+          "title": "Severance",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Mystery|Science Fiction",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt5875444",
+          "tmdb_id": "tv/95480",
+          "title": "Slow Horses",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Thriller",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9077540",
+          "tmdb_id": "tv/102904",
+          "title": "Sweet Magnolias",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Drama|Romance",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10986410",
+          "tmdb_id": "tv/97546",
+          "title": "Ted Lasso",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Comedy|Drama",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26862142",
+          "tmdb_id": "tv/221079",
+          "title": "The Last Frontier",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13833978",
+          "tmdb_id": "tv/116799",
+          "title": "The Lincoln Lawyer",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7203552",
+          "tmdb_id": "tv/90282",
+          "title": "The Morning Show",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10569934",
+          "tmdb_id": "tv/218589",
+          "title": "Those About to Die",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Drama",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0283226",
+          "tmdb_id": "tv/2808",
+          "title": "Totally Spies!",
+          "show_type": "series",
+          "first_air_year": 2002,
+          "genres": "Action|Adventure|Animation",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27427326",
+          "tmdb_id": "tv/255859",
+          "title": "Wayward",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 60,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3914054",
+          "tmdb_id": "tv/215522",
+          "title": "We Were Liars",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Romance",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt37898320",
+          "tmdb_id": "tv/298234",
+          "title": "aka Charlie Sheen",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 75,
+          "country_code": "nl"
+        }
+      ]
+    },
+    "disney": {
+      "title_count": 39,
+      "titles": [
+        {
+          "imdb_id": "tt35456246",
+          "tmdb_id": "tv/282405",
+          "title": "American Manhunt: O.J. Simpson",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary|History",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15469618",
+          "tmdb_id": "tv/199318",
+          "title": "Bad Sisters",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Thriller",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt37660730",
+          "tmdb_id": "tv/281004",
+          "title": "Beyond the Bar",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt6524350",
+          "tmdb_id": "tv/74204",
+          "title": "Big Mouth",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Animation|Comedy|Romance",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27995113",
+          "tmdb_id": "tv/225385",
+          "title": "Black Doves",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Mystery",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt23055142",
+          "tmdb_id": "tv/249039",
+          "title": "Black Rabbit",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1561755",
+          "tmdb_id": "tv/32726",
+          "title": "Bob's Burgers",
+          "show_type": "series",
+          "first_air_year": 2011,
+          "genres": "Animation|Comedy",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26672404",
+          "tmdb_id": "tv/227114",
+          "title": "Butterfly",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Thriller",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15017118",
+          "tmdb_id": "tv/128904",
+          "title": "Dark Winds",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt38597543",
+          "tmdb_id": "tv/262760",
+          "title": "De Big Fuck-up",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Crime|Drama",
+          "rating": 61,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt16294384",
+          "tmdb_id": "tv/147050",
+          "title": "Disclaimer",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35069642",
+          "tmdb_id": "tv/283123",
+          "title": "Esref's Dream",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3743822",
+          "tmdb_id": "tv/62286",
+          "title": "Fear the Walking Dead",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Drama|Horror|Science Fiction",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8289930",
+          "tmdb_id": "tv/87083",
+          "title": "Formula 1: Drive to Survive",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Documentary",
+          "rating": 84,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32409807",
+          "tmdb_id": "tv/228689",
+          "title": "Genie, Make a Wish",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama|Fantasy",
+          "rating": 67,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21807980",
+          "tmdb_id": "tv/138993",
+          "title": "Hard Knocks: In Season",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Documentary|Reality",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3960394",
+          "tmdb_id": "tv/128098",
+          "title": "Interview with the Vampire",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Fantasy|Horror",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35050741",
+          "tmdb_id": "tv/262819",
+          "title": "LOL: Last One Laughing UK",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14271498",
+          "tmdb_id": "tv/197449",
+          "title": "Loot",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy",
+          "rating": 67,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt17220216",
+          "tmdb_id": "tv/202411",
+          "title": "Monarch: Legacy of Monsters",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Science Fiction",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt36998986",
+          "tmdb_id": "tv/292130",
+          "title": "Mr. Scorsese",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30444310",
+          "tmdb_id": "tv/241554",
+          "title": "Murderbot",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Comedy|Drama",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31407116",
+          "tmdb_id": "tv/247784",
+          "title": "PULSE",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 67,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12324366",
+          "tmdb_id": "tv/103540",
+          "title": "Percy Jackson and the Olympians",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Family",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11761176",
+          "tmdb_id": "tv/124394",
+          "title": "Power Book III: Raising Kanan",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Crime|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31171500",
+          "tmdb_id": "tv/235355",
+          "title": "Resident Playbook",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt6473344",
+          "tmdb_id": "tv/71789",
+          "title": "SEAL Team",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Action|Drama|War",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0206512",
+          "tmdb_id": "tv/387",
+          "title": "SpongeBob SquarePants",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Animation|Comedy|Family",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28104766",
+          "tmdb_id": "tv/204082",
+          "title": "Squid Game: The Challenge",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Reality",
+          "rating": 60,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9054364",
+          "tmdb_id": "tv/82684",
+          "title": "That Time I Got Reincarnated as a Slime",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Adventure|Animation",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33293130",
+          "tmdb_id": "tv/262920",
+          "title": "The Asset",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13720112",
+          "tmdb_id": "tv/131488",
+          "title": "The Empress",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|History|Romance",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt38673133",
+          "tmdb_id": "tv/302919",
+          "title": "The End of an Era",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary|Music",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11247158",
+          "tmdb_id": "tv/135934",
+          "title": "The Legend of Vox Machina",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Animation",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8634332",
+          "tmdb_id": "tv/82782",
+          "title": "The Righteous Gemstones",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Comedy|Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11212276",
+          "tmdb_id": "tv/134373",
+          "title": "The Sex Lives of College Girls",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28703560",
+          "tmdb_id": "tv/284605",
+          "title": "The Survivors",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 66,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt20234568",
+          "tmdb_id": "tv/200709",
+          "title": "Weak Hero",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Drama|Thriller",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33503491",
+          "tmdb_id": "tv/253905",
+          "title": "When the Phone Rings",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Mystery|Romance",
+          "rating": 65,
+          "country_code": "nl"
+        }
+      ]
+    },
+    "hbo": {
+      "title_count": 65,
+      "titles": [
+        {
+          "imdb_id": "tt18335752",
+          "tmdb_id": "tv/157744",
+          "title": "1923",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Western",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7252812",
+          "tmdb_id": "tv/73319",
+          "title": "90 Day Fiancé: Before the 90 Days",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Documentary|Reality",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9170070",
+          "tmdb_id": "tv/90046",
+          "title": "90 Day Fiancé: The Other Way",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Documentary|Reality",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8230448",
+          "tmdb_id": "tv/208942",
+          "title": "A Gentleman in Moscow",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|History|Thriller",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35630036",
+          "tmdb_id": "tv/283367",
+          "title": "American Manhunt: Osama bin Laden",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary|History",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt24069848",
+          "tmdb_id": "tv/215866",
+          "title": "American Primeval",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14164922",
+          "tmdb_id": "tv/122781",
+          "title": "Asterix & Obelix: The Big Fight",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14681596",
+          "tmdb_id": "tv/125909",
+          "title": "Batman: Caped Crusader",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Animation|Crime",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10009170",
+          "tmdb_id": "tv/111111",
+          "title": "Blood of Zeus",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2498968",
+          "tmdb_id": "tv/46910",
+          "title": "Catfish: The TV Show",
+          "show_type": "series",
+          "first_air_year": 2012,
+          "genres": "Reality|Romance",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7221388",
+          "tmdb_id": "tv/77169",
+          "title": "Cobra Kai",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Comedy|Drama",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32559610",
+          "tmdb_id": "tv/256317",
+          "title": "Countdown",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Thriller",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt18923754",
+          "tmdb_id": "tv/202555",
+          "title": "Daredevil: Born Again",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Crime|Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30252752",
+          "tmdb_id": "tv/241405",
+          "title": "Dying for Sex",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9813792",
+          "tmdb_id": "tv/124364",
+          "title": "FROM",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Horror|Mystery",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0149460",
+          "tmdb_id": "tv/615",
+          "title": "Futurama",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 84,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32612521",
+          "tmdb_id": "tv/256721",
+          "title": "Gachiakuta",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31589662",
+          "tmdb_id": "tv/243875",
+          "title": "Georgie & Mandy's First Marriage",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1800864",
+          "tmdb_id": "tv/34634",
+          "title": "Gold Rush",
+          "show_type": "series",
+          "first_air_year": 2010,
+          "genres": "Reality",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10069398",
+          "tmdb_id": "tv/95612",
+          "title": "Home for Christmas",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30955673",
+          "tmdb_id": "tv/243881",
+          "title": "House of David",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "History",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33362589",
+          "tmdb_id": "tv/271053",
+          "title": "I Love LA",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 64,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19244304",
+          "tmdb_id": "tv/200875",
+          "title": "IT: Welcome to Derry",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Fantasy|Horror",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9737326",
+          "tmdb_id": "tv/127235",
+          "title": "Invasion",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Fantasy|Science Fiction",
+          "rating": 64,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13623126",
+          "tmdb_id": "tv/114471",
+          "title": "Ironheart",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Fantasy",
+          "rating": 47,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0472954",
+          "tmdb_id": "tv/2710",
+          "title": "It's Always Sunny in Philadelphia",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Comedy",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14186672",
+          "tmdb_id": "tv/157741",
+          "title": "Landman",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31029686",
+          "tmdb_id": "tv/244321",
+          "title": "Lockerbie: A Search for Truth",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9561862",
+          "tmdb_id": "tv/86831",
+          "title": "Love, Death & Robots",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Animation",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt16447750",
+          "tmdb_id": "tv/209504",
+          "title": "Maestro in Blue",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0094509",
+          "tmdb_id": "tv/27780",
+          "title": "Medisch Centrum West",
+          "show_type": "series",
+          "first_air_year": 1988,
+          "genres": "Crime|Drama",
+          "rating": 59,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt29650530",
+          "tmdb_id": "tv/232766",
+          "title": "Mercy for None",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Crime|Drama",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32641461",
+          "tmdb_id": "tv/261363",
+          "title": "Mid-Century Modern",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0364845",
+          "tmdb_id": "tv/4614",
+          "title": "NCIS",
+          "show_type": "series",
+          "first_air_year": 2003,
+          "genres": "Action|Crime|Drama",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11691774",
+          "tmdb_id": "tv/107113",
+          "title": "Only Murders in the Building",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Crime",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8888540",
+          "tmdb_id": "tv/157367",
+          "title": "Palm Royale",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama",
+          "rating": 66,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13146488",
+          "tmdb_id": "tv/110492",
+          "title": "Peacemaker",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13366604",
+          "tmdb_id": "tv/112211",
+          "title": "Platonic",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|Romance",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10732104",
+          "tmdb_id": "tv/97890",
+          "title": "Power Book II: Ghost",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Crime|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7259746",
+          "tmdb_id": "tv/76922",
+          "title": "Queer Eye",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Reality",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0185103",
+          "tmdb_id": "tv/4656",
+          "title": "Raw",
+          "show_type": "series",
+          "first_air_year": 1993,
+          "genres": "Action",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27999634",
+          "tmdb_id": "tv/251286",
+          "title": "Rwina",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 59,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31122777",
+          "tmdb_id": "tv/245256",
+          "title": "Say Nothing",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|History|Thriller",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33496221",
+          "tmdb_id": "tv/262878",
+          "title": "Secrets We Keep",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1721666",
+          "tmdb_id": "tv/34045",
+          "title": "Sister Wives",
+          "show_type": "series",
+          "first_air_year": 2010,
+          "genres": "Reality",
+          "rating": 49,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0121955",
+          "tmdb_id": "tv/2190",
+          "title": "South Park",
+          "show_type": "series",
+          "first_air_year": 1997,
+          "genres": "Animation|Comedy",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32600812",
+          "tmdb_id": "tv/294063",
+          "title": "Suga",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime",
+          "rating": 61,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10577736",
+          "tmdb_id": "tv/103913",
+          "title": "Tehran",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Crime|Drama",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt23221806",
+          "tmdb_id": "tv/279283",
+          "title": "The Breakthrough",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31987295",
+          "tmdb_id": "tv/271267",
+          "title": "The Chair Company",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Thriller",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8688814",
+          "tmdb_id": "tv/81046",
+          "title": "The Dragon Prince",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Adventure|Animation",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt6470478",
+          "tmdb_id": "tv/71712",
+          "title": "The Good Doctor",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Drama",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11646832",
+          "tmdb_id": "tv/136044",
+          "title": "The Outlaws",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Crime|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15435876",
+          "tmdb_id": "tv/194764",
+          "title": "The Penguin",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31938062",
+          "tmdb_id": "tv/250307",
+          "title": "The Pitt",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 88,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1751634",
+          "tmdb_id": "tv/90802",
+          "title": "The Sandman",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Fantasy|Horror",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14022350",
+          "tmdb_id": "tv/118189",
+          "title": "The Serpent Queen",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1312171",
+          "tmdb_id": "tv/75006",
+          "title": "The Umbrella Academy",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9064858",
+          "tmdb_id": "tv/120462",
+          "title": "Them",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Horror|Thriller",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28631067",
+          "tmdb_id": "tv/232342",
+          "title": "Toxic Town",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt16358384",
+          "tmdb_id": "tv/153312",
+          "title": "Tulsa King",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Crime|Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11041332",
+          "tmdb_id": "tv/117488",
+          "title": "Yellowjackets",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7335184",
+          "tmdb_id": "tv/78191",
+          "title": "You",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Crime|Romance",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt6226232",
+          "tmdb_id": "tv/71728",
+          "title": "Young Sheldon",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Comedy",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21030032",
+          "tmdb_id": "tv/203737",
+          "title": "【OSHI NO KO】",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Animation|Drama|Fantasy",
+          "rating": 79,
+          "country_code": "nl"
+        }
+      ]
+    },
+    "netflix": {
+      "title_count": 153,
+      "titles": [
+        {
+          "imdb_id": "tt31806037",
+          "tmdb_id": "tv/249042",
+          "title": "Adolescence",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33049767",
+          "tmdb_id": "tv/260458",
+          "title": "Adults",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10795658",
+          "tmdb_id": "tv/110316",
+          "title": "Alice in Borderland",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Drama|Horror",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13623632",
+          "tmdb_id": "tv/157239",
+          "title": "Alien: Earth",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Horror|Science Fiction|Thriller",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31835154",
+          "tmdb_id": "tv/249586",
+          "title": "Amsterdam Empire",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 66,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9253284",
+          "tmdb_id": "tv/83867",
+          "title": "Andor",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Fantasy",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30428143",
+          "tmdb_id": "tv/241501",
+          "title": "Apple Cider Vinegar",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt17037878",
+          "tmdb_id": "tv/208487",
+          "title": "Arcadia",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Science Fiction",
+          "rating": 62,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11126994",
+          "tmdb_id": "tv/94605",
+          "title": "Arcane",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 89,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15222080",
+          "tmdb_id": "tv/131041",
+          "title": "BLUE LOCK",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Animation|Thriller",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15203646",
+          "tmdb_id": "tv/130853",
+          "title": "Bad Monkey",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26676904",
+          "tmdb_id": "tv/239826",
+          "title": "Ballard",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21161156",
+          "tmdb_id": "tv/205072",
+          "title": "Beyond Paradise",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14404324",
+          "tmdb_id": "tv/122585",
+          "title": "Billie vs Benjamin",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 65,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4270492",
+          "tmdb_id": "tv/62852",
+          "title": "Billions",
+          "show_type": "series",
+          "first_air_year": 2016,
+          "genres": "Drama",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2085059",
+          "tmdb_id": "tv/42009",
+          "title": "Black Mirror",
+          "show_type": "series",
+          "first_air_year": 2011,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1799631",
+          "tmdb_id": "tv/38464",
+          "title": "Blue Exorcist",
+          "show_type": "series",
+          "first_air_year": 2011,
+          "genres": "Action|Animation",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt37600136",
+          "tmdb_id": "tv/280945",
+          "title": "Bon Appétit, Your Majesty",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Fantasy|History",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2044128",
+          "tmdb_id": "tv/60715",
+          "title": "Bref",
+          "show_type": "series",
+          "first_air_year": 2011,
+          "genres": "Comedy",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1983079",
+          "tmdb_id": "tv/39793",
+          "title": "Call the Midwife",
+          "show_type": "series",
+          "first_air_year": 2012,
+          "genres": "Drama|History",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt29135600",
+          "tmdb_id": "tv/248982",
+          "title": "Cassandra",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Horror|Science Fiction",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14833612",
+          "tmdb_id": "tv/123548",
+          "title": "Castlevania: Nocturne",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2805096",
+          "tmdb_id": "tv/58841",
+          "title": "Chicago P.D.",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Action|Crime|Drama",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10541088",
+          "tmdb_id": "tv/117648",
+          "title": "Clarkson's Farm",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Documentary|Reality",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0452046",
+          "tmdb_id": "tv/4057",
+          "title": "Criminal Minds",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11794812",
+          "tmdb_id": "tv/213306",
+          "title": "Cross",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Crime|Drama",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30217403",
+          "tmdb_id": "tv/240411",
+          "title": "Dan Da Dan",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11572882",
+          "tmdb_id": "tv/253565",
+          "title": "De Pudding Club",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 58,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31121364",
+          "tmdb_id": "tv/245219",
+          "title": "Death by Lightning",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27995114",
+          "tmdb_id": "tv/245703",
+          "title": "Dept. Q",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32252772",
+          "tmdb_id": "tv/219937",
+          "title": "Dexter: Original Sin",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33043892",
+          "tmdb_id": "tv/259909",
+          "title": "Dexter: Resurrection",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 89,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31433814",
+          "tmdb_id": "tv/239770",
+          "title": "Doctor Who",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Adventure|Drama|Science Fiction",
+          "rating": 61,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt29485149",
+          "tmdb_id": "tv/236994",
+          "title": "Dragon Ball DAIMA",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8962124",
+          "tmdb_id": "tv/82596",
+          "title": "Emily in Paris",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7491982",
+          "tmdb_id": "tv/80748",
+          "title": "FBI",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Crime|Drama",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13064902",
+          "tmdb_id": "tv/221300",
+          "title": "FUBAR",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Comedy",
+          "rating": 65,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0182576",
+          "tmdb_id": "tv/1434",
+          "title": "Family Guy",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Animation|Comedy",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2802850",
+          "tmdb_id": "tv/60622",
+          "title": "Fargo",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt16098700",
+          "tmdb_id": "tv/202297",
+          "title": "Fire Country",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33078939",
+          "tmdb_id": "tv/261009",
+          "title": "Football Parents",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 61,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt22248376",
+          "tmdb_id": "tv/209867",
+          "title": "Frieren: Beyond Journey's End",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Adventure|Animation",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13159924",
+          "tmdb_id": "tv/205715",
+          "title": "Gen V",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1319900",
+          "tmdb_id": "tv/17937",
+          "title": "Ghost Adventures",
+          "show_type": "series",
+          "first_air_year": 2008,
+          "genres": "Documentary|History|Reality",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8080122",
+          "tmdb_id": "tv/79086",
+          "title": "Godfather of Harlem",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Crime|Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt16420408",
+          "tmdb_id": "tv/204255",
+          "title": "Graveyard",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0413573",
+          "tmdb_id": "tv/1416",
+          "title": "Grey's Anatomy",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Drama|Romance",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11815682",
+          "tmdb_id": "tv/124101",
+          "title": "Hacks",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32499579",
+          "tmdb_id": "tv/255752",
+          "title": "Haunted Hotel",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Comedy|Horror",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10638036",
+          "tmdb_id": "tv/124834",
+          "title": "Heartstopper",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Romance",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10691770",
+          "tmdb_id": "tv/289892",
+          "title": "Helluva Boss",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Animation|Comedy",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15554596",
+          "tmdb_id": "tv/212408",
+          "title": "Het gouden uur",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21093806",
+          "tmdb_id": "tv/203616",
+          "title": "High Tides",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9184994",
+          "tmdb_id": "tv/88236",
+          "title": "How to Sell Drugs Online (Fast)",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Comedy|Crime|Drama",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt6741278",
+          "tmdb_id": "tv/95557",
+          "title": "INVINCIBLE",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12343534",
+          "tmdb_id": "tv/95479",
+          "title": "JUJUTSU KAISEN",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Adventure|Animation",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt6344082",
+          "tmdb_id": "tv/100681",
+          "title": "Jachtseizoen",
+          "show_type": "series",
+          "first_air_year": 2016,
+          "genres": "Reality",
+          "rating": 58,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt29921070",
+          "tmdb_id": "tv/233686",
+          "title": "Karma",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0118375",
+          "tmdb_id": "tv/2122",
+          "title": "King of the Hill",
+          "show_type": "series",
+          "first_air_year": 1997,
+          "genres": "Animation|Comedy",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt25755694",
+          "tmdb_id": "tv/218529",
+          "title": "LOL: Last One Laughing Netherlands",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy",
+          "rating": 66,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33501959",
+          "tmdb_id": "tv/272586",
+          "title": "Land of Sin",
+          "show_type": "series",
+          "first_air_year": 2026,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 57,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32237534",
+          "tmdb_id": "tv/252193",
+          "title": "Last Samurai Standing",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|History",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3530232",
+          "tmdb_id": "tv/60694",
+          "title": "Last Week Tonight with John Oliver",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Comedy|News|Talk Show",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12677870",
+          "tmdb_id": "tv/106158",
+          "title": "Law & Order: Organized Crime",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Crime",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13111078",
+          "tmdb_id": "tv/113962",
+          "title": "Lioness",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Drama|Thriller",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35047134",
+          "tmdb_id": "tv/279601",
+          "title": "Man vs Baby",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Family",
+          "rating": 65,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11712058",
+          "tmdb_id": "tv/97951",
+          "title": "Mayor of Kingstown",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31510819",
+          "tmdb_id": "tv/247718",
+          "title": "MobLand",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14044212",
+          "tmdb_id": "tv/118642",
+          "title": "Mr. & Mrs. Smith",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Comedy|Crime",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7278862",
+          "tmdb_id": "tv/78154",
+          "title": "My Brilliant Friend",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt5626028",
+          "tmdb_id": "tv/65930",
+          "title": "My Hero Academia",
+          "show_type": "series",
+          "first_air_year": 2016,
+          "genres": "Action|Adventure|Animation",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt18378942",
+          "tmdb_id": "tv/158902",
+          "title": "Nemesis",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26933824",
+          "tmdb_id": "tv/250923",
+          "title": "Nobody Wants This",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14582876",
+          "tmdb_id": "tv/236429",
+          "title": "On Call",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Crime|Drama",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0388629",
+          "tmdb_id": "tv/37854",
+          "title": "One Piece",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Action|Adventure|Animation",
+          "rating": 89,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4508902",
+          "tmdb_id": "tv/63926",
+          "title": "One-Punch Man",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Action|Animation|Comedy",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33044444",
+          "tmdb_id": "tv/204635",
+          "title": "Orb: On the Movements of the Earth",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Animation|Drama|History",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10293938",
+          "tmdb_id": "tv/100757",
+          "title": "Outer Banks",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Crime|Drama",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11685912",
+          "tmdb_id": "tv/113985",
+          "title": "Outer Range",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3006802",
+          "tmdb_id": "tv/56570",
+          "title": "Outlander",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Adventure|Drama|Fantasy",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt23488694",
+          "tmdb_id": "tv/247619",
+          "title": "Overcompensating",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8888462",
+          "tmdb_id": "tv/110382",
+          "title": "Pachinko",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27444205",
+          "tmdb_id": "tv/245927",
+          "title": "Paradise",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt18552362",
+          "tmdb_id": "tv/194741",
+          "title": "Parish",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 64,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14419140",
+          "tmdb_id": "tv/277685",
+          "title": "Pee-wee as Himself",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12567072",
+          "tmdb_id": "tv/123403",
+          "title": "Pernille",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Drama",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14269590",
+          "tmdb_id": "tv/120998",
+          "title": "Poker Face",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Crime",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt17677860",
+          "tmdb_id": "tv/156933",
+          "title": "Presumed Innocent",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9288030",
+          "tmdb_id": "tv/108978",
+          "title": "Reacher",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Crime|Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8690918",
+          "tmdb_id": "tv/96580",
+          "title": "Resident Alien",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Mystery",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2861424",
+          "tmdb_id": "tv/60625",
+          "title": "Rick and Morty",
+          "show_type": "series",
+          "first_air_year": 2013,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 89,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32307068",
+          "tmdb_id": "tv/253736",
+          "title": "Roosters",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 66,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9169516",
+          "tmdb_id": "tv/244244",
+          "title": "Run Away",
+          "show_type": "series",
+          "first_air_year": 2026,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14879018",
+          "tmdb_id": "tv/244623",
+          "title": "Running Point",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt17069148",
+          "tmdb_id": "tv/207332",
+          "title": "SAKAMOTO DAYS",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0072562",
+          "tmdb_id": "tv/1667",
+          "title": "Saturday Night Live",
+          "show_type": "series",
+          "first_air_year": 1975,
+          "genres": "Comedy|Music",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21057450",
+          "tmdb_id": "tv/208397",
+          "title": "School Spirits",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Fantasy|Mystery",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9145758",
+          "tmdb_id": "tv/211039",
+          "title": "Senna",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15677150",
+          "tmdb_id": "tv/136311",
+          "title": "Shrinking",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14688458",
+          "tmdb_id": "tv/125988",
+          "title": "Silo",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Mystery|Science Fiction",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt6156584",
+          "tmdb_id": "tv/79680",
+          "title": "Snowpiercer",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Drama|Science Fiction",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21209876",
+          "tmdb_id": "tv/127532",
+          "title": "Solo Leveling",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10919420",
+          "tmdb_id": "tv/93405",
+          "title": "Squid Game",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Crime|Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt5171438",
+          "tmdb_id": "tv/67198",
+          "title": "Star Trek: Discovery",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Action|Adventure|Drama",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9184820",
+          "tmdb_id": "tv/85948",
+          "title": "Star Trek: Lower Decks",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Adventure|Animation",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12327578",
+          "tmdb_id": "tv/103516",
+          "title": "Star Trek: Strange New Worlds",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Science Fiction",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31710249",
+          "tmdb_id": "tv/248830",
+          "title": "Stick",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4574334",
+          "tmdb_id": "tv/66732",
+          "title": "Stranger Things",
+          "show_type": "series",
+          "first_air_year": 2016,
+          "genres": "Fantasy|Horror",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4276618",
+          "tmdb_id": "tv/72748",
+          "title": "Strike",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27518944",
+          "tmdb_id": "tv/133431",
+          "title": "Styx",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Horror|Thriller",
+          "rating": 65,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt16418808",
+          "tmdb_id": "tv/203744",
+          "title": "Sugar",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11192306",
+          "tmdb_id": "tv/95057",
+          "title": "Superman & Lois",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Drama",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt23139038",
+          "tmdb_id": "tv/272059",
+          "title": "TO BE HERO X",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Animation|Fantasy",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28013708",
+          "tmdb_id": "tv/228305",
+          "title": "Task",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27610198",
+          "tmdb_id": "tv/261145",
+          "title": "The Amazing Digital Circus",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1942683",
+          "tmdb_id": "tv/37606",
+          "title": "The Amazing World of Gumball",
+          "show_type": "series",
+          "first_air_year": 2011,
+          "genres": "Adventure|Animation",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14452776",
+          "tmdb_id": "tv/136315",
+          "title": "The Bear",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Drama",
+          "rating": 84,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31974367",
+          "tmdb_id": "tv/250504",
+          "title": "The Beast in Me",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32260680",
+          "tmdb_id": "tv/253321",
+          "title": "The Better Sister",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt5544138",
+          "tmdb_id": "tv/69796",
+          "title": "The Blood Pact",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Crime|Drama",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1190634",
+          "tmdb_id": "tv/76479",
+          "title": "The Boys",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Crime",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt24053860",
+          "tmdb_id": "tv/222766",
+          "title": "The Day of the Jackal",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Crime|Drama",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt17491088",
+          "tmdb_id": "tv/203857",
+          "title": "The Diplomat",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Thriller",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt36592690",
+          "tmdb_id": "tv/271607",
+          "title": "The Fragrant Flower Blooms with Dignity",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30750108",
+          "tmdb_id": "tv/275388",
+          "title": "The Glass Dome",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 67,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3581920",
+          "tmdb_id": "tv/100088",
+          "title": "The Last of Us",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Drama",
+          "rating": 84,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7631058",
+          "tmdb_id": "tv/84773",
+          "title": "The Lord of the Rings: The Rings of Power",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Drama",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26453092",
+          "tmdb_id": "tv/219080",
+          "title": "The Mighty Nein",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13918776",
+          "tmdb_id": "tv/129552",
+          "title": "The Night Agent",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Drama|Thriller",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10802170",
+          "tmdb_id": "tv/204284",
+          "title": "The Rehearsal",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Documentary",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8740614",
+          "tmdb_id": "tv/242054",
+          "title": "The Residence",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Crime",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9529546",
+          "tmdb_id": "tv/83095",
+          "title": "The Rising of the Shield Hero",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure|Animation",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7587890",
+          "tmdb_id": "tv/79744",
+          "title": "The Rookie",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Crime|Drama",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0096697",
+          "tmdb_id": "tv/456",
+          "title": "The Simpsons",
+          "show_type": "series",
+          "first_air_year": 1989,
+          "genres": "Animation|Comedy",
+          "rating": 84,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt23649128",
+          "tmdb_id": "tv/247767",
+          "title": "The Studio",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9022422",
+          "tmdb_id": "tv/222405",
+          "title": "The Tattooist of Auschwitz",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|History|Romance",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28106730",
+          "tmdb_id": "tv/217553",
+          "title": "The Trauma Code: Heroes on Call",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31216548",
+          "tmdb_id": "tv/254544",
+          "title": "The Waterfront",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13406094",
+          "tmdb_id": "tv/111803",
+          "title": "The White Lotus",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt5180504",
+          "tmdb_id": "tv/71912",
+          "title": "The Witcher",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure|Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13875494",
+          "tmdb_id": "tv/211288",
+          "title": "Tracker",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10982034",
+          "tmdb_id": "tv/98177",
+          "title": "Trying",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Comedy|Romance",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27446493",
+          "tmdb_id": "tv/212204",
+          "title": "Twinkling Watermelon",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Fantasy",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14261112",
+          "tmdb_id": "tv/133748",
+          "title": "Twisted Metal",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Comedy",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt29605391",
+          "tmdb_id": "tv/223500",
+          "title": "WIND BREAKER",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0227972",
+          "tmdb_id": "tv/1549",
+          "title": "WWE SmackDown",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Action",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13443470",
+          "tmdb_id": "tv/119051",
+          "title": "Wednesday",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Crime|Fantasy",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10168312",
+          "tmdb_id": "tv/91363",
+          "title": "What If...?",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7908628",
+          "tmdb_id": "tv/83631",
+          "title": "What We Do in the Shadows",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Comedy|Fantasy|Horror",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26471411",
+          "tmdb_id": "tv/219246",
+          "title": "When Life Gives You Tangerines",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History|Romance",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt17543592",
+          "tmdb_id": "tv/208569",
+          "title": "Will Trent",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Crime|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13624052",
+          "tmdb_id": "tv/114500",
+          "title": "Win or Lose",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Comedy|Family",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4236770",
+          "tmdb_id": "tv/73586",
+          "title": "Yellowstone",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Drama|Western",
+          "rating": 85,
+          "country_code": "nl"
+        }
+      ]
+    },
+    "prime": {
+      "title_count": 305,
+      "titles": [
+        {
+          "imdb_id": "tt29420686",
+          "tmdb_id": "tv/236450",
+          "title": "1670",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|History",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt18335752",
+          "tmdb_id": "tv/157744",
+          "title": "1923",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Western",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt5564124",
+          "tmdb_id": "tv/65854",
+          "title": "60 Days In",
+          "show_type": "series",
+          "first_air_year": 2016,
+          "genres": "Crime|Documentary|Reality",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7235466",
+          "tmdb_id": "tv/75219",
+          "title": "9-1-1",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Drama|Thriller",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10323338",
+          "tmdb_id": "tv/89393",
+          "title": "9-1-1: Lone Star",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Drama|Thriller",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7252812",
+          "tmdb_id": "tv/73319",
+          "title": "90 Day Fiancé: Before the 90 Days",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Documentary|Reality",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9170070",
+          "tmdb_id": "tv/90046",
+          "title": "90 Day Fiancé: The Other Way",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Documentary|Reality",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8230448",
+          "tmdb_id": "tv/208942",
+          "title": "A Gentleman in Moscow",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|History|Thriller",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26670955",
+          "tmdb_id": "tv/245312",
+          "title": "A Man on the Inside",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Crime",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21874900",
+          "tmdb_id": "tv/208851",
+          "title": "A Thousand Blows",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|History",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14218830",
+          "tmdb_id": "tv/125935",
+          "title": "Abbott Elementary",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13567344",
+          "tmdb_id": "tv/133727",
+          "title": "Acapulco",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31806037",
+          "tmdb_id": "tv/249042",
+          "title": "Adolescence",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15248880",
+          "tmdb_id": "tv/131378",
+          "title": "Adventure Time: Fionna & Cake",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Animation",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15571732",
+          "tmdb_id": "tv/138501",
+          "title": "Agatha All Along",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7414406",
+          "tmdb_id": "tv/82428",
+          "title": "All American",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Drama",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31314751",
+          "tmdb_id": "tv/246386",
+          "title": "All Her Fault",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4803766",
+          "tmdb_id": "tv/63726",
+          "title": "Alone",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Documentary|Reality",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt18482892",
+          "tmdb_id": "tv/215092",
+          "title": "Alpha Males",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0397306",
+          "tmdb_id": "tv/1433",
+          "title": "American Dad!",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Animation|Comedy",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35590630",
+          "tmdb_id": "tv/283197",
+          "title": "American Murder: Gabby Petito",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt24069848",
+          "tmdb_id": "tv/215866",
+          "title": "American Primeval",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31835154",
+          "tmdb_id": "tv/249586",
+          "title": "Amsterdam Empire",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 66,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt37439438",
+          "tmdb_id": "tv/294726",
+          "title": "Amy Bradley Is Missing",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary|Mystery",
+          "rating": 67,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13819960",
+          "tmdb_id": "tv/116450",
+          "title": "And Just Like That…",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 60,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21441628",
+          "tmdb_id": "tv/226732",
+          "title": "Anoniem",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 66,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32828209",
+          "tmdb_id": "tv/254799",
+          "title": "Are You Sure?!",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Adventure|Documentary|Family",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14164922",
+          "tmdb_id": "tv/122781",
+          "title": "Asterix & Obelix: The Big Fight",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3850598",
+          "tmdb_id": "tv/101591",
+          "title": "BMF",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Crime|Drama",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19500224",
+          "tmdb_id": "tv/197373",
+          "title": "Based on a True Story",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|Horror",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31812476",
+          "tmdb_id": "tv/249522",
+          "title": "Beast Games",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "",
+          "rating": 62,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt38986610",
+          "tmdb_id": "tv/294060",
+          "title": "Beauty and the Geek",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 55,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt5665418",
+          "tmdb_id": "tv/66902",
+          "title": "Below Deck Mediterranean",
+          "show_type": "series",
+          "first_air_year": 2016,
+          "genres": "Reality",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt36458116",
+          "tmdb_id": "tv/287967",
+          "title": "Billy Joel: And So It Goes",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary|Music",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1316554",
+          "tmdb_id": "tv/50712",
+          "title": "Black Butler",
+          "show_type": "series",
+          "first_air_year": 2008,
+          "genres": "Action|Animation|Comedy",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2085059",
+          "tmdb_id": "tv/42009",
+          "title": "Black Mirror",
+          "show_type": "series",
+          "first_air_year": 2011,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32639706",
+          "tmdb_id": "tv/207347",
+          "title": "Blue Box",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Animation|Comedy|Romance",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt22485826",
+          "tmdb_id": "tv/221486",
+          "title": "Bookie",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27987047",
+          "tmdb_id": "tv/225647",
+          "title": "Boots",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama|History",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14168162",
+          "tmdb_id": "tv/153657",
+          "title": "Bosch: Legacy",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8740790",
+          "tmdb_id": "tv/91239",
+          "title": "Bridgerton",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Drama|Romance",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15975122",
+          "tmdb_id": "tv/138357",
+          "title": "Call of the Night",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Animation|Comedy|Fantasy",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2498968",
+          "tmdb_id": "tv/46910",
+          "title": "Catfish: The TV Show",
+          "show_type": "series",
+          "first_air_year": 2012,
+          "genres": "Reality|Romance",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4295140",
+          "tmdb_id": "tv/62391",
+          "title": "Chef's Table",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Documentary",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt34755671",
+          "tmdb_id": "tv/279060",
+          "title": "Chespirito: Not Really on Purpose",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2261391",
+          "tmdb_id": "tv/44006",
+          "title": "Chicago Fire",
+          "show_type": "series",
+          "first_air_year": 2012,
+          "genres": "Action|Drama",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4655480",
+          "tmdb_id": "tv/62650",
+          "title": "Chicago Med",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Drama",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19381692",
+          "tmdb_id": "tv/196890",
+          "title": "Chief of War",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8388390",
+          "tmdb_id": "tv/90462",
+          "title": "Chucky",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Fantasy",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27111295",
+          "tmdb_id": "tv/154084",
+          "title": "Citadel Honey Bunny",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Drama|Science Fiction",
+          "rating": 63,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7221388",
+          "tmdb_id": "tv/77169",
+          "title": "Cobra Kai",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Comedy|Drama",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt18228732",
+          "tmdb_id": "tv/203614",
+          "title": "Colin from Accounts",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Romance",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28093628",
+          "tmdb_id": "tv/228878",
+          "title": "Common Side Effects",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Comedy|Drama",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27790101",
+          "tmdb_id": "tv/226698",
+          "title": "Conan O'Brien Must Go",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Documentary",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19395018",
+          "tmdb_id": "tv/197125",
+          "title": "Constellation",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Science Fiction|Thriller",
+          "rating": 67,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10665386",
+          "tmdb_id": "tv/91820",
+          "title": "Couples Therapy",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Reality",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26545355",
+          "tmdb_id": "tv/219543",
+          "title": "Creature Commandos",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33040785",
+          "tmdb_id": "tv/245684",
+          "title": "Culinary Class Wars",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Reality",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt39029316",
+          "tmdb_id": "tv/274072",
+          "title": "Dames in de Dop",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Reality",
+          "rating": 39,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt18923754",
+          "tmdb_id": "tv/202555",
+          "title": "Daredevil: Born Again",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Crime|Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19231492",
+          "tmdb_id": "tv/196322",
+          "title": "Dark Matter",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Science Fiction|Thriller",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt34625441",
+          "tmdb_id": "tv/277417",
+          "title": "De Tatta's: The Series",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 60,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0446809",
+          "tmdb_id": "tv/2612",
+          "title": "Deadliest Catch",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Adventure|Documentary|Reality",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27554348",
+          "tmdb_id": "tv/224819",
+          "title": "Dear Hongrang",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History|Mystery",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1888075",
+          "tmdb_id": "tv/41956",
+          "title": "Death in Paradise",
+          "show_type": "series",
+          "first_air_year": 2011,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26225038",
+          "tmdb_id": "tv/218230",
+          "title": "Death's Game",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Fantasy",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9335498",
+          "tmdb_id": "tv/85937",
+          "title": "Demon Slayer: Kimetsu no Yaiba",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure|Animation",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0131179",
+          "tmdb_id": "tv/30983",
+          "title": "Detective Conan",
+          "show_type": "series",
+          "first_air_year": 1996,
+          "genres": "Action|Animation|Comedy",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15716776",
+          "tmdb_id": "tv/235930",
+          "title": "Devil May Cry",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35309276",
+          "tmdb_id": "tv/281371",
+          "title": "Devil in the Family: The Fall of Ruby Franke",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31849826",
+          "tmdb_id": "tv/249695",
+          "title": "Doctor Odyssey",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 61,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21638826",
+          "tmdb_id": "tv/209876",
+          "title": "Dope Thief",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32132630",
+          "tmdb_id": "tv/252000",
+          "title": "Down Cemetery Road",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Thriller",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9679542",
+          "tmdb_id": "tv/86031",
+          "title": "Dr. STONE",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure|Animation",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10466872",
+          "tmdb_id": "tv/90228",
+          "title": "Dune: Prophecy",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Drama",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12160826",
+          "tmdb_id": "tv/113959",
+          "title": "Duster",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt20782190",
+          "tmdb_id": "tv/258902",
+          "title": "English Teacher",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9055008",
+          "tmdb_id": "tv/86848",
+          "title": "Evil",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Crime|Drama|Horror",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13968252",
+          "tmdb_id": "tv/241388",
+          "title": "Eyes of Wakanda",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 61,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10944288",
+          "tmdb_id": "tv/124422",
+          "title": "F*** You Very, Very Much",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy",
+          "rating": 59,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15515490",
+          "tmdb_id": "tv/248394",
+          "title": "FOREVER",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9813792",
+          "tmdb_id": "tv/124364",
+          "title": "FROM",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Horror|Mystery",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12637874",
+          "tmdb_id": "tv/106379",
+          "title": "Fallout",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Drama",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0182576",
+          "tmdb_id": "tv/1434",
+          "title": "Family Guy",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Animation|Comedy",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2802850",
+          "tmdb_id": "tv/60622",
+          "title": "Fargo",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15384586",
+          "tmdb_id": "tv/216089",
+          "title": "Fellow Travelers",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Romance",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28466970",
+          "tmdb_id": "tv/196857",
+          "title": "Ferry: The Series",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30428188",
+          "tmdb_id": "tv/241485",
+          "title": "Fight Night: The Million Dollar Heist",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Crime|Drama",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9307686",
+          "tmdb_id": "tv/88046",
+          "title": "Fire Force",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Animation",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7772588",
+          "tmdb_id": "tv/87917",
+          "title": "For All Mankind",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Drama|Science Fiction",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0804484",
+          "tmdb_id": "tv/93740",
+          "title": "Foundation",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Science Fiction",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14124236",
+          "tmdb_id": "tv/195241",
+          "title": "Frasier",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35683421",
+          "tmdb_id": "tv/259288",
+          "title": "Friendly Rivalry",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Mystery|Thriller",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0149460",
+          "tmdb_id": "tv/615",
+          "title": "Futurama",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 84,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7661390",
+          "tmdb_id": "tv/85021",
+          "title": "Gangs of London",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Crime|Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31589662",
+          "tmdb_id": "tv/243875",
+          "title": "Georgie & Mandy's First Marriage",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11379026",
+          "tmdb_id": "tv/126027",
+          "title": "Ghosts",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Fantasy",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10813940",
+          "tmdb_id": "tv/117581",
+          "title": "Ginny & Georgia",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1800864",
+          "tmdb_id": "tv/34634",
+          "title": "Gold Rush",
+          "show_type": "series",
+          "first_air_year": 2010,
+          "genres": "Reality",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35629774",
+          "tmdb_id": "tv/285084",
+          "title": "Gone Girls: The Long Island Serial Killer",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21441010",
+          "tmdb_id": "tv/207411",
+          "title": "Good American Family",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32361930",
+          "tmdb_id": "tv/231280",
+          "title": "Good Boy",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Comedy|Crime",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3747572",
+          "tmdb_id": "tv/61457",
+          "title": "Grantchester",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2934286",
+          "tmdb_id": "tv/52814",
+          "title": "Halo",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Science Fiction",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15977292",
+          "tmdb_id": "tv/243217",
+          "title": "Happy Face",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 66,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0446622",
+          "tmdb_id": "tv/12940",
+          "title": "Hard Knocks",
+          "show_type": "series",
+          "first_air_year": 2001,
+          "genres": "Documentary|Reality",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7216636",
+          "tmdb_id": "tv/94954",
+          "title": "Hazbin Hotel",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Animation|Comedy|Drama",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt36220598",
+          "tmdb_id": "tv/286231",
+          "title": "Heels in the Hay",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 52,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15554596",
+          "tmdb_id": "tv/212408",
+          "title": "Het gouden uur",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32253092",
+          "tmdb_id": "tv/217528",
+          "title": "Heweliusz",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt22091076",
+          "tmdb_id": "tv/226637",
+          "title": "High Potential",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21093806",
+          "tmdb_id": "tv/203616",
+          "title": "High Tides",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19854762",
+          "tmdb_id": "tv/198102",
+          "title": "Hijack",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Thriller",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10069398",
+          "tmdb_id": "tv/95612",
+          "title": "Home for Christmas",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31806048",
+          "tmdb_id": "tv/248937",
+          "title": "Hostage",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Thriller",
+          "rating": 65,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13542714",
+          "tmdb_id": "tv/250988",
+          "title": "House of Guinness",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11198330",
+          "tmdb_id": "tv/94997",
+          "title": "House of the Dragon",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Drama",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21493708",
+          "tmdb_id": "tv/224361",
+          "title": "Hysteria!",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Horror|Thriller",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33362589",
+          "tmdb_id": "tv/271053",
+          "title": "I Love LA",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 64,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19244304",
+          "tmdb_id": "tv/200875",
+          "title": "IT: Welcome to Derry",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Fantasy|Horror",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1865740",
+          "tmdb_id": "tv/46286",
+          "title": "Ink Master",
+          "show_type": "series",
+          "first_air_year": 2012,
+          "genres": "Reality",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13623126",
+          "tmdb_id": "tv/114471",
+          "title": "Ironheart",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Fantasy",
+          "rating": 47,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4728568",
+          "tmdb_id": "tv/62745",
+          "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Action|Adventure|Animation",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26493973",
+          "tmdb_id": "tv/214250",
+          "title": "Jinny's Kitchen",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Reality",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8550732",
+          "tmdb_id": "tv/102621",
+          "title": "KAOS",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Fantasy",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33047061",
+          "tmdb_id": "tv/256355",
+          "title": "Kian's Bizarre B&B",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2450724",
+          "tmdb_id": "tv/55545",
+          "title": "Komt Een Man Bij De Dokter",
+          "show_type": "series",
+          "first_air_year": 2012,
+          "genres": "Comedy",
+          "rating": 59,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19896784",
+          "tmdb_id": "tv/201285",
+          "title": "LIGHT & MAGIC",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Documentary|History",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30317229",
+          "tmdb_id": "tv/242977",
+          "title": "La Palma",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 63,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14186672",
+          "tmdb_id": "tv/157741",
+          "title": "Landman",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0203259",
+          "tmdb_id": "tv/2734",
+          "title": "Law & Order: Special Victims Unit",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28454008",
+          "tmdb_id": "tv/231003",
+          "title": "Lazarus",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32213668",
+          "tmdb_id": "tv/252751",
+          "title": "Leanne",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13911628",
+          "tmdb_id": "tv/117303",
+          "title": "Lessons in Chemistry",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31029686",
+          "tmdb_id": "tv/244321",
+          "title": "Lockerbie: A Search for Truth",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33247080",
+          "tmdb_id": "tv/262375",
+          "title": "Long Story Short",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Comedy",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19037550",
+          "tmdb_id": "tv/200731",
+          "title": "Love on the Spectrum",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Documentary",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9561862",
+          "tmdb_id": "tv/86831",
+          "title": "Love, Death & Robots",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Animation",
+          "rating": 83,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35675668",
+          "tmdb_id": "tv/283776",
+          "title": "Mad Unicorn",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt16447750",
+          "tmdb_id": "tv/209504",
+          "title": "Maestro in Blue",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13186264",
+          "tmdb_id": "tv/130766",
+          "title": "Magpie Murders",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2640044",
+          "tmdb_id": "tv/46518",
+          "title": "Masters of the Air",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Drama|History",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27792190",
+          "tmdb_id": "tv/250670",
+          "title": "Maxton Hall – The World Between Us",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Romance",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15428778",
+          "tmdb_id": "tv/207863",
+          "title": "Mayfair Witches",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Fantasy",
+          "rating": 64,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0094509",
+          "tmdb_id": "tv/27780",
+          "title": "Medisch Centrum West",
+          "show_type": "series",
+          "first_air_year": 1988,
+          "genres": "Crime|Drama",
+          "rating": 59,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35450649",
+          "tmdb_id": "tv/243964",
+          "title": "Melo Movie",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt29650530",
+          "tmdb_id": "tv/232766",
+          "title": "Mercy for None",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Crime|Drama",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32641461",
+          "tmdb_id": "tv/261363",
+          "title": "Mid-Century Modern",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32491422",
+          "tmdb_id": "tv/285205",
+          "title": "Million Dollar Secret",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2580046",
+          "tmdb_id": "tv/65334",
+          "title": "Miraculous: Tales of Ladybug & Cat Noir",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Action|Adventure|Animation",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31019484",
+          "tmdb_id": "tv/244243",
+          "title": "Missing You",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 60,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15875168",
+          "tmdb_id": "tv/201124",
+          "title": "Mo",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt22871950",
+          "tmdb_id": "tv/228851",
+          "title": "Moresnet",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 64,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13723084",
+          "tmdb_id": "tv/243954",
+          "title": "Motorheads",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19853270",
+          "tmdb_id": "tv/270734",
+          "title": "Murdaugh: Death in the Family",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15599734",
+          "tmdb_id": "tv/291212",
+          "title": "Murder Drones",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13293588",
+          "tmdb_id": "tv/94664",
+          "title": "Mushoku Tensei: Jobless Reincarnation",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19386538",
+          "tmdb_id": "tv/212333",
+          "title": "Mussolini: Son of the Century",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15765670",
+          "tmdb_id": "tv/123249",
+          "title": "My Dress-Up Darling",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Animation|Comedy|Romance",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19869172",
+          "tmdb_id": "tv/196944",
+          "title": "My Happy Marriage",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Animation|Drama|Fantasy",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11379456",
+          "tmdb_id": "tv/203413",
+          "title": "My Lady Jane",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|History",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8323628",
+          "tmdb_id": "tv/199001",
+          "title": "My Life with the Walter Boys",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Romance",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8879940",
+          "tmdb_id": "tv/94951",
+          "title": "Mythic Quest",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Comedy",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0364845",
+          "tmdb_id": "tv/4614",
+          "title": "NCIS",
+          "show_type": "series",
+          "first_air_year": 2003,
+          "genres": "Action|Crime|Drama",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32199328",
+          "tmdb_id": "tv/233742",
+          "title": "Newtopia",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Comedy|Drama",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8760932",
+          "tmdb_id": "tv/88989",
+          "title": "Nine Perfect Strangers",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19891306",
+          "tmdb_id": "tv/241112",
+          "title": "No Good Deed",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Mystery",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35918291",
+          "tmdb_id": "tv/294061",
+          "title": "Nordin",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 64,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27370649",
+          "tmdb_id": "tv/249023",
+          "title": "North of North",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9892936",
+          "tmdb_id": "tv/207333",
+          "title": "One Hundred Years of Solitude",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Fantasy|History",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0388629",
+          "tmdb_id": "tv/37854",
+          "title": "One Piece",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Action|Adventure|Animation",
+          "rating": 89,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11691774",
+          "tmdb_id": "tv/107113",
+          "title": "Only Murders in the Building",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Crime",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt36724865",
+          "tmdb_id": "tv/261980",
+          "title": "Our Unwritten Seoul",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8888540",
+          "tmdb_id": "tv/157367",
+          "title": "Palm Royale",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama",
+          "rating": 66,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11680642",
+          "tmdb_id": "tv/195339",
+          "title": "Pantheon",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Animation",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13146488",
+          "tmdb_id": "tv/110492",
+          "title": "Peacemaker",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0852863",
+          "tmdb_id": "tv/1877",
+          "title": "Phineas and Ferb",
+          "show_type": "series",
+          "first_air_year": 2007,
+          "genres": "Action|Animation",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35664835",
+          "tmdb_id": "tv/293613",
+          "title": "Physical: Asia",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt22202452",
+          "tmdb_id": "tv/225171",
+          "title": "Pluribus",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Science Fiction",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10732104",
+          "tmdb_id": "tv/97890",
+          "title": "Power Book II: Ghost",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Crime|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11761194",
+          "tmdb_id": "tv/119845",
+          "title": "Power Book IV: Force",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10324164",
+          "tmdb_id": "tv/95171",
+          "title": "Prehistoric Planet",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Animation|Documentary|History",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31186958",
+          "tmdb_id": "tv/246381",
+          "title": "Prime Target",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 64,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26777035",
+          "tmdb_id": "tv/220998",
+          "title": "Quarterback",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Documentary",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7259746",
+          "tmdb_id": "tv/76922",
+          "title": "Queer Eye",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Reality",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32766897",
+          "tmdb_id": "tv/259140",
+          "title": "Ranma1/2",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28088031",
+          "tmdb_id": "tv/240993",
+          "title": "Ransom Canyon",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance|Western",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt5607616",
+          "tmdb_id": "tv/65942",
+          "title": "Re:ZERO -Starting Life in Another World-",
+          "show_type": "series",
+          "first_air_year": 2016,
+          "genres": "Adventure|Animation",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt23897504",
+          "tmdb_id": "tv/247704",
+          "title": "Red Eye",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Mystery|Thriller",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11448214",
+          "tmdb_id": "tv/96316",
+          "title": "Rent-a-Girlfriend",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Animation|Comedy|Romance",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2861424",
+          "tmdb_id": "tv/60625",
+          "title": "Rick and Morty",
+          "show_type": "series",
+          "first_air_year": 2013,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 89,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21906238",
+          "tmdb_id": "tv/208921",
+          "title": "Rivals",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32307068",
+          "tmdb_id": "tv/253736",
+          "title": "Roosters",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 66,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt6111130",
+          "tmdb_id": "tv/71790",
+          "title": "S.W.A.T.",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Action|Adventure|Crime",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10405370",
+          "tmdb_id": "tv/93870",
+          "title": "SAS Rogue Heroes",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Drama|Thriller",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13706018",
+          "tmdb_id": "tv/120089",
+          "title": "SPY x FAMILY",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Animation|Comedy",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31122777",
+          "tmdb_id": "tv/245256",
+          "title": "Say Nothing",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|History|Thriller",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33473000",
+          "tmdb_id": "tv/255251",
+          "title": "Sean Combs: The Reckoning",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33204697",
+          "tmdb_id": "tv/261579",
+          "title": "Secret Level",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0063951",
+          "tmdb_id": "tv/502",
+          "title": "Sesame Street",
+          "show_type": "series",
+          "first_air_year": 1969,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11280740",
+          "tmdb_id": "tv/95396",
+          "title": "Severance",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Mystery|Science Fiction",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28776190",
+          "tmdb_id": "tv/205050",
+          "title": "Shangri-La Frontier",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Animation",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0983983",
+          "tmdb_id": "tv/3902",
+          "title": "Shaun the Sheep",
+          "show_type": "series",
+          "first_air_year": 2007,
+          "genres": "Animation|Comedy",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2788316",
+          "tmdb_id": "tv/126308",
+          "title": "Shōgun",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Drama",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31429675",
+          "tmdb_id": "tv/246992",
+          "title": "Sirens",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama",
+          "rating": 67,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1721666",
+          "tmdb_id": "tv/34045",
+          "title": "Sister Wives",
+          "show_type": "series",
+          "first_air_year": 2010,
+          "genres": "Reality",
+          "rating": 49,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt5875444",
+          "tmdb_id": "tv/95480",
+          "title": "Slow Horses",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Thriller",
+          "rating": 82,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12074628",
+          "tmdb_id": "tv/126506",
+          "title": "Smiling Friends",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Animation|Comedy",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt24163532",
+          "tmdb_id": "tv/215995",
+          "title": "Smoke",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 65,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt8910922",
+          "tmdb_id": "tv/97645",
+          "title": "Solar Opposites",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7752034",
+          "tmdb_id": "tv/76305",
+          "title": "Somebody Feed Phil",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Adventure|Documentary",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12759100",
+          "tmdb_id": "tv/106308",
+          "title": "Somebody Somewhere",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0121955",
+          "tmdb_id": "tv/2190",
+          "title": "South Park",
+          "show_type": "series",
+          "first_air_year": 1997,
+          "genres": "Animation|Comedy",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10919420",
+          "tmdb_id": "tv/93405",
+          "title": "Squid Game",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Crime|Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9795876",
+          "tmdb_id": "tv/106393",
+          "title": "Star Trek: Prodigy",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt20600980",
+          "tmdb_id": "tv/202879",
+          "title": "Star Wars: Skeleton Crew",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Science Fiction",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt36414431",
+          "tmdb_id": "tv/288055",
+          "title": "Star Wars: Tales of the Underworld",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Animation",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13622982",
+          "tmdb_id": "tv/114478",
+          "title": "Star Wars: Visions",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32600812",
+          "tmdb_id": "tv/294063",
+          "title": "Suga",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime",
+          "rating": 61,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt18070898",
+          "tmdb_id": "tv/157226",
+          "title": "Sunny",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Mystery",
+          "rating": 65,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt35435624",
+          "tmdb_id": "tv/282201",
+          "title": "Surviving Black Hawk Down",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary|History|War",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9077540",
+          "tmdb_id": "tv/102904",
+          "title": "Sweet Magnolias",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Drama|Romance",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11218290",
+          "tmdb_id": "tv/218347",
+          "title": "Sweetpea",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Thriller",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13759970",
+          "tmdb_id": "tv/119769",
+          "title": "Taxi Driver",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Crime|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27031263",
+          "tmdb_id": "tv/247721",
+          "title": "Teacup",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Horror|Science Fiction|Thriller",
+          "rating": 64,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10986410",
+          "tmdb_id": "tv/97546",
+          "title": "Ted Lasso",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Comedy|Drama",
+          "rating": 86,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28267514",
+          "tmdb_id": "tv/251883",
+          "title": "Thank You, Next",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 61,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26656917",
+          "tmdb_id": "tv/219971",
+          "title": "The Agency: Central Intelligence",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Thriller",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26743760",
+          "tmdb_id": "tv/220542",
+          "title": "The Apothecary Diaries",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Animation|Drama|History",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0111893",
+          "tmdb_id": "tv/16906",
+          "title": "The Beatles Anthology",
+          "show_type": "series",
+          "first_air_year": 1995,
+          "genres": "Documentary|Music",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt28256288",
+          "tmdb_id": "tv/229711",
+          "title": "The Bondsman",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Comedy",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1190634",
+          "tmdb_id": "tv/76479",
+          "title": "The Boys",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Crime",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0176095",
+          "tmdb_id": "tv/62",
+          "title": "The Challenge",
+          "show_type": "series",
+          "first_air_year": 1998,
+          "genres": "Action|Adventure",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12994356",
+          "tmdb_id": "tv/132156",
+          "title": "The Cleaner",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Crime",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11188682",
+          "tmdb_id": "tv/125282",
+          "title": "The Cleaning Lady",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt29547746",
+          "tmdb_id": "tv/240456",
+          "title": "The Count of Monte Cristo",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Adventure|Drama",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3455408",
+          "tmdb_id": "tv/60603",
+          "title": "The Curse of Oak Island",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Documentary|Reality",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14379784",
+          "tmdb_id": "tv/157061",
+          "title": "The Devil's Hour",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Mystery|Science Fiction",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27995115",
+          "tmdb_id": "tv/214582",
+          "title": "The Devil's Plan",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Reality",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27740241",
+          "tmdb_id": "tv/226362",
+          "title": "The Eternaut",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Drama",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31887832",
+          "tmdb_id": "tv/250060",
+          "title": "The First Frost",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30826447",
+          "tmdb_id": "tv/243316",
+          "title": "The Four Seasons",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Romance",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4406178",
+          "tmdb_id": "tv/81723",
+          "title": "The Gilded Age",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32267726",
+          "tmdb_id": "tv/253376",
+          "title": "The Girlfriend",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt6470478",
+          "tmdb_id": "tv/71712",
+          "title": "The Good Doctor",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Drama",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10946316",
+          "tmdb_id": "tv/253372",
+          "title": "The Institute",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Horror|Science Fiction|Thriller",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26862142",
+          "tmdb_id": "tv/221079",
+          "title": "The Last Frontier",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3581920",
+          "tmdb_id": "tv/100088",
+          "title": "The Last of Us",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Drama",
+          "rating": 84,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15198870",
+          "tmdb_id": "tv/225399",
+          "title": "The Leopard",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13833978",
+          "tmdb_id": "tv/116799",
+          "title": "The Lincoln Lawyer",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31289994",
+          "tmdb_id": "tv/273247",
+          "title": "The Lowdown",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26676489",
+          "tmdb_id": "tv/220056",
+          "title": "The Madness",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 63,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7203552",
+          "tmdb_id": "tv/90282",
+          "title": "The Morning Show",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt5645432",
+          "tmdb_id": "tv/111800",
+          "title": "The Old Man",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Drama|Thriller",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11646832",
+          "tmdb_id": "tv/136044",
+          "title": "The Outlaws",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Crime|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt32159809",
+          "tmdb_id": "tv/253941",
+          "title": "The Paper",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15435876",
+          "tmdb_id": "tv/194764",
+          "title": "The Penguin",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11514868",
+          "tmdb_id": "tv/220564",
+          "title": "The Perfect Couple",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 65,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31938062",
+          "tmdb_id": "tv/250307",
+          "title": "The Pitt",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 88,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14533970",
+          "tmdb_id": "tv/228853",
+          "title": "The Prince",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|History",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt16030542",
+          "tmdb_id": "tv/210916",
+          "title": "The Recruit",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Crime",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30274061",
+          "tmdb_id": "tv/248833",
+          "title": "The Runarounds",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt1751634",
+          "tmdb_id": "tv/90802",
+          "title": "The Sandman",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Fantasy|Horror",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14022350",
+          "tmdb_id": "tv/118189",
+          "title": "The Serpent Queen",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt15787870",
+          "tmdb_id": "tv/215333",
+          "title": "The Snow Girl",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Crime|Mystery",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19636984",
+          "tmdb_id": "tv/197543",
+          "title": "The Sticky",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Crime",
+          "rating": 70,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33028568",
+          "tmdb_id": "tv/278196",
+          "title": "The Summer Hikaru Died",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Drama|Horror",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14016500",
+          "tmdb_id": "tv/194766",
+          "title": "The Summer I Turned Pretty",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Romance",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt26576161",
+          "tmdb_id": "tv/219760",
+          "title": "The Terminal List: Dark Wolf",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt5180504",
+          "tmdb_id": "tv/71912",
+          "title": "The Witcher",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure|Drama",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt23664162",
+          "tmdb_id": "tv/224021",
+          "title": "The Åre Murders",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 66,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9064858",
+          "tmdb_id": "tv/120462",
+          "title": "Them",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Horror|Thriller",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt10569934",
+          "tmdb_id": "tv/218589",
+          "title": "Those About to Die",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Drama",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31491435",
+          "tmdb_id": "tv/247522",
+          "title": "Tires",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 73,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12063450",
+          "tmdb_id": "tv/97525",
+          "title": "To Your Eternity",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Adventure|Animation",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30406366",
+          "tmdb_id": "tv/241361",
+          "title": "Too Much",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Romance",
+          "rating": 60,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt0283226",
+          "tmdb_id": "tv/2808",
+          "title": "Totally Spies!",
+          "show_type": "series",
+          "first_air_year": 2002,
+          "genres": "Action|Adventure|Animation",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt19296314",
+          "tmdb_id": "tv/225335",
+          "title": "Tour de France: Unchained",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Documentary",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt12057106",
+          "tmdb_id": "tv/97860",
+          "title": "Tower of God",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Adventure|Animation",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4719744",
+          "tmdb_id": "tv/62247",
+          "title": "Travel Man: 48 Hours in...",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Adventure|Comedy|Documentary",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27898511",
+          "tmdb_id": "tv/238084",
+          "title": "Trigger",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Crime|Drama",
+          "rating": 72,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt16358384",
+          "tmdb_id": "tv/153312",
+          "title": "Tulsa King",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Crime|Drama",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt31710822",
+          "tmdb_id": "tv/248852",
+          "title": "UNTAMED",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 71,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11744280",
+          "tmdb_id": "tv/122169",
+          "title": "Under Fire",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama",
+          "rating": 67,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7826376",
+          "tmdb_id": "tv/86248",
+          "title": "Upload",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Comedy|Mystery|Science Fiction",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt9077530",
+          "tmdb_id": "tv/88324",
+          "title": "Virgin River",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Drama|Romance",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27427326",
+          "tmdb_id": "tv/255859",
+          "title": "Wayward",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 60,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3914054",
+          "tmdb_id": "tv/215522",
+          "title": "We Were Liars",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Romance",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt13443470",
+          "tmdb_id": "tv/119051",
+          "title": "Wednesday",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Crime|Fantasy",
+          "rating": 80,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14674086",
+          "tmdb_id": "tv/126929",
+          "title": "Welcome to Wrexham",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Documentary|Reality",
+          "rating": 81,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt2874692",
+          "tmdb_id": "tv/61865",
+          "title": "When Calls the Heart",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Drama|History|Romance",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt3556920",
+          "tmdb_id": "tv/61697",
+          "title": "Wolf Hall",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Drama|History",
+          "rating": 79,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14490706",
+          "tmdb_id": "tv/195670",
+          "title": "XO, Kitty",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 68,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt33989829",
+          "tmdb_id": "tv/290388",
+          "title": "YOLANTHE",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 55,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt11041332",
+          "tmdb_id": "tv/117488",
+          "title": "Yellowjackets",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt4236770",
+          "tmdb_id": "tv/73586",
+          "title": "Yellowstone",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Drama|Western",
+          "rating": 85,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt7335184",
+          "tmdb_id": "tv/78191",
+          "title": "You",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Crime|Romance",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt6226232",
+          "tmdb_id": "tv/71728",
+          "title": "Young Sheldon",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Comedy",
+          "rating": 77,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt16027074",
+          "tmdb_id": "tv/138503",
+          "title": "Your Friendly Neighborhood Spider-Man",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt30459041",
+          "tmdb_id": "tv/241609",
+          "title": "Your Friends & Neighbors",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 76,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt23872886",
+          "tmdb_id": "tv/216082",
+          "title": "Zero Day",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Thriller",
+          "rating": 69,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt37898320",
+          "tmdb_id": "tv/298234",
+          "title": "aka Charlie Sheen",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 75,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt14824792",
+          "tmdb_id": "tv/201834",
+          "title": "ted",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 78,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt27613329",
+          "tmdb_id": "tv/225383",
+          "title": "Étoile",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama",
+          "rating": 74,
+          "country_code": "nl"
+        },
+        {
+          "imdb_id": "tt21030032",
+          "tmdb_id": "tv/203737",
+          "title": "【OSHI NO KO】",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Animation|Drama|Fantasy",
+          "rating": 79,
+          "country_code": "nl"
+        }
+      ]
+    },
+    "zee5": {
+      "title_count": 1,
+      "titles": [
+        {
+          "imdb_id": "tt1800864",
+          "tmdb_id": "tv/34634",
+          "title": "Gold Rush",
+          "show_type": "series",
+          "first_air_year": 2010,
+          "genres": "Reality",
+          "rating": 72,
+          "country_code": "nl"
+        }
+      ]
+    }
+  }
+}

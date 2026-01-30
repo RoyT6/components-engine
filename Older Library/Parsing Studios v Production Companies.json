@@ -1,0 +1,30 @@
+Parsing Studios v Production Companies
+The International Federation of Film Archives defines the country of origin as the country of the principal offices of the production company or individual by whom the moving image work was made. No consistent reference or definition exists. Sources include the item itself, accompanying material (e.g. scripts, shot lists, production records, publicity material, inventory lists, synopses etc.), the container (if not an integral part of the piece), or other sources (standard and special moving image reference tools).
+in the case of "Beasts of No Nation", the production companies were
+
+Red Crown Productions
+Participant Media
+Come What May Productions
+Mammoth Entertainment (funding)
+New Balloon
+According to IMDB, all of these companies are headquartered in the US, making the film's "Country of Origin" a clear US production.
+
+Based on the provided search results, the phrase "database parsing" in this context likely refers to analyzing, extracting, and organizing data from the media and entertainment industry (using databases like Gracenote or IMDb to identify industry players). 
+Studios and Production Companies are distinct entities within the entertainment industry that often work together but have different roles, scales, and responsibilities: 
+Film/TV Studios
+Definition: A massive, vertically integrated business entity that owns or controls physical facilities (soundstages, backlots, post-production houses) and handles the entire lifecycle of a project, including financing, production, and distribution.
+Focus: High-level strategic decisions, budgeting, and global distribution.
+Examples: Disney, Warner Bros., Universal.
+Role in Data: They use large datasets to forecast audience preferences, analyze trends, and determine optimal release strategies. 
+Production Companies
+Definition: Smaller, often independent entities that focus on the creative development and physical management of a specific project.
+Focus: Concept creation, hiring talent (writers, actors), and day-to-day production logistics.
+Relationship: They often have "housekeeping deals" with studios, where the studio funds their development in exchange for first rights to the projects.
+Role in Data: They may use smaller, specific databases (like Shotgun or FileMaker) to track VFX assets, shots, and client feedback. 
+Key Differences
+Feature 	Studio	Production Company
+Scale	Large, conglomerate	Small to medium
+Asset Ownership	Owns soundstages, backlots, equipment	Typically rents or leases equipment/spaces
+Primary Goal	Financing & Distribution	Creative Execution & Production
+Risk	Absorbs most of the risk	Limited liability, works on fee basis
+Data Scope	Broad market & trend analysis	Project-specific tracking

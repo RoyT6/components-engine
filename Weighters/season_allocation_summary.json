@@ -1,0 +1,15 @@
+{
+  "input_file": "C:\\Users\\RoyT6\\Downloads\\Views TRaining Data\\FlixPatrol All Views Jan 25.csv",
+  "output_file": "C:\\Users\\RoyT6\\Downloads\\Views TRaining Data\\FlixPatrol_Views_Season_Allocated.csv",
+  "collection_date": "2026-01-25T14:09:24.644848",
+  "elapsed_seconds": 12.28,
+  "original_tv_shows": 27416,
+  "final_rows": 63332,
+  "total_seasons_created": 63328,
+  "tv_shows_with_seasons": 63332,
+  "tv_shows_without_seasons": 0,
+  "movies_unchanged": 0,
+  "tmdb_matches": 19392,
+  "no_tmdb_data_defaulted_1": 8024,
+  "data_source": "TMDB + local max_seasons"
+}

@@ -1,0 +1,164 @@
+{
+  "_metadata": {
+    "name": "FC_GENRE_DECAY",
+    "version": "1.0.0",
+    "description": "Genre-specific temporal decay parameters for ALGO-65 T_{i,d} factor",
+    "source": "FC-ALGO-65.docx Section 2.4",
+    "last_updated": "2025-12-17",
+    "formula": "T_{i,d} = A_g * exp(-lambda_g * d) + B_g + sum(relevance_spikes)"
+  },
+  "genres": {
+    "reality_tv": {
+      "lambda_daily": 0.009,
+      "halflife_days": 77,
+      "baseline_B": 0.31,
+      "peak_A": 0.69,
+      "notes": "Extremely long tail - reality shows maintain audience over months"
+    },
+    "documentary": {
+      "lambda_daily": 0.011,
+      "halflife_days": 63,
+      "baseline_B": 0.28,
+      "peak_A": 0.72,
+      "notes": "Evergreen content with steady decline"
+    },
+    "drama_serial": {
+      "lambda_daily": 0.019,
+      "halflife_days": 36,
+      "baseline_B": 0.12,
+      "peak_A": 0.88,
+      "notes": "Standard prestige TV decay pattern"
+    },
+    "comedy": {
+      "lambda_daily": 0.017,
+      "halflife_days": 41,
+      "baseline_B": 0.15,
+      "peak_A": 0.85,
+      "notes": "Slightly longer than drama due to rewatchability"
+    },
+    "horror": {
+      "lambda_daily": 0.037,
+      "halflife_days": 19,
+      "baseline_B": 0.08,
+      "peak_A": 0.92,
+      "notes": "Fast initial decay, spikes at Halloween (see relevance_spikes)"
+    },
+    "thriller": {
+      "lambda_daily": 0.028,
+      "halflife_days": 25,
+      "baseline_B": 0.10,
+      "peak_A": 0.90,
+      "notes": "Similar to action but slightly more sustained"
+    },
+    "action": {
+      "lambda_daily": 0.029,
+      "halflife_days": 24,
+      "baseline_B": 0.09,
+      "peak_A": 0.91,
+      "notes": "Event-driven viewing, fast decay after premiere"
+    },
+    "kids_animation": {
+      "lambda_daily": 0.014,
+      "halflife_days": 50,
+      "baseline_B": 0.41,
+      "peak_A": 0.59,
+      "notes": "Very high baseline - kids rewatch constantly"
+    },
+    "family": {
+      "lambda_daily": 0.012,
+      "halflife_days": 58,
+      "baseline_B": 0.38,
+      "peak_A": 0.62,
+      "notes": "Holiday spikes, high rewatchability"
+    },
+    "sci_fi": {
+      "lambda_daily": 0.022,
+      "halflife_days": 32,
+      "baseline_B": 0.14,
+      "peak_A": 0.86,
+      "notes": "Cult following extends tail slightly"
+    },
+    "fantasy": {
+      "lambda_daily": 0.020,
+      "halflife_days": 35,
+      "baseline_B": 0.16,
+      "peak_A": 0.84,
+      "notes": "Similar to sci-fi with fan engagement"
+    },
+    "romance": {
+      "lambda_daily": 0.024,
+      "halflife_days": 29,
+      "baseline_B": 0.12,
+      "peak_A": 0.88,
+      "notes": "Valentine's Day spike"
+    },
+    "crime": {
+      "lambda_daily": 0.018,
+      "halflife_days": 39,
+      "baseline_B": 0.14,
+      "peak_A": 0.86,
+      "notes": "Procedurals have longer shelf life"
+    },
+    "mystery": {
+      "lambda_daily": 0.021,
+      "halflife_days": 33,
+      "baseline_B": 0.13,
+      "peak_A": 0.87,
+      "notes": "One-time viewing typical, limited rewatch"
+    },
+    "sports": {
+      "lambda_daily": 0.045,
+      "halflife_days": 15,
+      "baseline_B": 0.05,
+      "peak_A": 0.95,
+      "notes": "Very fast decay - event-driven content"
+    },
+    "music": {
+      "lambda_daily": 0.032,
+      "halflife_days": 22,
+      "baseline_B": 0.11,
+      "peak_A": 0.89,
+      "notes": "Concert films, music docs decay quickly"
+    },
+    "talk_show": {
+      "lambda_daily": 0.065,
+      "halflife_days": 11,
+      "baseline_B": 0.03,
+      "peak_A": 0.97,
+      "notes": "Fastest decay - topical content"
+    },
+    "news": {
+      "lambda_daily": 0.080,
+      "halflife_days": 9,
+      "baseline_B": 0.02,
+      "peak_A": 0.98,
+      "notes": "Extremely fast decay - time-sensitive"
+    }
+  },
+  "relevance_spikes": {
+    "halloween": {
+      "genres_affected": ["horror", "thriller"],
+      "spike_multiplier": 2.5,
+      "date_range": "Oct 15 - Nov 1",
+      "decay_after_spike": 0.15
+    },
+    "christmas": {
+      "genres_affected": ["family", "romance", "kids_animation"],
+      "spike_multiplier": 1.8,
+      "date_range": "Dec 1 - Dec 31",
+      "decay_after_spike": 0.10
+    },
+    "valentines": {
+      "genres_affected": ["romance", "comedy"],
+      "spike_multiplier": 1.4,
+      "date_range": "Feb 1 - Feb 14",
+      "decay_after_spike": 0.20
+    },
+    "summer_break": {
+      "genres_affected": ["kids_animation", "family", "action"],
+      "spike_multiplier": 1.3,
+      "date_range": "Jun 1 - Aug 31",
+      "decay_after_spike": 0.08
+    }
+  }
+}

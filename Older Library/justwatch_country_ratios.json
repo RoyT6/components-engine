@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "description": "JustWatch Country Title Ratios - US = 100 baseline",
+    "source": "JustWatch API Coverage Analysis",
+    "updated": "2026-01-12",
+    "platform_coverage_note": "Use platform_canonical_mapping.json for platform name resolution"
+  },
+  "baseline": {
+    "country": "US",
+    "titles": 201679,
+    "ratio": 100
+  },
+  "country_ratios": {
+    "US": {
+      "titles": 201679,
+      "ratio": 100,
+      "action": "MERGE"
+    },
+    "CA": {
+      "titles": 113906,
+      "ratio": 56,
+      "action": "MERGE"
+    },
+    "AU": {
+      "titles": 94453,
+      "ratio": 47,
+      "action": "MERGE"
+    },
+    "UK": {
+      "titles": 84487,
+      "ratio": 42,
+      "action": "MERGE"
+    },
+    "GB": {
+      "titles": 84487,
+      "ratio": 42,
+      "action": "MERGE"
+    },
+    "DE": {
+      "titles": 74117,
+      "ratio": 37,
+      "action": "MERGE"
+    },
+    "ES": {
+      "titles": 70655,
+      "ratio": 35,
+      "action": "MERGE"
+    },
+    "IN": {
+      "titles": 68501,
+      "ratio": 34,
+      "action": "MERGE"
+    },
+    "FR": {
+      "titles": 66808,
+      "ratio": 33,
+      "action": "MERGE"
+    },
+    "BR": {
+      "titles": 64653,
+      "ratio": 32,
+      "action": "MERGE"
+    },
+    "IT": {
+      "titles": 58542,
+      "ratio": 29,
+      "action": "MERGE"
+    },
+    "JP": {
+      "titles": 38119,
+      "ratio": 19,
+      "action": "MERGE"
+    },
+    "KR": {
+      "titles": 36234,
+      "ratio": 18,
+      "action": "MERGE"
+    },
+    "NZ": {
+      "titles": 28553,
+      "ratio": 14,
+      "action": "MERGE"
+    },
+    "SG": {
+      "titles": 2825,
+      "ratio": 1,
+      "action": "MERGE"
+    },
+    "MX": {
+      "titles": 60000,
+      "ratio": 30,
+      "action": "MERGE"
+    },
+    "NL": {
+      "titles": 50000,
+      "ratio": 25,
+      "action": "MERGE"
+    },
+    "SE": {
+      "titles": 45000,
+      "ratio": 22,
+      "action": "MERGE"
+    },
+    "CN": {
+      "titles": 30000,
+      "ratio": 15,
+      "action": "MERGE"
+    },
+    "ROW": {
+      "titles": 25000,
+      "ratio": 12,
+      "action": "MERGE"
+    }
+  },
+  "ratio_to_weight": {
+    "description": "Convert ratio to weight multiplier for view allocation",
+    "formula": "weight = ratio / 100"
+  },
+  "country_code_aliases": {
+    "UK": "GB",
+    "GB": "GB",
+    "US": "US",
+    "USA": "US"
+  }
+}

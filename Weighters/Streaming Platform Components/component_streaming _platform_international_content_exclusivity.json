@@ -1,0 +1,452 @@
+{
+  "_metadata": {
+    "description": "International content exclusivity patterns - non-English content licensing to Western markets",
+    "version": "1.0.0",
+    "created": "2026-01-12",
+    "purpose": "ALGO-80 Phase 6.5 - Reverse exclusivity for international content",
+    "sources": [
+      "Variety - CJ ENM K-Drama deals",
+      "Deadline - Viaplay Nordic noir",
+      "Hollywood Reporter - Viaplay US launch",
+      "Netflix - Turkish/Korean content strategy",
+      "MHz Choice - European drama catalog"
+    ]
+  },
+
+  "korean_content": {
+    "_description": "K-Drama and Korean entertainment - massive global demand",
+    "origin_country": "KR",
+    "major_studios": ["CJ ENM", "Studio Dragon", "JTBC Studios", "tvN", "SBS", "KBS", "MBC", "Kakao Entertainment", "Studio N"],
+
+    "exclusivity_patterns": {
+      "netflix_global": {
+        "platform": "netflix",
+        "target_regions": ["GLOBAL"],
+        "market_share_override_pct": 40,
+        "content_types": ["premium_kdrama", "originals"],
+        "examples": ["Squid Game", "The Glory", "Kingdom", "Crash Landing on You", "All of Us Are Dead"],
+        "notes": "Netflix has major exclusive deals with Studio Dragon; 80% of global Netflix members watch K-content"
+      },
+      "viki_exclusive": {
+        "platform": "viki",
+        "canonical_name": "rakuten_viki",
+        "target_regions": ["US", "LATAM", "EU"],
+        "market_share_override_pct": 35,
+        "content_types": ["kdrama", "variety", "BL_drama"],
+        "examples": ["My Youth (2025)", "Lovely Runner", "My Girlfriend is The Man!"],
+        "notes": "Viki has exclusive licensing preventing competitors; community-driven subtitles"
+      },
+      "kocowa_exclusive": {
+        "platform": "kocowa",
+        "target_regions": ["US", "CA", "MX", "BR"],
+        "market_share_override_pct": 15,
+        "content_types": ["kdrama", "variety", "kpop"],
+        "studios": ["KBS", "SBS", "MBC"],
+        "notes": "Joint venture of Korea's Big 3 broadcasters; simulcast within hours of Korean airing"
+      },
+      "disney_plus_korea": {
+        "platform": "disney_plus",
+        "target_regions": ["GLOBAL"],
+        "market_share_override_pct": 15,
+        "content_types": ["premium_kdrama"],
+        "examples": ["Moving", "Casino", "Big Bet"],
+        "notes": "Disney+ aggressively expanding Korean content library"
+      },
+      "france_m6_cjenm": {
+        "platform": "m6_plus",
+        "target_regions": ["FR"],
+        "market_share_override_pct": 20,
+        "content_types": ["kdrama"],
+        "examples": ["Lovely Runner", "Way Back Love", "I am a Running Mate"],
+        "notes": "CJ ENM multi-year deal with M6 France since 2023"
+      }
+    }
+  },
+
+  "nordic_content": {
+    "_description": "Scandinavian drama - Nordic Noir genre dominance",
+    "origin_countries": ["SE", "DK", "NO", "FI", "IS"],
+    "major_studios": ["Viaplay Studios", "DR (Denmark)", "SVT (Sweden)", "NRK (Norway)", "YLE (Finland)", "RUV (Iceland)"],
+
+    "exclusivity_patterns": {
+      "viaplay_exclusive": {
+        "platform": "viaplay",
+        "target_regions": ["US", "UK", "NL", "PL"],
+        "market_share_override_pct": 55,
+        "content_types": ["nordic_noir", "crime_thriller", "drama"],
+        "examples": ["The Bridge", "Mafia (2025)", "Jana Marked for Life", "Veronika", "Exit", "Trom"],
+        "notes": "Viaplay specializes in Nordic Noir; $5.99/month in US; available as Prime Video Channel in UK"
+      },
+      "mhz_choice_nordic": {
+        "platform": "mhz_choice",
+        "target_regions": ["US", "CA"],
+        "market_share_override_pct": 25,
+        "content_types": ["nordic_noir", "scandinavian_drama"],
+        "examples": ["Darkness: Those Who Kill", "Honour"],
+        "notes": "MHz Choice $7.99/month; curated European including Nordic"
+      },
+      "netflix_nordic": {
+        "platform": "netflix",
+        "target_regions": ["GLOBAL"],
+        "market_share_override_pct": 20,
+        "content_types": ["nordic_noir"],
+        "examples": ["The Rain", "Borderliner", "Quicksand"],
+        "notes": "Netflix has some Nordic originals but not dominant"
+      }
+    }
+  },
+
+  "european_drama": {
+    "_description": "Continental European content - French, German, Italian, Spanish",
+    "origin_countries": ["FR", "DE", "IT", "ES", "BE", "NL", "AT", "CH"],
+
+    "french_content": {
+      "major_studios": ["France Télévisions", "Canal+", "TF1", "M6", "Arte"],
+      "exclusivity_patterns": {
+        "mhz_choice_french": {
+          "platform": "mhz_choice",
+          "target_regions": ["US", "CA"],
+          "market_share_override_pct": 40,
+          "examples": ["Spiral", "Astrid", "Candice Renoir", "Balthazar"],
+          "notes": "MHz Choice has extensive French crime/mystery catalog"
+        },
+        "walter_presents_french": {
+          "platform": "walter_presents",
+          "target_regions": ["US", "UK"],
+          "market_share_override_pct": 30,
+          "distribution": ["PBS Masterpiece", "Channel 4 (UK)"],
+          "examples": ["Astrid S5", "Panda S2", "Obsessed"],
+          "notes": "Walter Presents curates foreign drama for UK/US; distributed via PBS/Channel 4"
+        },
+        "netflix_french": {
+          "platform": "netflix",
+          "target_regions": ["GLOBAL"],
+          "market_share_override_pct": 30,
+          "examples": ["Lupin", "Call My Agent", "The Hookup Plan"],
+          "notes": "Netflix originals strong globally"
+        }
+      }
+    },
+
+    "german_content": {
+      "major_studios": ["ZDF", "ARD", "RTL", "ProSieben", "Bavaria Film"],
+      "exclusivity_patterns": {
+        "mhz_choice_german": {
+          "platform": "mhz_choice",
+          "target_regions": ["US", "CA"],
+          "market_share_override_pct": 35,
+          "examples": ["Tatort", "Babylon Berlin (later windows)"],
+          "notes": "MHz Choice has German crime dramas"
+        },
+        "netflix_german": {
+          "platform": "netflix",
+          "target_regions": ["GLOBAL"],
+          "market_share_override_pct": 40,
+          "examples": ["Dark", "How to Sell Drugs Online (Fast)", "Barbarians", "1899"],
+          "notes": "Netflix German originals highly successful globally"
+        },
+        "wow_germany_local": {
+          "platform": "wow_germany",
+          "target_regions": ["DE", "AT", "CH"],
+          "market_share_override_pct": 25,
+          "notes": "WOW (formerly Sky Ticket) for German-speaking markets"
+        }
+      }
+    },
+
+    "spanish_content": {
+      "major_studios": ["Atresmedia", "Mediaset España", "RTVE", "Movistar+"],
+      "exclusivity_patterns": {
+        "netflix_spanish": {
+          "platform": "netflix",
+          "target_regions": ["GLOBAL"],
+          "market_share_override_pct": 55,
+          "examples": ["Money Heist (La Casa de Papel)", "Elite", "Sky Rojo", "Wrong Side of the Tracks"],
+          "notes": "Netflix dominates Spanish-language content globally"
+        },
+        "prime_spanish": {
+          "platform": "prime",
+          "target_regions": ["GLOBAL"],
+          "market_share_override_pct": 25,
+          "examples": ["El Cid"],
+          "notes": "Prime Video expanding Spanish content"
+        }
+      }
+    },
+
+    "italian_content": {
+      "major_studios": ["RAI", "Mediaset", "Sky Italia"],
+      "exclusivity_patterns": {
+        "mhz_choice_italian": {
+          "platform": "mhz_choice",
+          "target_regions": ["US", "CA"],
+          "market_share_override_pct": 35,
+          "examples": ["Detective Montalbano", "Don Matteo"],
+          "notes": "MHz Choice has Italian crime/mystery"
+        },
+        "walter_presents_italian": {
+          "platform": "walter_presents",
+          "target_regions": ["US", "UK"],
+          "market_share_override_pct": 25,
+          "examples": ["Blanca"],
+          "notes": "Walter Presents via PBS/Channel 4"
+        },
+        "netflix_italian": {
+          "platform": "netflix",
+          "target_regions": ["GLOBAL"],
+          "market_share_override_pct": 30,
+          "examples": ["Suburra", "Baby", "Zero"],
+          "notes": "Netflix Italian originals"
+        }
+      }
+    }
+  },
+
+  "turkish_content": {
+    "_description": "Turkish dramas - second largest TV exporter after USA",
+    "origin_country": "TR",
+    "major_studios": ["TRT", "Tims&B Productions", "Ay Yapim", "MF Yapim", "OGM Pictures", "Kanal D"],
+
+    "exclusivity_patterns": {
+      "netflix_turkish": {
+        "platform": "netflix",
+        "target_regions": ["GLOBAL"],
+        "market_share_override_pct": 50,
+        "content_types": ["turkish_drama", "originals"],
+        "examples": ["Old Money", "The Gift", "The Club", "Fatma", "Another Self"],
+        "notes": "Netflix major investor in Turkish originals; 89 Turkish titles on platform"
+      },
+      "tabii_trt": {
+        "platform": "tabii",
+        "target_regions": ["TR", "MENA", "LATAM", "Africa", "Asia"],
+        "market_share_override_pct": 30,
+        "content_types": ["turkish_drama", "historical", "family"],
+        "notes": "TRT's international platform; 15,000+ titles; FREE; subs in Turkish, English, Arabic, Spanish, Urdu"
+      },
+      "prime_turkish": {
+        "platform": "prime",
+        "target_regions": ["GLOBAL"],
+        "market_share_override_pct": 15,
+        "notes": "Prime expanding Turkish content"
+      }
+    }
+  },
+
+  "japanese_content": {
+    "_description": "Japanese content - anime dominant, live-action growing",
+    "origin_country": "JP",
+    "major_studios": ["Toei Animation", "MAPPA", "Studio Ghibli", "Fuji TV", "NHK", "TBS", "TV Tokyo"],
+
+    "exclusivity_patterns": {
+      "crunchyroll_anime": {
+        "platform": "crunchyroll",
+        "target_regions": ["GLOBAL"],
+        "market_share_override_pct": 60,
+        "content_types": ["anime"],
+        "examples": ["One Piece", "My Hero Academia", "Jujutsu Kaisen", "Demon Slayer"],
+        "notes": "Crunchyroll dominates anime after Funimation merger; simulcast exclusives"
+      },
+      "netflix_anime": {
+        "platform": "netflix",
+        "target_regions": ["GLOBAL"],
+        "market_share_override_pct": 25,
+        "content_types": ["anime", "live_action"],
+        "examples": ["Cyberpunk Edgerunners", "Alice in Borderland", "The Makanai"],
+        "notes": "Netflix expanding anime originals"
+      },
+      "hidive_anime": {
+        "platform": "hidive",
+        "target_regions": ["US", "CA", "UK", "AU"],
+        "market_share_override_pct": 10,
+        "content_types": ["anime"],
+        "notes": "Sentai Filmworks platform; niche anime"
+      }
+    }
+  },
+
+  "israeli_content": {
+    "_description": "Israeli drama - often remade for US audiences",
+    "origin_country": "IL",
+    "major_studios": ["Keshet", "yes Studios", "HOT"],
+
+    "exclusivity_patterns": {
+      "netflix_israeli": {
+        "platform": "netflix",
+        "target_regions": ["GLOBAL"],
+        "market_share_override_pct": 60,
+        "examples": ["Fauda", "Shtisel", "Hit & Run", "The Beauty Queen of Jerusalem"],
+        "notes": "Netflix major platform for Israeli drama globally"
+      },
+      "apple_israeli": {
+        "platform": "apple_tv_plus",
+        "target_regions": ["GLOBAL"],
+        "market_share_override_pct": 20,
+        "examples": ["Tehran"],
+        "notes": "Apple TV+ Israeli thriller originals"
+      }
+    }
+  },
+
+  "indian_content": {
+    "_description": "Indian content - primarily Hindi with regional languages",
+    "origin_country": "IN",
+    "major_studios": ["Dharma Productions", "Yash Raj Films", "Red Chillies", "Excel Entertainment", "Star India"],
+
+    "exclusivity_patterns": {
+      "netflix_indian": {
+        "platform": "netflix",
+        "target_regions": ["GLOBAL"],
+        "market_share_override_pct": 35,
+        "examples": ["Sacred Games", "Delhi Crime", "IC 814", "Kota Factory"],
+        "notes": "Netflix invests heavily in Indian originals"
+      },
+      "prime_indian": {
+        "platform": "prime",
+        "target_regions": ["IN", "GLOBAL"],
+        "market_share_override_pct": 30,
+        "examples": ["Mirzapur", "The Family Man", "Panchayat"],
+        "notes": "Prime Video strong in India"
+      },
+      "hotstar_disney": {
+        "platform": "hotstar",
+        "target_regions": ["IN", "CA", "UK", "SG"],
+        "market_share_override_pct": 25,
+        "examples": ["Criminal Justice", "Out of Love", "Aarya"],
+        "notes": "Hotstar (Disney) dominates in India; available in diaspora markets"
+      }
+    }
+  },
+
+  "latin_american_content": {
+    "_description": "Latin American content - Spanish and Portuguese language",
+    "origin_countries": ["MX", "BR", "AR", "CO"],
+
+    "exclusivity_patterns": {
+      "netflix_latam": {
+        "platform": "netflix",
+        "target_regions": ["GLOBAL"],
+        "market_share_override_pct": 50,
+        "examples": ["Narcos", "Who Killed Sara?", "Dark Desire", "Control Z"],
+        "notes": "Netflix dominates Latin American content globally"
+      },
+      "vix_spanish": {
+        "platform": "vix",
+        "target_regions": ["US", "MX", "LATAM"],
+        "market_share_override_pct": 25,
+        "content_types": ["telenovela", "spanish_drama"],
+        "notes": "TelevisaUnivision streaming platform; Spanish-language focus"
+      },
+      "globoplay_brazilian": {
+        "platform": "globoplay",
+        "target_regions": ["BR", "US"],
+        "market_share_override_pct": 20,
+        "content_types": ["telenovela", "brazilian_drama"],
+        "notes": "Globo's streaming platform; dominant in Brazil"
+      }
+    }
+  },
+
+  "platform_summary": {
+    "_description": "Quick reference - which platforms specialize in which international content",
+
+    "by_platform": {
+      "netflix": {
+        "international_strength": ["korean", "turkish", "spanish", "german", "israeli", "indian", "latam"],
+        "market_position": "dominant_global",
+        "typical_override_pct": 40
+      },
+      "viki": {
+        "international_strength": ["korean", "chinese", "taiwanese"],
+        "market_position": "niche_specialist",
+        "typical_override_pct": 35
+      },
+      "crunchyroll": {
+        "international_strength": ["japanese_anime"],
+        "market_position": "dominant_niche",
+        "typical_override_pct": 60
+      },
+      "viaplay": {
+        "international_strength": ["nordic_noir", "scandinavian"],
+        "market_position": "niche_specialist",
+        "typical_override_pct": 55
+      },
+      "mhz_choice": {
+        "international_strength": ["french", "german", "italian", "nordic"],
+        "market_position": "curated_european",
+        "typical_override_pct": 35
+      },
+      "walter_presents": {
+        "international_strength": ["european_drama"],
+        "market_position": "curated_foreign",
+        "distribution": ["PBS (US)", "Channel 4 (UK)"],
+        "typical_override_pct": 25
+      },
+      "britbox": {
+        "international_strength": ["british"],
+        "market_position": "uk_content_specialist",
+        "typical_override_pct": 45
+      },
+      "kocowa": {
+        "international_strength": ["korean"],
+        "market_position": "korean_broadcaster_jv",
+        "typical_override_pct": 15
+      },
+      "tabii": {
+        "international_strength": ["turkish"],
+        "market_position": "turkish_free_tier",
+        "typical_override_pct": 30
+      },
+      "hotstar": {
+        "international_strength": ["indian"],
+        "market_position": "indian_diaspora",
+        "typical_override_pct": 25
+      }
+    },
+
+    "by_content_origin": {
+      "KR": {"primary": "netflix", "secondary": ["viki", "kocowa", "disney"]},
+      "JP_anime": {"primary": "crunchyroll", "secondary": ["netflix", "hidive"]},
+      "JP_live_action": {"primary": "netflix", "secondary": ["prime"]},
+      "SE_DK_NO": {"primary": "viaplay", "secondary": ["mhz_choice", "netflix"]},
+      "FR": {"primary": "mhz_choice", "secondary": ["netflix", "walter_presents"]},
+      "DE": {"primary": "netflix", "secondary": ["mhz_choice", "wow"]},
+      "ES": {"primary": "netflix", "secondary": ["prime"]},
+      "IT": {"primary": "netflix", "secondary": ["mhz_choice", "walter_presents"]},
+      "TR": {"primary": "netflix", "secondary": ["tabii", "prime"]},
+      "IL": {"primary": "netflix", "secondary": ["apple"]},
+      "IN": {"primary": "hotstar", "secondary": ["netflix", "prime"]},
+      "MX_BR_LATAM": {"primary": "netflix", "secondary": ["vix", "globoplay"]}
+    }
+  },
+
+  "implementation": {
+    "phase_6_5_logic": {
+      "step_1": "Identify content origin_country and content_type",
+      "step_2": "Check international_content_exclusivity for matching patterns",
+      "step_3": "If match found, apply market_share_override_pct for specified platform",
+      "step_4": "Only apply override in target_regions specified",
+      "step_5": "Remaining views distributed to other platforms proportionally"
+    },
+    "example": {
+      "title": "Squid Game",
+      "origin": "KR",
+      "studio": "Studio Dragon",
+      "content_type": "premium_kdrama",
+      "target_country": "US",
+      "result": "Netflix gets 40% override (korean_content.netflix_global pattern)"
+    }
+  },
+
+  "platforms_to_add_to_master": {
+    "_description": "Platforms not yet in master that should be added for international content",
+    "viki": {"display_name": "Rakuten Viki", "focus": "korean_asian", "subscribers_m": 12},
+    "kocowa": {"display_name": "KOCOWA", "focus": "korean", "subscribers_m": 2},
+    "mhz_choice": {"display_name": "MHz Choice", "focus": "european", "subscribers_m": 0.5},
+    "viaplay": {"display_name": "Viaplay", "focus": "nordic", "subscribers_m": 4.65},
+    "walter_presents": {"display_name": "Walter Presents", "focus": "european", "distribution": "PBS/C4"},
+    "tabii": {"display_name": "Tabii (TRT)", "focus": "turkish", "subscribers_m": 5},
+    "vix": {"display_name": "ViX", "focus": "spanish_latam", "subscribers_m": 7},
+    "globoplay": {"display_name": "Globoplay", "focus": "brazilian", "subscribers_m": 8},
+    "hidive": {"display_name": "HIDIVE", "focus": "anime", "subscribers_m": 1}
+  }
+}

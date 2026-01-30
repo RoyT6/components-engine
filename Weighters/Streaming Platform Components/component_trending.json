@@ -1,0 +1,1331 @@
+{
+  "collection_date": "2026-01-11T16:00:06.767572",
+  "total_sources": 12,
+  "results": [
+    {
+      "source": "ratingraph",
+      "page": "homepage",
+      "url": "https://www.ratingraph.com/",
+      "shows_found": 50,
+      "shows": [
+        {
+          "title": "Stranger ThingsTrend: 85,783Average rating: 8.5",
+          "url": "https://www.ratingraph.com/tv-shows/stranger-things-ratings-56080/"
+        },
+        {
+          "title": "Attack on TitanTrend: 17,306Average rating: 9.1",
+          "url": "https://www.ratingraph.com/tv-shows/attack-on-titan-ratings-46477/"
+        },
+        {
+          "title": "Breaking BadTrend: 16,167Average rating: 9.0",
+          "url": "https://www.ratingraph.com/tv-shows/breaking-bad-ratings-26165/"
+        },
+        {
+          "title": "Heated RivalryTrend: 13,942Average rating: 9.6",
+          "url": "https://www.ratingraph.com/tv-shows/heated-rivalry-ratings-142013/"
+        },
+        {
+          "title": "One PieceTrend: 10,201Average rating: 8.1",
+          "url": "https://www.ratingraph.com/tv-shows/one-piece-ratings-17673/"
+        },
+        {
+          "title": "Game of ThronesTrend: 9,007Average rating: 8.7",
+          "url": "https://www.ratingraph.com/tv-shows/game-of-thrones-ratings-26649/"
+        },
+        {
+          "title": "DexterTrend: 6,258Average rating: 8.5",
+          "url": "https://www.ratingraph.com/tv-shows/dexter-ratings-23689/"
+        },
+        {
+          "title": "Better Call SaulTrend: 5,654Average rating: 8.8",
+          "url": "https://www.ratingraph.com/tv-shows/better-call-saul-ratings-48765/"
+        },
+        {
+          "title": "My Hero AcademiaTrend: 5,464Average rating: 8.2",
+          "url": "https://www.ratingraph.com/tv-shows/my-hero-academia-ratings-60368/"
+        },
+        {
+          "title": "The Walking DeadTrend: 5,395Average rating: 7.9",
+          "url": "https://www.ratingraph.com/tv-shows/the-walking-dead-ratings-36232/"
+        },
+        {
+          "title": "Wake Up Dead ManTrend: 12,733Average rating: 7.4",
+          "url": "https://www.ratingraph.com/movies/wake-up-dead-man-ratings-358128/"
+        },
+        {
+          "title": "Avatar: Fire and AshTrend: 11,685Average rating: 7.4",
+          "url": "https://www.ratingraph.com/movies/avatar-fire-and-ash-ratings-362212/"
+        },
+        {
+          "title": "IkkisTrend: 10,128Average rating: 7.1",
+          "url": "https://www.ratingraph.com/movies/ikkis-ratings-363420/"
+        },
+        {
+          "title": "One Battle After AnotherTrend: 9,923Average rating: 7.8",
+          "url": "https://www.ratingraph.com/movies/one-battle-after-another-ratings-358896/"
+        },
+        {
+          "title": "Predator: BadlandsTrend: 6,910Average rating: 7.3",
+          "url": "https://www.ratingraph.com/movies/predator-badlands-ratings-360883/"
+        },
+        {
+          "title": "FrankensteinTrend: 6,631Average rating: 7.5",
+          "url": "https://www.ratingraph.com/movies/frankenstein-ratings-357762/"
+        },
+        {
+          "title": "The HousemaidTrend: 6,522Average rating: 7.0",
+          "url": "https://www.ratingraph.com/movies/the-housemaid-ratings-362864/"
+        },
+        {
+          "title": "Marty SupremeTrend: 6,398Average rating: 8.2",
+          "url": "https://www.ratingraph.com/movies/marty-supreme-ratings-359534/"
+        },
+        {
+          "title": "BugoniaTrend: 5,632Average rating: 7.5",
+          "url": "https://www.ratingraph.com/movies/bugonia-ratings-357608/"
+        },
+        {
+          "title": "SinnersTrend: 4,600Average rating: 7.5",
+          "url": "https://www.ratingraph.com/movies/sinners-ratings-341085/"
+        },
+        {
+          "title": "Marvel Cinematic UniverseTrend: 28,173Average rating: 7.2",
+          "url": "https://www.ratingraph.com/movie-franchises/marvel-cinematic-universe-ratings-1/"
+        },
+        {
+          "title": "AvatarTrend: 17,914Average rating: 7.2",
+          "url": "https://www.ratingraph.com/movie-franchises/avatar-ratings-58/"
+        },
+        {
+          "title": "Knives OutTrend: 17,628Average rating: 6.8",
+          "url": "https://www.ratingraph.com/movie-franchises/knives-out-ratings-315/"
+        },
+        {
+          "title": "Dark Knight TrilogyTrend: 10,936Average rating: 8.2",
+          "url": "https://www.ratingraph.com/movie-franchises/dark-knight-trilogy-ratings-25/"
+        },
+        {
+          "title": "BatmanTrend: 9,319Average rating: 6.8",
+          "url": "https://www.ratingraph.com/movie-franchises/batman-ratings-4/"
+        },
+        {
+          "title": "Harry PotterTrend: 8,974Average rating: 7.4",
+          "url": "https://www.ratingraph.com/movie-franchises/harry-potter-ratings-5/"
+        },
+        {
+          "title": "PredatorTrend: 8,541Average rating: 6.3",
+          "url": "https://www.ratingraph.com/movie-franchises/predator-ratings-129/"
+        },
+        {
+          "title": "Spider-ManTrend: 7,532Average rating: 7.3",
+          "url": "https://www.ratingraph.com/movie-franchises/spider-man-ratings-6/"
+        },
+        {
+          "title": "Star WarsTrend: 7,358Average rating: 7.3",
+          "url": "https://www.ratingraph.com/movie-franchises/star-wars-ratings-2/"
+        },
+        {
+          "title": "Peter Jackson's Lord of the RingsTrend: 6,789Average rating: 8.0",
+          "url": "https://www.ratingraph.com/movie-franchises/peter-jackson-s-lord-of-the-rings-ratings-11/"
+        }
+      ],
+      "statistics": {
+        "stat_0": "body{background-image:url('https://cdn.ratingraph.com/assets/images/pattern.webp')}div.wrapper{backg",
+        "stat_1": "[{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"WebSite\",\"url\":\"https:\\/\\/www.ratingraph.com\\/\",\"name\":\"",
+        "stat_2": "Ratings and trends of 34,199 TV shows, 262,978 Movies, 1,084 Movie franchises, 44,129 Directors and ",
+        "stat_3": "2026 ratingraph.com"
+      },
+      "fetched_at": "2026-01-11T15:59:23.992354"
+    },
+    {
+      "source": "ratingraph",
+      "page": "tv_shows_main",
+      "url": "https://www.ratingraph.com/tv-shows/",
+      "shows_found": 0,
+      "shows": [],
+      "statistics": {
+        "stat_0": "body{background-image:url('https://cdn.ratingraph.com/assets/images/pattern.webp')}div.wrapper{backg",
+        "stat_1": "[{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"WebSite\",\"url\":\"https:\\/\\/www.ratingraph.com\\/tv-shows\\/",
+        "stat_2": "2026 ratingraph.com"
+      },
+      "fetched_at": "2026-01-11T15:59:27.107387"
+    },
+    {
+      "source": "ratingraph",
+      "page": "movies_main",
+      "url": "https://www.ratingraph.com/movies/",
+      "shows_found": 0,
+      "shows": [],
+      "statistics": {
+        "stat_0": "body{background-image:url('https://cdn.ratingraph.com/assets/images/pattern.webp')}div.wrapper{backg",
+        "stat_1": "[{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"WebSite\",\"url\":\"https:\\/\\/www.ratingraph.com\\/movies\\/\",",
+        "stat_2": "2026 ratingraph.com"
+      },
+      "fetched_at": "2026-01-11T15:59:30.224845"
+    },
+    {
+      "source": "imdb_charts",
+      "chart": "most_popular_movies",
+      "url": "https://www.imdb.com/chart/moviemeter/",
+      "titles_found": 26,
+      "titles": [
+        {
+          "title": "The Housemaid",
+          "url": "https://www.imdb.com/title/tt27543632/?ref_=chtmvm_t_1"
+        },
+        {
+          "title": "Avatar: Fire and Ash",
+          "url": "https://www.imdb.com/title/tt1757678/?ref_=chtmvm_t_2"
+        },
+        {
+          "title": "Marty Supreme",
+          "url": "https://www.imdb.com/title/tt32916440/?ref_=chtmvm_t_3"
+        },
+        {
+          "title": "Wake Up Dead Man",
+          "url": "https://www.imdb.com/title/tt14364480/?ref_=chtmvm_t_4"
+        },
+        {
+          "title": "One Battle After Another",
+          "url": "https://www.imdb.com/title/tt30144839/?ref_=chtmvm_t_5"
+        },
+        {
+          "title": "The Tiger",
+          "url": "https://www.imdb.com/title/tt31495504/?ref_=chtmvm_t_6"
+        },
+        {
+          "title": "Bugonia",
+          "url": "https://www.imdb.com/title/tt12300742/?ref_=chtmvm_t_7"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "url": "https://www.imdb.com/title/tt21357150/?ref_=chtmvm_t_8"
+        },
+        {
+          "title": "Anaconda",
+          "url": "https://www.imdb.com/title/tt33244668/?ref_=chtmvm_t_9"
+        },
+        {
+          "title": "Nuremberg",
+          "url": "https://www.imdb.com/title/tt29567915/?ref_=chtmvm_t_10"
+        },
+        {
+          "title": "Zootopia 2",
+          "url": "https://www.imdb.com/title/tt26443597/?ref_=chtmvm_t_11"
+        },
+        {
+          "title": "Dhurandhar",
+          "url": "https://www.imdb.com/title/tt33014583/?ref_=chtmvm_t_12"
+        },
+        {
+          "title": "Sinners",
+          "url": "https://www.imdb.com/title/tt31193180/?ref_=chtmvm_t_13"
+        },
+        {
+          "title": "Frankenstein",
+          "url": "https://www.imdb.com/title/tt1312221/?ref_=chtmvm_t_14"
+        },
+        {
+          "title": "F1: The Movie",
+          "url": "https://www.imdb.com/title/tt16311594/?ref_=chtmvm_t_15"
+        },
+        {
+          "title": "Train Dreams",
+          "url": "https://www.imdb.com/title/tt29768334/?ref_=chtmvm_t_16"
+        },
+        {
+          "title": "Avatar: The Way of Water",
+          "url": "https://www.imdb.com/title/tt1630029/?ref_=chtmvm_t_17"
+        },
+        {
+          "title": "Sentimental Value",
+          "url": "https://www.imdb.com/title/tt27714581/?ref_=chtmvm_t_18"
+        },
+        {
+          "title": "Knives Out",
+          "url": "https://www.imdb.com/title/tt8946378/?ref_=chtmvm_t_19"
+        },
+        {
+          "title": "Song Sung Blue",
+          "url": "https://www.imdb.com/title/tt30343021/?ref_=chtmvm_t_20"
+        },
+        {
+          "title": "Weapons",
+          "url": "https://www.imdb.com/title/tt26581740/?ref_=chtmvm_t_21"
+        },
+        {
+          "title": "Eternity",
+          "url": "https://www.imdb.com/title/tt24950660/?ref_=chtmvm_t_22"
+        },
+        {
+          "title": "Die My Love",
+          "url": "https://www.imdb.com/title/tt9362736/?ref_=chtmvm_t_23"
+        },
+        {
+          "title": "Avatar",
+          "url": "https://www.imdb.com/title/tt0499549/?ref_=chtmvm_t_24"
+        },
+        {
+          "title": "Hamnet",
+          "url": "https://www.imdb.com/title/tt14905854/?ref_=chtmvm_t_25"
+        },
+        {
+          "title": "Recently viewed",
+          "url": ""
+        }
+      ],
+      "ratings_found": 28,
+      "sample_ratings": [
+        "7.0(27K)Rate",
+        "7.0(27K)",
+        "7.0",
+        "(27K)",
+        "7.4(103K)Rate",
+        "7.4(103K)",
+        "7.4",
+        "(103K)",
+        "8.2(29K)Rate",
+        "8.2(29K)",
+        "8.2",
+        "(29K)",
+        "7.4(172K)Rate",
+        "7.4(172K)",
+        "7.4",
+        "(172K)",
+        "7.8(266K)Rate",
+        "7.8(266K)",
+        "7.8",
+        "(266K)"
+      ],
+      "fetched_at": "2026-01-11T15:59:33.673822"
+    },
+    {
+      "source": "imdb_charts",
+      "chart": "most_popular_tv",
+      "url": "https://www.imdb.com/chart/tvmeter/",
+      "titles_found": 26,
+      "titles": [
+        {
+          "title": "Stranger Things",
+          "url": "https://www.imdb.com/title/tt4574334/?ref_=chttvm_t_1"
+        },
+        {
+          "title": "Run Away",
+          "url": "https://www.imdb.com/title/tt9169516/?ref_=chttvm_t_2"
+        },
+        {
+          "title": "Fallout",
+          "url": "https://www.imdb.com/title/tt12637874/?ref_=chttvm_t_3"
+        },
+        {
+          "title": "Pluribus",
+          "url": "https://www.imdb.com/title/tt22202452/?ref_=chttvm_t_4"
+        },
+        {
+          "title": "Heated Rivalry",
+          "url": "https://www.imdb.com/title/tt35495073/?ref_=chttvm_t_5"
+        },
+        {
+          "title": "Landman",
+          "url": "https://www.imdb.com/title/tt14186672/?ref_=chttvm_t_6"
+        },
+        {
+          "title": "The Night Manager",
+          "url": "https://www.imdb.com/title/tt1399664/?ref_=chttvm_t_7"
+        },
+        {
+          "title": "IT: Welcome to Derry",
+          "url": "https://www.imdb.com/title/tt19244304/?ref_=chttvm_t_8"
+        },
+        {
+          "title": "Game of Thrones",
+          "url": "https://www.imdb.com/title/tt0944947/?ref_=chttvm_t_9"
+        },
+        {
+          "title": "Breaking Bad",
+          "url": "https://www.imdb.com/title/tt0903747/?ref_=chttvm_t_10"
+        },
+        {
+          "title": "The Beast in Me",
+          "url": "https://www.imdb.com/title/tt31974367/?ref_=chttvm_t_11"
+        },
+        {
+          "title": "The Pitt",
+          "url": "https://www.imdb.com/title/tt31938062/?ref_=chttvm_t_12"
+        },
+        {
+          "title": "Land of Sin",
+          "url": "https://www.imdb.com/title/tt33501959/?ref_=chttvm_t_13"
+        },
+        {
+          "title": "The Copenhagen Test",
+          "url": "https://www.imdb.com/title/tt31314791/?ref_=chttvm_t_14"
+        },
+        {
+          "title": "Percy Jackson and the Olympians",
+          "url": "https://www.imdb.com/title/tt12324366/?ref_=chttvm_t_15"
+        },
+        {
+          "title": "Dark",
+          "url": "https://www.imdb.com/title/tt5753856/?ref_=chttvm_t_16"
+        },
+        {
+          "title": "All Her Fault",
+          "url": "https://www.imdb.com/title/tt31314751/?ref_=chttvm_t_17"
+        },
+        {
+          "title": "Wonder Man",
+          "url": "https://www.imdb.com/title/tt21066182/?ref_=chttvm_t_18"
+        },
+        {
+          "title": "Mayor of Kingstown",
+          "url": "https://www.imdb.com/title/tt11712058/?ref_=chttvm_t_19"
+        },
+        {
+          "title": "Red Eye",
+          "url": "https://www.imdb.com/title/tt23897504/?ref_=chttvm_t_20"
+        },
+        {
+          "title": "Severance",
+          "url": "https://www.imdb.com/title/tt11280740/?ref_=chttvm_t_21"
+        },
+        {
+          "title": "Homeland",
+          "url": "https://www.imdb.com/title/tt1796960/?ref_=chttvm_t_22"
+        },
+        {
+          "title": "Better Call Saul",
+          "url": "https://www.imdb.com/title/tt3032476/?ref_=chttvm_t_23"
+        },
+        {
+          "title": "The Rookie",
+          "url": "https://www.imdb.com/title/tt7587890/?ref_=chttvm_t_24"
+        },
+        {
+          "title": "Spartacus: House of Ashur",
+          "url": "https://www.imdb.com/title/tt29921437/?ref_=chttvm_t_25"
+        },
+        {
+          "title": "Recently viewed",
+          "url": ""
+        }
+      ],
+      "ratings_found": 29,
+      "sample_ratings": [
+        "8.6(1.6M)Rate",
+        "8.6(1.6M)",
+        "8.6",
+        "(1.6M)",
+        "7.0(11K)Rate",
+        "7.0(11K)",
+        "7.0",
+        "(11K)",
+        "8.3(362K)Rate",
+        "8.3(362K)",
+        "8.3",
+        "(362K)",
+        "8.1(101K)Rate",
+        "8.1(101K)",
+        "8.1",
+        "(101K)",
+        "9.1(63K)Rate",
+        "9.1(63K)",
+        "9.1",
+        "(63K)"
+      ],
+      "fetched_at": "2026-01-11T15:59:37.190283"
+    },
+    {
+      "source": "imdb_charts",
+      "chart": "box_office",
+      "url": "https://www.imdb.com/chart/boxoffice/",
+      "titles_found": 11,
+      "titles": [
+        {
+          "title": "Avatar: Fire and Ash",
+          "url": "https://www.imdb.com/title/tt1757678/?ref_=chtbo_t_1"
+        },
+        {
+          "title": "Primate",
+          "url": "https://www.imdb.com/title/tt33028778/?ref_=chtbo_t_2"
+        },
+        {
+          "title": "The Housemaid",
+          "url": "https://www.imdb.com/title/tt27543632/?ref_=chtbo_t_3"
+        },
+        {
+          "title": "Zootopia 2",
+          "url": "https://www.imdb.com/title/tt26443597/?ref_=chtbo_t_4"
+        },
+        {
+          "title": "Greenland 2: Migration",
+          "url": "https://www.imdb.com/title/tt14850054/?ref_=chtbo_t_5"
+        },
+        {
+          "title": "Marty Supreme",
+          "url": "https://www.imdb.com/title/tt32916440/?ref_=chtbo_t_6"
+        },
+        {
+          "title": "Anaconda",
+          "url": "https://www.imdb.com/title/tt33244668/?ref_=chtbo_t_7"
+        },
+        {
+          "title": "The SpongeBob Movie: Search for SquarePants",
+          "url": "https://www.imdb.com/title/tt23572848/?ref_=chtbo_t_8"
+        },
+        {
+          "title": "David",
+          "url": "https://www.imdb.com/title/tt15678738/?ref_=chtbo_t_9"
+        },
+        {
+          "title": "Song Sung Blue",
+          "url": "https://www.imdb.com/title/tt30343021/?ref_=chtbo_t_10"
+        },
+        {
+          "title": "Recently viewed",
+          "url": ""
+        }
+      ],
+      "ratings_found": 29,
+      "sample_ratings": [
+        "7.4(103K)Rate",
+        "7.4(103K)",
+        "7.4",
+        "(103K)",
+        "6.3(2.7K)Rate",
+        "6.3(2.7K)",
+        "6.3",
+        "(2.7K)",
+        "7.0(27K)Rate",
+        "7.0(27K)",
+        "7.0",
+        "(27K)",
+        "7.6(56K)Rate",
+        "7.6(56K)",
+        "7.6",
+        "(56K)",
+        "6.0(1.6K)Rate",
+        "6.0(1.6K)",
+        "6.0",
+        "(1.6K)"
+      ],
+      "fetched_at": "2026-01-11T15:59:40.346473"
+    },
+    {
+      "source": "imdb_charts",
+      "chart": "top_250_movies",
+      "url": "https://www.imdb.com/chart/top/",
+      "titles_found": 26,
+      "titles": [
+        {
+          "title": "The Shawshank Redemption",
+          "url": "https://www.imdb.com/title/tt0111161/?ref_=chttp_t_1"
+        },
+        {
+          "title": "The Godfather",
+          "url": "https://www.imdb.com/title/tt0068646/?ref_=chttp_t_2"
+        },
+        {
+          "title": "The Dark Knight",
+          "url": "https://www.imdb.com/title/tt0468569/?ref_=chttp_t_3"
+        },
+        {
+          "title": "The Godfather Part II",
+          "url": "https://www.imdb.com/title/tt0071562/?ref_=chttp_t_4"
+        },
+        {
+          "title": "12 Angry Men",
+          "url": "https://www.imdb.com/title/tt0050083/?ref_=chttp_t_5"
+        },
+        {
+          "title": "The Lord of the Rings: The Return of the King",
+          "url": "https://www.imdb.com/title/tt0167260/?ref_=chttp_t_6"
+        },
+        {
+          "title": "Schindler's List",
+          "url": "https://www.imdb.com/title/tt0108052/?ref_=chttp_t_7"
+        },
+        {
+          "title": "The Lord of the Rings: The Fellowship of the Ring",
+          "url": "https://www.imdb.com/title/tt0120737/?ref_=chttp_t_8"
+        },
+        {
+          "title": "Pulp Fiction",
+          "url": "https://www.imdb.com/title/tt0110912/?ref_=chttp_t_9"
+        },
+        {
+          "title": "The Good, the Bad and the Ugly",
+          "url": "https://www.imdb.com/title/tt0060196/?ref_=chttp_t_10"
+        },
+        {
+          "title": "The Lord of the Rings: The Two Towers",
+          "url": "https://www.imdb.com/title/tt0167261/?ref_=chttp_t_11"
+        },
+        {
+          "title": "Forrest Gump",
+          "url": "https://www.imdb.com/title/tt0109830/?ref_=chttp_t_12"
+        },
+        {
+          "title": "Fight Club",
+          "url": "https://www.imdb.com/title/tt0137523/?ref_=chttp_t_13"
+        },
+        {
+          "title": "Inception",
+          "url": "https://www.imdb.com/title/tt1375666/?ref_=chttp_t_14"
+        },
+        {
+          "title": "Star Wars: Episode V - The Empire Strikes Back",
+          "url": "https://www.imdb.com/title/tt0080684/?ref_=chttp_t_15"
+        },
+        {
+          "title": "The Matrix",
+          "url": "https://www.imdb.com/title/tt0133093/?ref_=chttp_t_16"
+        },
+        {
+          "title": "Goodfellas",
+          "url": "https://www.imdb.com/title/tt0099685/?ref_=chttp_t_17"
+        },
+        {
+          "title": "Interstellar",
+          "url": "https://www.imdb.com/title/tt0816692/?ref_=chttp_t_18"
+        },
+        {
+          "title": "One Flew Over the Cuckoo's Nest",
+          "url": "https://www.imdb.com/title/tt0073486/?ref_=chttp_t_19"
+        },
+        {
+          "title": "Se7en",
+          "url": "https://www.imdb.com/title/tt0114369/?ref_=chttp_t_20"
+        },
+        {
+          "title": "It's a Wonderful Life",
+          "url": "https://www.imdb.com/title/tt0038650/?ref_=chttp_t_21"
+        },
+        {
+          "title": "The Silence of the Lambs",
+          "url": "https://www.imdb.com/title/tt0102926/?ref_=chttp_t_22"
+        },
+        {
+          "title": "Seven Samurai",
+          "url": "https://www.imdb.com/title/tt0047478/?ref_=chttp_t_23"
+        },
+        {
+          "title": "Saving Private Ryan",
+          "url": "https://www.imdb.com/title/tt0120815/?ref_=chttp_t_24"
+        },
+        {
+          "title": "The Green Mile",
+          "url": "https://www.imdb.com/title/tt0120689/?ref_=chttp_t_25"
+        },
+        {
+          "title": "Recently viewed",
+          "url": ""
+        }
+      ],
+      "ratings_found": 29,
+      "sample_ratings": [
+        "9.3(3.1M)Rate",
+        "9.3(3.1M)",
+        "9.3",
+        "(3.1M)",
+        "9.2(2.2M)Rate",
+        "9.2(2.2M)",
+        "9.2",
+        "(2.2M)",
+        "9.1(3.1M)Rate",
+        "9.1(3.1M)",
+        "9.1",
+        "(3.1M)",
+        "9.0(1.5M)Rate",
+        "9.0(1.5M)",
+        "9.0",
+        "(1.5M)",
+        "9.0(968K)Rate",
+        "9.0(968K)",
+        "9.0",
+        "(968K)"
+      ],
+      "fetched_at": "2026-01-11T15:59:44.726308"
+    },
+    {
+      "source": "imdb_charts",
+      "chart": "top_250_tv",
+      "url": "https://www.imdb.com/chart/toptv/",
+      "titles_found": 26,
+      "titles": [
+        {
+          "title": "Breaking Bad",
+          "url": "https://www.imdb.com/title/tt0903747/?ref_=chttvtp_t_1"
+        },
+        {
+          "title": "Planet Earth II",
+          "url": "https://www.imdb.com/title/tt5491994/?ref_=chttvtp_t_2"
+        },
+        {
+          "title": "Planet Earth",
+          "url": "https://www.imdb.com/title/tt0795176/?ref_=chttvtp_t_3"
+        },
+        {
+          "title": "Band of Brothers",
+          "url": "https://www.imdb.com/title/tt0185906/?ref_=chttvtp_t_4"
+        },
+        {
+          "title": "Chernobyl",
+          "url": "https://www.imdb.com/title/tt7366338/?ref_=chttvtp_t_5"
+        },
+        {
+          "title": "The Wire",
+          "url": "https://www.imdb.com/title/tt0306414/?ref_=chttvtp_t_6"
+        },
+        {
+          "title": "Avatar: The Last Airbender",
+          "url": "https://www.imdb.com/title/tt0417299/?ref_=chttvtp_t_7"
+        },
+        {
+          "title": "The Sopranos",
+          "url": "https://www.imdb.com/title/tt0141842/?ref_=chttvtp_t_8"
+        },
+        {
+          "title": "Blue Planet II",
+          "url": "https://www.imdb.com/title/tt6769208/?ref_=chttvtp_t_9"
+        },
+        {
+          "title": "Cosmos: A Spacetime Odyssey",
+          "url": "https://www.imdb.com/title/tt2395695/?ref_=chttvtp_t_10"
+        },
+        {
+          "title": "Cosmos",
+          "url": "https://www.imdb.com/title/tt0081846/?ref_=chttvtp_t_11"
+        },
+        {
+          "title": "Our Planet",
+          "url": "https://www.imdb.com/title/tt9253866/?ref_=chttvtp_t_12"
+        },
+        {
+          "title": "Game of Thrones",
+          "url": "https://www.imdb.com/title/tt0944947/?ref_=chttvtp_t_13"
+        },
+        {
+          "title": "Bluey",
+          "url": "https://www.imdb.com/title/tt7678620/?ref_=chttvtp_t_14"
+        },
+        {
+          "title": "The World at War",
+          "url": "https://www.imdb.com/title/tt0071075/?ref_=chttvtp_t_15"
+        },
+        {
+          "title": "Fullmetal Alchemist: Brotherhood",
+          "url": "https://www.imdb.com/title/tt1355642/?ref_=chttvtp_t_16"
+        },
+        {
+          "title": "Attack on Titan",
+          "url": "https://www.imdb.com/title/tt2560140/?ref_=chttvtp_t_17"
+        },
+        {
+          "title": "Life",
+          "url": "https://www.imdb.com/title/tt1533395/?ref_=chttvtp_t_18"
+        },
+        {
+          "title": "The Last Dance",
+          "url": "https://www.imdb.com/title/tt8420184/?ref_=chttvtp_t_19"
+        },
+        {
+          "title": "The Twilight Zone",
+          "url": "https://www.imdb.com/title/tt0052520/?ref_=chttvtp_t_20"
+        },
+        {
+          "title": "Rick and Morty",
+          "url": "https://www.imdb.com/title/tt2861424/?ref_=chttvtp_t_21"
+        },
+        {
+          "title": "The Vietnam War",
+          "url": "https://www.imdb.com/title/tt1877514/?ref_=chttvtp_t_22"
+        },
+        {
+          "title": "Sherlock",
+          "url": "https://www.imdb.com/title/tt1475582/?ref_=chttvtp_t_23"
+        },
+        {
+          "title": "Batman: The Animated Series",
+          "url": "https://www.imdb.com/title/tt0103359/?ref_=chttvtp_t_24"
+        },
+        {
+          "title": "Better Call Saul",
+          "url": "https://www.imdb.com/title/tt3032476/?ref_=chttvtp_t_25"
+        },
+        {
+          "title": "Recently viewed",
+          "url": ""
+        }
+      ],
+      "ratings_found": 29,
+      "sample_ratings": [
+        "9.5(2.5M)Rate",
+        "9.5(2.5M)",
+        "9.5",
+        "(2.5M)",
+        "9.4(173K)Rate",
+        "9.4(173K)",
+        "9.4",
+        "(173K)",
+        "9.4(233K)Rate",
+        "9.4(233K)",
+        "9.4",
+        "(233K)",
+        "9.4(584K)Rate",
+        "9.4(584K)",
+        "9.4",
+        "(584K)",
+        "9.3(1M)Rate",
+        "9.3(1M)",
+        "9.3",
+        "(1M)"
+      ],
+      "fetched_at": "2026-01-11T15:59:50.221196"
+    },
+    {
+      "source": "imdb_search",
+      "search_type": "movies_dec2025_jan2026",
+      "date_range": "Dec 2025 - Jan 10, 2026",
+      "url": "https://www.imdb.com/search/title/?title_type=feature&release_date=2025-12-01,2026-01-10&sort=num_votes,desc",
+      "titles_found": 26,
+      "titles": [
+        {
+          "title": "Avatar: Fire and Ash",
+          "url": "https://www.imdb.com/title/tt1757678/?ref_=sr_t_1"
+        },
+        {
+          "title": "Dhurandhar",
+          "url": "https://www.imdb.com/title/tt33014583/?ref_=sr_t_2"
+        },
+        {
+          "title": "Five Nights at Freddy's 2",
+          "url": "https://www.imdb.com/title/tt30274401/?ref_=sr_t_3"
+        },
+        {
+          "title": "The Housemaid",
+          "url": "https://www.imdb.com/title/tt27543632/?ref_=sr_t_4"
+        },
+        {
+          "title": "Tu Meri Main Tera Main Tera Tu Meri",
+          "url": "https://www.imdb.com/title/tt35146696/?ref_=sr_t_5"
+        },
+        {
+          "title": "Ikkis",
+          "url": "https://www.imdb.com/title/tt15464188/?ref_=sr_t_6"
+        },
+        {
+          "title": "Oh. What. Fun.",
+          "url": "https://www.imdb.com/title/tt31998881/?ref_=sr_t_7"
+        },
+        {
+          "title": "Anaconda",
+          "url": "https://www.imdb.com/title/tt33244668/?ref_=sr_t_8"
+        },
+        {
+          "title": "Troll 2",
+          "url": "https://www.imdb.com/title/tt29232158/?ref_=sr_t_9"
+        },
+        {
+          "title": "My Secret Santa",
+          "url": "https://www.imdb.com/title/tt35219851/?ref_=sr_t_10"
+        },
+        {
+          "title": "People We Meet on Vacation",
+          "url": "https://www.imdb.com/title/tt22740896/?ref_=sr_t_11"
+        },
+        {
+          "title": "Goodbye June",
+          "url": "https://www.imdb.com/title/tt35766629/?ref_=sr_t_12"
+        },
+        {
+          "title": "The Raja Saab",
+          "url": "https://www.imdb.com/title/tt23790696/?ref_=sr_t_13"
+        },
+        {
+          "title": "Sarvam Maya",
+          "url": "https://www.imdb.com/title/tt32362695/?ref_=sr_t_14"
+        },
+        {
+          "title": "Bha. Bha. Ba.",
+          "url": "https://www.imdb.com/title/tt28551273/?ref_=sr_t_15"
+        },
+        {
+          "title": "Fackham Hall",
+          "url": "https://www.imdb.com/title/tt29008225/?ref_=sr_t_16"
+        },
+        {
+          "title": "Parasakthi",
+          "url": "https://www.imdb.com/title/tt35019998/?ref_=sr_t_17"
+        },
+        {
+          "title": "Merv",
+          "url": "https://www.imdb.com/title/tt31281659/?ref_=sr_t_18"
+        },
+        {
+          "title": "Akhanda 2 - Thaandavam",
+          "url": "https://www.imdb.com/title/tt15387182/?ref_=sr_t_19"
+        },
+        {
+          "title": "Hunting Season",
+          "url": "https://www.imdb.com/title/tt32537226/?ref_=sr_t_20"
+        },
+        {
+          "title": "Shambhala",
+          "url": "https://www.imdb.com/title/tt34159694/?ref_=sr_t_21"
+        },
+        {
+          "title": "Raat Akeli Hai: The Bansal Murders",
+          "url": "https://www.imdb.com/title/tt37443891/?ref_=sr_t_22"
+        },
+        {
+          "title": "Gezhi Town",
+          "url": "https://www.imdb.com/title/tt33014233/?ref_=sr_t_23"
+        },
+        {
+          "title": "David",
+          "url": "https://www.imdb.com/title/tt15678738/?ref_=sr_t_24"
+        },
+        {
+          "title": "Nirvaagam Porupalla",
+          "url": "https://www.imdb.com/title/tt39115096/?ref_=sr_t_25"
+        },
+        {
+          "title": "Recently viewed",
+          "url": ""
+        }
+      ],
+      "votes_data": [
+        "(103K)",
+        "(99K)",
+        "(28K)",
+        "(27K)",
+        "(26K)",
+        "(25K)",
+        "(14K)",
+        "(13K)",
+        "(11K)",
+        "(9.4K)",
+        "(8.2K)",
+        "(7.4K)",
+        "(6.7K)",
+        "(5.3K)",
+        "(5.1K)",
+        "(5.1K)",
+        "(4.9K)",
+        "(4.2K)",
+        "(4K)",
+        "(3.8K)"
+      ],
+      "fetched_at": "2026-01-11T15:59:53.552217"
+    },
+    {
+      "source": "imdb_search",
+      "search_type": "tv_dec2025_jan2026",
+      "date_range": "Dec 2025 - Jan 10, 2026",
+      "url": "https://www.imdb.com/search/title/?title_type=tv_series,tv_miniseries&release_date=2025-12-01,2026-01-10&sort=num_votes,desc",
+      "titles_found": 26,
+      "titles": [
+        {
+          "title": "Man vs Baby",
+          "url": "https://www.imdb.com/title/tt35047134/?ref_=sr_t_1"
+        },
+        {
+          "title": "Run Away",
+          "url": "https://www.imdb.com/title/tt9169516/?ref_=sr_t_2"
+        },
+        {
+          "title": "Sean Combs: The Reckoning",
+          "url": "https://www.imdb.com/title/tt33473000/?ref_=sr_t_3"
+        },
+        {
+          "title": "The Vendetta of An",
+          "url": "https://www.imdb.com/title/tt35089518/?ref_=sr_t_4"
+        },
+        {
+          "title": "The Abandons",
+          "url": "https://www.imdb.com/title/tt16280546/?ref_=sr_t_5"
+        },
+        {
+          "title": "His & Hers",
+          "url": "https://www.imdb.com/title/tt33035373/?ref_=sr_t_6"
+        },
+        {
+          "title": "Spartacus: House of Ashur",
+          "url": "https://www.imdb.com/title/tt29921437/?ref_=sr_t_7"
+        },
+        {
+          "title": "The War Between the Land and the Sea",
+          "url": "https://www.imdb.com/title/tt30645193/?ref_=sr_t_8"
+        },
+        {
+          "title": "Single Papa",
+          "url": "https://www.imdb.com/title/tt37062070/?ref_=sr_t_9"
+        },
+        {
+          "title": "Aukaat Ke Bahar",
+          "url": "https://www.imdb.com/title/tt39028852/?ref_=sr_t_10"
+        },
+        {
+          "title": "Honeymoon Se Hatya",
+          "url": "https://www.imdb.com/title/tt39227709/?ref_=sr_t_11"
+        },
+        {
+          "title": "The Copenhagen Test",
+          "url": "https://www.imdb.com/title/tt31314791/?ref_=sr_t_12"
+        },
+        {
+          "title": "Bhay: The Gaurav Tiwari Mystery",
+          "url": "https://www.imdb.com/title/tt35674970/?ref_=sr_t_13"
+        },
+        {
+          "title": "City of Shadows",
+          "url": "https://www.imdb.com/title/tt34719392/?ref_=sr_t_14"
+        },
+        {
+          "title": "The Price of Confession",
+          "url": "https://www.imdb.com/title/tt37218592/?ref_=sr_t_15"
+        },
+        {
+          "title": "Taylor Swift: The End of an Era",
+          "url": "https://www.imdb.com/title/tt38673133/?ref_=sr_t_16"
+        },
+        {
+          "title": "Land of Sin",
+          "url": "https://www.imdb.com/title/tt33501959/?ref_=sr_t_17"
+        },
+        {
+          "title": "Cashero",
+          "url": "https://www.imdb.com/title/tt30413044/?ref_=sr_t_18"
+        },
+        {
+          "title": "Dare You to Death",
+          "url": "https://www.imdb.com/title/tt34929457/?ref_=sr_t_19"
+        },
+        {
+          "title": "Yûsha-kei ni Shosu Chôbatsu Yûsha 9004-tai Keimu Kiroku",
+          "url": "https://www.imdb.com/title/tt32536168/?ref_=sr_t_20"
+        },
+        {
+          "title": "The Town",
+          "url": "https://www.imdb.com/title/tt24243760/?ref_=sr_t_21"
+        },
+        {
+          "title": "Mrs. Deshpande",
+          "url": "https://www.imdb.com/title/tt38990492/?ref_=sr_t_22"
+        },
+        {
+          "title": "Amadeus",
+          "url": "https://www.imdb.com/title/tt32061880/?ref_=sr_t_23"
+        },
+        {
+          "title": "My Brother",
+          "url": "https://www.imdb.com/title/tt33369549/?ref_=sr_t_24"
+        },
+        {
+          "title": "Kuttram Purindhavan: The Guilty One",
+          "url": "https://www.imdb.com/title/tt38568136/?ref_=sr_t_25"
+        },
+        {
+          "title": "Recently viewed",
+          "url": ""
+        }
+      ],
+      "votes_data": [
+        "(16K)",
+        "(11K)",
+        "(11K)",
+        "(9.9K)",
+        "(8K)",
+        "(7.6K)",
+        "(5.4K)",
+        "(5.2K)",
+        "(4.4K)",
+        "(4.2K)",
+        "(4K)",
+        "(3.6K)",
+        "(3.2K)",
+        "(3.1K)",
+        "(2.9K)",
+        "(2.7K)",
+        "(1.8K)",
+        "(1.8K)",
+        "(1.7K)",
+        "(1.6K)"
+      ],
+      "fetched_at": "2026-01-11T15:59:58.348864"
+    },
+    {
+      "source": "imdb_search",
+      "search_type": "movies_by_rating",
+      "date_range": "Dec 2025 - Jan 10, 2026",
+      "url": "https://www.imdb.com/search/title/?title_type=feature&release_date=2025-12-01,2026-01-10&sort=user_rating,desc",
+      "titles_found": 26,
+      "titles": [
+        {
+          "title": "Madham",
+          "url": "https://www.imdb.com/title/tt35841519/?ref_=sr_t_1"
+        },
+        {
+          "title": "AncheSeLiOdio",
+          "url": "https://www.imdb.com/title/tt15783302/?ref_=sr_t_2"
+        },
+        {
+          "title": "The mansion",
+          "url": "https://www.imdb.com/title/tt39177093/?ref_=sr_t_3"
+        },
+        {
+          "title": "In search of treasures 2",
+          "url": "https://www.imdb.com/title/tt39300443/?ref_=sr_t_4"
+        },
+        {
+          "title": "In search of treasures",
+          "url": "https://www.imdb.com/title/tt39300414/?ref_=sr_t_5"
+        },
+        {
+          "title": "Paisawala",
+          "url": "https://www.imdb.com/title/tt39090390/?ref_=sr_t_6"
+        },
+        {
+          "title": "Yaru Potta Kodu",
+          "url": "https://www.imdb.com/title/tt39165054/?ref_=sr_t_7"
+        },
+        {
+          "title": "Saa Vee",
+          "url": "https://www.imdb.com/title/tt39110374/?ref_=sr_t_8"
+        },
+        {
+          "title": "Roots of the Saxons",
+          "url": "https://www.imdb.com/title/tt39240296/?ref_=sr_t_9"
+        },
+        {
+          "title": "7 bazhan",
+          "url": "https://www.imdb.com/title/tt38645471/?ref_=sr_t_10"
+        },
+        {
+          "title": "Making a Killing",
+          "url": "https://www.imdb.com/title/tt39147710/?ref_=sr_t_11"
+        },
+        {
+          "title": "Scheme",
+          "url": "https://www.imdb.com/title/tt39291255/?ref_=sr_t_12"
+        },
+        {
+          "title": "The Curse of Modigliani",
+          "url": "https://www.imdb.com/title/tt35886262/?ref_=sr_t_13"
+        },
+        {
+          "title": "Local Area Network",
+          "url": "https://www.imdb.com/title/tt18949836/?ref_=sr_t_14"
+        },
+        {
+          "title": "Nilakanta",
+          "url": "https://www.imdb.com/title/tt27142469/?ref_=sr_t_15"
+        },
+        {
+          "title": "Gurram Paapi Reddy",
+          "url": "https://www.imdb.com/title/tt36815135/?ref_=sr_t_16"
+        },
+        {
+          "title": "Aghosham",
+          "url": "https://www.imdb.com/title/tt38781186/?ref_=sr_t_17"
+        },
+        {
+          "title": "Adinaasam Vellapokkam",
+          "url": "https://www.imdb.com/title/tt39014003/?ref_=sr_t_18"
+        },
+        {
+          "title": "Ruthless Atonement",
+          "url": "https://www.imdb.com/title/tt31023604/?ref_=sr_t_19"
+        },
+        {
+          "title": "Game of Loans",
+          "url": "https://www.imdb.com/title/tt37899932/?ref_=sr_t_20"
+        },
+        {
+          "title": "Rubber Nose Massacre",
+          "url": "https://www.imdb.com/title/tt38862787/?ref_=sr_t_21"
+        },
+        {
+          "title": "Sahakutumbaanam",
+          "url": "https://www.imdb.com/title/tt35448249/?ref_=sr_t_22"
+        },
+        {
+          "title": "Krantijyoti Vidyalay Marathi Madhyam",
+          "url": "https://www.imdb.com/title/tt36774478/?ref_=sr_t_23"
+        },
+        {
+          "title": "Saayavanam",
+          "url": "https://www.imdb.com/title/tt39195686/?ref_=sr_t_24"
+        },
+        {
+          "title": "The Eyes of the Abyss",
+          "url": "https://www.imdb.com/title/tt32335283/?ref_=sr_t_25"
+        },
+        {
+          "title": "Recently viewed",
+          "url": ""
+        }
+      ],
+      "votes_data": [
+        "(1.5K)",
+        "(9)",
+        "(8)",
+        "(7)",
+        "(7)",
+        "(1K)",
+        "(311)",
+        "(15)",
+        "(14)",
+        "(5)",
+        "(7)",
+        "(6)",
+        "(10)",
+        "(8)",
+        "(2K)",
+        "(1.5K)",
+        "(550)",
+        "(873)",
+        "(12)",
+        "(289)"
+      ],
+      "fetched_at": "2026-01-11T16:00:02.546460"
+    },
+    {
+      "source": "imdb_search",
+      "search_type": "tv_by_rating",
+      "date_range": "Dec 2025 - Jan 10, 2026",
+      "url": "https://www.imdb.com/search/title/?title_type=tv_series&release_date=2025-12-01,2026-01-10&sort=user_rating,desc",
+      "titles_found": 26,
+      "titles": [
+        {
+          "title": "Donkey King",
+          "url": "https://www.imdb.com/title/tt39319835/?ref_=sr_t_1"
+        },
+        {
+          "title": "Trainer Games",
+          "url": "https://www.imdb.com/title/tt39139650/?ref_=sr_t_2"
+        },
+        {
+          "title": "Honeymoon Se Hatya",
+          "url": "https://www.imdb.com/title/tt39227709/?ref_=sr_t_3"
+        },
+        {
+          "title": "Pathogen",
+          "url": "https://www.imdb.com/title/tt39184193/?ref_=sr_t_4"
+        },
+        {
+          "title": "The Dream Maker",
+          "url": "https://www.imdb.com/title/tt37578672/?ref_=sr_t_5"
+        },
+        {
+          "title": "Hidden Secrets of the Adriatic",
+          "url": "https://www.imdb.com/title/tt39140652/?ref_=sr_t_6"
+        },
+        {
+          "title": "The Judge Returns",
+          "url": "https://www.imdb.com/title/tt38973594/?ref_=sr_t_7"
+        },
+        {
+          "title": "Wheel Around the World: Taiwan",
+          "url": "https://www.imdb.com/title/tt39087862/?ref_=sr_t_8"
+        },
+        {
+          "title": "Shukla Sadan",
+          "url": "https://www.imdb.com/title/tt36358502/?ref_=sr_t_9"
+        },
+        {
+          "title": "Banjo and Ro's Grand Island Hotel",
+          "url": "https://www.imdb.com/title/tt39308936/?ref_=sr_t_10"
+        },
+        {
+          "title": "Seher Hone Ko Hai",
+          "url": "https://www.imdb.com/title/tt39090300/?ref_=sr_t_11"
+        },
+        {
+          "title": "Virtual Reality",
+          "url": "https://www.imdb.com/title/tt39026359/?ref_=sr_t_12"
+        },
+        {
+          "title": "Tamon's B-Side",
+          "url": "https://www.imdb.com/title/tt37532722/?ref_=sr_t_13"
+        },
+        {
+          "title": "Kaguya-sama: Love Is War - Stairway to Adulthood",
+          "url": "https://www.imdb.com/title/tt39287518/?ref_=sr_t_14"
+        },
+        {
+          "title": "Tales from Outer Suburbia",
+          "url": "https://www.imdb.com/title/tt6491484/?ref_=sr_t_15"
+        },
+        {
+          "title": "Yûsha-kei ni Shosu Chôbatsu Yûsha 9004-tai Keimu Kiroku",
+          "url": "https://www.imdb.com/title/tt32536168/?ref_=sr_t_16"
+        },
+        {
+          "title": "The Truth Within",
+          "url": "https://www.imdb.com/title/tt35019273/?ref_=sr_t_17"
+        },
+        {
+          "title": "The Archive Dimension (PavFlix)",
+          "url": "https://www.imdb.com/title/tt38615362/?ref_=sr_t_18"
+        },
+        {
+          "title": "Ikoku Nikki",
+          "url": "https://www.imdb.com/title/tt32336365/?ref_=sr_t_19"
+        },
+        {
+          "title": "Vinny Ki Kitaab",
+          "url": "https://www.imdb.com/title/tt39231511/?ref_=sr_t_20"
+        },
+        {
+          "title": "Among Us",
+          "url": "https://www.imdb.com/title/tt28230655/?ref_=sr_t_21"
+        },
+        {
+          "title": "A Wolf's Prey",
+          "url": "https://www.imdb.com/title/tt29943321/?ref_=sr_t_22"
+        },
+        {
+          "title": "Does It Count If You Lose Your Virginity to an Android?",
+          "url": "https://www.imdb.com/title/tt39255171/?ref_=sr_t_23"
+        },
+        {
+          "title": "Tune in to the Midnight Heart",
+          "url": "https://www.imdb.com/title/tt38980445/?ref_=sr_t_24"
+        },
+        {
+          "title": "Friendzoned",
+          "url": "https://www.imdb.com/title/tt39279432/?ref_=sr_t_25"
+        },
+        {
+          "title": "Recently viewed",
+          "url": ""
+        }
+      ],
+      "votes_data": [
+        "(5)",
+        "(5)",
+        "(4K)",
+        "(6)",
+        "(35)",
+        "(7)",
+        "(75)",
+        "(11)",
+        "(11)",
+        "(16)",
+        "(75)",
+        "(5)",
+        "(83)",
+        "(327)",
+        "(24)",
+        "(1.6K)",
+        "(263)",
+        "(8)",
+        "(57)",
+        "(1K)"
+      ],
+      "fetched_at": "2026-01-11T16:00:06.765294"
+    }
+  ]
+}

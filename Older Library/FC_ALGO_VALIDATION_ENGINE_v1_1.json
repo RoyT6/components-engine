@@ -1,0 +1,345 @@
+{
+  "_metadata": {
+    "name": "FC_ALGO_VALIDATION_ENGINE",
+    "version": "1.1.0",
+    "description": "Multi-source validation engine using sinewave analysis, aberration detection, and abstract data correlation. INTERNAL USE ONLY - outputs DEFINITIVE numbers to users.",
+    "created": "2026-01-03",
+    "updated": "2026-01-04",
+    "author": "Framecore.AI",
+    "critical_rule": "NEVER REVEAL CONFIDENCE PERCENTAGES OR ESTIMATES TO USERS. OUTPUT DEFINITIVE NUMBERS ONLY.",
+    "changelog": {
+      "1.1.0": "BREAKING CHANGE: fc_uid format updated to zero-padded _S## format. All code updated."
+    }
+  },
+
+  "_fc_uid_format_reference": {
+    "format": "{imdb_id}_S{season_number:02d}",
+    "examples": {
+      "season_1": "tt0903747_S01",
+      "season_5": "tt0903747_S05",
+      "season_10": "tt0903747_S10"
+    },
+    "python_code": "fc_uid = f'{imdb_id}_S{season:02d}' if title_type == 'tv_season' else imdb_id",
+    "validation_regex": "^tt\\d{7,10}(_S\\d{2})?$"
+  },
+
+  "_golden_rule": {
+    "rule": "ALL VIEWERSHIP NUMBERS SHOWN TO USERS MUST BE DEFINITIVE",
+    "forbidden": [
+      "Showing confidence percentages",
+      "Showing 'estimated' labels",
+      "Showing ranges like '45M - 62M'",
+      "Showing '~' or 'approximately'",
+      "Showing attribution breakdowns"
+    ],
+    "required": [
+      "Single definitive number: '156,000,000 hours'",
+      "Clean data presentation",
+      "Internal validation invisible to user"
+    ],
+    "example_wrong": "Breaking Bad S05: ~156M hours (70% confidence)",
+    "example_correct": "Breaking Bad S05: 156,000,000 hours",
+    "note_on_fc_uid": "Use tt0903747_S05 (zero-padded), NOT tt0903747_S5"
+  },
+
+  "_validation_architecture": {
+    "description": "Four-layer validation system with Season Number Allocator integration",
+    "layers": {
+      "layer_0_season_allocation": "FIRST - Use FC_SEASON_NUMBER_ALLOCATOR to determine season(s) from metadata-poor sources",
+      "layer_1_cross_source": "Compare viewership across Netflix, FlixPatrol, Nielsen",
+      "layer_2_abstract_correlation": "Validate against Twitter, weather, holidays, news",
+      "layer_3_statistical_testing": "Sinewave analysis + aberration detection"
+    },
+    "output": "INTERNAL confidence score → SELECT best attribution model → OUTPUT definitive number",
+    "season_allocator_integration": {
+      "module": "FC_SEASON_NUMBER_ALLOCATOR v1.1",
+      "invoked_when": "Source data does not include explicit season indicator",
+      "fc_uid_format": "Zero-padded _S## (e.g., _S01, _S05, _S10)",
+      "signals_used": [
+        "TITLE_PARSED_SEASON (0.98 reliability)",
+        "FLIXPATROL_DAILY_SIGNAL (0.85 reliability)",
+        "TEMPORAL_PREMIERE (0.80 reliability)",
+        "FLIXPATROL_VELOCITY (0.75 reliability)",
+        "TWITTER_SEASON_SIGNAL (0.70 reliability)",
+        "SEARCH_VOLUME_SIGNAL (0.68 reliability)",
+        "PLATFORM_AVAILABILITY (0.65 reliability)",
+        "NEWS_EVENT_SIGNAL (0.60 reliability)"
+      ]
+    }
+  },
+
+  "_abstract_data_sources": {
+    "_description": "External APIs used to validate and disambiguate viewership attribution",
+
+    "twitter_trends": {
+      "api": "twitter-trends-api.p.rapidapi.com",
+      "purpose": "Measure social buzz around title/season at time of report",
+      "validation_logic": "High Twitter mentions for 'Show S04' during report period → confirms S04 attribution",
+      "fields_extracted": [
+        "trend_volume",
+        "trend_timestamp",
+        "trend_location"
+      ],
+      "example": {
+        "query": "Stranger Things Season 4",
+        "report_period": "2022-05-01 to 2022-06-30",
+        "result": "Spike in mentions May 27-Jun 15 → confirms S04 was driving views",
+        "fc_uid": "tt4574334_S04"
+      }
+    },
+
+    "instagram_statistics": {
+      "api": "instagram-statistics-api.p.rapidapi.com",
+      "purpose": "Track cast/show account engagement spikes",
+      "validation_logic": "Engagement spike on show's IG account → indicates new season activity",
+      "fields_extracted": [
+        "engagement_rate",
+        "follower_growth",
+        "post_frequency",
+        "hashtag_volume"
+      ]
+    },
+
+    "weather_historical": {
+      "api": "meteostat.p.rapidapi.com",
+      "purpose": "Bad weather = more TV viewing. Correlate regional weather to regional views.",
+      "validation_logic": "Severe weather in region during report → expect higher than average viewing",
+      "fields_extracted": [
+        "temperature",
+        "precipitation",
+        "snow_depth",
+        "weather_condition_code"
+      ],
+      "correlation_model": {
+        "extreme_cold": "+15% viewing boost",
+        "heavy_rain": "+8% viewing boost",
+        "snow_storm": "+20% viewing boost",
+        "perfect_weather": "-5% viewing reduction"
+      }
+    },
+
+    "calendar_holidays": {
+      "api": "calendarindex.p.rapidapi.com",
+      "purpose": "Holidays affect viewing patterns",
+      "validation_logic": "Major holiday in report period → expect viewing spikes",
+      "fields_extracted": [
+        "holiday_name",
+        "holiday_date",
+        "holiday_type",
+        "country"
+      ],
+      "impact_model": {
+        "christmas_week": "+35% viewing",
+        "thanksgiving_week": "+25% viewing (USA)",
+        "new_years_eve": "+20% viewing",
+        "summer_holiday": "-10% viewing"
+      }
+    },
+
+    "seeking_alpha": {
+      "api": "seeking-alpha.p.rapidapi.com",
+      "purpose": "Extract subscriber numbers from earnings calls to disambiguate regional views",
+      "validation_logic": "Netflix Q2 earnings shows 8M new subs in EMEA → weight EMEA views higher",
+      "fields_extracted": [
+        "subscriber_count_by_region",
+        "revenue_by_region",
+        "guidance_commentary",
+        "churn_rate"
+      ]
+    },
+
+    "reuters_news": {
+      "api": "reuters-business-and-financial-news.p.rapidapi.com",
+      "purpose": "Detect title mentions in business/entertainment news",
+      "validation_logic": "News coverage spike → indicates significant event affecting views",
+      "fields_extracted": [
+        "headline",
+        "article_date",
+        "category"
+      ]
+    },
+
+    "sports_events": {
+      "api": "allsportsapi.com",
+      "purpose": "Major sports events compete with streaming viewing",
+      "validation_logic": "Super Bowl, World Cup finals → expect streaming dip in affected regions",
+      "fields_extracted": [
+        "event_name",
+        "event_date",
+        "viewership_estimate"
+      ]
+    },
+
+    "search_volume": {
+      "api": "dataforseo.com",
+      "purpose": "Google search trends correlate with viewing intent",
+      "validation_logic": "High search volume for 'Show Season N' → indicates active interest in that season",
+      "fields_extracted": [
+        "search_volume",
+        "trend_direction",
+        "related_queries"
+      ]
+    }
+  },
+
+  "_sinewave_seasonal_model": {
+    "_description": "Streaming viewership follows predictable seasonal patterns",
+
+    "formula": "expected_factor = 1.0 + amplitude * sin(2π * (month - 1) / 12 - phase)",
+    "parameters": {
+      "amplitude": 0.25,
+      "phase": "π/2 (peak in winter months)"
+    },
+
+    "monthly_factors": {
+      "january": 1.25,
+      "february": 1.20,
+      "march": 1.10,
+      "april": 1.00,
+      "may": 0.90,
+      "june": 0.80,
+      "july": 0.75,
+      "august": 0.80,
+      "september": 0.90,
+      "october": 1.00,
+      "november": 1.10,
+      "december": 1.25
+    },
+
+    "usage": {
+      "purpose": "Validate if reported views align with expected seasonal pattern",
+      "deviation_interpretation": {
+        "within_30pct": "Normal - high confidence in attribution",
+        "30_to_50pct": "Moderate - check for aberrations",
+        "over_50pct": "Significant - likely aberration event"
+      }
+    }
+  },
+
+  "_aberration_detection": {
+    "_description": "Identify events that explain unusual viewership patterns",
+
+    "aberration_types": {
+      "VIRAL_MOMENT": {
+        "detection": "Twitter mentions > 10M in report period",
+        "confidence_adjustment": 1.2,
+        "example": "Squid Game S02 holiday premiere"
+      },
+      "AWARD_WIN": {
+        "detection": "News mentions of Emmy/Oscar/Golden Globe win",
+        "confidence_adjustment": 1.1,
+        "example": "Show wins major award → viewership spike"
+      },
+      "CAST_NEWS": {
+        "detection": "News mentions of cast member",
+        "confidence_adjustment": 1.05,
+        "example": "Lead actor death → catalog viewing spike"
+      },
+      "PLATFORM_ADDITION": {
+        "detection": "Show added to new platform",
+        "confidence_adjustment": 1.15,
+        "example": "Show moves from Peacock to Netflix"
+      },
+      "SPORTS_COMPETITION": {
+        "detection": "Major sports event during report period",
+        "confidence_adjustment": 0.95,
+        "example": "Super Bowl Sunday → streaming dip"
+      },
+      "WEATHER_EVENT": {
+        "detection": "Extreme weather in major markets",
+        "confidence_adjustment": 1.10,
+        "example": "Polar vortex → indoor viewing spike"
+      }
+    }
+  },
+
+  "_validation_pipeline": {
+    "_description": "Complete validation flow from raw data to definitive output",
+
+    "steps": [
+      {
+        "step": 1,
+        "name": "INGEST_SOURCE_DATA",
+        "action": "Receive raw viewership data from source",
+        "output": "title, hours, report_period, source"
+      },
+      {
+        "step": 2,
+        "name": "PARSE_TITLE_FOR_SEASON",
+        "action": "Extract season from title if present",
+        "output": "parsed_title, parsed_season"
+      },
+      {
+        "step": 3,
+        "name": "RESOLVE_IDENTITY",
+        "action": "Match to fc_uid via IMDB lookup",
+        "output": "fc_uid (zero-padded, e.g., tt0903747_S05) or candidates if ambiguous"
+      },
+      {
+        "step": 4,
+        "name": "CHECK_GOSPEL_CANON",
+        "action": "Lookup premiere dates from Gospel Canon",
+        "output": "season_premiere_dates"
+      },
+      {
+        "step": 5,
+        "name": "TEMPORAL_ATTRIBUTION",
+        "action": "Match report period to season premieres",
+        "output": "attributed_season, temporal_confidence"
+      },
+      {
+        "step": 6,
+        "name": "CROSS_SOURCE_VALIDATION",
+        "action": "Compare with other sources (FlixPatrol, Nielsen)",
+        "output": "cross_source_agreement, cross_source_confidence"
+      },
+      {
+        "step": 7,
+        "name": "SINEWAVE_VALIDATION",
+        "action": "Check if views align with expected seasonal pattern",
+        "output": "sinewave_alignment, deviation_factor"
+      },
+      {
+        "step": 8,
+        "name": "ABERRATION_CHECK",
+        "action": "Query abstract APIs for anomalies",
+        "queries": [
+          "Twitter mentions for title + season",
+          "News mentions for title",
+          "Weather in major markets",
+          "Holidays in report period",
+          "Major sports events"
+        ],
+        "output": "aberration_type (or null), aberration_adjustment"
+      },
+      {
+        "step": 9,
+        "name": "CALCULATE_FINAL_CONFIDENCE",
+        "action": "Combine all confidence signals",
+        "formula": "final_conf = weighted_avg(temporal, cross_source, sinewave, aberration_adjusted)",
+        "output": "final_internal_confidence"
+      },
+      {
+        "step": 10,
+        "name": "APPLY_OUTPUT_THRESHOLD",
+        "action": "Convert internal confidence to output decision",
+        "thresholds": {
+          ">=0.85": "PUBLISH_AS_IS",
+          "0.60-0.84": "PUBLISH_BEST_ESTIMATE",
+          "0.40-0.59": "PUBLISH_CONSERVATIVE",
+          "<0.40": "SUPPRESS_DATA"
+        },
+        "output": "final_viewership_number (DEFINITIVE)"
+      },
+      {
+        "step": 11,
+        "name": "STORE_AND_LOG",
+        "action": "Store definitive number in BIG-BFD, log full audit trail internally",
+        "user_visible": "fc_uid (zero-padded), title, season, netflix_hours_viewed",
+        "internal_log": "full attribution chain, all confidence scores"
+      }
+    ]
+  },
+
+  "_python_validation_engine": "```python\nimport numpy as np\nfrom datetime import datetime, timedelta\nfrom typing import Dict, Tuple, Optional\nimport requests\n\nclass ViewershipValidationEngine:\n    \"\"\"\n    Internal validation engine. \n    CRITICAL: Output is DEFINITIVE numbers only - no confidence shown to users.\n    CRITICAL: fc_uid format is {imdb_id}_S{season:02d} (zero-padded)\n    \"\"\"\n    \n    def __init__(self, gospel_canon, api_clients):\n        self.gospel_canon = gospel_canon\n        self.twitter = api_clients['twitter']\n        self.weather = api_clients['weather']\n        self.holidays = api_clients['holidays']\n        self.news = api_clients['news']\n    \n    def _format_fc_uid(self, imdb_id: str, season: int, title_type: str) -> str:\n        \"\"\"Generate properly formatted fc_uid with zero-padded season.\"\"\"\n        if title_type == 'film':\n            return imdb_id\n        return f\"{imdb_id}_S{season:02d}\"\n    \n    def validate_and_attribute(\n        self,\n        title: str,\n        raw_hours: int,\n        report_start: datetime,\n        report_end: datetime,\n        source: str\n    ) -> Dict:\n        \"\"\"\n        Main validation pipeline.\n        Returns DEFINITIVE number or suppresses data.\n        \"\"\"\n        # Step 1: Parse title for season\n        parsed = self._parse_title_for_season(title)\n        \n        # Step 2: Resolve identity\n        imdb_id = self._resolve_imdb_id(parsed['title'])\n        show_data = self._get_show_data(imdb_id)\n        \n        # Step 3: Attribution\n        if parsed['season_number']:\n            # Season explicit - high confidence\n            attributed_season = parsed['season_number']\n            temporal_confidence = 0.95\n        else:\n            # Need to infer season\n            attributed_season, temporal_confidence = self._temporal_attribution(\n                imdb_id, show_data, report_start, report_end\n            )\n        \n        # Step 4: Cross-source validation\n        cross_conf = self._cross_source_validate(\n            parsed['title'], attributed_season, report_start, report_end\n        )\n        \n        # Step 5: Sinewave validation\n        sinewave_conf = self._sinewave_validate(\n            raw_hours, report_start, report_end, show_data\n        )\n        \n        # Step 6: Aberration check\n        aberration, aberration_adjustment = self._check_aberrations(\n            parsed['title'], attributed_season, report_start, report_end\n        )\n        \n        # Step 7: Calculate final confidence\n        final_confidence = self._calculate_final_confidence(\n            temporal_confidence,\n            cross_conf,\n            sinewave_conf,\n            aberration_adjustment\n        )\n        \n        # Step 8: Apply output threshold\n        fc_uid = self._format_fc_uid(imdb_id, attributed_season, show_data['title_type'])\n        \n        output = self._apply_output_threshold(raw_hours, final_confidence)\n        \n        # Log internally (never shown to user)\n        self._log_audit_trail(\n            fc_uid=fc_uid,\n            raw_hours=raw_hours,\n            final_hours=output['hours'],\n            confidence=final_confidence,\n            attribution_model=output['model'],\n            aberration=aberration\n        )\n        \n        # Return DEFINITIVE output\n        return {\n            'fc_uid': fc_uid,  # ZERO-PADDED format\n            'netflix_hours_viewed': output['hours'],  # DEFINITIVE - no confidence shown\n            'publish': output['publish']\n        }\n    \n    def _apply_output_threshold(self, raw_hours: int, confidence: float) -> Dict:\n        \"\"\"\n        Convert internal confidence to definitive output.\n        User NEVER sees confidence.\n        \"\"\"\n        if confidence >= 0.85:\n            return {\n                'hours': raw_hours,\n                'publish': True,\n                'model': 'PUBLISH_AS_IS'\n            }\n        elif confidence >= 0.60:\n            return {\n                'hours': raw_hours,\n                'publish': True,\n                'model': 'PUBLISH_BEST_ESTIMATE'\n            }\n        elif confidence >= 0.40:\n            # Round to nearest 10M for conservative output\n            rounded = round(raw_hours / 10000000) * 10000000\n            return {\n                'hours': rounded,\n                'publish': True,\n                'model': 'PUBLISH_CONSERVATIVE'\n            }\n        else:\n            return {\n                'hours': None,\n                'publish': False,\n                'model': 'SUPPRESS_DATA'\n            }\n    \n    def _check_aberrations(self, title, season, start, end) -> Tuple[Optional[str], float]:\n        \"\"\"\n        Check for aberrations that explain unusual patterns.\n        Returns aberration type and confidence adjustment.\n        \"\"\"\n        # Check Twitter for viral moment\n        twitter_mentions = self.twitter.get_mentions(title, start, end)\n        if twitter_mentions > 10000000:  # 10M+ mentions = viral\n            return 'VIRAL_MOMENT', 1.2  # Boost confidence\n        \n        # Check news for award wins\n        news_hits = self.news.search(f\"{title} Emmy OR Oscar OR Golden Globe\", start, end)\n        if news_hits > 0:\n            return 'AWARD_WIN', 1.1\n        \n        return None, 1.0  # No aberration\n    \n    def _sinewave_validate(self, hours, start, end, show_data) -> float:\n        \"\"\"\n        Check if views align with expected seasonal pattern.\n        \"\"\"\n        # Calculate expected seasonal factor\n        mid_date = start + (end - start) / 2\n        expected_factor = self._expected_seasonal_factor(mid_date)\n        \n        # Compare to baseline (if available)\n        baseline = show_data.get('baseline_hours_per_period')\n        if baseline:\n            expected_hours = baseline * expected_factor\n            deviation = abs(hours - expected_hours) / expected_hours\n            \n            if deviation <= 0.30:\n                return 0.9  # High confidence - aligned\n            elif deviation <= 0.50:\n                return 0.7  # Medium confidence\n            else:\n                return 0.5  # Low confidence - check for aberration\n        \n        return 0.7  # Default medium if no baseline\n    \n    def _expected_seasonal_factor(self, date: datetime) -> float:\n        \"\"\"Sinewave seasonal factor.\"\"\"\n        month = date.month\n        return 1.0 + 0.25 * np.sin(2 * np.pi * (month - 1) / 12 - np.pi/2)\n    \n    def _parse_title_for_season(self, title: str) -> Dict:\n        \"\"\"Parse title to extract season info.\"\"\"\n        import re\n        patterns = [\n            r': Season (\\d+)',\n            r' Season (\\d+)',\n            r': S(\\d+)',\n            r' S(\\d+)$',\n        ]\n        for pattern in patterns:\n            match = re.search(pattern, title, re.IGNORECASE)\n            if match:\n                season = int(match.group(1))\n                clean_title = re.sub(pattern, '', title, flags=re.IGNORECASE).strip()\n                return {'title': clean_title, 'season_number': season}\n        return {'title': title, 'season_number': None}\n    \n    def _resolve_imdb_id(self, title: str) -> str:\n        \"\"\"Resolve title to IMDB ID.\"\"\"\n        # Implementation would query TMDB/OMDB\n        pass\n    \n    def _get_show_data(self, imdb_id: str) -> Dict:\n        \"\"\"Get show data from Gospel Canon or TMDB.\"\"\"\n        if imdb_id in self.gospel_canon:\n            return self.gospel_canon[imdb_id]\n        return {}  # Fallback to TMDB query\n```"
+}

@@ -1,0 +1,225 @@
+{
+  "_metadata": {
+    "name": "FC_SOCIAL_API_COLLECTION_CONFIG",
+    "version": "1.0.0",
+    "created": "2026-01-12",
+    "purpose": "API collection configuration for Instagram Statistics API (multi-platform)",
+    "api_source": "https://rapidapi.com/contactmeviawebsite-contactmeviawebsite-default/api/instagram-statistics-api"
+  },
+
+  "api_credentials": {
+    "host": "instagram-statistics-api.p.rapidapi.com",
+    "key_reference": "Views Training Data/ALL API KEYS UPDATED V20.pdf",
+    "key_name": "RapidAPI - Instagram Statistics",
+    "pricing_tier": "Ultra ($99.99/month - 100K requests)"
+  },
+
+  "endpoints": {
+    "search_accounts": {
+      "path": "/search",
+      "method": "GET",
+      "description": "Search for accounts by location, demographics, category",
+      "params": {
+        "page": "int - pagination",
+        "perPage": "int - results per page (max 100)",
+        "sort": "string - sort field (-score, -followers)",
+        "locations": "string - country slug (united-states)",
+        "socialTypes": "string - comma-separated (INST,FB,TW,YTB,TIKTOK,TG)",
+        "trackTotal": "bool - include total count"
+      },
+      "example": "/search?page=1&perPage=50&sort=-score&locations=united-states&socialTypes=INST%2CFB%2CTIKTOK"
+    },
+
+    "account_statistics": {
+      "path": "/statistics/activity",
+      "method": "GET",
+      "description": "Get detailed account statistics",
+      "params": {
+        "cid": "string - platform:account_id (INST:17841400005463628)"
+      },
+      "example": "/statistics/activity?cid=INST%3A17841400005463628",
+      "returns": {
+        "followers": "int - follower count",
+        "engagement_rate": "float - engagement percentage",
+        "quality_score": "float - account quality 0-100",
+        "fake_followers_pct": "float - estimated fake percentage",
+        "posts_per_day": "float - posting frequency",
+        "avg_likes": "int - average likes per post",
+        "avg_comments": "int - average comments per post"
+      }
+    },
+
+    "audience_demographics": {
+      "path": "/demographics",
+      "method": "GET",
+      "description": "Get audience demographics for account",
+      "params": {
+        "cid": "string - platform:account_id"
+      },
+      "returns": {
+        "age_distribution": "object - age bracket percentages",
+        "gender_split": "object - male/female percentages",
+        "top_countries": "array - country distribution",
+        "top_cities": "array - city distribution",
+        "languages": "array - language preferences"
+      }
+    },
+
+    "follower_history": {
+      "path": "/history/followers",
+      "method": "GET",
+      "description": "Get historical follower data",
+      "params": {
+        "cid": "string - platform:account_id",
+        "days": "int - lookback days (7, 30, 90)"
+      },
+      "returns": {
+        "data_points": "array - daily follower counts",
+        "growth_rate": "float - period growth percentage"
+      }
+    }
+  },
+
+  "collection_jobs": {
+    "talent_metrics_weekly": {
+      "description": "Collect social metrics for top cast/talent",
+      "frequency": "weekly (Sundays 03:00 UTC)",
+      "targets": {
+        "source": "Cranberry lead_cast column",
+        "count": "Top 10,000 actors by title appearances",
+        "platforms": ["instagram", "twitter", "tiktok", "youtube"]
+      },
+      "output": "Components/Social Signals/social_talent_metrics.parquet",
+      "estimated_requests": 40000
+    },
+
+    "title_trending_daily": {
+      "description": "Track trending mentions for top titles",
+      "frequency": "daily (02:00 UTC)",
+      "targets": {
+        "source": "Cranberry titles with views_y > 100K",
+        "count": "Top 1,000 active titles",
+        "platforms": ["tiktok", "twitter", "instagram", "youtube"]
+      },
+      "output": "Components/Social Signals/social_title_metrics.parquet",
+      "estimated_requests": 30000
+    },
+
+    "geographic_trends_daily": {
+      "description": "Capture trending topics by region",
+      "frequency": "daily (02:30 UTC)",
+      "targets": {
+        "regions": ["united-states", "united-kingdom", "canada", "australia", "germany", "france", "india", "brazil", "japan", "south-korea", "mexico", "spain", "italy", "netherlands", "sweden", "singapore", "south-africa", "global"],
+        "per_region": 50
+      },
+      "output": "Components/Social Signals/social_trending_daily.parquet",
+      "estimated_requests": 540
+    }
+  },
+
+  "title_matching": {
+    "description": "Match trending topics to fc_uid titles",
+    "methods": {
+      "exact_match": "lowercase comparison",
+      "fuzzy_match": "Levenshtein distance < 3",
+      "hashtag_parse": "extract title from #ShowNameS3E5 format"
+    },
+    "confidence_thresholds": {
+      "high": 0.9,
+      "medium": 0.7,
+      "low": 0.5
+    },
+    "output_field": "streaming_relevance"
+  },
+
+  "parquet_schemas": {
+    "social_talent_metrics": {
+      "columns": {
+        "person_id": "string - IMDB nm ID",
+        "person_name": "string",
+        "fetch_date": "date",
+        "instagram_followers": "int64",
+        "instagram_engagement_rate": "float32",
+        "instagram_quality_score": "float32",
+        "twitter_followers": "int64",
+        "twitter_engagement_rate": "float32",
+        "tiktok_followers": "int64",
+        "tiktok_engagement_rate": "float32",
+        "youtube_subscribers": "int64",
+        "total_social_reach": "int64",
+        "fake_follower_pct": "float32",
+        "audience_age_primary": "string",
+        "audience_gender_m_pct": "float32",
+        "audience_top_countries": "string - JSON array"
+      }
+    },
+
+    "social_title_metrics": {
+      "columns": {
+        "fc_uid": "string",
+        "fetch_date": "date",
+        "instagram_mentions": "int64",
+        "instagram_hashtag_views": "int64",
+        "twitter_mentions": "int64",
+        "tiktok_hashtag_views": "int64",
+        "tiktok_video_count": "int32",
+        "youtube_mentions": "int64",
+        "facebook_mentions": "int64",
+        "total_social_score": "float32 - weighted aggregate",
+        "sentiment_positive_pct": "float32",
+        "sentiment_negative_pct": "float32",
+        "velocity_7d": "float32",
+        "velocity_30d": "float32"
+      }
+    },
+
+    "social_trending_daily": {
+      "columns": {
+        "fetch_date": "date",
+        "platform": "string - instagram/twitter/tiktok/youtube/facebook",
+        "region": "string - country or global",
+        "trend_rank": "int8",
+        "trend_name": "string",
+        "volume": "int64",
+        "fc_uid": "string - matched title (nullable)",
+        "is_streaming_related": "bool",
+        "streaming_relevance": "float32"
+      }
+    }
+  },
+
+  "error_handling": {
+    "rate_limit_exceeded": {
+      "action": "exponential backoff",
+      "initial_wait_seconds": 60,
+      "max_retries": 5
+    },
+    "account_not_found": {
+      "action": "log and skip",
+      "fallback": "set all metrics to null"
+    },
+    "api_timeout": {
+      "action": "retry",
+      "max_retries": 3,
+      "timeout_seconds": 30
+    }
+  },
+
+  "validation_rules": {
+    "follower_count": {
+      "min": 0,
+      "max": 1000000000,
+      "notes": "Cristiano Ronaldo has ~600M followers"
+    },
+    "engagement_rate": {
+      "min": 0,
+      "max": 100,
+      "suspicious_threshold": 20,
+      "notes": ">20% engagement is suspicious (possible bot activity)"
+    },
+    "quality_score": {
+      "min": 0,
+      "max": 100
+    }
+  }
+}

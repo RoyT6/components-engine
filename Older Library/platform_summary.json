@@ -1,0 +1,431 @@
+{
+  "_metadata": {
+    "description": "Consolidated platform reference for ALGO-80",
+    "version": "1.0.0",
+    "created": "2026-01-12",
+    "source_files": [
+      "worlds_streaming_platforms_by_country.json",
+      "streaming_lookup_*.json",
+      "streaming_financial_data_Q4_2025.json"
+    ],
+    "niche_platforms_added": true,
+    "updated": "2026-01-12"
+  },
+  "coverage_stats": {
+    "total_platforms_in_master": 90,
+    "platforms_in_lookup_files": 19,
+    "subscriber_coverage_pct": 68.2,
+    "bfd_tracked_count": 57
+  },
+  "top_25_platforms": [
+    {
+      "canonical_name": "netflix",
+      "display_name": "Netflix",
+      "subscribers_m": 301.6,
+      "rank": 1,
+      "primary_region": "global",
+      "bfd_tracked": true,
+      "aliases": [
+        "netflix",
+        "nflx"
+      ]
+    },
+    {
+      "canonical_name": "amazon_prime_video",
+      "display_name": "Amazon Prime Video",
+      "subscribers_m": 200.0,
+      "rank": 2,
+      "primary_region": "global",
+      "bfd_tracked": true,
+      "aliases": [
+        "amazon_prime",
+        "prime_video",
+        "amazon",
+        "prime"
+      ]
+    },
+    {
+      "canonical_name": "disney_plus",
+      "display_name": "Disney+",
+      "subscribers_m": 127.8,
+      "rank": 3,
+      "primary_region": "global",
+      "bfd_tracked": true,
+      "aliases": [
+        "disney_plus",
+        "disney+",
+        "disneyplus",
+        "d+",
+        "disney"
+      ]
+    },
+    {
+      "canonical_name": "max_hbo",
+      "display_name": "Max (HBO)",
+      "subscribers_m": 125.7,
+      "rank": 4,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "max",
+        "hbo_max",
+        "hbomax",
+        "hbo"
+      ]
+    },
+    {
+      "canonical_name": "tencent_video",
+      "display_name": "Tencent Video",
+      "subscribers_m": 117.0,
+      "rank": 5,
+      "primary_region": "cn",
+      "bfd_tracked": false,
+      "aliases": [
+        "tencent_video"
+      ]
+    },
+    {
+      "canonical_name": "iqiyi",
+      "display_name": "iQIYI",
+      "subscribers_m": 101.1,
+      "rank": 6,
+      "primary_region": "cn",
+      "bfd_tracked": false,
+      "aliases": [
+        "iqiyi"
+      ]
+    },
+    {
+      "canonical_name": "tubi",
+      "display_name": "Tubi",
+      "subscribers_m": 80.0,
+      "rank": 85,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "tubi",
+        "tubi_tv"
+      ]
+    },
+    {
+      "canonical_name": "pluto_tv",
+      "display_name": "Pluto TV",
+      "subscribers_m": 80.0,
+      "rank": 86,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "pluto_tv",
+        "plutotv",
+        "pluto"
+      ]
+    },
+    {
+      "canonical_name": "paramount_plus",
+      "display_name": "Paramount+",
+      "subscribers_m": 77.7,
+      "rank": 7,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "paramount_plus",
+        "paramount+",
+        "paramountplus",
+        "cbs",
+        "paramount"
+      ]
+    },
+    {
+      "canonical_name": "hulu",
+      "display_name": "Hulu",
+      "subscribers_m": 55.5,
+      "rank": 8,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "hulu"
+      ]
+    },
+    {
+      "canonical_name": "peacock",
+      "display_name": "Peacock",
+      "subscribers_m": 41.0,
+      "rank": 9,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "peacock",
+        "nbc"
+      ]
+    },
+    {
+      "canonical_name": "hotstar",
+      "display_name": "Hotstar",
+      "subscribers_m": 35.9,
+      "rank": 10,
+      "primary_region": "in",
+      "bfd_tracked": false,
+      "aliases": [
+        "hotstar"
+      ]
+    },
+    {
+      "canonical_name": "bbc_iplayer",
+      "display_name": "BBC iPlayer",
+      "subscribers_m": 35.0,
+      "rank": 87,
+      "primary_region": "gb",
+      "bfd_tracked": true,
+      "aliases": [
+        "bbc_iplayer",
+        "iplayer",
+        "bbc"
+      ]
+    },
+    {
+      "canonical_name": "itvx",
+      "display_name": "ITVX",
+      "subscribers_m": 35.0,
+      "rank": 89,
+      "primary_region": "gb",
+      "bfd_tracked": true,
+      "aliases": [
+        "itvx",
+        "itv_hub",
+        "itv"
+      ]
+    },
+    {
+      "canonical_name": "sonyliv",
+      "display_name": "SonyLiv",
+      "subscribers_m": 33.3,
+      "rank": 11,
+      "primary_region": "in",
+      "bfd_tracked": false,
+      "aliases": [
+        "sonyliv"
+      ]
+    },
+    {
+      "canonical_name": "apple_tv_plus",
+      "display_name": "Apple TV+",
+      "subscribers_m": 30.0,
+      "rank": 12,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "apple_tv_plus",
+        "apple_tv+",
+        "appletv",
+        "atv+",
+        "apple"
+      ]
+    },
+    {
+      "canonical_name": "curiositystream",
+      "display_name": "CuriosityStream",
+      "subscribers_m": 25.0,
+      "rank": 13,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "curiositystream"
+      ]
+    },
+    {
+      "canonical_name": "channel4_all4",
+      "display_name": "Channel 4 (All4)",
+      "subscribers_m": 25.0,
+      "rank": 88,
+      "primary_region": "gb",
+      "bfd_tracked": true,
+      "aliases": [
+        "channel4",
+        "all4",
+        "c4",
+        "channel_4"
+      ]
+    },
+    {
+      "canonical_name": "espn_plus",
+      "display_name": "ESPN+",
+      "subscribers_m": 24.1,
+      "rank": 14,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "espn_plus",
+        "espn+",
+        "espn"
+      ]
+    },
+    {
+      "canonical_name": "dazn",
+      "display_name": "DAZN",
+      "subscribers_m": 20.0,
+      "rank": 15,
+      "primary_region": "gb",
+      "bfd_tracked": true,
+      "aliases": [
+        "dazn"
+      ]
+    },
+    {
+      "canonical_name": "starz",
+      "display_name": "Starz",
+      "subscribers_m": 15.9,
+      "rank": 16,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "starz",
+        "starzplay"
+      ]
+    },
+    {
+      "canonical_name": "crunchyroll",
+      "display_name": "Crunchyroll",
+      "subscribers_m": 15.0,
+      "rank": 17,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "crunchyroll",
+        "cr"
+      ]
+    },
+    {
+      "canonical_name": "mubi",
+      "display_name": "MUBI",
+      "subscribers_m": 12.0,
+      "rank": 18,
+      "primary_region": "gb",
+      "bfd_tracked": true,
+      "aliases": [
+        "mubi"
+      ]
+    },
+    {
+      "canonical_name": "viu",
+      "display_name": "Viu",
+      "subscribers_m": 11.7,
+      "rank": 19,
+      "primary_region": "seasia",
+      "bfd_tracked": false,
+      "aliases": [
+        "viu"
+      ]
+    },
+    {
+      "canonical_name": "amc_plus",
+      "display_name": "AMC+",
+      "subscribers_m": 11.6,
+      "rank": 20,
+      "primary_region": "usa",
+      "bfd_tracked": true,
+      "aliases": [
+        "amc_plus",
+        "amc+",
+        "amc"
+      ]
+    }
+  ],
+  "quick_lookup": {
+    "_description": "Common short names to canonical",
+    "netflix": "netflix",
+    "prime": "amazon_prime_video",
+    "amazon": "amazon_prime_video",
+    "disney": "disney_plus",
+    "disney+": "disney_plus",
+    "hbo": "max_hbo",
+    "max": "max_hbo",
+    "hulu": "hulu",
+    "peacock": "peacock",
+    "paramount": "paramount_plus",
+    "paramount+": "paramount_plus",
+    "apple": "apple_tv_plus",
+    "appletv": "apple_tv_plus",
+    "discovery": "discovery_plus",
+    "discovery+": "discovery_plus"
+  },
+  "by_region": {
+    "global": [
+      "netflix",
+      "amazon_prime_video",
+      "disney_plus"
+    ],
+    "usa": [
+      "max_hbo",
+      "hulu",
+      "peacock",
+      "paramount_plus",
+      "apple_tv_plus"
+    ],
+    "gb": [
+      "bbc_iplayer",
+      "itvx",
+      "channel4_all4",
+      "now_tv"
+    ],
+    "germany": [
+      "wow_germany",
+      "rtl_plus",
+      "joyn"
+    ],
+    "india": [
+      "hotstar",
+      "jiocinema",
+      "sonyliv",
+      "zee5"
+    ],
+    "japan": [
+      "u_next",
+      "abema_tv",
+      "tver"
+    ],
+    "korea": [
+      "tving",
+      "coupang_play",
+      "wavve",
+      "watcha"
+    ],
+    "china": [
+      "tencent_video",
+      "iqiyi",
+      "youku"
+    ],
+    "latam": [
+      "globoplay",
+      "vix"
+    ]
+  },
+  "niche_platforms": {
+    "anime": [
+      "crunchyroll"
+    ],
+    "british_content": [
+      "britbox",
+      "acorn_tv",
+      "bbc_iplayer",
+      "itvx",
+      "channel4_all4"
+    ],
+    "horror": [
+      "shudder",
+      "amc_plus"
+    ],
+    "arthouse": [
+      "mubi",
+      "criterion_channel",
+      "sundance_now"
+    ],
+    "premium_cable": [
+      "starz",
+      "mgm_plus"
+    ],
+    "family": [
+      "hallmark_plus",
+      "disney_plus"
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "_metadata": {
+    "name": "FC_SEASON_ATTRIBUTION_LOGIC",
+    "version": "1.1.0",
+    "description": "Logic for attributing viewership data to specific seasons when source data doesn't specify season",
+    "created": "2026-01-03",
+    "updated": "2026-01-04",
+    "author": "Framecore.AI",
+    "problem_statement": "Most viewership sources (Netflix, Nielsen, etc.) report by TITLE without specifying SEASON. This module determines how to attribute views to fc_uid (season-level records).",
+    "changelog": {
+      "1.1.0": "BREAKING CHANGE: fc_uid format updated to zero-padded _S## format. All examples and code updated."
+    }
+  },
+
+  "_the_challenge": {
+    "example": {
+      "source_data": {
+        "source": "Netflix What We Watched H1 2024",
+        "title": "Stranger Things",
+        "hours_viewed": 500000000
+      },
+      "question": "Which season(s) do these 500M hours belong to?",
+      "options": [
+        "All to S04 (latest season)",
+        "Distributed across S01-S04",
+        "Weighted by recency",
+        "Unknown - show-level only"
+      ]
+    },
+    "why_hard": [
+      "Streaming platforms deliberately obscure this",
+      "Catalog viewing is significant (The Office)",
+      "Halo effect: new season drives old season rewatches",
+      "Report periods span multiple release windows"
+    ]
+  },
+
+  "_attribution_models": {
+    "_description": "Multiple models for different scenarios. Each produces a confidence score.",
+
+    "MODEL_A_LATEST_SEASON": {
+      "name": "Latest Season Attribution",
+      "logic": "Assign 100% of views to the most recent season available during report period",
+      "when_to_use": [
+        "Daily/weekly rankings (FlixPatrol, Nielsen Top 10)",
+        "Report period is within 90 days of new season premiere",
+        "Source explicitly says 'new release' or 'debut'"
+      ],
+      "confidence_formula": "HIGH if new_season_in_period else MEDIUM",
+      "example": {
+        "input": {"title": "Squid Game", "report_period": "2024-01-01 to 2024-06-30", "hours": 1000000000},
+        "check": "Did new season premiere in this period?",
+        "squid_game_s2_premiere": "2024-12-26",
+        "result": "S02 NOT in H1 2024, so attribute to S01 (catalog viewing)",
+        "fc_uid": "tt10919420_S01",
+        "confidence": "MEDIUM (catalog attribution)"
+      }
+    },
+
+    "MODEL_B_TEMPORAL_WEIGHTED": {
+      "name": "Temporal Weighted Attribution",
+      "logic": "Weight attribution by days each season was 'active' in report period",
+      "formula": "season_weight = days_since_premiere_in_period / total_report_days",
+      "recency_boost": "Seasons premiered within 90 days get 2x weight",
+      "when_to_use": [
+        "Bi-annual reports (Netflix H1/H2)",
+        "Multi-season shows with staggered releases"
+      ],
+      "example": {
+        "input": {"title": "The Crown", "report_period": "2024-01-01 to 2024-06-30"},
+        "seasons_available": [
+          {"season": 1, "fc_uid": "tt4786824_S01", "premiere": "2016-11-04", "days_in_period": 182},
+          {"season": 2, "fc_uid": "tt4786824_S02", "premiere": "2017-12-08", "days_in_period": 182},
+          {"season": 3, "fc_uid": "tt4786824_S03", "premiere": "2019-11-17", "days_in_period": 182},
+          {"season": 4, "fc_uid": "tt4786824_S04", "premiere": "2020-11-15", "days_in_period": 182},
+          {"season": 5, "fc_uid": "tt4786824_S05", "premiere": "2022-11-09", "days_in_period": 182},
+          {"season": 6, "fc_uid": "tt4786824_S06", "premiere": "2023-11-16", "days_in_period": 46, "recency_boost": true}
+        ],
+        "calculation": "S06 gets 2x weight due to recency (premiered <90 days before period)",
+        "result": {
+          "tt4786824_S01": "8%", 
+          "tt4786824_S02": "8%", 
+          "tt4786824_S03": "8%", 
+          "tt4786824_S04": "8%", 
+          "tt4786824_S05": "12%", 
+          "tt4786824_S06": "56%"
+        }
+      }
+    },
+
+    "MODEL_C_PREMIERE_WINDOW": {
+      "name": "Premiere Window Attribution",
+      "logic": "If report period contains a premiere, assign bulk to that season",
+      "distribution": {
+        "new_season": "70%",
+        "previous_season": "20%",
+        "older_seasons": "10% distributed"
+      },
+      "when_to_use": [
+        "A new season premiered during report period",
+        "Want to capture halo effect on older seasons"
+      ],
+      "example": {
+        "input": {"title": "Stranger Things", "report_period": "2022-01-01 to 2022-06-30"},
+        "s4_premiere": "2022-05-27",
+        "result": {
+          "tt4574334_S04": "70% (new)",
+          "tt4574334_S03": "20% (halo)",
+          "tt4574334_S01 + tt4574334_S02": "10% (catalog)"
+        }
+      }
+    },
+
+    "MODEL_D_CATALOG_DISTRIBUTION": {
+      "name": "Catalog Distribution",
+      "logic": "For evergreen titles with no recent season, distribute by historical popularity",
+      "when_to_use": [
+        "Show ended 2+ years ago",
+        "No new season in report period",
+        "Known catalog hits (The Office, Friends, Breaking Bad)"
+      ],
+      "distribution_options": {
+        "equal": "Divide equally across all seasons",
+        "popularity_weighted": "Weight by IMDB votes per season",
+        "finale_heavy": "Final seasons often get more rewatches"
+      },
+      "example": {
+        "input": {"title": "The Office", "report_period": "2024-01-01 to 2024-06-30", "hours": 20000000000},
+        "show_ended": "2013",
+        "seasons": 9,
+        "approach": "equal distribution (no clear recent season)",
+        "result": {
+          "per_season_fc_uids": ["tt0386676_S01", "tt0386676_S02", "tt0386676_S03", "tt0386676_S04", "tt0386676_S05", "tt0386676_S06", "tt0386676_S07", "tt0386676_S08", "tt0386676_S09"],
+          "hours_each": "2.22B hours each",
+          "confidence": "LOW (pure estimation)"
+        }
+      }
+    },
+
+    "MODEL_E_TITLE_PARSED": {
+      "name": "Title-Parsed Attribution",
+      "logic": "If source title includes season info, use it directly",
+      "confidence": "VERY_HIGH",
+      "when_to_use": [
+        "Title contains 'Season X', 'S#', 'Part #'",
+        "This is the BEST case - direct attribution"
+      ],
+      "example": {
+        "input": {"title": "Stranger Things: Season 4", "hours": 1350000000},
+        "parsed": {"title": "Stranger Things", "season": 4},
+        "result": {
+          "fc_uid": "tt4574334_S04",
+          "attribution": "100%",
+          "confidence": "VERY_HIGH"
+        }
+      }
+    }
+  },
+
+  "_attribution_decision_tree": {
+    "_description": "Algorithm to select the right attribution model",
+
+    "step_1": {
+      "action": "PARSE TITLE FOR SEASON",
+      "check": "Does title contain season indicator?",
+      "patterns": [
+        "': Season N'", "' Season N'", "' SN'", "': Part N'",
+        "': Limited Series'", "': Miniseries'"
+      ],
+      "if_found": "USE MODEL_E (Title-Parsed) → VERY_HIGH confidence → DONE",
+      "if_not_found": "Continue to step 2"
+    },
+
+    "step_2": {
+      "action": "CHECK MAX_SEASONS",
+      "check": "How many seasons does this show have?",
+      "if_single_season": "Attribute 100% to S01 → HIGH confidence → DONE",
+      "if_multi_season": "Continue to step 3"
+    },
+
+    "step_3": {
+      "action": "CHECK FOR NEW SEASON IN PERIOD",
+      "check": "Did a new season premiere during the report period?",
+      "lookup": "Gospel Canon or TMDB for premiere dates",
+      "if_new_season": {
+        "days_since_premiere": "Calculate days from premiere to report end",
+        "if_under_90_days": "USE MODEL_A (Latest Season) → HIGH confidence",
+        "if_90_to_180_days": "USE MODEL_C (Premiere Window) → MEDIUM confidence",
+        "if_over_180_days": "USE MODEL_B (Temporal Weighted) → MEDIUM confidence"
+      },
+      "if_no_new_season": "Continue to step 4"
+    },
+
+    "step_4": {
+      "action": "CHECK IF CATALOG TITLE",
+      "check": "Is show ended AND last season > 2 years ago?",
+      "if_catalog": "USE MODEL_D (Catalog Distribution) → LOW confidence",
+      "if_not_catalog": "USE MODEL_B (Temporal Weighted) → MEDIUM confidence"
+    }
+  },
+
+  "_confidence_levels": {
+    "VERY_HIGH": {
+      "score": 0.95,
+      "meaning": "Season explicitly stated in source",
+      "display": "Direct attribution"
+    },
+    "HIGH": {
+      "score": 0.80,
+      "meaning": "Strong temporal match (new season in period) or single-season show",
+      "display": "High confidence"
+    },
+    "MEDIUM": {
+      "score": 0.60,
+      "meaning": "Reasonable temporal inference with some uncertainty",
+      "display": "Estimated"
+    },
+    "LOW": {
+      "score": 0.30,
+      "meaning": "Catalog distribution or equal split - high uncertainty",
+      "display": "Distributed estimate"
+    },
+    "SHOW_LEVEL_ONLY": {
+      "score": 0.10,
+      "meaning": "Cannot attribute to season - store at show level",
+      "display": "Show aggregate only"
+    }
+  },
+
+  "_output_format": {
+    "_description": "How attributed data is stored",
+
+    "single_season_attribution": {
+      "fc_uid": "tt4574334_S04",
+      "netflix_hours_viewed": 1350000000,
+      "attribution_model": "MODEL_E_TITLE_PARSED",
+      "attribution_confidence": 0.95,
+      "attribution_note": "Season explicitly in title"
+    },
+
+    "multi_season_attribution": {
+      "_description": "When views must be split across seasons",
+      "source_record": {
+        "title": "The Crown",
+        "hours_viewed": 500000000,
+        "report_period": "H1_2024"
+      },
+      "attributed_records": [
+        {"fc_uid": "tt4786824_S01", "netflix_hours_viewed": 40000000, "attribution_confidence": 0.60, "attribution_pct": 0.08},
+        {"fc_uid": "tt4786824_S02", "netflix_hours_viewed": 40000000, "attribution_confidence": 0.60, "attribution_pct": 0.08},
+        {"fc_uid": "tt4786824_S03", "netflix_hours_viewed": 40000000, "attribution_confidence": 0.60, "attribution_pct": 0.08},
+        {"fc_uid": "tt4786824_S04", "netflix_hours_viewed": 40000000, "attribution_confidence": 0.60, "attribution_pct": 0.08},
+        {"fc_uid": "tt4786824_S05", "netflix_hours_viewed": 60000000, "attribution_confidence": 0.60, "attribution_pct": 0.12},
+        {"fc_uid": "tt4786824_S06", "netflix_hours_viewed": 280000000, "attribution_confidence": 0.60, "attribution_pct": 0.56}
+      ]
+    },
+
+    "show_level_fallback": {
+      "_description": "When attribution confidence is too low, store at show level",
+      "imdb_id": "tt0386676",
+      "title": "The Office",
+      "netflix_hours_viewed_show_total": 52000000000,
+      "attribution_model": "SHOW_LEVEL_ONLY",
+      "attribution_confidence": 0.10,
+      "attribution_note": "Catalog title - cannot reliably attribute to season"
+    }
+  },
+
+  "_source_specific_rules": {
+    "_description": "Different sources have different attribution characteristics",
+
+    "netflix_what_we_watched": {
+      "report_frequency": "bi_annual",
+      "typical_format": "Title (sometimes with season)",
+      "attribution_strategy": "Parse title first, then temporal match",
+      "notes": [
+        "H1 reports (Jan-Jun) often reflect Dec releases still performing",
+        "Netflix sometimes includes ': Season N' in title",
+        "Licensed content (Suits, etc.) is purely catalog"
+      ]
+    },
+
+    "flixpatrol_daily": {
+      "report_frequency": "daily",
+      "typical_format": "Title with platform rank",
+      "attribution_strategy": "Latest season (daily = current performance)",
+      "confidence_boost": "Daily data reflects current viewing → HIGH confidence for latest season"
+    },
+
+    "nielsen_streaming_top10": {
+      "report_frequency": "weekly",
+      "typical_format": "Title, platform, minutes viewed",
+      "attribution_strategy": "Latest season (weekly = current performance)",
+      "notes": [
+        "Nielsen often DOES specify season in their reports",
+        "Parse title carefully before temporal fallback"
+      ]
+    },
+
+    "barb_uk": {
+      "report_frequency": "weekly",
+      "typical_format": "Programme, viewing (000s)",
+      "attribution_strategy": "Latest season for broadcast, temporal for streaming"
+    }
+  },
+
+  "_validation_signals": {
+    "_description": "Signals that help validate attribution correctness",
+
+    "cross_source_validation": {
+      "method": "Compare Netflix attribution to FlixPatrol for same period",
+      "if_match": "Increases confidence",
+      "if_mismatch": "Flag for review"
+    },
+
+    "volume_sanity_check": {
+      "method": "Check if attributed hours/season is plausible",
+      "example": "If S01 from 2016 attributed 500M hours in 2024, likely wrong",
+      "flag_threshold": "Old seasons getting >30% of new season views"
+    },
+
+    "premiere_recency_check": {
+      "method": "Verify premiere date from Gospel Canon/TMDB",
+      "if_premiere_date_missing": "Lower confidence score by 0.2"
+    }
+  },
+
+  "_implementation_pseudocode": "```python\ndef attribute_views_to_season(source_record, gospel_canon, tmdb_client):\n    \"\"\"\n    Main attribution function.\n    Returns list of (fc_uid, attributed_views, confidence) tuples.\n    \n    CRITICAL: fc_uid format is {imdb_id}_S{season_number:02d} (zero-padded)\n    \"\"\"\n    title_raw = source_record['title']\n    hours = source_record['hours_viewed']\n    report_start = source_record['report_period_start']\n    report_end = source_record['report_period_end']\n    \n    # Step 1: Try to parse season from title\n    parsed = parse_title_for_season(title_raw)\n    if parsed['season_number']:\n        imdb_id = resolve_imdb_id(parsed['title'])\n        fc_uid = f\"{imdb_id}_S{parsed['season_number']:02d}\"  # ZERO-PADDED\n        return [(fc_uid, hours, 0.95, 'MODEL_E_TITLE_PARSED')]\n    \n    # Step 2: Resolve show identity\n    imdb_id = resolve_imdb_id(parsed['title'])\n    show_data = get_show_data(imdb_id, gospel_canon, tmdb_client)\n    max_seasons = show_data['max_seasons']\n    \n    # Step 3: Single season shows are easy\n    if max_seasons == 1:\n        fc_uid = f\"{imdb_id}_S01\"  # ZERO-PADDED\n        return [(fc_uid, hours, 0.90, 'SINGLE_SEASON')]\n    \n    # Step 4: Check for new season in report period\n    seasons = show_data.get('seasons', [])\n    new_season = find_season_premiered_in_period(seasons, report_start, report_end)\n    \n    if new_season:\n        days_since = (report_end - new_season['premiere']).days\n        if days_since <= 90:\n            # Strong attribution to new season\n            fc_uid = f\"{imdb_id}_S{new_season['season_number']:02d}\"  # ZERO-PADDED\n            return [(fc_uid, hours, 0.80, 'MODEL_A_LATEST')]\n        elif days_since <= 180:\n            # Premiere window model\n            return apply_premiere_window_model(imdb_id, new_season, seasons, hours)\n    \n    # Step 5: Check if catalog title\n    last_season = max(seasons, key=lambda s: s.get('premiere', '1900-01-01'))\n    years_since_last = (report_start - last_season['premiere']).days / 365\n    \n    if years_since_last > 2:\n        # Catalog title - low confidence distribution\n        return apply_catalog_distribution(imdb_id, seasons, hours)\n    \n    # Step 6: Temporal weighted fallback\n    return apply_temporal_weighted_model(imdb_id, seasons, hours, report_start, report_end)\n\n\ndef apply_premiere_window_model(imdb_id, new_season, all_seasons, total_hours):\n    \"\"\"70% to new, 20% to previous, 10% distributed to older\"\"\"\n    results = []\n    n = new_season['season_number']\n    \n    # New season gets 70%\n    results.append((f\"{imdb_id}_S{n:02d}\", int(total_hours * 0.70), 0.70, 'MODEL_C_NEW'))\n    \n    # Previous season gets 20%\n    if n > 1:\n        results.append((f\"{imdb_id}_S{n-1:02d}\", int(total_hours * 0.20), 0.50, 'MODEL_C_HALO'))\n    \n    # Older seasons split 10%\n    if n > 2:\n        older_count = n - 2\n        per_season = int(total_hours * 0.10 / older_count)\n        for s in range(1, n - 1):\n            results.append((f\"{imdb_id}_S{s:02d}\", per_season, 0.30, 'MODEL_C_CATALOG'))\n    \n    return results\n\n\ndef apply_catalog_distribution(imdb_id, seasons, total_hours):\n    \"\"\"Equal distribution for ended catalog shows\"\"\"\n    results = []\n    n_seasons = len(seasons)\n    per_season = int(total_hours / n_seasons)\n    \n    for s in seasons:\n        fc_uid = f\"{imdb_id}_S{s['season_number']:02d}\"  # ZERO-PADDED\n        results.append((fc_uid, per_season, 0.30, 'MODEL_D_CATALOG'))\n    \n    return results\n```"
+}

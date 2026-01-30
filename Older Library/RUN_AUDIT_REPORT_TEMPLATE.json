@@ -1,0 +1,191 @@
+{
+  "_comment": "RUN AUDIT REPORT TEMPLATE - Topology v8.0 Aligned",
+  "_version": "19.84",
+  "_created": "2026-01-16",
+
+  "run_metadata": {
+    "run_id": "RUN-YYYYMMDD-HHMMSS",
+    "run_type": "ALGO-80 | MAPIE",
+    "db_version": "19.83",
+    "topology_version": "8.0",
+    "start_time": "ISO8601 timestamp",
+    "end_time": "ISO8601 timestamp",
+    "runtime_minutes": 0.0
+  },
+
+  "input_databases": {
+    "cranberry_bfd": {
+      "file": "Cranberry_BFD_V{version}.parquet",
+      "rows": 768641,
+      "columns": 1727,
+      "size_gb": 2.63
+    },
+    "cranberry_star": {
+      "file": "Cranberry_Star_Schema_V{version}.parquet",
+      "rows": 204192985,
+      "columns": 4,
+      "size_gb": 0.81
+    }
+  },
+
+  "output_databases": {
+    "cranberry_bfd": {
+      "file": "Cranberry_BFD_V{new_version}.parquet",
+      "rows": 768641,
+      "columns": 1727
+    },
+    "cranberry_star": {
+      "file": "Cranberry_Star_Schema_V{new_version}.parquet",
+      "rows": 207000000,
+      "columns": 4
+    }
+  },
+
+  "topology_alignment": {
+    "countries_18": ["us", "cn", "in", "gb", "br", "de", "jp", "fr", "ca", "mx", "au", "es", "it", "kr", "nl", "se", "sg", "row"],
+    "platforms_15": ["netflix", "prime", "hulu", "disney", "hbo", "peacock", "apple", "paramount", "starz", "discovery", "tubi", "plutotv", "britbox", "mubi", "curiosity"],
+    "abstract_signal_sets": 56,
+    "training_data_sources": 52
+  },
+
+  "file_audit_table": {
+    "_description": "Columns A-G per topology specification",
+    "columns": {
+      "A_File": "File name",
+      "B_Rows": "Row count",
+      "C_Columns": "Column count",
+      "D_Memory_Load": "Confirm All Rows/Columns Loaded (with timing)",
+      "E_ALGO80_Phase": "Accessed by ALGO-80 Phase(s)",
+      "F_GPU_Model": "ML Training GPU Model Used",
+      "G_Training_Use": "Confirm 100% rows/columns used"
+    },
+    "files": [
+      {
+        "A_File": "Cranberry_BFD_V19.83.parquet",
+        "B_Rows": "768,641",
+        "C_Columns": "1,727",
+        "D_Memory_Load": "COMPLETE 15.2s",
+        "E_ALGO80_Phase": "Phase 2,3,4,5,6,7,8",
+        "F_GPU_Model": "XGBoost+CatBoost+cuML",
+        "G_Training_Use": "100% training"
+      },
+      {
+        "A_File": "Cranberry_Star_Schema_V19.83.parquet",
+        "B_Rows": "204,192,985",
+        "C_Columns": "4",
+        "D_Memory_Load": "COMPLETE 8.5s",
+        "E_ALGO80_Phase": "Phase 2,6.5,8",
+        "F_GPU_Model": "N/A (allocation)",
+        "G_Training_Use": "100% allocation"
+      },
+      {
+        "A_File": "TRAINING_MATRIX_UNIFIED.parquet",
+        "B_Rows": "139,000",
+        "C_Columns": "233",
+        "D_Memory_Load": "COMPLETE 2.1s",
+        "E_ALGO80_Phase": "Phase 2,4",
+        "F_GPU_Model": "XGBoost+CatBoost+cuML",
+        "G_Training_Use": "100% ground truth"
+      }
+    ]
+  },
+
+  "ml_training": {
+    "models": {
+      "xgboost": {
+        "trees": 1350,
+        "device": "GPU (gpu_hist)",
+        "weight": "52%"
+      },
+      "catboost": {
+        "trees": 1350,
+        "device": "GPU (task_type=GPU)",
+        "weight": "35%"
+      },
+      "cuml_rf": {
+        "trees": 1350,
+        "device": "GPU (RAPIDS cuML)",
+        "weight": "13%"
+      }
+    },
+    "total_trees": 4050,
+    "training_features": 233,
+    "leaky_features_excluded": ["views_*", "total_views"]
+  },
+
+  "validation": {
+    "r2_score": 0.87,
+    "r2_valid_range": "0.30-0.90",
+    "mape_score": 6.26,
+    "mape_valid_range": "5%-40%",
+    "validation_passed": true
+  },
+
+  "anti_cheat": {
+    "rows_loaded": 768641,
+    "rows_minimum": 768000,
+    "gpu_utilization_percent": 65,
+    "gpu_utilization_minimum": 30,
+    "runtime_minutes": 45,
+    "runtime_minimum": 30,
+    "trees_trained": 4050,
+    "trees_minimum": 4050,
+    "cpu_fallback_detected": false,
+    "views_leakage_detected": false
+  },
+
+  "proof_counters": {
+    "rows_loaded": 768641,
+    "cols_loaded": 1727,
+    "xfeatures_created": 20,
+    "components_loaded": 65,
+    "features_used_training": 233,
+    "trees_trained": 4050,
+    "training_seconds": 1800,
+    "gpu_mem_peak_gb": 8.5,
+    "views_columns_created": 813,
+    "platform_columns_created": 5400,
+    "mape_final": 6.26,
+    "wvv_calculated": true
+  },
+
+  "canonical_directories_loaded": {
+    "total_directories": 13,
+    "total_files": 544,
+    "total_size_gb": 12.5,
+    "directories": {
+      "orchestrator": {"files": 16, "loaded": true},
+      "daily_top_10s": {"files": 18, "loaded": true},
+      "studios": {"files": 26, "loaded": true},
+      "talent": {"files": 11, "loaded": true},
+      "money_engine": {"files": 21, "loaded": true},
+      "schig": {"files": 6, "loaded": true},
+      "mapie": {"files": 70, "loaded": true},
+      "abstract_data": {"files": 99, "loaded": true},
+      "fresh_in": {"files": 96, "loaded": true},
+      "views_training_data": {"files": 26, "loaded": true},
+      "components": {"files": 102, "loaded": true},
+      "algo_engine": {"files": 41, "loaded": true},
+      "schema": {"files": 12, "loaded": true}
+    }
+  },
+
+  "excluded_directories": [
+    "Freckles",
+    "BIG MESS",
+    "GPU Enablement",
+    "Patents",
+    "latest",
+    "HTML",
+    ".claude",
+    "BFD Versions"
+  ],
+
+  "environment": {
+    "CUDF_SPILL": "on",
+    "RMM_ALLOCATOR": "managed",
+    "GPU": "NVIDIA RTX 3080 Ti",
+    "VRAM_GB": 12,
+    "RAPIDS_VERSION": "24.12"
+  }
+}

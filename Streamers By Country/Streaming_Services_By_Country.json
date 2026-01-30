@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "source_file": "Streaming_Services_By_Country.csv",
+    "rows": 5,
+    "columns": [
+      "Country",
+      "Continent",
+      "Major Streaming Services Count",
+      "Top Platforms"
+    ],
+    "converted_date": "2026-01-12"
+  },
+  "data": [
+    {
+      "Country": "United States",
+      "Continent": "North America",
+      "Major Streaming Services Count": 20,
+      "Top Platforms": "Netflix, Amazon Prime, Hulu, Disney+, Apple TV+, Paramount+, Peacock, Max, YouTube TV, Showtime, Starz, ESPN+, Tubi, Pluto TV, Crunchyroll, Shudder, BritBox, PBS, Discovery+, AMC+"
+    },
+    {
+      "Country": "United Kingdom",
+      "Continent": "Europe",
+      "Major Streaming Services Count": 17,
+      "Top Platforms": "Netflix, Amazon Prime, Disney+, Apple TV+, BBC iPlayer, NOW, ITVX, All4, BritBox, Paramount+, Channel 5, Discovery+, Hayu, MUBI, Curzon, Rakuten, Sky Go"
+    },
+    {
+      "Country": "France",
+      "Continent": "Europe",
+      "Major Streaming Services Count": 19,
+      "Top Platforms": "Netflix, Amazon Prime, Canal+, Disney+, Apple TV+, OCS, Salto, Molotov, Arte, Paramount+, BeIN, Pluto TV, MUBI, MyTF1, 6play, Rakuten, Universal+, StarzPlay, Lionsgate+"
+    },
+    {
+      "Country": "India",
+      "Continent": "Asia",
+      "Major Streaming Services Count": 17,
+      "Top Platforms": "Netflix, Amazon Prime, Disney+ Hotstar, Zee5, SonyLIV, Voot, ALTBalaji, MX Player, Eros Now, Discovery+, Apple TV+, Sun NXT, Aha, Hoichoi, JioCinema, Lionsgate Play, Crunchyroll"
+    },
+    {
+      "Country": "Brazil",
+      "Continent": "Latin America",
+      "Major Streaming Services Count": 14,
+      "Top Platforms": "Netflix, Amazon Prime, Globoplay, Disney+, Apple TV+, Star+, HBO Max, Paramount+, Pluto TV, Telecine, Discovery+, MUBI, Crunchyroll, Looke"
+    }
+  ]
+}

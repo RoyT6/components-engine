@@ -1,0 +1,5626 @@
+{
+  "metadata": {
+    "country_group": "kr",
+    "country_codes": [
+      "kr"
+    ],
+    "country_name": "South Korea",
+    "region": "Asia_Pacific",
+    "total_platforms": 4,
+    "total_titles": 559,
+    "source": "streaming_top500_tv_shows_20260105_154123.json",
+    "generated": "2026-01-11"
+  },
+  "platforms": {
+    "apple": {
+      "title_count": 47,
+      "titles": [
+        {
+          "imdb_id": "tt26670955",
+          "tmdb_id": "tv/245312",
+          "title": "A Man on the Inside",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Crime",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10795658",
+          "tmdb_id": "tv/110316",
+          "title": "Alice in Borderland",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Drama|Horror",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13623632",
+          "tmdb_id": "tv/157239",
+          "title": "Alien: Earth",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Horror|Science Fiction|Thriller",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt6524350",
+          "tmdb_id": "tv/74204",
+          "title": "Big Mouth",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Animation|Comedy|Romance",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt1561755",
+          "tmdb_id": "tv/32726",
+          "title": "Bob's Burgers",
+          "show_type": "series",
+          "first_air_year": 2011,
+          "genres": "Animation|Comedy",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28445317",
+          "tmdb_id": "tv/230936",
+          "title": "Born to Be Wild",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 59,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33607282",
+          "tmdb_id": "tv/253029",
+          "title": "Brewing Love",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34707024",
+          "tmdb_id": "tv/251444",
+          "title": "Check in Hanyang",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "History|Romance",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10541088",
+          "tmdb_id": "tv/117648",
+          "title": "Clarkson's Farm",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Documentary|Reality",
+          "rating": 86,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0452046",
+          "tmdb_id": "tv/4057",
+          "title": "Criminal Minds",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30217403",
+          "tmdb_id": "tv/240411",
+          "title": "Dan Da Dan",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 83,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13159924",
+          "tmdb_id": "tv/205715",
+          "title": "Gen V",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10813940",
+          "tmdb_id": "tv/117581",
+          "title": "Ginny & Georgia",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Drama",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36455912",
+          "tmdb_id": "tv/254389",
+          "title": "Heavenly Ever After",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Fantasy",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt22091076",
+          "tmdb_id": "tv/226637",
+          "title": "High Potential",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9737326",
+          "tmdb_id": "tv/127235",
+          "title": "Invasion",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Fantasy|Science Fiction",
+          "rating": 64,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33085643",
+          "tmdb_id": "tv/250385",
+          "title": "Iron Family",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Mystery",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0118375",
+          "tmdb_id": "tv/2122",
+          "title": "King of the Hill",
+          "show_type": "series",
+          "first_air_year": 1997,
+          "genres": "Animation|Comedy",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0203259",
+          "tmdb_id": "tv/2734",
+          "title": "Law & Order: Special Victims Unit",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11712058",
+          "tmdb_id": "tv/97951",
+          "title": "Mayor of Kingstown",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt5626028",
+          "tmdb_id": "tv/65930",
+          "title": "My Hero Academia",
+          "show_type": "series",
+          "first_air_year": 2016,
+          "genres": "Action|Adventure|Animation",
+          "rating": 83,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26933824",
+          "tmdb_id": "tv/250923",
+          "title": "Nobody Wants This",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36912546",
+          "tmdb_id": "tv/233221",
+          "title": "Oh My Ghost Clients",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8888462",
+          "tmdb_id": "tv/110382",
+          "title": "Pachinko",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27444205",
+          "tmdb_id": "tv/245927",
+          "title": "Paradise",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt22202452",
+          "tmdb_id": "tv/225171",
+          "title": "Pluribus",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Science Fiction",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13706018",
+          "tmdb_id": "tv/120089",
+          "title": "SPY x FAMILY",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Animation|Comedy",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11280740",
+          "tmdb_id": "tv/95396",
+          "title": "Severance",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Mystery|Science Fiction",
+          "rating": 86,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt5875444",
+          "tmdb_id": "tv/95480",
+          "title": "Slow Horses",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Thriller",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11612120",
+          "tmdb_id": "tv/96648",
+          "title": "Sweet Home",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Fantasy|Horror",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31974367",
+          "tmdb_id": "tv/250504",
+          "title": "The Beast in Me",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt17491088",
+          "tmdb_id": "tv/203857",
+          "title": "The Diplomat",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Thriller",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26862142",
+          "tmdb_id": "tv/221079",
+          "title": "The Last Frontier",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31472425",
+          "tmdb_id": "tv/230926",
+          "title": "The Murky Stream",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|History",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13918776",
+          "tmdb_id": "tv/129552",
+          "title": "The Night Agent",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Drama|Thriller",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8740614",
+          "tmdb_id": "tv/242054",
+          "title": "The Residence",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Crime",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt23649128",
+          "tmdb_id": "tv/247767",
+          "title": "The Studio",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33980640",
+          "tmdb_id": "tv/226649",
+          "title": "The Tale of Lady Ok",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|History|Romance",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt37509384",
+          "tmdb_id": "tv/250463",
+          "title": "The Winning Try",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27712331",
+          "tmdb_id": "tv/200794",
+          "title": "The Witch",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Mystery|Romance",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31710822",
+          "tmdb_id": "tv/248852",
+          "title": "UNTAMED",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7826376",
+          "tmdb_id": "tv/86248",
+          "title": "Upload",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Comedy|Mystery|Science Fiction",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10168312",
+          "tmdb_id": "tv/91363",
+          "title": "What If...?",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7908628",
+          "tmdb_id": "tv/83631",
+          "title": "What We Do in the Shadows",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Comedy|Fantasy|Horror",
+          "rating": 83,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26215550",
+          "tmdb_id": "tv/154822",
+          "title": "When the Stars Gossip",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 66,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30459041",
+          "tmdb_id": "tv/241609",
+          "title": "Your Friends & Neighbors",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt23872886",
+          "tmdb_id": "tv/216082",
+          "title": "Zero Day",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Thriller",
+          "rating": 69,
+          "country_code": "kr"
+        }
+      ]
+    },
+    "disney": {
+      "title_count": 41,
+      "titles": [
+        {
+          "imdb_id": "tt10323338",
+          "tmdb_id": "tv/89393",
+          "title": "9-1-1: Lone Star",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Drama|Thriller",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14218830",
+          "tmdb_id": "tv/125935",
+          "title": "Abbott Elementary",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0397306",
+          "tmdb_id": "tv/1433",
+          "title": "American Dad!",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Animation|Comedy",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35590630",
+          "tmdb_id": "tv/283197",
+          "title": "American Murder: Gabby Petito",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31037265",
+          "tmdb_id": "tv/236536",
+          "title": "Apartment 404",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35668156",
+          "tmdb_id": "tv/288912",
+          "title": "Better Late Than Single",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality|Romance",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27995113",
+          "tmdb_id": "tv/225385",
+          "title": "Black Doves",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Mystery",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt12912830",
+          "tmdb_id": "tv/129832",
+          "title": "Bread Barbershop",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Animation|Comedy|Family",
+          "rating": 62,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt4655480",
+          "tmdb_id": "tv/62650",
+          "title": "Chicago Med",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Drama",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32559610",
+          "tmdb_id": "tv/256317",
+          "title": "Countdown",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Thriller",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt16294384",
+          "tmdb_id": "tv/147050",
+          "title": "Disclaimer",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27135274",
+          "tmdb_id": "tv/222233",
+          "title": "Doctor Slump",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8962124",
+          "tmdb_id": "tv/82596",
+          "title": "Emily in Paris",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8289930",
+          "tmdb_id": "tv/87083",
+          "title": "Formula 1: Drive to Survive",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Documentary",
+          "rating": 84,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11379026",
+          "tmdb_id": "tv/126027",
+          "title": "Ghosts",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Fantasy",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt38942109",
+          "tmdb_id": "tv/306252",
+          "title": "I AM BOXER",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 55,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt21975436",
+          "tmdb_id": "tv/207468",
+          "title": "Kaiju No. 8",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30317229",
+          "tmdb_id": "tv/242977",
+          "title": "La Palma",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33298903",
+          "tmdb_id": "tv/246473",
+          "title": "Made in Korea",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Crime|Drama",
+          "rating": 62,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31019484",
+          "tmdb_id": "tv/244243",
+          "title": "Missing You",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 60,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15875168",
+          "tmdb_id": "tv/201124",
+          "title": "Mo",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Drama",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30444310",
+          "tmdb_id": "tv/241554",
+          "title": "Murderbot",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Comedy|Drama",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0364845",
+          "tmdb_id": "tv/4614",
+          "title": "NCIS",
+          "show_type": "series",
+          "first_air_year": 2003,
+          "genres": "Action|Crime|Drama",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11680642",
+          "tmdb_id": "tv/195339",
+          "title": "Pantheon",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Animation",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7259746",
+          "tmdb_id": "tv/76922",
+          "title": "Queer Eye",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Reality",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33473000",
+          "tmdb_id": "tv/255251",
+          "title": "Sean Combs: The Reckoning",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0206512",
+          "tmdb_id": "tv/387",
+          "title": "SpongeBob SquarePants",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Animation|Comedy|Family",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt20600980",
+          "tmdb_id": "tv/202879",
+          "title": "Star Wars: Skeleton Crew",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Science Fiction",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9077540",
+          "tmdb_id": "tv/102904",
+          "title": "Sweet Magnolias",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Drama|Romance",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27368147",
+          "tmdb_id": "tv/223326",
+          "title": "Tempest",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27740241",
+          "tmdb_id": "tv/226362",
+          "title": "The Eternaut",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Drama",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30826447",
+          "tmdb_id": "tv/243316",
+          "title": "The Four Seasons",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Romance",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31038430",
+          "tmdb_id": "tv/244447",
+          "title": "The Hunting Wives",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11247158",
+          "tmdb_id": "tv/135934",
+          "title": "The Legend of Vox Machina",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Animation",
+          "rating": 83,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13833978",
+          "tmdb_id": "tv/116799",
+          "title": "The Lincoln Lawyer",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt16030542",
+          "tmdb_id": "tv/210916",
+          "title": "The Recruit",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Crime",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9529546",
+          "tmdb_id": "tv/83095",
+          "title": "The Rising of the Shield Hero",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure|Animation",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14016500",
+          "tmdb_id": "tv/194766",
+          "title": "The Summer I Turned Pretty",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Romance",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt23664162",
+          "tmdb_id": "tv/224021",
+          "title": "The Åre Murders",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 66,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9064858",
+          "tmdb_id": "tv/120462",
+          "title": "Them",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Horror|Thriller",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt3914054",
+          "tmdb_id": "tv/215522",
+          "title": "We Were Liars",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Romance",
+          "rating": 68,
+          "country_code": "kr"
+        }
+      ]
+    },
+    "netflix": {
+      "title_count": 354,
+      "titles": [
+        {
+          "imdb_id": "tt29420686",
+          "tmdb_id": "tv/236450",
+          "title": "1670",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|History",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt18335752",
+          "tmdb_id": "tv/157744",
+          "title": "1923",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Western",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10323338",
+          "tmdb_id": "tv/89393",
+          "title": "9-1-1: Lone Star",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Drama|Thriller",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt21634170",
+          "tmdb_id": "tv/203552",
+          "title": "A Clean Sweep",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "",
+          "rating": 55,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28642796",
+          "tmdb_id": "tv/202783",
+          "title": "A Killer Paradox",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Crime|Drama",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26670955",
+          "tmdb_id": "tv/245312",
+          "title": "A Man on the Inside",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Crime",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32146518",
+          "tmdb_id": "tv/252257",
+          "title": "AMERICA'S SWEETHEARTS: Dallas Cowboys Cheerleaders",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Documentary",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15571732",
+          "tmdb_id": "tv/138501",
+          "title": "Agatha All Along",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10795658",
+          "tmdb_id": "tv/110316",
+          "title": "Alice in Borderland",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Drama|Horror",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt18482892",
+          "tmdb_id": "tv/215092",
+          "title": "Alpha Males",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31131295",
+          "tmdb_id": "tv/235758",
+          "title": "Alya Sometimes Hides Her Feelings in Russian",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Animation|Comedy|Romance",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35456246",
+          "tmdb_id": "tv/282405",
+          "title": "American Manhunt: O.J. Simpson",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary|History",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35630036",
+          "tmdb_id": "tv/283367",
+          "title": "American Manhunt: Osama bin Laden",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary|History",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35590630",
+          "tmdb_id": "tv/283197",
+          "title": "American Murder: Gabby Petito",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt37439438",
+          "tmdb_id": "tv/294726",
+          "title": "Amy Bradley Is Missing",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary|Mystery",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13819960",
+          "tmdb_id": "tv/116450",
+          "title": "And Just Like That…",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 60,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9253284",
+          "tmdb_id": "tv/83867",
+          "title": "Andor",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Fantasy",
+          "rating": 85,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30428143",
+          "tmdb_id": "tv/241501",
+          "title": "Apple Cider Vinegar",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11126994",
+          "tmdb_id": "tv/94605",
+          "title": "Arcane",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 89,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8750956",
+          "tmdb_id": "tv/88463",
+          "title": "Arthdal Chronicles",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Drama|Fantasy",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33550045",
+          "tmdb_id": "tv/271885",
+          "title": "As You Stood By",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34570673",
+          "tmdb_id": "tv/239137",
+          "title": "Asura",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11043632",
+          "tmdb_id": "tv/90937",
+          "title": "BEASTARS",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Animation|Crime|Drama",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15222080",
+          "tmdb_id": "tv/131041",
+          "title": "BLUE LOCK",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Animation|Thriller",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13649112",
+          "tmdb_id": "tv/241259",
+          "title": "Baby Reindeer",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36151929",
+          "tmdb_id": "tv/286338",
+          "title": "Bad Influence: The Dark Side of Kidfluencing",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33058721",
+          "tmdb_id": "tv/132603",
+          "title": "Bad Memory Eraser",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 59,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15203646",
+          "tmdb_id": "tv/130853",
+          "title": "Bad Monkey",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32082636",
+          "tmdb_id": "tv/251608",
+          "title": "Bad Thoughts",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 61,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26676904",
+          "tmdb_id": "tv/239826",
+          "title": "Ballard",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11262142",
+          "tmdb_id": "tv/241269",
+          "title": "Bandidos",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Crime",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14681596",
+          "tmdb_id": "tv/125909",
+          "title": "Batman: Caped Crusader",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Animation|Crime",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31812476",
+          "tmdb_id": "tv/249522",
+          "title": "Beast Games",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "",
+          "rating": 62,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32063523",
+          "tmdb_id": "tv/255779",
+          "title": "Bet",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt37660730",
+          "tmdb_id": "tv/281004",
+          "title": "Beyond the Bar",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt6524350",
+          "tmdb_id": "tv/74204",
+          "title": "Big Mouth",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Animation|Comedy|Romance",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt1316554",
+          "tmdb_id": "tv/50712",
+          "title": "Black Butler",
+          "show_type": "series",
+          "first_air_year": 2008,
+          "genres": "Action|Animation|Comedy",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31390504",
+          "tmdb_id": "tv/209750",
+          "title": "Blood Free",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Science Fiction|Thriller",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10009170",
+          "tmdb_id": "tv/111111",
+          "title": "Blood of Zeus",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26315487",
+          "tmdb_id": "tv/127529",
+          "title": "Bloodhounds",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Crime|Drama",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32639706",
+          "tmdb_id": "tv/207347",
+          "title": "Blue Box",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Animation|Comedy|Romance",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt1561755",
+          "tmdb_id": "tv/32726",
+          "title": "Bob's Burgers",
+          "show_type": "series",
+          "first_air_year": 2011,
+          "genres": "Animation|Comedy",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt12912830",
+          "tmdb_id": "tv/129832",
+          "title": "Bread Barbershop",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Animation|Comedy|Family",
+          "rating": 62,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33607282",
+          "tmdb_id": "tv/253029",
+          "title": "Brewing Love",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8740790",
+          "tmdb_id": "tv/91239",
+          "title": "Bridgerton",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Drama|Romance",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26672404",
+          "tmdb_id": "tv/227114",
+          "title": "Butterfly",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Thriller",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15975122",
+          "tmdb_id": "tv/138357",
+          "title": "Call of the Night",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Animation|Comedy|Fantasy",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt24229160",
+          "tmdb_id": "tv/213402",
+          "title": "Campfire Cooking in Another World with My Absurd Skill",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Adventure|Animation",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8893550",
+          "tmdb_id": "tv/82357",
+          "title": "Car Masters: Rust to Riches",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Reality",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30413044",
+          "tmdb_id": "tv/238458",
+          "title": "Cashero",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Fantasy",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt29135600",
+          "tmdb_id": "tv/248982",
+          "title": "Cassandra",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Horror|Science Fiction",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14833612",
+          "tmdb_id": "tv/123548",
+          "title": "Castlevania: Nocturne",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15823370",
+          "tmdb_id": "tv/136915",
+          "title": "Catch! Teenieping",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Animation|Family",
+          "rating": 55,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt29494109",
+          "tmdb_id": "tv/250312",
+          "title": "Caught",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 66,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34707024",
+          "tmdb_id": "tv/251444",
+          "title": "Check in Hanyang",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "History|Romance",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt4546444",
+          "tmdb_id": "tv/73036",
+          "title": "Chef & My Fridge",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Reality",
+          "rating": 57,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt4655480",
+          "tmdb_id": "tv/62650",
+          "title": "Chicago Med",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Drama",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt2805096",
+          "tmdb_id": "tv/58841",
+          "title": "Chicago P.D.",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Action|Crime|Drama",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27111295",
+          "tmdb_id": "tv/154084",
+          "title": "Citadel Honey Bunny",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Drama|Science Fiction",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt22754212",
+          "tmdb_id": "tv/214032",
+          "title": "Citadel: Diana",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Drama|Science Fiction",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36614653",
+          "tmdb_id": "tv/289486",
+          "title": "Cold Case: The Tylenol Murders",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26451138",
+          "tmdb_id": "tv/219066",
+          "title": "Community Squad",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|Crime",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32559610",
+          "tmdb_id": "tv/256317",
+          "title": "Countdown",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Thriller",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32376394",
+          "tmdb_id": "tv/282846",
+          "title": "Court of Gold",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33040785",
+          "tmdb_id": "tv/245684",
+          "title": "Culinary Class Wars",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Reality",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30397416",
+          "tmdb_id": "tv/240622",
+          "title": "DNA Lover",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Romance",
+          "rating": 51,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0446809",
+          "tmdb_id": "tv/2612",
+          "title": "Deadliest Catch",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Adventure|Documentary|Reality",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27554348",
+          "tmdb_id": "tv/224819",
+          "title": "Dear Hongrang",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History|Mystery",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt23052950",
+          "tmdb_id": "tv/226346",
+          "title": "Deli Boys",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27368102",
+          "tmdb_id": "tv/210218",
+          "title": "Delightfully Deceitful",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Crime|Drama",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27995114",
+          "tmdb_id": "tv/245703",
+          "title": "Dept. Q",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0131179",
+          "tmdb_id": "tv/30983",
+          "title": "Detective Conan",
+          "show_type": "series",
+          "first_air_year": 1996,
+          "genres": "Action|Animation|Comedy",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt16294384",
+          "tmdb_id": "tv/147050",
+          "title": "Disclaimer",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31849826",
+          "tmdb_id": "tv/249695",
+          "title": "Doctor Odyssey",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 61,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27135274",
+          "tmdb_id": "tv/222233",
+          "title": "Doctor Slump",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35474026",
+          "tmdb_id": "tv/282209",
+          "title": "Dog Days Out",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Family",
+          "rating": 58,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt38839105",
+          "tmdb_id": "tv/294731",
+          "title": "Don't Call Me Ma'am",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama",
+          "rating": 56,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt21638826",
+          "tmdb_id": "tv/209876",
+          "title": "Dope Thief",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt4083422",
+          "tmdb_id": "tv/65733",
+          "title": "Doraemon",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Action|Adventure|Animation",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9679542",
+          "tmdb_id": "tv/86031",
+          "title": "Dr. STONE",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure|Animation",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt29485149",
+          "tmdb_id": "tv/236994",
+          "title": "Dragon Ball DAIMA",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33088401",
+          "tmdb_id": "tv/255868",
+          "title": "Dream Productions",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30252752",
+          "tmdb_id": "tv/241405",
+          "title": "Dying for Sex",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt38353551",
+          "tmdb_id": "tv/281013",
+          "title": "Dynamite Kiss",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7134908",
+          "tmdb_id": "tv/76669",
+          "title": "Elite",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt20782190",
+          "tmdb_id": "tv/258902",
+          "title": "English Teacher",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt29494111",
+          "tmdb_id": "tv/261615",
+          "title": "Envious",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13968252",
+          "tmdb_id": "tv/241388",
+          "title": "Eyes of Wakanda",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 61,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7491982",
+          "tmdb_id": "tv/80748",
+          "title": "FBI",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Crime|Drama",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15515490",
+          "tmdb_id": "tv/248394",
+          "title": "FOREVER",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13064902",
+          "tmdb_id": "tv/221300",
+          "title": "FUBAR",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Comedy",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt3743822",
+          "tmdb_id": "tv/62286",
+          "title": "Fear the Walking Dead",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Drama|Horror|Science Fiction",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0804484",
+          "tmdb_id": "tv/93740",
+          "title": "Foundation",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Science Fiction",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36590949",
+          "tmdb_id": "tv/289123",
+          "title": "Fred and Rose West: A British Horror Story",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 66,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt17050700",
+          "tmdb_id": "tv/218137",
+          "title": "Full Swing",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Documentary",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32612521",
+          "tmdb_id": "tv/256721",
+          "title": "Gachiakuta",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7661390",
+          "tmdb_id": "tv/85021",
+          "title": "Gangs of London",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Crime|Drama",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt22187798",
+          "tmdb_id": "tv/210213",
+          "title": "Gannibal",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Horror|Science Fiction",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10813940",
+          "tmdb_id": "tv/117581",
+          "title": "Ginny & Georgia",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Drama",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31501513",
+          "tmdb_id": "tv/247670",
+          "title": "Glass Heart",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Music",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8080122",
+          "tmdb_id": "tv/79086",
+          "title": "Godfather of Harlem",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Crime|Drama",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35629774",
+          "tmdb_id": "tv/285084",
+          "title": "Gone Girls: The Long Island Serial Killer",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt21441010",
+          "tmdb_id": "tv/207411",
+          "title": "Good American Family",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32361930",
+          "tmdb_id": "tv/231280",
+          "title": "Good Boy",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Comedy|Crime",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35836064",
+          "tmdb_id": "tv/282780",
+          "title": "Good Day",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 57,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt1869454",
+          "tmdb_id": "tv/71915",
+          "title": "Good Omens",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Comedy|Drama|Fantasy",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32840498",
+          "tmdb_id": "tv/243761",
+          "title": "Good Partner",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Crime|Drama",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31458276",
+          "tmdb_id": "tv/247518",
+          "title": "Grotesquerie",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Horror",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31186865",
+          "tmdb_id": "tv/245827",
+          "title": "Harlan Coben's Lazarus",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Mystery|Thriller",
+          "rating": 62,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10608454",
+          "tmdb_id": "tv/138089",
+          "title": "Harlem",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt1094229",
+          "tmdb_id": "tv/14929",
+          "title": "Heartland",
+          "show_type": "series",
+          "first_air_year": 2007,
+          "genres": "Drama|Family",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10638036",
+          "tmdb_id": "tv/124834",
+          "title": "Heartstopper",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Romance",
+          "rating": 85,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0437005",
+          "tmdb_id": "tv/2370",
+          "title": "Hell's Kitchen",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Reality",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt12235718",
+          "tmdb_id": "tv/106651",
+          "title": "Hellbound",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Crime|Drama|Fantasy",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10691770",
+          "tmdb_id": "tv/289892",
+          "title": "Helluva Boss",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Animation|Comedy",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36302714",
+          "tmdb_id": "tv/285872",
+          "title": "Heo's Diner",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Fantasy",
+          "rating": 61,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt24165980",
+          "tmdb_id": "tv/238841",
+          "title": "Hero Inside",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Animation|Comedy",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27763561",
+          "tmdb_id": "tv/226527",
+          "title": "Hierarchy",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Romance|Thriller",
+          "rating": 64,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt22091076",
+          "tmdb_id": "tv/226637",
+          "title": "High Potential",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt21093806",
+          "tmdb_id": "tv/203616",
+          "title": "High Tides",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7718110",
+          "tmdb_id": "tv/86588",
+          "title": "Hightown",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7997010",
+          "tmdb_id": "tv/65282",
+          "title": "Home Alone",
+          "show_type": "series",
+          "first_air_year": 2013,
+          "genres": "Reality",
+          "rating": 57,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10069398",
+          "tmdb_id": "tv/95612",
+          "title": "Home for Christmas",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30955673",
+          "tmdb_id": "tv/243881",
+          "title": "House of David",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "History",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11198330",
+          "tmdb_id": "tv/94997",
+          "title": "House of the Dragon",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Drama",
+          "rating": 83,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9184994",
+          "tmdb_id": "tv/88236",
+          "title": "How to Sell Drugs Online (Fast)",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Comedy|Crime|Drama",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8300324",
+          "tmdb_id": "tv/81337",
+          "title": "I AM A KILLER",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Crime|Documentary",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt6741278",
+          "tmdb_id": "tv/95557",
+          "title": "INVINCIBLE",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 86,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33085643",
+          "tmdb_id": "tv/250385",
+          "title": "Iron Family",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Mystery",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13623126",
+          "tmdb_id": "tv/114471",
+          "title": "Ironheart",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Fantasy",
+          "rating": 47,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt4728568",
+          "tmdb_id": "tv/62745",
+          "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Action|Adventure|Animation",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14166656",
+          "tmdb_id": "tv/211747",
+          "title": "Island",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Drama",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28197611",
+          "tmdb_id": "tv/214528",
+          "title": "Jeongnyeon: The Star is Born",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Music",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34269065",
+          "tmdb_id": "tv/276292",
+          "title": "Jerry Springer: Fights, Camera, Action",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 64,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt29899148",
+          "tmdb_id": "tv/237512",
+          "title": "Jurassic World: Chaos Theory",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt37135774",
+          "tmdb_id": "tv/283645",
+          "title": "K-foodie meets J-foodie",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 55,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8550732",
+          "tmdb_id": "tv/102621",
+          "title": "KAOS",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Fantasy",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35629490",
+          "tmdb_id": "tv/283354",
+          "title": "Katrina: Come Hell and High Water",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33047061",
+          "tmdb_id": "tv/256355",
+          "title": "Kian's Bizarre B&B",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26693803",
+          "tmdb_id": "tv/198004",
+          "title": "King the Land",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt2404499",
+          "tmdb_id": "tv/46437",
+          "title": "Kingdom",
+          "show_type": "series",
+          "first_air_year": 2012,
+          "genres": "Action|Animation|Drama",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt19896784",
+          "tmdb_id": "tv/201285",
+          "title": "LIGHT & MAGIC",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Documentary|History",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13929916",
+          "tmdb_id": "tv/122241",
+          "title": "LOL: Last One Laughing",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Reality",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35050741",
+          "tmdb_id": "tv/262819",
+          "title": "LOL: Last One Laughing UK",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30317229",
+          "tmdb_id": "tv/242977",
+          "title": "La Palma",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32237534",
+          "tmdb_id": "tv/252193",
+          "title": "Last Samurai Standing",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|History",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt38119083",
+          "tmdb_id": "tv/261902",
+          "title": "Last Summer",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0203259",
+          "tmdb_id": "tv/2734",
+          "title": "Law & Order: Special Victims Unit",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32213668",
+          "tmdb_id": "tv/252751",
+          "title": "Leanne",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33096033",
+          "tmdb_id": "tv/262594",
+          "title": "Long Way Home",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Adventure|Documentary",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28665617",
+          "tmdb_id": "tv/128979",
+          "title": "Love After Divorce",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Reality|Romance",
+          "rating": 58,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11704040",
+          "tmdb_id": "tv/99353",
+          "title": "Love Is Blind",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Reality|Romance",
+          "rating": 62,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35451747",
+          "tmdb_id": "tv/275989",
+          "title": "Love Me",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 59,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30446769",
+          "tmdb_id": "tv/241454",
+          "title": "Love Next Door",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Romance",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34730468",
+          "tmdb_id": "tv/233100",
+          "title": "Love Scout",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt19037550",
+          "tmdb_id": "tv/200731",
+          "title": "Love on the Spectrum",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Documentary",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34692003",
+          "tmdb_id": "tv/278404",
+          "title": "Lovers Anonymous",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 66,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt21209804",
+          "tmdb_id": "tv/204832",
+          "title": "MASHLE: MAGIC AND MUSCLES",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Animation",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35675668",
+          "tmdb_id": "tv/283776",
+          "title": "Mad Unicorn",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35047134",
+          "tmdb_id": "tv/279601",
+          "title": "Man vs Baby",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Family",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34376313",
+          "tmdb_id": "tv/243155",
+          "title": "Marry YOU",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 62,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11712058",
+          "tmdb_id": "tv/97951",
+          "title": "Mayor of Kingstown",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35450649",
+          "tmdb_id": "tv/243964",
+          "title": "Melo Movie",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31690920",
+          "tmdb_id": "tv/290321",
+          "title": "Mentiras, The Series",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Crime",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32491422",
+          "tmdb_id": "tv/285205",
+          "title": "Million Dollar Secret",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt2580046",
+          "tmdb_id": "tv/65334",
+          "title": "Miraculous: Tales of Ladybug & Cat Noir",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Action|Adventure|Animation",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30368332",
+          "tmdb_id": "tv/231749",
+          "title": "Miss Night and Day",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Fantasy|Romance",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31019484",
+          "tmdb_id": "tv/244243",
+          "title": "Missing You",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 60,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15875168",
+          "tmdb_id": "tv/201124",
+          "title": "Mo",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Drama",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt29224935",
+          "tmdb_id": "tv/230924",
+          "title": "Moon in the Day",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Fantasy|History|Romance",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13723084",
+          "tmdb_id": "tv/243954",
+          "title": "Motorheads",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt24640580",
+          "tmdb_id": "tv/126485",
+          "title": "Moving",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Drama",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27539317",
+          "tmdb_id": "tv/230448",
+          "title": "Mr. Plankton",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36998986",
+          "tmdb_id": "tv/292130",
+          "title": "Mr. Scorsese",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15599734",
+          "tmdb_id": "tv/291212",
+          "title": "Murder Drones",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30217222",
+          "tmdb_id": "tv/252372",
+          "title": "Murder Mindfully",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Crime|Mystery",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt1091909",
+          "tmdb_id": "tv/12786",
+          "title": "Murdoch Mysteries",
+          "show_type": "series",
+          "first_air_year": 2008,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13293588",
+          "tmdb_id": "tv/94664",
+          "title": "Mushoku Tensei: Jobless Reincarnation",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt29569035",
+          "tmdb_id": "tv/218539",
+          "title": "My Demon",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|Drama|Fantasy",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15765670",
+          "tmdb_id": "tv/123249",
+          "title": "My Dress-Up Darling",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Animation|Comedy|Romance",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt19869172",
+          "tmdb_id": "tv/196944",
+          "title": "My Happy Marriage",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Animation|Drama|Fantasy",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt5626028",
+          "tmdb_id": "tv/65930",
+          "title": "My Hero Academia",
+          "show_type": "series",
+          "first_air_year": 2016,
+          "genres": "Action|Adventure|Animation",
+          "rating": 83,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35636246",
+          "tmdb_id": "tv/280110",
+          "title": "My Hero Academia: Vigilantes",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8323628",
+          "tmdb_id": "tv/199001",
+          "title": "My Life with the Walter Boys",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Romance",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32658626",
+          "tmdb_id": "tv/250724",
+          "title": "My Name Is Gabriel",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Reality",
+          "rating": 61,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7829834",
+          "tmdb_id": "tv/76178",
+          "title": "My Next Guest Needs No Introduction with David Letterman",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Talk Show",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32380398",
+          "tmdb_id": "tv/215000",
+          "title": "My Sweet Mobster",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8760932",
+          "tmdb_id": "tv/88989",
+          "title": "Nine Perfect Strangers",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt19891306",
+          "tmdb_id": "tv/241112",
+          "title": "No Good Deed",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Mystery",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35934360",
+          "tmdb_id": "tv/278904",
+          "title": "No Mercy",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Thriller",
+          "rating": 56,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32896333",
+          "tmdb_id": "tv/259666",
+          "title": "No One Will Miss Us",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32919967",
+          "tmdb_id": "tv/230351",
+          "title": "No Way Out: The Roulette",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Crime|Mystery",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27370649",
+          "tmdb_id": "tv/249023",
+          "title": "North of North",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33029688",
+          "tmdb_id": "tv/259669",
+          "title": "Olympo",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery",
+          "rating": 64,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14582876",
+          "tmdb_id": "tv/236429",
+          "title": "On Call",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Crime|Drama",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0388629",
+          "tmdb_id": "tv/37854",
+          "title": "One Piece",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Action|Adventure|Animation",
+          "rating": 89,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36807294",
+          "tmdb_id": "tv/258256",
+          "title": "Our Movie",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36724865",
+          "tmdb_id": "tv/261980",
+          "title": "Our Unwritten Seoul",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11685912",
+          "tmdb_id": "tv/113985",
+          "title": "Outer Range",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt23488694",
+          "tmdb_id": "tv/247619",
+          "title": "Overcompensating",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31407116",
+          "tmdb_id": "tv/247784",
+          "title": "PULSE",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8888540",
+          "tmdb_id": "tv/157367",
+          "title": "Palm Royale",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama",
+          "rating": 66,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34597975",
+          "tmdb_id": "tv/236437",
+          "title": "Parole Examiner Lee",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 61,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt12324366",
+          "tmdb_id": "tv/103540",
+          "title": "Percy Jackson and the Olympians",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Family",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt25274446",
+          "tmdb_id": "tv/210905",
+          "title": "Physical: 100",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Reality",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35664835",
+          "tmdb_id": "tv/293613",
+          "title": "Physical: Asia",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10324164",
+          "tmdb_id": "tv/95171",
+          "title": "Prehistoric Planet",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Animation|Documentary|History",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt17677860",
+          "tmdb_id": "tv/156933",
+          "title": "Presumed Innocent",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31186958",
+          "tmdb_id": "tv/246381",
+          "title": "Prime Target",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 64,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt39012462",
+          "tmdb_id": "tv/284744",
+          "title": "Pro Bono",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30699064",
+          "tmdb_id": "tv/233547",
+          "title": "Quantum Heroes Dinoster",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Animation",
+          "rating": 57,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26777035",
+          "tmdb_id": "tv/220998",
+          "title": "Quarterback",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Documentary",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7259746",
+          "tmdb_id": "tv/76922",
+          "title": "Queer Eye",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Reality",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11016042",
+          "tmdb_id": "tv/94028",
+          "title": "RIPLEY",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28612352",
+          "tmdb_id": "tv/233464",
+          "title": "Rainbow Bubblegem",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Adventure|Animation",
+          "rating": 58,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32766897",
+          "tmdb_id": "tv/259140",
+          "title": "Ranma1/2",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28088031",
+          "tmdb_id": "tv/240993",
+          "title": "Ransom Canyon",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance|Western",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9288030",
+          "tmdb_id": "tv/108978",
+          "title": "Reacher",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Crime|Drama",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31171500",
+          "tmdb_id": "tv/235355",
+          "title": "Resident Playbook",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32889672",
+          "tmdb_id": "tv/258707",
+          "title": "Romance in the House",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Romance",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33040766",
+          "tmdb_id": "tv/260566",
+          "title": "Rugged Rugby: Conquer or Die",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Reality",
+          "rating": 58,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9169516",
+          "tmdb_id": "tv/244244",
+          "title": "Run Away",
+          "show_type": "series",
+          "first_air_year": 2026,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt2185037",
+          "tmdb_id": "tv/33238",
+          "title": "Running Man",
+          "show_type": "series",
+          "first_air_year": 2010,
+          "genres": "Comedy|Reality",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14879018",
+          "tmdb_id": "tv/244623",
+          "title": "Running Point",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt22249034",
+          "tmdb_id": "tv/210879",
+          "title": "Rurouni Kenshin",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Animation",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt17069148",
+          "tmdb_id": "tv/207332",
+          "title": "SAKAMOTO DAYS",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13706018",
+          "tmdb_id": "tv/120089",
+          "title": "SPY x FAMILY",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Animation|Comedy",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33473000",
+          "tmdb_id": "tv/255251",
+          "title": "Sean Combs: The Reckoning",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Documentary",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33496221",
+          "tmdb_id": "tv/262878",
+          "title": "Secrets We Keep",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9817298",
+          "tmdb_id": "tv/87826",
+          "title": "Selling Sunset",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Reality",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9145758",
+          "tmdb_id": "tv/211039",
+          "title": "Senna",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28776190",
+          "tmdb_id": "tv/205050",
+          "title": "Shangri-La Frontier",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Adventure|Animation",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31614348",
+          "tmdb_id": "tv/260471",
+          "title": "Shifting Gears",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27715627",
+          "tmdb_id": "tv/226751",
+          "title": "Shiny Happy People",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Documentary",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt2788316",
+          "tmdb_id": "tv/126308",
+          "title": "Shōgun",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Drama",
+          "rating": 85,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14688458",
+          "tmdb_id": "tv/125988",
+          "title": "Silo",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Mystery|Science Fiction",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt24163532",
+          "tmdb_id": "tv/215995",
+          "title": "Smoke",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7752034",
+          "tmdb_id": "tv/76305",
+          "title": "Somebody Feed Phil",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Adventure|Documentary",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34906758",
+          "tmdb_id": "tv/274878",
+          "title": "Sorry Not Sorry",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 57,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36667479",
+          "tmdb_id": "tv/280016",
+          "title": "Spring of Youth",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Mystery",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28104766",
+          "tmdb_id": "tv/204082",
+          "title": "Squid Game: The Challenge",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Reality",
+          "rating": 60,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36414431",
+          "tmdb_id": "tv/288055",
+          "title": "Star Wars: Tales of the Underworld",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Animation",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13622982",
+          "tmdb_id": "tv/114478",
+          "title": "Star Wars: Visions",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Adventure|Animation",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33294894",
+          "tmdb_id": "tv/262955",
+          "title": "Starting 5",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Documentary",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31710249",
+          "tmdb_id": "tv/248830",
+          "title": "Stick",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt4574334",
+          "tmdb_id": "tv/66732",
+          "title": "Stranger Things",
+          "show_type": "series",
+          "first_air_year": 2016,
+          "genres": "Fantasy|Horror",
+          "rating": 86,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13694702",
+          "tmdb_id": "tv/127641",
+          "title": "Surface",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt17361756",
+          "tmdb_id": "tv/227139",
+          "title": "Survival of the Thickest",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35435624",
+          "tmdb_id": "tv/282201",
+          "title": "Surviving Black Hawk Down",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary|History|War",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11612120",
+          "tmdb_id": "tv/96648",
+          "title": "Sweet Home",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Fantasy|Horror",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9077540",
+          "tmdb_id": "tv/102904",
+          "title": "Sweet Magnolias",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Drama|Romance",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36722167",
+          "tmdb_id": "tv/281006",
+          "title": "Tastefully Yours",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt38491451",
+          "tmdb_id": "tv/299778",
+          "title": "Tatsuki Fujimoto 17-26",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Drama|Fantasy",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13759970",
+          "tmdb_id": "tv/119769",
+          "title": "Taxi Driver",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Crime|Drama",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28703559",
+          "tmdb_id": "tv/243396",
+          "title": "Territory",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Adventure|Drama|Western",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9054364",
+          "tmdb_id": "tv/82684",
+          "title": "That Time I Got Reincarnated as a Slime",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Adventure|Animation",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27610198",
+          "tmdb_id": "tv/261145",
+          "title": "The Amazing Digital Circus",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt1942683",
+          "tmdb_id": "tv/37606",
+          "title": "The Amazing World of Gumball",
+          "show_type": "series",
+          "first_air_year": 2011,
+          "genres": "Adventure|Animation",
+          "rating": 83,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26743760",
+          "tmdb_id": "tv/220542",
+          "title": "The Apothecary Diaries",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Animation|Drama|History",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32166552",
+          "tmdb_id": "tv/232616",
+          "title": "The Atypical Family",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Fantasy|Romance",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14452776",
+          "tmdb_id": "tv/136315",
+          "title": "The Bear",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Drama",
+          "rating": 84,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31974367",
+          "tmdb_id": "tv/250504",
+          "title": "The Beast in Me",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32260680",
+          "tmdb_id": "tv/253321",
+          "title": "The Better Sister",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt23221806",
+          "tmdb_id": "tv/279283",
+          "title": "The Breakthrough",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt5622316",
+          "tmdb_id": "tv/85077",
+          "title": "The Chosen",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Drama|History",
+          "rating": 85,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt19516036",
+          "tmdb_id": "tv/197459",
+          "title": "The Completely Made-Up Adventures of Dick Turpin",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt6486762",
+          "tmdb_id": "tv/72710",
+          "title": "The Continental: From the World of John Wick",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Crime|Thriller",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27995115",
+          "tmdb_id": "tv/214582",
+          "title": "The Devil's Plan",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Reality",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8688814",
+          "tmdb_id": "tv/81046",
+          "title": "The Dragon Prince",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Adventure|Animation",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13720112",
+          "tmdb_id": "tv/131488",
+          "title": "The Empress",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|History|Romance",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt38673133",
+          "tmdb_id": "tv/302919",
+          "title": "The End of an Era",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary|Music",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt29198828",
+          "tmdb_id": "tv/200707",
+          "title": "The Escape of the Seven",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9674954",
+          "tmdb_id": "tv/86830",
+          "title": "The Fiery Priest",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Comedy|Crime",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31887832",
+          "tmdb_id": "tv/250060",
+          "title": "The First Frost",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt23635250",
+          "tmdb_id": "tv/211261",
+          "title": "The First Responders",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Drama",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36592690",
+          "tmdb_id": "tv/271607",
+          "title": "The Fragrant Flower Blooms with Dignity",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Drama",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26767508",
+          "tmdb_id": "tv/219652",
+          "title": "The Frog",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30494784",
+          "tmdb_id": "tv/241883",
+          "title": "The Gardener",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 64,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt21344706",
+          "tmdb_id": "tv/136283",
+          "title": "The Glory",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9140632",
+          "tmdb_id": "tv/93221",
+          "title": "The Great North",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Animation|Comedy",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt20872980",
+          "tmdb_id": "tv/244207",
+          "title": "The Helicopter Heist",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Crime|Drama",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31038430",
+          "tmdb_id": "tv/244447",
+          "title": "The Hunting Wives",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26693681",
+          "tmdb_id": "tv/223212",
+          "title": "The Impossible Heir",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Crime|Drama",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31092106",
+          "tmdb_id": "tv/280890",
+          "title": "The Lady's Companion",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|History|Romance",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27349314",
+          "tmdb_id": "tv/242879",
+          "title": "The Last Night at Tremore Beach",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15441160",
+          "tmdb_id": "tv/218896",
+          "title": "The Law According to Lidia Poët",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Crime|Drama",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15198870",
+          "tmdb_id": "tv/225399",
+          "title": "The Leopard",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13238304",
+          "tmdb_id": "tv/197679",
+          "title": "The Life and Movies of Erşan Kuneri",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|History",
+          "rating": 66,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13833978",
+          "tmdb_id": "tv/116799",
+          "title": "The Lincoln Lawyer",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31289994",
+          "tmdb_id": "tv/273247",
+          "title": "The Lowdown",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26676489",
+          "tmdb_id": "tv/220056",
+          "title": "The Madness",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt5788792",
+          "tmdb_id": "tv/70796",
+          "title": "The Marvelous Mrs. Maisel",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Comedy|Drama",
+          "rating": 85,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7203552",
+          "tmdb_id": "tv/90282",
+          "title": "The Morning Show",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Drama",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13925142",
+          "tmdb_id": "tv/130842",
+          "title": "The Newsreader",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt5645432",
+          "tmdb_id": "tv/111800",
+          "title": "The Old Man",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Drama|Thriller",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11514868",
+          "tmdb_id": "tv/220564",
+          "title": "The Perfect Couple",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt37218592",
+          "tmdb_id": "tv/209110",
+          "title": "The Price of Confession",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14273790",
+          "tmdb_id": "tv/112581",
+          "title": "The Rig",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Mystery|Science Fiction",
+          "rating": 61,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9529546",
+          "tmdb_id": "tv/83095",
+          "title": "The Rising of the Shield Hero",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure|Animation",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7587890",
+          "tmdb_id": "tv/79744",
+          "title": "The Rookie",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Crime|Drama",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30274061",
+          "tmdb_id": "tv/248833",
+          "title": "The Runarounds",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt6864602",
+          "tmdb_id": "tv/110283",
+          "title": "The Sea Beyond",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Crime|Drama",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0096697",
+          "tmdb_id": "tv/456",
+          "title": "The Simpsons",
+          "show_type": "series",
+          "first_air_year": 1989,
+          "genres": "Animation|Comedy",
+          "rating": 84,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15787870",
+          "tmdb_id": "tv/215333",
+          "title": "The Snow Girl",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Crime|Mystery",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt19636984",
+          "tmdb_id": "tv/197543",
+          "title": "The Sticky",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Crime",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28228082",
+          "tmdb_id": "tv/233256",
+          "title": "The Stolen Girl",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33028568",
+          "tmdb_id": "tv/278196",
+          "title": "The Summer Hikaru Died",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Drama|Horror",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28703560",
+          "tmdb_id": "tv/284605",
+          "title": "The Survivors",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 66,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11347692",
+          "tmdb_id": "tv/95837",
+          "title": "The Test",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Documentary",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31613279",
+          "tmdb_id": "tv/248416",
+          "title": "The Twisted Tale of Amanda Knox",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt1312171",
+          "tmdb_id": "tv/75006",
+          "title": "The Umbrella Academy",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt21993130",
+          "tmdb_id": "tv/243861",
+          "title": "The Vince Staples Show",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Music",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31216548",
+          "tmdb_id": "tv/254544",
+          "title": "The Waterfront",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27712331",
+          "tmdb_id": "tv/200794",
+          "title": "The Witch",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Mystery|Romance",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt5180504",
+          "tmdb_id": "tv/71912",
+          "title": "The Witcher",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure|Drama",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt23664162",
+          "tmdb_id": "tv/224021",
+          "title": "The Åre Murders",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 66,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9064858",
+          "tmdb_id": "tv/120462",
+          "title": "Them",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Drama|Horror|Thriller",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt38453174",
+          "tmdb_id": "tv/304068",
+          "title": "Three Idiots in Kenya",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality",
+          "rating": 58,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31491435",
+          "tmdb_id": "tv/247522",
+          "title": "Tires",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt12063450",
+          "tmdb_id": "tv/97525",
+          "title": "To Your Eternity",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Adventure|Animation",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13930822",
+          "tmdb_id": "tv/117830",
+          "title": "Tomb Raider: The Legend of Lara Croft",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 57,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30406366",
+          "tmdb_id": "tv/241361",
+          "title": "Too Much",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Romance",
+          "rating": 60,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt19296314",
+          "tmdb_id": "tv/225335",
+          "title": "Tour de France: Unchained",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Documentary",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28631067",
+          "tmdb_id": "tv/232342",
+          "title": "Toxic Town",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13875494",
+          "tmdb_id": "tv/211288",
+          "title": "Tracker",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27898511",
+          "tmdb_id": "tv/238084",
+          "title": "Trigger",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Crime|Drama",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15425948",
+          "tmdb_id": "tv/138927",
+          "title": "Tschugger",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Crime",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34026692",
+          "tmdb_id": "tv/274921",
+          "title": "Tsunami: Race Against Time",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Documentary",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt20268688",
+          "tmdb_id": "tv/202577",
+          "title": "Turn of the Tide",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36242714",
+          "tmdb_id": "tv/286788",
+          "title": "Turning Point: The Vietnam War",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary|History|War",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt37492797",
+          "tmdb_id": "tv/274875",
+          "title": "Twelve",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Drama",
+          "rating": 57,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31710822",
+          "tmdb_id": "tv/248852",
+          "title": "UNTAMED",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7826376",
+          "tmdb_id": "tv/86248",
+          "title": "Upload",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Comedy|Mystery|Science Fiction",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10905902",
+          "tmdb_id": "tv/93241",
+          "title": "Uzumaki",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Animation|Horror",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9731288",
+          "tmdb_id": "tv/101918",
+          "title": "Valeria",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt2343157",
+          "tmdb_id": "tv/61581",
+          "title": "Vanderpump Rules",
+          "show_type": "series",
+          "first_air_year": 2013,
+          "genres": "Reality",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35407689",
+          "tmdb_id": "tv/257945",
+          "title": "Vietnam: The War That Changed America",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary|History",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27458539",
+          "tmdb_id": "tv/205082",
+          "title": "Vigilante",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Crime|Drama",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36614693",
+          "tmdb_id": "tv/289485",
+          "title": "WWE: Unreal",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary|Reality",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt3914054",
+          "tmdb_id": "tv/215522",
+          "title": "We Were Liars",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Mystery|Romance",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13443470",
+          "tmdb_id": "tv/119051",
+          "title": "Wednesday",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Comedy|Crime|Fantasy",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26653824",
+          "tmdb_id": "tv/219651",
+          "title": "Welcome to Samdal-ri",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Romance",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34460456",
+          "tmdb_id": "tv/247805",
+          "title": "Whenever Possible",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Reality",
+          "rating": 54,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31889371",
+          "tmdb_id": "tv/245842",
+          "title": "Wistoria: Wand and Sword",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt5569404",
+          "tmdb_id": "tv/214088",
+          "title": "Woman of the Dead",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13980362",
+          "tmdb_id": "tv/128015",
+          "title": "Wrong Side of the Tracks",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Crime",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14490706",
+          "tmdb_id": "tv/195670",
+          "title": "XO, Kitty",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7335184",
+          "tmdb_id": "tv/78191",
+          "title": "You",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Crime|Romance",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt6226232",
+          "tmdb_id": "tv/71728",
+          "title": "Young Sheldon",
+          "show_type": "series",
+          "first_air_year": 2017,
+          "genres": "Comedy",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30459041",
+          "tmdb_id": "tv/241609",
+          "title": "Your Friends & Neighbors",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt23872886",
+          "tmdb_id": "tv/216082",
+          "title": "Zero Day",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Thriller",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26770113",
+          "tmdb_id": "tv/217945",
+          "title": "Zombieverse",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Horror",
+          "rating": 48,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27613329",
+          "tmdb_id": "tv/225383",
+          "title": "Étoile",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt21030032",
+          "tmdb_id": "tv/203737",
+          "title": "【OSHI NO KO】",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Animation|Drama|Fantasy",
+          "rating": 79,
+          "country_code": "kr"
+        }
+      ]
+    },
+    "prime": {
+      "title_count": 117,
+      "titles": [
+        {
+          "imdb_id": "tt7235466",
+          "tmdb_id": "tv/75219",
+          "title": "9-1-1",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Drama|Thriller",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26450613",
+          "tmdb_id": "tv/215072",
+          "title": "A Shop for Killers",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Drama|Mystery",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33509073",
+          "tmdb_id": "tv/255086",
+          "title": "A Virtuous Business",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31806037",
+          "tmdb_id": "tv/249042",
+          "title": "Adolescence",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33049767",
+          "tmdb_id": "tv/260458",
+          "title": "Adults",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt24069848",
+          "tmdb_id": "tv/215866",
+          "title": "American Primeval",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32828209",
+          "tmdb_id": "tv/254799",
+          "title": "Are You Sure?!",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Adventure|Documentary|Family",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14164922",
+          "tmdb_id": "tv/122781",
+          "title": "Asterix & Obelix: The Big Fight",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt34570673",
+          "tmdb_id": "tv/239137",
+          "title": "Asura",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36151929",
+          "tmdb_id": "tv/286338",
+          "title": "Bad Influence: The Dark Side of Kidfluencing",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11262142",
+          "tmdb_id": "tv/241269",
+          "title": "Bandidos",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Crime",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27664007",
+          "tmdb_id": "tv/214994",
+          "title": "Bitch X Rich",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Mystery|Thriller",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt2085059",
+          "tmdb_id": "tv/42009",
+          "title": "Black Mirror",
+          "show_type": "series",
+          "first_air_year": 2011,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 85,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0434665",
+          "tmdb_id": "tv/30984",
+          "title": "Bleach",
+          "show_type": "series",
+          "first_air_year": 2004,
+          "genres": "Action|Adventure|Animation",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26315487",
+          "tmdb_id": "tv/127529",
+          "title": "Bloodhounds",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Crime|Drama",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14168162",
+          "tmdb_id": "tv/153657",
+          "title": "Bosch: Legacy",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15823370",
+          "tmdb_id": "tv/136915",
+          "title": "Catch! Teenieping",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Animation|Family",
+          "rating": 55,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt4295140",
+          "tmdb_id": "tv/62391",
+          "title": "Chef's Table",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Documentary",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt2261391",
+          "tmdb_id": "tv/44006",
+          "title": "Chicago Fire",
+          "show_type": "series",
+          "first_air_year": 2012,
+          "genres": "Action|Drama",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30485422",
+          "tmdb_id": "tv/216292",
+          "title": "Chief Detective 1958",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt19381692",
+          "tmdb_id": "tv/196890",
+          "title": "Chief of War",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt22754212",
+          "tmdb_id": "tv/214032",
+          "title": "Citadel: Diana",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Drama|Science Fiction",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7221388",
+          "tmdb_id": "tv/77169",
+          "title": "Cobra Kai",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Action|Comedy|Drama",
+          "rating": 83,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt5932188",
+          "tmdb_id": "tv/71908",
+          "title": "Crime Scene",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "",
+          "rating": 55,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11794812",
+          "tmdb_id": "tv/213306",
+          "title": "Cross",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Crime|Drama",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt18923754",
+          "tmdb_id": "tv/202555",
+          "title": "Daredevil: Born Again",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Crime|Drama",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9335498",
+          "tmdb_id": "tv/85937",
+          "title": "Demon Slayer: Kimetsu no Yaiba",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Adventure|Animation",
+          "rating": 86,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15716776",
+          "tmdb_id": "tv/235930",
+          "title": "Devil May Cry",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31433814",
+          "tmdb_id": "tv/239770",
+          "title": "Doctor Who",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Adventure|Drama|Science Fiction",
+          "rating": 61,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35474026",
+          "tmdb_id": "tv/282209",
+          "title": "Dog Days Out",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Family",
+          "rating": 58,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30324574",
+          "tmdb_id": "tv/240942",
+          "title": "Doubt",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Mystery|Thriller",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32132630",
+          "tmdb_id": "tv/252000",
+          "title": "Down Cemetery Road",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Thriller",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt29494111",
+          "tmdb_id": "tv/261615",
+          "title": "Envious",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt12637874",
+          "tmdb_id": "tv/106379",
+          "title": "Fallout",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Drama",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0182576",
+          "tmdb_id": "tv/1434",
+          "title": "Family Guy",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Animation|Comedy",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30365813",
+          "tmdb_id": "tv/237565",
+          "title": "Family by Choice",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Family",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt2802850",
+          "tmdb_id": "tv/60622",
+          "title": "Fargo",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 86,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35683421",
+          "tmdb_id": "tv/259288",
+          "title": "Friendly Rivalry",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Mystery|Thriller",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0149460",
+          "tmdb_id": "tv/615",
+          "title": "Futurama",
+          "show_type": "series",
+          "first_air_year": 1999,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 84,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31501513",
+          "tmdb_id": "tv/247670",
+          "title": "Glass Heart",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Music",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt16420408",
+          "tmdb_id": "tv/204255",
+          "title": "Graveyard",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0413573",
+          "tmdb_id": "tv/1416",
+          "title": "Grey's Anatomy",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Drama|Romance",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt22352854",
+          "tmdb_id": "tv/135238",
+          "title": "Gyeongseong Creature",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Action|Drama|History",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7216636",
+          "tmdb_id": "tv/94954",
+          "title": "Hazbin Hotel",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Animation|Comedy|Drama",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36595271",
+          "tmdb_id": "tv/285973",
+          "title": "Heart Pairing",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Reality|Romance",
+          "rating": 58,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36807941",
+          "tmdb_id": "tv/281967",
+          "title": "Hunter with a Scalpel",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8300324",
+          "tmdb_id": "tv/81337",
+          "title": "I AM A KILLER",
+          "show_type": "series",
+          "first_air_year": 2018,
+          "genres": "Crime|Documentary",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0472954",
+          "tmdb_id": "tv/2710",
+          "title": "It's Always Sunny in Philadelphia",
+          "show_type": "series",
+          "first_air_year": 2005,
+          "genres": "Comedy",
+          "rating": 86,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26493973",
+          "tmdb_id": "tv/214250",
+          "title": "Jinny's Kitchen",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Reality",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt29921070",
+          "tmdb_id": "tv/233686",
+          "title": "Karma",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama|Thriller",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35629490",
+          "tmdb_id": "tv/283354",
+          "title": "Katrina: Come Hell and High Water",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13929916",
+          "tmdb_id": "tv/122241",
+          "title": "LOL: Last One Laughing",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Reality",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30143510",
+          "tmdb_id": "tv/236956",
+          "title": "Love In The Big City",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Romance",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9561862",
+          "tmdb_id": "tv/86831",
+          "title": "Love, Death & Robots",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Animation",
+          "rating": 83,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt16447750",
+          "tmdb_id": "tv/209504",
+          "title": "Maestro in Blue",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Crime|Drama|Mystery",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27792190",
+          "tmdb_id": "tv/250670",
+          "title": "Maxton Hall – The World Between Us",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Romance",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt5247622",
+          "tmdb_id": "tv/70672",
+          "title": "Men on a Mission",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Comedy|Reality",
+          "rating": 64,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31690920",
+          "tmdb_id": "tv/290321",
+          "title": "Mentiras, The Series",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Crime",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt29650530",
+          "tmdb_id": "tv/232766",
+          "title": "Mercy for None",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Crime|Drama",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32641461",
+          "tmdb_id": "tv/261363",
+          "title": "Mid-Century Modern",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14044212",
+          "tmdb_id": "tv/118642",
+          "title": "Mr. & Mrs. Smith",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Comedy|Crime",
+          "rating": 68,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35636246",
+          "tmdb_id": "tv/280110",
+          "title": "My Hero Academia: Vigilantes",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11379456",
+          "tmdb_id": "tv/203413",
+          "title": "My Lady Jane",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|History",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt37578145",
+          "tmdb_id": "tv/223487",
+          "title": "My Lovely Journey",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Adventure|Drama|Romance",
+          "rating": 62,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9892936",
+          "tmdb_id": "tv/207333",
+          "title": "One Hundred Years of Solitude",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Fantasy|History",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt4508902",
+          "tmdb_id": "tv/63926",
+          "title": "One-Punch Man",
+          "show_type": "series",
+          "first_air_year": 2015,
+          "genres": "Action|Animation|Comedy",
+          "rating": 85,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt11691774",
+          "tmdb_id": "tv/107113",
+          "title": "Only Murders in the Building",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Crime",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33044444",
+          "tmdb_id": "tv/204635",
+          "title": "Orb: On the Movements of the Earth",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Animation|Drama|History",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10293938",
+          "tmdb_id": "tv/100757",
+          "title": "Outer Banks",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Action|Crime|Drama",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt3006802",
+          "tmdb_id": "tv/56570",
+          "title": "Outlander",
+          "show_type": "series",
+          "first_air_year": 2014,
+          "genres": "Adventure|Drama|Fantasy",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt21874396",
+          "tmdb_id": "tv/208825",
+          "title": "Parasyte: The Grey",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Drama|Horror",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt12567072",
+          "tmdb_id": "tv/123403",
+          "title": "Pernille",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Comedy|Drama",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0852863",
+          "tmdb_id": "tv/1877",
+          "title": "Phineas and Ferb",
+          "show_type": "series",
+          "first_air_year": 2007,
+          "genres": "Action|Animation",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27668559",
+          "tmdb_id": "tv/215720",
+          "title": "Queen of Tears",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 82,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27921614",
+          "tmdb_id": "tv/227189",
+          "title": "Red Swan",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Drama|Romance",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt2861424",
+          "tmdb_id": "tv/60625",
+          "title": "Rick and Morty",
+          "show_type": "series",
+          "first_air_year": 2013,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 89,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31122777",
+          "tmdb_id": "tv/245256",
+          "title": "Say Nothing",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|History|Thriller",
+          "rating": 80,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33204697",
+          "tmdb_id": "tv/261579",
+          "title": "Secret Level",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9817298",
+          "tmdb_id": "tv/87826",
+          "title": "Selling Sunset",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Reality",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14688458",
+          "tmdb_id": "tv/125988",
+          "title": "Silo",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Mystery|Science Fiction",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt16283666",
+          "tmdb_id": "tv/139798",
+          "title": "Single's Inferno",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Reality",
+          "rating": 73,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31429675",
+          "tmdb_id": "tv/246992",
+          "title": "Sirens",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt8910922",
+          "tmdb_id": "tv/97645",
+          "title": "Solar Opposites",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Adventure|Animation|Comedy",
+          "rating": 78,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt21209876",
+          "tmdb_id": "tv/127532",
+          "title": "Solo Leveling",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Action|Adventure|Animation",
+          "rating": 85,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt10919420",
+          "tmdb_id": "tv/93405",
+          "title": "Squid Game",
+          "show_type": "series",
+          "first_air_year": 2021,
+          "genres": "Action|Crime|Drama",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28267514",
+          "tmdb_id": "tv/251883",
+          "title": "Thank You, Next",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 61,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30423279",
+          "tmdb_id": "tv/156484",
+          "title": "The 8 Show",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Horror",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt0111893",
+          "tmdb_id": "tv/16906",
+          "title": "The Beatles Anthology",
+          "show_type": "series",
+          "first_air_year": 1995,
+          "genres": "Documentary|Music",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28256288",
+          "tmdb_id": "tv/229711",
+          "title": "The Bondsman",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Comedy",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt1190634",
+          "tmdb_id": "tv/76479",
+          "title": "The Boys",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Action|Crime",
+          "rating": 85,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14379784",
+          "tmdb_id": "tv/157061",
+          "title": "The Devil's Hour",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Mystery|Science Fiction",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt38570528",
+          "tmdb_id": "tv/275592",
+          "title": "The Dream Life of Mr. Kim",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama",
+          "rating": 64,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt32267726",
+          "tmdb_id": "tv/253376",
+          "title": "The Girlfriend",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt30750108",
+          "tmdb_id": "tv/275388",
+          "title": "The Glass Dome",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Crime|Drama",
+          "rating": 67,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33246471",
+          "tmdb_id": "tv/259486",
+          "title": "The Haunted Palace",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Fantasy|Romance",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt15441160",
+          "tmdb_id": "tv/218896",
+          "title": "The Law According to Lidia Poët",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Crime|Drama",
+          "rating": 74,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt7631058",
+          "tmdb_id": "tv/84773",
+          "title": "The Lord of the Rings: The Rings of Power",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Adventure|Drama",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt37439947",
+          "tmdb_id": "tv/211224",
+          "title": "The Nice Guy",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Romance",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35665377",
+          "tmdb_id": "tv/254391",
+          "title": "The Potato Lab",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Comedy|Drama|Romance",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt1751634",
+          "tmdb_id": "tv/90802",
+          "title": "The Sandman",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Drama|Fantasy|Horror",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt6864602",
+          "tmdb_id": "tv/110283",
+          "title": "The Sea Beyond",
+          "show_type": "series",
+          "first_air_year": 2020,
+          "genres": "Crime|Drama",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26576161",
+          "tmdb_id": "tv/219760",
+          "title": "The Terminal List: Dark Wolf",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Drama|Thriller",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt28106730",
+          "tmdb_id": "tv/217553",
+          "title": "The Trauma Code: Heroes on Call",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26773401",
+          "tmdb_id": "tv/230777",
+          "title": "The Trunk",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Mystery|Romance",
+          "rating": 69,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt27446493",
+          "tmdb_id": "tv/212204",
+          "title": "Twinkling Watermelon",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Drama|Fantasy",
+          "rating": 79,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt36856846",
+          "tmdb_id": "tv/280946",
+          "title": "Typhoon Family",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|Romance",
+          "rating": 72,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt2343157",
+          "tmdb_id": "tv/61581",
+          "title": "Vanderpump Rules",
+          "show_type": "series",
+          "first_air_year": 2013,
+          "genres": "Reality",
+          "rating": 63,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt35407689",
+          "tmdb_id": "tv/257945",
+          "title": "Vietnam: The War That Changed America",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Documentary|History",
+          "rating": 71,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt9077530",
+          "tmdb_id": "tv/88324",
+          "title": "Virgin River",
+          "show_type": "series",
+          "first_air_year": 2019,
+          "genres": "Drama|Romance",
+          "rating": 75,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt20234568",
+          "tmdb_id": "tv/200709",
+          "title": "Weak Hero",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Action|Drama|Thriller",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt14674086",
+          "tmdb_id": "tv/126929",
+          "title": "Welcome to Wrexham",
+          "show_type": "series",
+          "first_air_year": 2022,
+          "genres": "Documentary|Reality",
+          "rating": 81,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt26471411",
+          "tmdb_id": "tv/219246",
+          "title": "When Life Gives You Tangerines",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Drama|History|Romance",
+          "rating": 85,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt33503491",
+          "tmdb_id": "tv/253905",
+          "title": "When the Phone Rings",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Mystery|Romance",
+          "rating": 65,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt17543592",
+          "tmdb_id": "tv/208569",
+          "title": "Will Trent",
+          "show_type": "series",
+          "first_air_year": 2023,
+          "genres": "Crime|Drama",
+          "rating": 76,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt13624052",
+          "tmdb_id": "tv/114500",
+          "title": "Win or Lose",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Animation|Comedy|Family",
+          "rating": 77,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt31187621",
+          "tmdb_id": "tv/227190",
+          "title": "Wonderful World",
+          "show_type": "series",
+          "first_air_year": 2024,
+          "genres": "Drama|Thriller",
+          "rating": 70,
+          "country_code": "kr"
+        },
+        {
+          "imdb_id": "tt16027074",
+          "tmdb_id": "tv/138503",
+          "title": "Your Friendly Neighborhood Spider-Man",
+          "show_type": "series",
+          "first_air_year": 2025,
+          "genres": "Action|Adventure|Animation",
+          "rating": 75,
+          "country_code": "kr"
+        }
+      ]
+    }
+  }
+}

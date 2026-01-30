@@ -1,0 +1,323 @@
+{
+  "_metadata": {
+    "name": "FC_SEASON_NUMBER_ALLOCATOR",
+    "version": "1.1.0",
+    "description": "Intelligent season allocation engine for when source data does not specify season. Integrates FlixPatrol ranking logic, temporal matching, and abstract data signals.",
+    "created": "2026-01-03",
+    "updated": "2026-01-04",
+    "author": "Framecore.AI",
+    "core_problem": "Most viewership sources (Netflix H1/H2, Nielsen, FlixPatrol Global) report by TITLE only. This allocator determines the correct season(s) to attribute views to.",
+    "golden_rule": "Output DEFINITIVE season allocation. Internal confidence scores NEVER shown to users.",
+    "changelog": {
+      "1.1.0": "BREAKING CHANGE: fc_uid format updated to zero-padded _S## format. All code and examples updated."
+    }
+  },
+
+  "_fc_uid_format_reference": {
+    "format": "{imdb_id}_S{season_number:02d}",
+    "examples": {
+      "season_1": "tt0903747_S01",
+      "season_5": "tt0903747_S05",
+      "season_10": "tt0903747_S10",
+      "season_35": "tt0096697_S35"
+    },
+    "python_code": "fc_uid = f'{imdb_id}_S{season_number:02d}'",
+    "validation_regex": "^tt\\d{7,10}_S\\d{2}$"
+  },
+
+  "_flixpatrol_intelligence": {
+    "_description": "Understanding FlixPatrol's three ranking systems to extract season signals",
+
+    "global_points_system": {
+      "formula": "POINTS = SUM(country_weight * daily_rank_value)",
+      "rank_values": {
+        "rank_1": 10, "rank_2": 9, "rank_3": 8, "rank_4": 7, "rank_5": 6,
+        "rank_6": 5, "rank_7": 4, "rank_8": 3, "rank_9": 2, "rank_10": 1,
+        "not_ranked": 0
+      },
+      "country_weights": {
+        "note": "FlixPatrol uses undisclosed proprietary weights",
+        "inferred_tiers": {
+          "tier_1_major": ["US", "UK", "Brazil", "Germany", "France", "India", "Japan", "Mexico"],
+          "tier_2_significant": ["Canada", "Australia", "Spain", "Italy", "South Korea", "Argentina"],
+          "tier_3_standard": "All other reporting countries"
+        }
+      },
+      "season_signal_extraction": {
+        "method": "If title appears with season indicator in ANY country, inherit to global",
+        "example": "If 'Stranger Things S4' charts in Brazil but 'Stranger Things' (no season) in US, the S04 signal propagates"
+      }
+    },
+
+    "national_daily_system": {
+      "description": "Pure rank scrape - no weighting",
+      "season_signal": "Daily rankings often include season in title (varies by platform)",
+      "platforms_with_season_in_title": ["Netflix", "Amazon Prime", "Apple TV+"],
+      "platforms_without": ["Disney+", "Hulu", "Paramount+"]
+    },
+
+    "netflix_engagement_system": {
+      "description": "Official Netflix hours - MOST RELIABLE",
+      "frequency": "Bi-annual (H1: Jan-Jun, H2: Jul-Dec)",
+      "season_indicator": "Netflix OFTEN includes ': Season N' in title",
+      "confidence_if_present": "DEFINITIVE (0.98)"
+    }
+  },
+
+  "_allocation_signals": {
+    "_description": "All signals used to determine season allocation, ranked by reliability",
+
+    "signal_1_explicit_in_source": {
+      "name": "TITLE_PARSED_SEASON",
+      "reliability": 0.98,
+      "description": "Season explicitly stated in source data title",
+      "patterns": [
+        ": Season {N}", " Season {N}", ": S{N}", " S{N}",
+        ": Part {N}", ": Volume {N}", ": Series {N}",
+        ": Limited Series", ": Miniseries"
+      ],
+      "example": {
+        "input": "Stranger Things: Season 4",
+        "extracted": {"title": "Stranger Things", "season": 4},
+        "fc_uid": "tt4574334_S04"
+      }
+    },
+
+    "signal_2_flixpatrol_daily_rank": {
+      "name": "FLIXPATROL_DAILY_SIGNAL",
+      "reliability": 0.85,
+      "description": "FlixPatrol daily rankings often include season in some markets",
+      "logic": [
+        "Query FlixPatrol API for title during report period",
+        "Check if any country/platform variant includes season",
+        "If found, propagate to allocation"
+      ],
+      "api_call": {
+        "endpoint": "GET /titles/{title_id}/top10",
+        "extract": "variations[*].title for season indicators"
+      }
+    },
+
+    "signal_3_temporal_premiere_match": {
+      "name": "TEMPORAL_PREMIERE",
+      "reliability": 0.80,
+      "description": "Match report period to season premiere dates from Gospel Canon",
+      "logic": [
+        "Get all season premiere dates for title",
+        "Find which season(s) premiered within or just before report period",
+        "Weight by recency: <90 days = HIGH, 90-180 = MEDIUM, >180 = catalog"
+      ],
+      "decision_tree": {
+        "new_season_in_period": "Allocate 70-100% to new season",
+        "no_new_season_90_days_after": "Allocate to most recent season (catalog viewing)",
+        "multiple_seasons_premiered": "Use temporal weighted distribution"
+      }
+    },
+
+    "signal_4_flixpatrol_velocity": {
+      "name": "FLIXPATROL_VELOCITY",
+      "reliability": 0.75,
+      "description": "EV/DAY (engagement velocity) indicates which season is driving current views",
+      "formula": "EV/DAY = TOTAL_POINTS / DAYS_ON_CHART",
+      "interpretation": {
+        "high_velocity": "New content driving views - allocate to latest season",
+        "low_velocity": "Catalog accumulation - consider distribution across seasons",
+        "velocity_spike": "Event-driven (award, viral) - check aberration signals"
+      }
+    },
+
+    "signal_5_twitter_social": {
+      "name": "TWITTER_SEASON_SIGNAL",
+      "reliability": 0.70,
+      "description": "Twitter mentions often include season references",
+      "query_strategy": [
+        "Search '{title} Season {N}' for N = 1 to max_seasons",
+        "Compare mention volumes across seasons",
+        "Highest volume season = likely driving views"
+      ],
+      "example": {
+        "title": "Squid Game",
+        "period": "2024-12-26 to 2025-01-15",
+        "twitter_mentions": {
+          "Squid Game Season 1": 450000,
+          "Squid Game Season 2": 12500000
+        },
+        "allocation": "S02 gets primary allocation (28x more mentions)",
+        "fc_uid": "tt10919420_S02"
+      }
+    },
+
+    "signal_6_search_volume": {
+      "name": "SEARCH_VOLUME_SIGNAL",
+      "reliability": 0.68,
+      "description": "Google search trends for season-specific queries",
+      "query_strategy": [
+        "Query DataForSEO for '{title} season {N}' search volume",
+        "Compare across seasons for report period",
+        "Higher search = higher allocation weight"
+      ]
+    },
+
+    "signal_7_streaming_availability": {
+      "name": "PLATFORM_AVAILABILITY",
+      "reliability": 0.65,
+      "description": "Which seasons were available on platform during report period",
+      "logic": [
+        "Query Streaming Availability API",
+        "If only specific seasons available, constrain allocation",
+        "Handle split-platform scenarios (S01-03 on Netflix, S04 on Peacock)"
+      ],
+      "example": {
+        "title": "The Office",
+        "platform": "Netflix",
+        "period": "H1 2021",
+        "availability": "All 9 seasons available",
+        "allocation": "Equal distribution (catalog title)",
+        "fc_uids": ["tt0386676_S01", "tt0386676_S02", "tt0386676_S03", "tt0386676_S04", "tt0386676_S05", "tt0386676_S06", "tt0386676_S07", "tt0386676_S08", "tt0386676_S09"]
+      }
+    },
+
+    "signal_8_news_events": {
+      "name": "NEWS_EVENT_SIGNAL",
+      "reliability": 0.60,
+      "description": "News events can indicate which season is relevant",
+      "event_types": {
+        "award_win": "Usually awards recent season",
+        "renewal_announcement": "Drives rewatch of prior seasons",
+        "cast_news": "Can affect specific seasons (actor's first/last appearance)"
+      }
+    },
+
+    "signal_9_decay_curve_position": {
+      "name": "DECAY_CURVE_SIGNAL",
+      "reliability": 0.55,
+      "description": "Position on viewing decay curve indicates newness",
+      "formula": "views_at_day_n = premiere_views * e^(-decay_rate * n)",
+      "inference": [
+        "If views match early decay curve for recent season, allocate there",
+        "If views match flat tail, indicates catalog/older season"
+      ]
+    },
+
+    "signal_10_sinewave_deviation": {
+      "name": "SINEWAVE_DEVIATION_SIGNAL",
+      "reliability": 0.50,
+      "description": "Deviation from expected seasonal pattern indicates event",
+      "logic": [
+        "Calculate expected views using sinewave model",
+        "Large positive deviation = new season or viral event",
+        "Normal deviation = catalog viewing across seasons"
+      ]
+    }
+  },
+
+  "_allocation_algorithm": {
+    "_description": "Step-by-step algorithm to allocate views to season(s)",
+
+    "step_1_explicit_check": {
+      "action": "Parse source title for explicit season",
+      "if_found": {
+        "allocation": "100% to extracted season",
+        "fc_uid_format": "f'{imdb_id}_S{season:02d}'",
+        "confidence": 0.98,
+        "model": "EXPLICIT_SEASON",
+        "done": true
+      },
+      "if_not_found": "Continue to step 2"
+    },
+
+    "step_2_single_season_check": {
+      "action": "Check if show has only one season",
+      "lookup": "Gospel Canon or TMDB",
+      "if_single_season": {
+        "allocation": "100% to S01",
+        "fc_uid_format": "f'{imdb_id}_S01'",
+        "confidence": 0.95,
+        "model": "SINGLE_SEASON",
+        "done": true
+      },
+      "if_multi_season": "Continue to step 3"
+    },
+
+    "step_3_flixpatrol_signal_check": {
+      "action": "Query FlixPatrol for title during report period",
+      "api_call": "GET /titles/{title_id}/top10 for report period",
+      "extract": "Check if any variant includes season",
+      "if_season_found": {
+        "allocation": "Primary allocation to detected season",
+        "confidence": 0.85,
+        "model": "FLIXPATROL_DETECTED",
+        "continue": "Step 4 for validation"
+      },
+      "if_no_season": "Continue to step 4"
+    },
+
+    "step_4_temporal_analysis": {
+      "action": "Analyze premiere dates vs report period",
+      "lookup": "Gospel Canon for all season premieres",
+      "scenarios": {
+        "new_season_premiered_in_period": {
+          "days_since_premiere": "Calculate from premiere to period end",
+          "if_under_90_days": {
+            "allocation": "100% to new season",
+            "confidence": 0.88,
+            "model": "FRESH_PREMIERE"
+          },
+          "if_90_to_180_days": {
+            "allocation": {
+              "new_season": "70%",
+              "previous_season": "20%",
+              "older_seasons": "10% distributed"
+            },
+            "confidence": 0.72,
+            "model": "PREMIERE_WINDOW"
+          }
+        },
+        "no_new_season": "Continue to step 5"
+      }
+    },
+
+    "step_5_catalog_or_distribute": {
+      "action": "Determine if catalog title or ongoing",
+      "if_ended_show_over_2_years": {
+        "allocation": "Equal distribution across all seasons",
+        "confidence": 0.45,
+        "model": "CATALOG_DISTRIBUTION"
+      },
+      "if_ongoing_or_recent": {
+        "allocation": "Weighted to most recent season",
+        "confidence": 0.65,
+        "model": "LATEST_SEASON_DEFAULT"
+      }
+    }
+  },
+
+  "_output_thresholds": {
+    "_description": "How internal confidence maps to output behavior",
+    "thresholds": {
+      ">=0.85": {
+        "action": "PUBLISH_AS_IS",
+        "output": "Exact hours attributed",
+        "rounding": "None"
+      },
+      "0.60-0.84": {
+        "action": "PUBLISH_BEST_ESTIMATE",
+        "output": "Hours attributed as-is",
+        "rounding": "None"
+      },
+      "0.40-0.59": {
+        "action": "PUBLISH_CONSERVATIVE",
+        "output": "Round to nearest 10M",
+        "rounding": "round(hours / 10000000) * 10000000"
+      },
+      "<0.40": {
+        "action": "SUPPRESS",
+        "output": "Do not publish season attribution",
+        "reason": "Insufficient confidence"
+      }
+    },
+    "golden_rule": "NEVER expose confidence scores to users - output is DEFINITIVE"
+  },
+
+  "_python_implementation": "```python\nimport re\nfrom datetime import datetime, timedelta\nfrom typing import Dict, List, Tuple, Optional\nimport numpy as np\n\nclass SeasonNumberAllocator:\n    \"\"\"\n    Intelligent season allocation engine.\n    Determines which season(s) viewership data belongs to.\n    OUTPUT IS ALWAYS DEFINITIVE - no confidence shown to users.\n    \n    CRITICAL: fc_uid format is {imdb_id}_S{season:02d} (zero-padded to 2 digits)\n    \"\"\"\n    \n    # Season extraction patterns\n    SEASON_PATTERNS = [\n        r': Season (\\d+)',\n        r' Season (\\d+)',\n        r': S(\\d+)',\n        r' S(\\d+)$',\n        r': Part (\\d+)',\n        r': Volume (\\d+)',\n        r': Series (\\d+)',\n    ]\n    \n    def __init__(self, gospel_canon, flixpatrol_client, twitter_client, tmdb_client):\n        self.gospel_canon = gospel_canon\n        self.flixpatrol = flixpatrol_client\n        self.twitter = twitter_client\n        self.tmdb = tmdb_client\n    \n    def _format_fc_uid(self, imdb_id: str, season: int) -> str:\n        \"\"\"Generate properly formatted fc_uid with zero-padded season.\"\"\"\n        return f\"{imdb_id}_S{season:02d}\"\n    \n    def allocate(\n        self,\n        title: str,\n        hours_viewed: int,\n        report_start: datetime,\n        report_end: datetime,\n        platform: str,\n        source: str\n    ) -> Dict:\n        \"\"\"\n        Main allocation function.\n        Returns DEFINITIVE allocation - no confidence exposed.\n        \"\"\"\n        signals = []\n        \n        # Step 1: Try explicit season extraction\n        explicit = self._extract_explicit_season(title)\n        if explicit['season']:\n            return self._single_season_output(\n                title=explicit['clean_title'],\n                season=explicit['season'],\n                hours=hours_viewed,\n                model='EXPLICIT_SEASON',\n                confidence=0.98\n            )\n        \n        # Step 2: Resolve show identity\n        clean_title = explicit['clean_title']\n        imdb_id = self._resolve_imdb_id(clean_title)\n        show_data = self._get_show_data(imdb_id)\n        max_seasons = show_data['max_seasons']\n        \n        # Step 3: Single season check\n        if max_seasons == 1:\n            return self._single_season_output(\n                title=clean_title,\n                season=1,\n                hours=hours_viewed,\n                model='SINGLE_SEASON',\n                confidence=0.95\n            )\n        \n        # Step 4: Gather signals\n        signals.append(self._get_flixpatrol_signal(imdb_id, report_start, report_end))\n        signals.append(self._get_temporal_signal(show_data, report_start, report_end))\n        signals.append(self._get_twitter_signal(clean_title, max_seasons, report_start, report_end))\n        signals.append(self._get_velocity_signal(imdb_id))\n        \n        # Step 5: Aggregate signals\n        allocation = self._aggregate_signals(signals, max_seasons, hours_viewed)\n        \n        # Step 6: Apply confidence threshold\n        return self._apply_output_threshold(allocation, imdb_id, clean_title, hours_viewed)\n    \n    def _apply_output_threshold(self, allocation: Dict, imdb_id: str, title: str, total_hours: int) -> Dict:\n        \"\"\"Apply confidence thresholds and return DEFINITIVE output.\"\"\"\n        confidence = allocation['confidence']\n        season_pcts = allocation['season_allocation']\n        \n        # Find dominant season\n        dominant = max(season_pcts, key=season_pcts.get)\n        dominant_pct = season_pcts[dominant]\n        \n        if confidence < 0.40:\n            # Suppress - too uncertain\n            return {\n                'status': 'SUPPRESSED',\n                'title': title,\n                'reason': 'INSUFFICIENT_CONFIDENCE',\n                '_internal': {'confidence': confidence}\n            }\n        \n        if dominant_pct > 0.70 and confidence >= 0.60:\n            # Single season attribution\n            hours = total_hours if confidence >= 0.60 else round(total_hours / 10000000) * 10000000\n            return {\n                'status': 'ALLOCATED',\n                'fc_uid': self._format_fc_uid(imdb_id, dominant),  # ZERO-PADDED\n                'title': title,\n                'season': dominant,\n                'hours_viewed': hours,  # DEFINITIVE\n                '_internal': {'confidence': confidence, 'model': 'SINGLE_DOMINANT'}\n            }\n        else:\n            # Multi-season distribution\n            allocations = []\n            for s, pct in season_pcts.items():\n                if pct > 0.05:  # Only include seasons with >5%\n                    hours = int(total_hours * pct)\n                    if confidence < 0.60:\n                        hours = round(hours / 10000000) * 10000000  # Round if low confidence\n                    allocations.append({\n                        'fc_uid': self._format_fc_uid(imdb_id, s),  # ZERO-PADDED\n                        'season': s,\n                        'hours_viewed': hours,  # DEFINITIVE\n                        'allocation_pct': round(pct, 2)\n                    })\n            \n            return {\n                'status': 'DISTRIBUTED',\n                'title': title,\n                'total_hours': total_hours,\n                'allocations': allocations,\n                '_internal': {'confidence': confidence, 'model': 'MULTI_SEASON'}\n            }\n    \n    def _single_season_output(self, title: str, season: int, hours: int, model: str, confidence: float) -> Dict:\n        \"\"\"Helper for single season output.\"\"\"\n        imdb_id = self._resolve_imdb_id(title)\n        return {\n            'status': 'ALLOCATED',\n            'fc_uid': self._format_fc_uid(imdb_id, season),  # ZERO-PADDED\n            'title': title,\n            'season': season,\n            'hours_viewed': hours,  # DEFINITIVE\n            '_internal': {'confidence': confidence, 'model': model}\n        }\n    \n    def _extract_explicit_season(self, title: str) -> Dict:\n        \"\"\"Extract season number if explicitly stated in title.\"\"\"\n        for pattern in self.SEASON_PATTERNS:\n            match = re.search(pattern, title, re.IGNORECASE)\n            if match:\n                season_num = int(match.group(1))\n                clean_title = re.sub(pattern, '', title, flags=re.IGNORECASE).strip()\n                return {'season': season_num, 'clean_title': clean_title}\n        \n        # Handle limited series / miniseries\n        if any(x in title.lower() for x in [': limited series', ': miniseries']):\n            clean = re.sub(r': (limited series|miniseries)', '', title, flags=re.IGNORECASE)\n            return {'season': 1, 'clean_title': clean.strip()}\n        \n        return {'season': None, 'clean_title': title}\n    \n    def _resolve_imdb_id(self, title: str) -> str:\n        \"\"\"Resolve title to IMDB ID via TMDB/OMDB.\"\"\"\n        # Implementation would query TMDB/OMDB\n        pass\n    \n    def _get_show_data(self, imdb_id: str) -> Dict:\n        \"\"\"Get show data from Gospel Canon or TMDB.\"\"\"\n        # Check Gospel Canon first\n        if imdb_id in self.gospel_canon:\n            return self.gospel_canon[imdb_id]\n        # Fall back to TMDB\n        return self.tmdb.get_show(imdb_id)\n```"
+}

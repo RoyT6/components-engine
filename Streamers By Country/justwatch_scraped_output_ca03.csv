@@ -1,0 +1,89 @@
+title,type,country,justwatch_url,jw_rank,jw_rank_change,imdb_score,rt_score,streamingServices,director,productionCountry,runtime_mins,alternateName,dateCreated,contentRating,sameAs,jw_rating,jw_rating_count,duration
+Dog Man,movie,ca,https://www.justwatch.com/ca/movie/untitled-dreamworks-animation-film-2024,47,23,6.3 (10k),80,"Amazon Prime Video, Amazon Prime Video with Ads, Amazon Video, Apple TV, Cineplex, Crunchyroll, FlixFling",Peter Hastings,United States,89,,1/24/2025,PG,https://wikidata.org/wiki/Q124464619,66,340,PT1H29M0S
+Trail of Vengeance,movie,ca,https://www.justwatch.com/ca/movie/broken-trail-2025,,,7.9,,"Apple TV, Crunchyroll, Plex",Johnny Remo,United States,80,,5/23/2025,,,,,PT1H20M0S
+,,,,,,,,,,,,,,,,,,
+NOTES,,,,,,,,,,,,,,,,,,
+Easy to match to existing,,Switch to,add column,add,add,keep first,means rotten tomatoes,"pure gold, write this detail into 'streamer' column",easy match,easy match to ,"ignore, in error",ignore,easy match,match to 'rating',ignore,ignore,ignore,delete the 'PT'
+,,USA,,column,column,two digits only,x/100,add column 'streamer',to director/s,production_country,,,date format,text/object format,,,,then see 1H means 1 hour
+,,,,,,,,,,United States = USA,,,,,,,,29M0S mins 29 mins
+,,,,,,add if no score appears in BIG-BFD,add if no score appears in BIG-BFD,,,,,,,,,,,convert to float64
+,,,,,,or ignore if is already there for this title,or ignore if is already there for this title,,,,,,,,,,,format
+,,,,,,,,,,,,,,,,,,add to run time in all minutes
+,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,
+Teogonia,tv,ca,https://www.justwatch.com/ca/tv-show/teogonia,,,7.0 (143),,"Apple TV, Crunchyroll, Crunchyroll Amazon Channel",,Japonya,,,4/11/2025,,,,,
+Varsham,movie,ca,https://www.justwatch.com/ca/movie/varsham,,,7.2 (2.3k),,"Crunchyroll, Sun Nxt",Sobhan,India,150,వర్షం,1/14/2004,,https://wikidata.org/wiki/Q7916121,,,PT2H30M0S
+Pets,movie,ca,https://www.justwatch.com/ca/movie/pets-2020,,,6.3 (76),,Crunchyroll,Neo Hallway,United States,59,,3/14/2020,,,,,PT0H59M0S
+Pornographer,tv,ca,https://www.justwatch.com/ca/tv-show/pornographer,,,7.1 (977),,Crunchyroll,Koichiro Miki,Japan,,ポルノグラファー,8/8/2018,,,,,
+Wonder Man,tv,ca,https://www.justwatch.com/ca/tv-show/wonder-man-0,,,,,"Crunchyroll, Disney Plus",,United States,,,2025,,https://wikidata.org/wiki/Q114779504,,,
+Last Ninja: Red Shadow,movie,ca,https://www.justwatch.com/ca/movie/last-ninja-red-shadow-2019,,,6.1 (74),,"Crunchyroll, Plex Live TV",Yoshitaka Yamaguchi,Japan,88,下忍 GENIN 赤い影,10/4/2019,,https://wikidata.org/wiki/Q97197112,,,PT1H28M0S
+Family Feud,tv,ca,https://www.justwatch.com/ca/tv-show/family-feud,,,6.7 (5.2k),,Crunchyroll,,United States,,,9/20/1999,,https://wikidata.org/wiki/Q506074,79,52,
+That Thing You Do!,movie,ca,https://www.justwatch.com/ca/movie/that-thing-you-do,2018,1165,7.0 (76k),93,"Amazon Video, Apple TV, Cineplex, Crunchyroll, Disney Plus, Microsoft Store",Tom Hanks,United States,110,,10/4/1996,PG,https://wikidata.org/wiki/Q642410,92,2136,PT1H50M0S
+The Tribe,movie,ca,https://www.justwatch.com/ca/movie/la-tribu,13670,15980,5.8 (3.2k),,"Crunchyroll, Netflix, Netflix Standard with Ads",Fernando Colomo,Spain,90,La tribu,3/16/2018,,https://wikidata.org/wiki/Q50381419,66,368,PT1H30M0S
+Cinderella,movie,ca,https://www.justwatch.com/ca/movie/cinderella-1950,12994,13966,7.3 (182k),95,"Amazon Video, Apple TV, Cineplex, Crunchyroll, Disney Plus, Microsoft Store","Wilfred Jackson, Hamilton Luske, Clyde Geronimi",United States,74,,2/22/1950,G,,92,5623,PT1H14M0S
+My Nightmare Office Affair,movie,ca,https://www.justwatch.com/ca/movie/my-nightmare-office-affair,,,5.1 (190),,Crunchyroll,Kaila York,Canada,86,,10/28/2022,,,,,PT1H26M0S
+Gone Girl,movie,ca,https://www.justwatch.com/ca/movie/gone-girl,,,8.1 (1m),88,"Amazon Video, Apple TV, Cineplex, Crunchyroll, Microsoft Store",David Fincher,United States,149,,10/1/2014,14A,https://wikidata.org/wiki/Q14920425,96,39996,PT2H29M0S
+The Great Game,movie,ca,https://www.justwatch.com/ca/movie/the-great-game,,,5.4 (464),,"Apple TV, Crunchyroll",Nicolas Pariser,France,93,Le Grand Jeu,12/16/2015,,https://wikidata.org/wiki/Q20720821,,,PT1H33M0S
+Free to Run,movie,ca,https://www.justwatch.com/ca/movie/free-to-run,,,7.2 (423),57,"AMC Plus Apple TV Channel, AMC+ Amazon Channel, Crunchyroll, Sundance Now, Sundance Now Amazon Channel, Sundance Now Apple TV Channel",Pierre Morath,Belgium,90,,2/24/2016,,https://wikidata.org/wiki/Q24629895,,,PT1H30M0S
+American Idol,tv,ca,https://www.justwatch.com/ca/tv-show/american-idol,,,8.3,,Crunchyroll,,United States,,,3/11/2018,G,https://wikidata.org/wiki/Q111906915,32,419,
+Glitch Techs,tv,ca,https://www.justwatch.com/ca/tv-show/glitch-techs-2020,,,7.6 (2.1k),,"Crunchyroll, Netflix, Netflix Standard with Ads",,Belgium,,,2/21/2020,,,,,
+When Thugs Cry,movie,ca,https://www.justwatch.com/ca/movie/when-thugs-cry,,,,,"Crunchyroll, FlixFling",Parris Reaves,Vereinigte Staaten (US),87,,12/31/2003,,,,,PT1H27M0S
+Dark Marvels,tv,ca,https://www.justwatch.com/ca/tv-show/dark-marvels,,,7.3 (180),,"Apple TV, Crunchyroll",,United States,,,7/10/2023,,,31,58,
+The Last Goldfish,movie,ca,https://www.justwatch.com/ca/movie/the-last-goldfish,,,7.6 (38),,Crunchyroll,Su Goldfish,Australia,80,,6/8/2017,,,,,PT1H20M0S
+Charlotte,movie,ca,https://www.justwatch.com/ca/movie/charlotte-2017,,,3.5 (381),,"Crunchyroll, JustWatchTV",Patrick Rea,United States,83,,8/8/2017,,,,,PT1H23M0S
+Snoopy Presents: For Auld Lang Syne,movie,ca,https://www.justwatch.com/ca/movie/for-auld-lang-syne,,,6.9 (833),,"Apple TV Plus Amazon Channel, Apple TV+",Clay Kaytis,Canada,38,,12/9/2021,G,,40,150,PT0H38M0S
+In Our Prime,movie,ca,https://www.justwatch.com/ca/movie/in-our-prime,,,6.8 (1.2k),,Crunchyroll,Park Dong-hun,South Korea,117,이상한 나라의 수학자,3/18/2022,,https://wikidata.org/wiki/Q110878273,48,41,PT1H57M0S
+The Godfather Part III,movie,ca,https://www.justwatch.com/ca/movie/mario-puzos-the-godfather-coda-the-death-of-michael-corleone,5867,4360,7.6 (441k),66,"AMC+, Cineplex, Crunchyroll",Francis Ford Coppola,United States,162,,12/25/1990,R,https://wikidata.org/wiki/Q202326,88,689,PT2H42M0S
+Dangerous Liaisons,movie,ca,https://www.justwatch.com/ca/movie/les-liaisons-dangereuses,18198,29065,4.2 (2.5k),,"Crunchyroll, Netflix, Netflix Standard with Ads",Rachel Suissa,France,109,,7/8/2022,,https://wikidata.org/wiki/Q112960787,59,453,PT1H49M0S
+The Anonymous Heroes,movie,ca,https://www.justwatch.com/ca/movie/the-anonymous-heroes,,,5.9 (198),,"Apple TV, Crunchyroll",Chang Cheh,Hong Kong,109,無名英雄,7/24/1971,,https://wikidata.org/wiki/Q7713884,,,PT1H49M0S
+The Hatchet Wielding Hitchhiker,movie,ca,https://www.justwatch.com/ca/movie/the-hatchet-wielding-hitchhiker,9290,8252,6.2 (14k),93,"Crunchyroll, Netflix, Netflix Standard with Ads",Colette Camden,United States,87,,1/10/2023,,,77,977,PT1H27M0S
+Big Lever,movie,ca,https://www.justwatch.com/ca/movie/big-lever,,,,,"Crunchyroll, Hoopla",,United States,54,,1982,,,,,PT0H54M0S
+High Profits,tv,ca,https://www.justwatch.com/ca/tv-show/high-profits,10552,8299,8.2 (351),,"Amazon Prime Video, Amazon Prime Video with Ads, Crunchyroll",,United States,,,4/19/2015,18+,https://wikidata.org/wiki/Q30635164,,,
+21 x New York,movie,ca,https://www.justwatch.com/ca/movie/21-x-new-york,,,6.7 (188),,"Apple TV, Crunchyroll",Piotr Stasik,Poland,70,21 x Nowy Jork,11/1/2016,,https://wikidata.org/wiki/Q85296314,,,PT1H10M0S
+President,movie,ca,https://www.justwatch.com/ca/movie/president,,,7.7 (463),,Crunchyroll,Camilla Nielsson,Denmark,115,,6/1/2023,14A,https://wikidata.org/wiki/Q117311099,25,33,PT1H55M0S
+Beheneko: The Elf-Girl&#x27;s Cat is Secretly an S-Ranked Monster!,tv,ca,https://www.justwatch.com/ca/tv-show/beheneko-the-elf-girls-cat-is-secretly-an-s-ranked-monster-2024,4238,1950,5.0 (447),,"Crunchyroll, HiDive, Hidive Amazon Channel",,Japan,,,12/28/2024,,,,,
+Blame the Game,movie,ca,https://www.justwatch.com/ca/movie/blame-the-game,8435,7306,5.4 (5.3k),60,"Crunchyroll, Netflix, Netflix Standard with Ads",Marco Petry,Germany,92,Spieleabend,7/3/2024,,https://wikidata.org/wiki/Q125602822,68,656,PT1H32M0S
+Agatha All Along,tv,ca,https://www.justwatch.com/ca/tv-show/agatha-house-of-harkness,765,86,7.2 (78k),84,"Crunchyroll, Disney Plus",,United States,,,9/18/2024,14+,https://wikidata.org/wiki/Q108837156,87,7040,
+GoodFellas,movie,ca,https://www.justwatch.com/ca/movie/goodfellas,357,152,8.7 (1m),94,"Amazon Prime Video, Amazon Prime Video with Ads, Amazon Video, Apple TV, Cineplex, Crave, Crave Starz, Crunchyroll, Microsoft Store, Plex, Starz Amazon Channel",Martin Scorsese,United States,145,,9/12/1990,18A,https://wikidata.org/wiki/Q42047,97,31444,PT2H25M0S
+The Untouchables,movie,ca,https://www.justwatch.com/ca/movie/the-untouchables,1448,805,7.8 (344k),83,"Amazon Video, Apple TV, Cineplex, Crunchyroll, Microsoft Store, Paramount+ Amazon Channel, Plex, Super Channel Amazon Channel, Super Channel Plus, fuboTV",Brian De Palma,United States,119,,6/3/1987,18A,https://wikidata.org/wiki/Q61124057,96,9947,PT1H59M0S
+The Gospel According to Bart,movie,ca,https://www.justwatch.com/ca/movie/the-gospel-according-to-bart,,,6,,Crunchyroll,Timothy Ashby,United States,92,,2/15/2015,,,,,PT1H32M0S
+Rescue from Gilligan&#x27;s Island,movie,ca,https://www.justwatch.com/ca/movie/rescue-from-gilligans-island,5818,4269,5.3 (2.1k),,"Crunchyroll, FlixFling",Jonathan Sabin,United States,95,,10/14/1978,,,40,42,PT1H35M0S
+Best. Christmas. Ever!,movie,ca,https://www.justwatch.com/ca/movie/best-christmas-ever,13357,12622,4.4 (11k),40,"Crunchyroll, Netflix, Netflix Standard with Ads",Mary Lambert,United States,82,,11/16/2023,,https://wikidata.org/wiki/Q121357211,56,675,PT1H22M0S
+SPL: Kill Zone,movie,ca,https://www.justwatch.com/ca/movie/kill-zone-s-p-l,,,5.2 (48),,"Crunchyroll, Plex",Wilson Yip,Hong Kong,93,殺破狼,11/18/2005,R,https://wikidata.org/wiki/Q656966,61,78,PT1H33M0S
+Battlestar Galactica: The Plan,movie,ca,https://www.justwatch.com/ca/movie/battlestar-galactica-the-plan,,,6.9,,Crunchyroll,Edward James Olmos,United States,112,,10/27/2009,,,92,1178,PT1H52M0S
+RollBots,tv,ca,https://www.justwatch.com/ca/tv-show/rollbots,,,7.3 (66),,"Apple TV, Crunchyroll",,Canada,,,2/7/2009,C8,,,,
+Scribe,movie,ca,https://www.justwatch.com/ca/movie/scribe,,,6.2 (2.8k),52,"Apple TV, Crunchyroll",Thomas Kruithof,Belgium,93,La Mécanique de l&#x27;ombre,10/19/2016,,https://wikidata.org/wiki/Q28373076,49,86,PT1H33M0S
+Okay! Madam,movie,ca,https://www.justwatch.com/ca/movie/okay-madam,16191,19750,6.7 (1.9k),,"AsianCrush, Crunchyroll, Fandor, Filmzie, Hoopla, Midnight Pulp, Rakuten Viki",Lee Cheol-ha,South Korea,100,오케이 마담,8/12/2020,,https://wikidata.org/wiki/Q65275690,46,48,PT1H40M0S
+To Sleep with Anger,movie,ca,https://www.justwatch.com/ca/movie/to-sleep-with-anger,,,7.1 (3.2k),94,Crunchyroll,Charles Burnett,United States,101,,10/12/1990,,https://wikidata.org/wiki/Q7811124,53,69,PT1H41M0S
+Stiv,movie,ca,https://www.justwatch.com/ca/movie/stiv,,,6.5 (247),,"Apple TV, Crunchyroll",Danny Garcia,Spain,85,,3/20/2019,,,13,67,PT1H25M0S
+Beachfront Bargain Hunt: Renovation,tv,ca,https://www.justwatch.com/ca/tv-show/beachfront-bargain-hunt-renovation,,,6.7 (56),,"Apple TV, Citytvplus Amazon Channel, Crunchyroll, Discovery +, Discovery+ Amazon Channel",,United States,,,9/19/2015,G,,3,46,
+Third Eye Spies,movie,ca,https://www.justwatch.com/ca/movie/third-eye-spies,18698,24916,6.1 (457),,"Amazon Prime Video, Amazon Prime Video with Ads, Apple TV, Crunchyroll, Microsoft Store, Plex Live TV",Lance Mungia,United States,115,,3/1/2019,,,31,72,PT1H55M0S
+Blood Legacy,tv,ca,https://www.justwatch.com/ca/tv-show/blood-legacy,4919,2552,6.3 (140),,"Crunchyroll, Netflix, Netflix Standard with Ads",,South Africa,,,9/20/2024,18+,https://wikidata.org/wiki/Q130367882,13,78,
+The Ritual,movie,ca,https://www.justwatch.com/ca/movie/the-ritual-2024,,,3.5,,"Apple TV, Crunchyroll",Hiroshi Katagiri,United States,100,,12/3/2024,,,,,PT1H40M0S
+Looking for Richard,movie,ca,https://www.justwatch.com/ca/movie/looking-for-richard,,,7.3 (8.7k),83,"Apple TV, Crunchyroll",Al Pacino,United States,112,,10/11/1996,PG,https://wikidata.org/wiki/Q1493156,69,69,PT1H52M0S
+Descendants,movie,ca,https://www.justwatch.com/ca/movie/descendants,8681,7636,6.3 (29k),90,"Crunchyroll, Disney Plus, fuboTV",Kenny Ortega,United States,112,,7/31/2015,G,,83,2349,PT1H52M0S
+Explanation for Everything,movie,ca,https://www.justwatch.com/ca/movie/magyarazat-mindenre,,,7.3 (2.6k),83,Crunchyroll,Gábor Reisz,Hungary,127,Magyarázat mindenre,10/5/2023,,https://wikidata.org/wiki/Q119238688,58,32,PT2H7M0S
+Sounds Like Love,movie,ca,https://www.justwatch.com/ca/movie/sounds-like-love,17222,24229,5.4 (2.9k),,"Crunchyroll, Netflix, Netflix Standard with Ads",Juana Macías,Spain,110,,9/29/2021,,https://wikidata.org/wiki/Q107223268,59,802,PT1H50M0S
+Steel Rain 2: Summit,movie,ca,https://www.justwatch.com/ca/movie/steel-rain-2-summit,,,6.2 (1.6k),,"Apple TV, AsianCrush, Crunchyroll, Filmzie, Hoopla, Midnight Pulp, Rakuten Viki",Yang Woo-seok,South Korea,132,강철비 2: 정상회담,7/29/2020,14A,https://wikidata.org/wiki/Q97338345,,,PT2H12M0S
+Deep,movie,ca,https://www.justwatch.com/ca/movie/deep,18972,28888,4.2 (1.7k),33,"Amazon Video, Apple TV, Cineplex, Crunchyroll, Starz Amazon Channel",Julio Soto Gurpide,Switzerland,92,,5/11/2017,PG,https://wikidata.org/wiki/Q30051739,30,75,PT1H32M0S
+The Very Small Creatures,tv,ca,https://www.justwatch.com/ca/tv-show/the-very-small-creatures,,,7.7,,"Apple TV, Crunchyroll",,United Kingdom,,,12/1/2021,,,,,
+Yellowbeard,movie,ca,https://www.justwatch.com/ca/movie/yellowbeard,,,5.9 (8.9k),22,"Amazon Video, Apple TV, Crunchyroll",Mel Damski,United States,96,,6/24/1983,14A,https://wikidata.org/wiki/Q1251251,57,106,PT1H36M0S
+Just for the Summer,movie,ca,https://www.justwatch.com/ca/movie/just-for-the-summer,,,6.1 (1.2k),,"Crunchyroll, Noovo, Pluto TV",David I. Strasser,Canada,90,,5/9/2020,,https://wikidata.org/wiki/Q115988314,45,96,PT1H30M0S
+Madame,movie,ca,https://www.justwatch.com/ca/movie/madame,14857,16588,6.1 (9k),44,"Apple TV, Crunchyroll, Fandor, Hoopla",Amanda Sthers,France,91,,8/17/2017,14A,https://wikidata.org/wiki/Q26085011,67,317,PT1H31M0S
+Classified,movie,ca,https://www.justwatch.com/ca/movie/classified,2626,1671,3.7 (2.8k),,"Amazon Video, Apple TV, Cineplex, Crave, Crunchyroll, Microsoft Store",Roel Reiné,United Kingdom,105,,9/19/2024,14A,,34,181,PT1H45M0S
+Shaft,movie,ca,https://www.justwatch.com/ca/movie/shaft,,,6.6 (22k),88,"Amazon Video, Apple TV, Crunchyroll",Gordon Parks,United States,100,,6/25/1971,18A,https://wikidata.org/wiki/Q596260,83,397,PT1H40M0S
+America in Color,tv,ca,https://www.justwatch.com/ca/tv-show/america-in-color,6172,3566,8.3 (505),,"Apple TV, Crunchyroll, Smithsonian Channel Amazon Channel",,United States,,,7/2/2017,PG,,33,128,
+Avatar: Fire and Ash,movie,ca,https://www.justwatch.com/ca/movie/avatar-3,,,,,"Crunchyroll, JustWatch",James Cameron,United States,192,,12/17/2025,,https://wikidata.org/wiki/Q29580929,85,106,PT3H12M0S
+Yuri Marçal: Honest Mistake,movie,ca,https://www.justwatch.com/ca/movie/yuri-marcal-ledo-engano,17278,23040,6.9 (68),,"Crunchyroll, Netflix, Netflix Standard with Ads","Fabio Ock, Riccardo Melchiades",Brazil,59,Yuri Marçal: Ledo Engano,6/2/2022,,,24,97,PT0H59M0S
+Chasing the White Dragon,movie,ca,https://www.justwatch.com/ca/movie/chasing-the-white-dragon,,,5.2 (130),,"Apple TV, Crunchyroll",Kathilynn Phillips,United States,95,,8/7/2008,,,,,PT1H35M0S
+War and Music,movie,ca,https://www.justwatch.com/ca/movie/war-and-music,,,4.6 (83),,Crunchyroll,Sarik Andreasyan,Russia,121,Война и музыка,2/6/2025,,,,,PT2H1M0S
+The Fire And The Moth,movie,ca,https://www.justwatch.com/ca/movie/the-fire-and-the-moth,718,421,4.6 (35),,"Amazon Prime Video, Amazon Prime Video with Ads, Crunchyroll",Taiwo Egunjobi,Nigeria,100,,5/16/2025,,,,,PT1H40M0S
+The Lion King II: Simba&#x27;s Pride,movie,ca,https://www.justwatch.com/ca/movie/the-lion-king-2-simbas-pride,13154,13372,,67,"Amazon Video, Apple TV, Cineplex, Crunchyroll, Disney Plus, Microsoft Store",Darrell Rooney,United States,81,,10/24/1998,G,,87,2029,PT1H21M0S
+The Guilty,movie,ca,https://www.justwatch.com/ca/movie/the-guilty,,,7.5 (67k),98,"Apple TV, Crunchyroll, FlixFling, Hoopla",Gustav Möller,Denmark,85,Den skyldige,2/22/2018,,https://wikidata.org/wiki/Q30126665,88,2868,PT1H25M0S
+The Senior Class,movie,ca,https://www.justwatch.com/ca/movie/the-senior-class,,,5.9 (212),,Crunchyroll,Hong Deok-pyo,South Korea,82,졸업반,12/29/2016,R,,,,PT1H22M0S
+Cake,movie,ca,https://www.justwatch.com/ca/movie/cake-2021,,,,,"Crunchyroll, Hoopla, Plex Live TV",Flo Cornall,United States,73,,7/20/2021,,,,,PT1H13M0S
+Ace,movie,ca,https://www.justwatch.com/ca/movie/ace-2025,840,276,7.5 (1.1k),,"Amazon Prime Video, Amazon Prime Video with Ads, Crunchyroll",P. Arumugakumar,India,157,,5/23/2025,,https://wikidata.org/wiki/Q126855062,,,PT2H37M0S
+November Story,tv,ca,https://www.justwatch.com/ca/tv-show/november-story,,,7.6 (7.2k),,Crunchyroll,Indhra Subramanian,India,,நவம்பர் ஸ்டோரி,5/20/2021,,https://wikidata.org/wiki/Q85808023,71,67,
+Hacker,movie,ca,https://www.justwatch.com/ca/movie/hacker-2019,,,5.3 (766),,"Apple TV, Crunchyroll",Poul Berg,Sweden,96,,3/28/2019,,https://wikidata.org/wiki/Q47459302,54,110,PT1H36M0S
+The Two Bills,movie,ca,https://www.justwatch.com/ca/movie/the-two-bills,13799,15841,,,"Crunchyroll, Disney Plus",Ken Rodgers,United States,78,,2/1/2018,,,20,47,PT1H18M0S

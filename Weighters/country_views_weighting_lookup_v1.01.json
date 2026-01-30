@@ -1,0 +1,637 @@
+{
+  "_metadata": {
+    "version": "1.01",
+    "created": "2026-01-20",
+    "last_updated": "2026-01-20",
+    "purpose": "Country weighting percentages for distributing global/6-month views data by region",
+    "schema_alignment": "SCHEMA_V25.00.json - countries_22 array",
+    "methodology": {
+      "primary_sources": [
+        "Netflix Q4 2025 earnings (Jan 2026): 325M subs, $12.05B revenue",
+        "Netflix regional revenue: US/CA $5.34B, EMEA $3.87B, LATAM $1.41B, APAC $1.42B",
+        "Disney Q4 FY25 earnings: DTC 196M combined, Disney+ ~125M",
+        "Paramount+ Q4 2024: 77.5M subs (latest available)",
+        "Max/HBO Q3 2025: 128M subs, targeting 150M by end 2026",
+        "Apple TV+ 2025: ~50M+ subscribers (estimated)",
+        "Peacock 2025: 41M subs (plateaued)",
+        "Statista market revenue data (US $47.89B, Global $156.86B 2025)",
+        "Simon-Kucher 2024 Global Streaming Study",
+        "FlixPatrol country rankings"
+      ],
+      "derivation": "Combined subscriber share, revenue share, and viewing hours per market",
+      "total_weight": 100.0,
+      "update_frequency": "Quarterly (post earnings releases)"
+    },
+    "data_freshness": {
+      "Netflix": "Q4 2025 (reported Jan 20, 2026)",
+      "Disney": "Q4 FY25 (reported Nov 2025)",
+      "Paramount": "Q4 2024 (reported Feb 2025)",
+      "Max_HBO": "Q3 2025 (reported Nov 2025)",
+      "Apple_TV": "FY Q4 2025 (Jan 2026 announcement)",
+      "Peacock": "Q3 2025 (reported Oct 2025)"
+    },
+    "usage": {
+      "formula": "country_views = total_views * (weight_percent / 100) * platform_multiplier * quarterly_modifier",
+      "example": "US views = 1,000,000 * (36.0 / 100) * 1.0 * 1.02 = 367,200"
+    }
+  },
+
+  "countries_22": {
+    "us": {
+      "country_name": "United States",
+      "iso_alpha2": "US",
+      "iso_alpha3": "USA",
+      "region": "north_america",
+      "weight_percent": 36.0,
+      "confidence": "high",
+      "derivation": {
+        "market_revenue_2025_B": 47.89,
+        "revenue_share_global_pct": 30.5,
+        "netflix_revenue_share_pct": 44.3,
+        "paid_subscription_rate_pct": 51,
+        "streaming_services_count": 20
+      },
+      "financial_sources": {
+        "Netflix_Q4_2025": {"region": "US_Canada", "revenue_B": 5.34, "share_pct": 44.3},
+        "Disney_Q4_FY25": {"region": "Domestic", "subs_M": 56.8, "arpu_usd": 7.99},
+        "Paramount_Q4_2024": {"region": "US", "domestic_focus": true}
+      },
+      "notes": "Largest single market. Netflix Q4 US/CA revenue $5.34B (+18% YoY). 51% paid rate."
+    },
+    "cn": {
+      "country_name": "China",
+      "iso_alpha2": "CN",
+      "iso_alpha3": "CHN",
+      "region": "asia_pacific",
+      "weight_percent": 12.0,
+      "confidence": "high",
+      "derivation": {
+        "tencent_video_subs_M": 117,
+        "iqiyi_subs_M": 101.1,
+        "youku_subs_M": 50,
+        "paid_subscription_rate_pct": 17,
+        "total_local_platform_subs_M": 268
+      },
+      "platform_availability": {
+        "Netflix": false,
+        "Disney": false,
+        "Amazon": false,
+        "Max": false,
+        "local_dominant": ["Tencent Video", "iQIYI", "Youku", "Bilibili"]
+      },
+      "notes": "Dominated by local platforms. Only 17% paid rate. Western platforms blocked."
+    },
+    "in": {
+      "country_name": "India",
+      "iso_alpha2": "IN",
+      "iso_alpha3": "IND",
+      "region": "asia_pacific",
+      "weight_percent": 8.0,
+      "confidence": "medium",
+      "derivation": {
+        "jiohotstar_subs_M": 100,
+        "sonyliv_subs_M": 33.3,
+        "zee5_subs_M": 6.5,
+        "netflix_india_subs_M": 8
+      },
+      "financial_sources": {
+        "Netflix_Q4_2025": {"region": "APAC", "total_revenue_B": 1.42},
+        "Disney": {"note": "JioHotstar merger completed 2025"}
+      },
+      "notes": "Fast growing. JioHotstar 100M subs after Disney+Hotstar/JioCinema merger."
+    },
+    "gb": {
+      "country_name": "United Kingdom",
+      "iso_alpha2": "GB",
+      "iso_alpha3": "GBR",
+      "region": "europe",
+      "weight_percent": 6.0,
+      "confidence": "high",
+      "derivation": {
+        "paid_subscription_rate_pct": 53,
+        "streaming_services_count": 17,
+        "bbc_iplayer_mau_M": 20
+      },
+      "financial_sources": {
+        "Netflix_Q4_2025": {"region": "EMEA", "total_revenue_B": 3.87}
+      },
+      "notes": "Mature market. Strong BBC iPlayer. BARB measurement available."
+    },
+    "br": {
+      "country_name": "Brazil",
+      "iso_alpha2": "BR",
+      "iso_alpha3": "BRA",
+      "region": "latin_america",
+      "weight_percent": 5.0,
+      "confidence": "medium",
+      "derivation": {
+        "globoplay_subs_M": 8,
+        "paid_subscription_rate_pct": 55,
+        "streaming_services_count": 14
+      },
+      "financial_sources": {
+        "Netflix_Q4_2025": {"region": "LATAM", "total_revenue_B": 1.41}
+      },
+      "notes": "Largest LATAM market. Strong Globoplay local platform."
+    },
+    "de": {
+      "country_name": "Germany",
+      "iso_alpha2": "DE",
+      "iso_alpha3": "DEU",
+      "region": "europe",
+      "weight_percent": 4.5,
+      "confidence": "medium",
+      "derivation": {
+        "rtl_plus_subs_M": 6.8,
+        "paid_subscription_rate_pct": 60
+      },
+      "notes": "Largest European market by population. Part of EMEA growth."
+    },
+    "jp": {
+      "country_name": "Japan",
+      "iso_alpha2": "JP",
+      "iso_alpha3": "JPN",
+      "region": "asia_pacific",
+      "weight_percent": 4.0,
+      "confidence": "medium",
+      "derivation": {
+        "paid_subscription_rate_pct": 32,
+        "free_streaming_rate_pct": 48,
+        "tver_dominance": true
+      },
+      "notes": "32% paid, 48% free streaming. Strong TVer. Unique anime preferences."
+    },
+    "fr": {
+      "country_name": "France",
+      "iso_alpha2": "FR",
+      "iso_alpha3": "FRA",
+      "region": "europe",
+      "weight_percent": 3.5,
+      "confidence": "medium",
+      "derivation": {
+        "canal_plus_dominance": true,
+        "streaming_services_count": 19
+      },
+      "notes": "Strong Canal+. Regulatory protections for French content."
+    },
+    "ca": {
+      "country_name": "Canada",
+      "iso_alpha2": "CA",
+      "iso_alpha3": "CAN",
+      "region": "north_america",
+      "weight_percent": 3.3,
+      "confidence": "medium",
+      "derivation": {
+        "included_in_us_canada_reporting": true
+      },
+      "financial_sources": {
+        "Netflix_Q4_2025": {"region": "US_Canada", "combined_revenue_B": 5.34}
+      },
+      "notes": "Part of US/Canada reporting. High streaming penetration."
+    },
+    "mx": {
+      "country_name": "Mexico",
+      "iso_alpha2": "MX",
+      "iso_alpha3": "MEX",
+      "region": "latin_america",
+      "weight_percent": 3.0,
+      "confidence": "medium",
+      "derivation": {
+        "paid_subscription_rate_pct": 53,
+        "vix_presence": true
+      },
+      "notes": "Second largest LATAM market. Growing rapidly."
+    },
+    "au": {
+      "country_name": "Australia",
+      "iso_alpha2": "AU",
+      "iso_alpha3": "AUS",
+      "region": "oceania",
+      "weight_percent": 2.5,
+      "confidence": "medium",
+      "derivation": {
+        "paid_subscription_rate_pct": 62,
+        "oceania_surge_pct": 80,
+        "stan_local_presence": true
+      },
+      "notes": "High paid rate (62%). 80% viewing surge. Strong Stan."
+    },
+    "es": {
+      "country_name": "Spain",
+      "iso_alpha2": "ES",
+      "iso_alpha3": "ESP",
+      "region": "europe",
+      "weight_percent": 2.0,
+      "confidence": "medium",
+      "derivation": {
+        "paid_subscription_rate_pct": 57
+      },
+      "notes": "Growing market with DAZN sports dominance."
+    },
+    "it": {
+      "country_name": "Italy",
+      "iso_alpha2": "IT",
+      "iso_alpha3": "ITA",
+      "region": "europe",
+      "weight_percent": 2.0,
+      "confidence": "medium",
+      "derivation": {
+        "raiplay_local_presence": true
+      },
+      "notes": "Strong RaiPlay. Growing streaming adoption."
+    },
+    "kr": {
+      "country_name": "South Korea",
+      "iso_alpha2": "KR",
+      "iso_alpha3": "KOR",
+      "region": "asia_pacific",
+      "weight_percent": 1.8,
+      "confidence": "medium",
+      "derivation": {
+        "coupang_play_dominance": true,
+        "netflix_k_content_hub": true
+      },
+      "notes": "K-content production hub. Coupang Play local leader."
+    },
+    "nl": {
+      "country_name": "Netherlands",
+      "iso_alpha2": "NL",
+      "iso_alpha3": "NLD",
+      "region": "europe",
+      "weight_percent": 1.0,
+      "confidence": "medium",
+      "derivation": {
+        "paid_subscription_rate_pct": 42
+      },
+      "notes": "Lower paid rate but high internet penetration."
+    },
+    "se": {
+      "country_name": "Sweden",
+      "iso_alpha2": "SE",
+      "iso_alpha3": "SWE",
+      "region": "europe",
+      "weight_percent": 0.7,
+      "confidence": "high",
+      "derivation": {
+        "paid_subscription_rate_pct": 68,
+        "highest_global_paid_rate": true
+      },
+      "notes": "Highest paid subscription rate globally (68%)."
+    },
+    "sg": {
+      "country_name": "Singapore",
+      "iso_alpha2": "SG",
+      "iso_alpha3": "SGP",
+      "region": "asia_pacific",
+      "weight_percent": 0.5,
+      "confidence": "medium",
+      "derivation": {
+        "paid_subscription_rate_pct": 43,
+        "sea_regional_hub": true
+      },
+      "notes": "High-value market. SEA content hub."
+    },
+    "hk": {
+      "country_name": "Hong Kong",
+      "iso_alpha2": "HK",
+      "iso_alpha3": "HKG",
+      "region": "asia_pacific",
+      "weight_percent": 0.4,
+      "confidence": "medium",
+      "notes": "High-value market. Netflix leads iOS. Added SCHEMA_V23.20."
+    },
+    "ie": {
+      "country_name": "Ireland",
+      "iso_alpha2": "IE",
+      "iso_alpha3": "IRL",
+      "region": "europe",
+      "weight_percent": 0.6,
+      "confidence": "medium",
+      "notes": "Amazon Prime leads. High English content affinity. Added SCHEMA_V23.20."
+    },
+    "ru": {
+      "country_name": "Russia",
+      "iso_alpha2": "RU",
+      "iso_alpha3": "RUS",
+      "region": "europe",
+      "weight_percent": 1.5,
+      "confidence": "low",
+      "platform_availability": {
+        "Netflix": false,
+        "Disney": false,
+        "Max": false,
+        "local_dominant": ["KinoPoisk", "Okko", "ivi"]
+      },
+      "notes": "KinoPoisk dominates. Western platforms unavailable (sanctions). Added SCHEMA_V23.20."
+    },
+    "tr": {
+      "country_name": "Turkey",
+      "iso_alpha2": "TR",
+      "iso_alpha3": "TUR",
+      "region": "europe",
+      "weight_percent": 1.2,
+      "confidence": "medium",
+      "notes": "Growing market. Amazon Prime leads. Added SCHEMA_V23.20."
+    },
+    "row": {
+      "country_name": "Rest of World",
+      "iso_alpha2": "ROW",
+      "iso_alpha3": "ROW",
+      "region": "mixed",
+      "weight_percent": 0.5,
+      "confidence": "low",
+      "includes": ["Africa (273% surge)", "Middle East", "SEA remainder", "Eastern Europe", "LATAM remainder"],
+      "notes": "High growth in Africa (273% surge). Middle East emerging."
+    }
+  },
+
+  "regional_aggregates": {
+    "north_america": {
+      "weight_percent": 39.3,
+      "countries": ["us", "ca"],
+      "netflix_Q4_2025": {
+        "region_name": "US_Canada",
+        "revenue_B": 5.34,
+        "yoy_growth_pct": 18,
+        "share_of_total_pct": 44.3
+      }
+    },
+    "europe": {
+      "weight_percent": 21.5,
+      "countries": ["gb", "de", "fr", "es", "it", "nl", "se", "ie", "ru", "tr"],
+      "netflix_Q4_2025": {
+        "region_name": "EMEA",
+        "revenue_B": 3.87,
+        "yoy_growth_pct": 18,
+        "share_of_total_pct": 32.1
+      }
+    },
+    "asia_pacific": {
+      "weight_percent": 26.7,
+      "countries": ["cn", "in", "jp", "kr", "sg", "hk"],
+      "netflix_Q4_2025": {
+        "region_name": "APAC",
+        "revenue_B": 1.42,
+        "yoy_growth_pct": 17,
+        "share_of_total_pct": 11.8
+      }
+    },
+    "latin_america": {
+      "weight_percent": 8.0,
+      "countries": ["br", "mx"],
+      "netflix_Q4_2025": {
+        "region_name": "LATAM",
+        "revenue_B": 1.41,
+        "yoy_growth_pct": 15,
+        "share_of_total_pct": 11.7
+      }
+    },
+    "oceania": {
+      "weight_percent": 2.5,
+      "countries": ["au"],
+      "notes": "80% viewing surge reported 2025"
+    },
+    "rest_of_world": {
+      "weight_percent": 0.5,
+      "countries": ["row"]
+    }
+  },
+
+  "platform_multipliers": {
+    "_description": "Apply when distributing platform-specific views. Multiplier adjusts base country weight.",
+    "Netflix": {
+      "us": 1.05,
+      "ca": 1.05,
+      "gb": 1.10,
+      "in": 0.85,
+      "cn": 0.0,
+      "ru": 0.0,
+      "jp": 0.90,
+      "kr": 1.15,
+      "br": 1.10,
+      "mx": 1.05,
+      "default": 1.0
+    },
+    "Amazon_Prime_Video": {
+      "us": 0.95,
+      "in": 1.40,
+      "de": 1.20,
+      "gb": 1.10,
+      "jp": 1.10,
+      "cn": 0.0,
+      "default": 1.0
+    },
+    "Disney_Plus": {
+      "us": 1.15,
+      "in": 1.50,
+      "br": 1.10,
+      "cn": 0.0,
+      "default": 1.0
+    },
+    "Max_HBO": {
+      "us": 1.40,
+      "br": 1.10,
+      "mx": 1.05,
+      "default": 0.60
+    },
+    "Paramount_Plus": {
+      "us": 1.30,
+      "au": 1.15,
+      "br": 1.05,
+      "default": 0.70
+    },
+    "Apple_TV_Plus": {
+      "us": 1.20,
+      "gb": 1.10,
+      "ca": 1.10,
+      "default": 0.80
+    },
+    "Hulu": {
+      "us": 5.0,
+      "jp": 1.0,
+      "default": 0.0
+    },
+    "Peacock": {
+      "us": 4.0,
+      "default": 0.1
+    },
+    "Tencent_Video": {
+      "cn": 10.0,
+      "default": 0.0
+    },
+    "iQIYI": {
+      "cn": 10.0,
+      "default": 0.0
+    },
+    "KinoPoisk": {
+      "ru": 10.0,
+      "default": 0.0
+    }
+  },
+
+  "quarterly_modifiers": {
+    "_description": "Seasonal adjustments. Apply as multiplier to quarterly allocations.",
+    "Q1": {"modifier": 1.04, "rationale": "Post-holiday engagement peak"},
+    "Q2": {"modifier": 0.94, "rationale": "Lowest engagement period"},
+    "Q3": {"modifier": 0.98, "rationale": "Summer recovery"},
+    "Q4": {"modifier": 1.04, "rationale": "Holiday peak (+19% Christmas week)"}
+  },
+
+  "half_yearly_modifiers": {
+    "_description": "For H1/H2 data like Netflix What We Watched reports.",
+    "H1": {"modifier": 0.99, "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"]},
+    "H2": {"modifier": 1.01, "months": ["Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]}
+  },
+
+  "content_origin_adjustments": {
+    "_description": "Boost weights for content origin country.",
+    "k_drama": {"kr": 2.5, "jp": 1.3, "us": 1.2, "default": 1.0},
+    "anime": {"jp": 3.0, "us": 1.5, "br": 1.3, "mx": 1.2, "default": 1.0},
+    "bollywood": {"in": 4.0, "gb": 1.5, "default": 0.8},
+    "telenovela": {"mx": 3.0, "br": 2.5, "es": 1.8, "us": 1.3, "default": 0.9},
+    "british_drama": {"gb": 2.5, "au": 1.5, "us": 1.3, "ca": 1.2, "default": 1.0}
+  },
+
+  "platform_quarterly_financials_Q4_2025": {
+    "_description": "Latest quarterly financial data by platform (as of Jan 2026)",
+    "_sources": {
+      "Netflix": "https://www.cnbc.com/2026/01/20/netflix-nflx-earnings-q4-2025.html",
+      "Disney": "https://thewaltdisneycompany.com/the-walt-disney-company-reports-fourth-quarter-and-full-year-earnings-for-fiscal-2025/",
+      "Max_HBO": "https://www.cnbc.com/2025/02/27/warner-bros-discovery-wbd-q4-2024-earnings.html",
+      "Paramount": "https://variety.com/2025/tv/news/paramount-5-6-million-subcribers-q4-loss-operating-costs-1236321554/",
+      "AppleTV": "https://www.apple.com/newsroom/2026/01/2025-marked-a-record-breaking-year-for-apple-services/",
+      "Peacock": "https://www.hollywoodreporter.com/business/business-news/comcast-first-quarter-earnings-1236199684/"
+    },
+    "Netflix": {
+      "report_period": "Q4 2025",
+      "reported_date": "2026-01-20",
+      "total_subscribers_M": 325,
+      "revenue_B": 12.05,
+      "yoy_revenue_growth_pct": 18,
+      "net_income_B": 2.42,
+      "eps_usd": 0.56,
+      "full_year_2025": {
+        "revenue_B": 45.2,
+        "yoy_growth_pct": 16,
+        "operating_margin_pct": 29.5
+      },
+      "regional_revenue_Q4": {
+        "US_Canada": {"revenue_B": 5.34, "yoy_growth_pct": 18},
+        "EMEA": {"revenue_B": 3.87, "yoy_growth_pct": 18},
+        "LATAM": {"revenue_B": 1.41, "yoy_growth_pct": 15},
+        "APAC": {"revenue_B": 1.42, "yoy_growth_pct": 17}
+      },
+      "ad_tier": {
+        "full_year_ad_revenue_B": 1.5,
+        "yoy_growth_multiple": 2.5
+      },
+      "2026_guidance": {
+        "revenue_range_B": {"low": 50.7, "high": 51.7},
+        "ad_revenue_growth": "rough doubling"
+      },
+      "major_news": "Pending $72-83B acquisition of Warner Bros. Discovery"
+    },
+    "Disney_DTC": {
+      "report_period": "Q4 FY25",
+      "reported_date": "2025-11-13",
+      "disney_plus_subs_M": 124.6,
+      "hulu_subs_M": 52,
+      "combined_dtc_subs_M": 196,
+      "dtc_revenue_B": 6.2,
+      "arpu": {
+        "disney_plus_us_canada_usd": 7.99,
+        "disney_plus_international_usd": 7.19
+      },
+      "dtc_operating_margin_pct": 5.3,
+      "fy26_guidance": {
+        "dtc_operating_margin_target_pct": 10,
+        "content_spend_B": 24
+      },
+      "notes": "No longer reporting quarterly sub numbers after Q3 FY25. JioHotstar merger in India."
+    },
+    "Max_HBO": {
+      "report_period": "Q3 2025",
+      "reported_date": "2025-11",
+      "total_subscribers_M": 128,
+      "streaming_revenue_B": 2.6,
+      "streaming_ebitda_M": 345,
+      "arpu_global_usd": 6.64,
+      "arpu_domestic_usd": 10.40,
+      "2026_target_subs_M": 150,
+      "notes": "Netflix acquisition pending ($72B). Expanding lower-ARPU international markets."
+    },
+    "Paramount_Plus": {
+      "report_period": "Q4 2024",
+      "reported_date": "2025-02",
+      "total_subscribers_M": 77.5,
+      "q4_net_adds_M": 5.6,
+      "q4_revenue_B": 1.56,
+      "yoy_revenue_growth_pct": 16,
+      "full_year_2024_revenue_B": 5.9,
+      "ad_tier_pct": 60,
+      "churn_improvement_bps": 100,
+      "watch_time_growth_pct": 20,
+      "notes": "Strongest sub growth quarter in 2 years. On track for domestic profitability 2025. Skydance merger pending."
+    },
+    "Apple_TV_Plus": {
+      "report_period": "FY Q4 2025",
+      "estimated_subscribers_M": 50,
+      "official_statement": "Significantly more than 45 million",
+      "december_2025": {
+        "engagement_growth_yoy_pct": 36,
+        "record_monthly_engagement": true
+      },
+      "services_segment": {
+        "yoy_growth_pct": 15,
+        "gross_margin_pct": 75
+      },
+      "growth_drivers": ["F1 exclusive rights (2026)", "MLS all matches", "Apple TV + Peacock bundle"],
+      "notes": "Apple does not disclose Apple TV+ specific revenue."
+    },
+    "Peacock": {
+      "report_period": "Q3 2025",
+      "reported_date": "2025-10",
+      "total_subscribers_M": 41,
+      "sub_growth_status": "Plateaued at 41M for 3 quarters",
+      "quarterly_loss_M": 217,
+      "q1_2025_revenue_B": 1.2,
+      "full_year_2024_revenue_B": 4.9,
+      "path_to_profitability": "Expected 2026 (Olympics, NBA)",
+      "growth_drivers": ["2026 Milan Olympics", "NBA 11-year deal ($2.45B/year)", "Amazon Channels", "Walmart+ bundle"],
+      "notes": "Stuck at 41M subs. NBA and Olympics expected to drive 2026 growth."
+    }
+  },
+
+  "global_streaming_market_2025": {
+    "total_market_value_B": 156.86,
+    "us_market_B": 47.89,
+    "us_share_pct": 30.5,
+    "growth_2030_projection_B": 416.8,
+    "cagr_to_2030_pct": 21.5,
+    "regional_trends": {
+      "africa_surge_pct": 273,
+      "oceania_surge_pct": 80,
+      "asia_pacific_cagr_pct": 14.7
+    }
+  },
+
+  "validation_rules": {
+    "sum_of_weights_must_equal": 100.0,
+    "country_codes_must_match_schema_v25": true,
+    "countries_count": 22
+  },
+
+  "usage_examples": {
+    "basic_allocation": {
+      "scenario": "Distribute 10,000,000 H1 2025 global views",
+      "formula": "country_views = total * (weight/100) * h1_modifier",
+      "us_example": "10000000 * 0.36 * 0.99 = 3,564,000"
+    },
+    "netflix_platform_adjusted": {
+      "scenario": "Distribute Netflix-specific views (exclude blocked countries)",
+      "china_views": "Multiply by 0.0 (Netflix blocked)",
+      "russia_views": "Multiply by 0.0 (Netflix blocked)",
+      "korea_views": "Multiply by 1.15 (K-content boost)"
+    }
+  }
+}

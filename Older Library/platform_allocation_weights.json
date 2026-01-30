@@ -1,0 +1,1188 @@
+{
+  "_metadata": {
+    "name": "FC_PLATFORM_ALLOCATION_WEIGHTS",
+    "version": "1.1.0",
+    "created": "2026-01-11",
+    "updated": "2026-01-12",
+    "purpose": "Platform market share per country + genre-platform affinity matrix for ALGO 80 Step 3",
+    "algorithm_phase": "Phase 6.5: Platform Allocation",
+    "formula": "V_platform = V_country x platform_market_share x genre_affinity",
+    "sources": [
+      "streaming_lookup_*.json (title counts per platform per country)",
+      "RapidAPI Streaming Availability API (API-verified)",
+      "Industry knowledge for genre affinity defaults"
+    ],
+    "canonical_mapping_added": true,
+    "exclusivity_file": "platform_exclusivity_patterns.json",
+    "formula_with_exclusivity": "V_platform = V_country x (exclusivity_override OR platform_market_share x genre_affinity)",
+    "api_source": "https://streaming-availability.p.rapidapi.com",
+    "api_verified_date": "2026-01-12",
+    "verification_status": "API_VERIFIED",
+    "platforms_verified": [
+      "netflix",
+      "prime",
+      "disney",
+      "apple",
+      "mubi",
+      "zee5",
+      "curiosity",
+      "hbo",
+      "paramount",
+      "plutotv",
+      "discovery",
+      "tubi",
+      "hotstar",
+      "britbox",
+      "now",
+      "all4",
+      "iplayer",
+      "itvx",
+      "crave",
+      "stan",
+      "wow",
+      "hulu",
+      "peacock",
+      "starz",
+      "sonyliv"
+    ]
+  },
+  "_api_verified_platform_data": {
+    "_description": "API-verified platform data updated 2026-01-12 from RapidAPI",
+    "_new_file_created": "streaming_api_platform_availability.json",
+    "country_platform_counts": {
+      "US": {"platforms": 15, "key_regionals": ["Hulu", "Peacock", "Starz (US-only)"]},
+      "GB": {"platforms": 13, "key_regionals": ["iPlayer", "ITVX", "All4 (UK-only)"]},
+      "CA": {"platforms": 12, "key_regionals": ["Crave (CA-only)", "BritBox"]},
+      "AU": {"platforms": 12, "key_regionals": ["Stan (AU-only)", "BritBox"]},
+      "DE": {"platforms": 11, "key_regionals": ["Wow (DE-only)"]},
+      "IN": {"platforms": 8, "key_regionals": ["Hotstar", "SonyLiv", "Zee5"]}
+    },
+    "global_platform_availability": {
+      "netflix": {"countries": 59, "availability": "Global"},
+      "zee5": {"countries": 56, "availability": "Global (strong in India)"},
+      "prime": {"countries": 53, "availability": "Global"},
+      "mubi": {"countries": 50, "availability": "Global"},
+      "apple": {"countries": 48, "availability": "Global"},
+      "disney": {"countries": 46, "availability": "Global"},
+      "hbo": {"countries": 36, "availability": "US, LATAM, EU"},
+      "paramount": {"countries": 18, "availability": "US, CA, UK, AU, DE, etc."},
+      "britbox": {"countries": 4, "availability": "US, CA, AU, ZA only"},
+      "iplayer": {"countries": 1, "availability": "UK only"},
+      "itvx": {"countries": 1, "availability": "UK only"},
+      "hulu": {"countries": 1, "availability": "US only"},
+      "peacock": {"countries": 1, "availability": "US only"}
+    },
+    "britbox_exclusivity_confirmed": {
+      "available_in": ["US", "CA", "AU", "ZA"],
+      "country_count": 4,
+      "note": "Validates exclusivity pattern for UK dramas (BBC/ITV) in these markets",
+      "uk_note": "In UK itself, BritBox content merged into ITVX Premium"
+    }
+  },
+  "platform_market_share_by_country": {
+    "_description": "Platform share percentages derived from title counts in streaming_lookup files. Must sum to 100% per country.",
+    "US": {
+      "total_titles": 985,
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 23.0,
+          "verified_api": true
+        },
+        "prime": {
+          "normalized_percent": 22.0,
+          "verified_api": true
+        },
+        "hulu": {
+          "normalized_percent": 10.0,
+          "verified_api": true
+        },
+        "disney": {
+          "normalized_percent": 9.0,
+          "verified_api": true
+        },
+        "hbo": {
+          "normalized_percent": 8.0,
+          "verified_api": true
+        },
+        "peacock": {
+          "normalized_percent": 6.0,
+          "verified_api": true
+        },
+        "apple": {
+          "normalized_percent": 5.0,
+          "verified_api": true
+        },
+        "paramount": {
+          "normalized_percent": 5.0,
+          "verified_api": true
+        },
+        "starz": {
+          "normalized_percent": 3.0,
+          "verified_api": true
+        },
+        "discovery": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "tubi": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "plutotv": {
+          "normalized_percent": 1.5,
+          "verified_api": true
+        },
+        "britbox": {
+          "normalized_percent": 1.5,
+          "verified_api": true
+        },
+        "mubi": {
+          "normalized_percent": 1.0,
+          "verified_api": true
+        },
+        "curiosity": {
+          "normalized_percent": 1.0,
+          "verified_api": true
+        }
+      },
+      "validation_sum": 100.0,
+      "api_verified": true
+    },
+    "GB": {
+      "total_titles": 852,
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 25.0,
+          "verified_api": true
+        },
+        "prime": {
+          "normalized_percent": 22.0,
+          "verified_api": true
+        },
+        "disney": {
+          "normalized_percent": 12.0,
+          "verified_api": true
+        },
+        "apple": {
+          "normalized_percent": 8.0,
+          "verified_api": true
+        },
+        "iplayer": {
+          "normalized_percent": 8.0,
+          "verified_api": true
+        },
+        "itvx": {
+          "normalized_percent": 6.0,
+          "verified_api": true
+        },
+        "all4": {
+          "normalized_percent": 4.0,
+          "verified_api": true
+        },
+        "paramount": {
+          "normalized_percent": 4.0,
+          "verified_api": true
+        },
+        "now": {
+          "normalized_percent": 4.0,
+          "verified_api": true
+        },
+        "mubi": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "discovery": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "britbox": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "curiosity": {
+          "normalized_percent": 1.0,
+          "verified_api": true
+        }
+      },
+      "validation_sum": 100.0,
+      "api_verified": true
+    },
+    "DE": {
+      "_note": "Germany - placeholder, derive from streaming_lookup_de.json",
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 28.0,
+          "verified_api": true
+        },
+        "prime": {
+          "normalized_percent": 26.0,
+          "verified_api": true
+        },
+        "disney": {
+          "normalized_percent": 14.0,
+          "verified_api": true
+        },
+        "wow": {
+          "normalized_percent": 10.0,
+          "verified_api": true
+        },
+        "apple": {
+          "normalized_percent": 6.0,
+          "verified_api": true
+        },
+        "paramount": {
+          "normalized_percent": 5.0,
+          "verified_api": true
+        },
+        "discovery": {
+          "normalized_percent": 3.0,
+          "verified_api": true
+        },
+        "mubi": {
+          "normalized_percent": 3.0,
+          "verified_api": true
+        },
+        "plutotv": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "curiosity": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "zee5": {
+          "normalized_percent": 1.0,
+          "verified_api": true
+        }
+      },
+      "validation_sum": 100.0,
+      "api_verified": true
+    },
+    "FR": {
+      "_note": "France - placeholder",
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 28.0
+        },
+        "prime": {
+          "normalized_percent": 25.0
+        },
+        "disney": {
+          "normalized_percent": 15.0
+        },
+        "canal": {
+          "normalized_percent": 12.0
+        },
+        "apple": {
+          "normalized_percent": 10.0
+        },
+        "other": {
+          "normalized_percent": 10.0
+        }
+      },
+      "validation_sum": 100.0
+    },
+    "CA": {
+      "_note": "Canada - similar to US",
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 26.0,
+          "verified_api": true
+        },
+        "prime": {
+          "normalized_percent": 24.0,
+          "verified_api": true
+        },
+        "disney": {
+          "normalized_percent": 12.0,
+          "verified_api": true
+        },
+        "crave": {
+          "normalized_percent": 10.0,
+          "verified_api": true
+        },
+        "apple": {
+          "normalized_percent": 8.0,
+          "verified_api": true
+        },
+        "paramount": {
+          "normalized_percent": 5.0,
+          "verified_api": true
+        },
+        "britbox": {
+          "normalized_percent": 4.0,
+          "verified_api": true
+        },
+        "discovery": {
+          "normalized_percent": 3.0,
+          "verified_api": true
+        },
+        "mubi": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "hotstar": {
+          "normalized_percent": 3.0,
+          "verified_api": true
+        },
+        "tubi": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "curiosity": {
+          "normalized_percent": 1.0,
+          "verified_api": true
+        }
+      },
+      "validation_sum": 100.0,
+      "api_verified": true
+    },
+    "AU": {
+      "_note": "Australia",
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 26.0,
+          "verified_api": true
+        },
+        "prime": {
+          "normalized_percent": 20.0,
+          "verified_api": true
+        },
+        "stan": {
+          "normalized_percent": 14.0,
+          "verified_api": true
+        },
+        "disney": {
+          "normalized_percent": 12.0,
+          "verified_api": true
+        },
+        "hbo": {
+          "normalized_percent": 6.0,
+          "verified_api": true
+        },
+        "apple": {
+          "normalized_percent": 6.0,
+          "verified_api": true
+        },
+        "paramount": {
+          "normalized_percent": 5.0,
+          "verified_api": true
+        },
+        "britbox": {
+          "normalized_percent": 4.0,
+          "verified_api": true
+        },
+        "mubi": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "tubi": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "curiosity": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "plutotv": {
+          "normalized_percent": 1.0,
+          "verified_api": true
+        }
+      },
+      "validation_sum": 100.0,
+      "api_verified": true
+    },
+    "JP": {
+      "_note": "Japan",
+      "platforms": {
+        "prime": {
+          "normalized_percent": 30.0
+        },
+        "netflix": {
+          "normalized_percent": 22.0
+        },
+        "disney": {
+          "normalized_percent": 12.0
+        },
+        "u_next": {
+          "normalized_percent": 10.0
+        },
+        "abema": {
+          "normalized_percent": 8.0
+        },
+        "apple": {
+          "normalized_percent": 8.0
+        },
+        "tver": {
+          "normalized_percent": 5.0
+        },
+        "other": {
+          "normalized_percent": 5.0
+        }
+      },
+      "validation_sum": 100.0
+    },
+    "IN": {
+      "_note": "India",
+      "platforms": {
+        "hotstar": {
+          "normalized_percent": 28.0,
+          "verified_api": true
+        },
+        "prime": {
+          "normalized_percent": 22.0,
+          "verified_api": true
+        },
+        "netflix": {
+          "normalized_percent": 18.0,
+          "verified_api": true
+        },
+        "zee5": {
+          "normalized_percent": 12.0,
+          "verified_api": true
+        },
+        "sonyliv": {
+          "normalized_percent": 10.0,
+          "verified_api": true
+        },
+        "apple": {
+          "normalized_percent": 5.0,
+          "verified_api": true
+        },
+        "mubi": {
+          "normalized_percent": 2.0,
+          "verified_api": true
+        },
+        "curiosity": {
+          "normalized_percent": 3.0,
+          "verified_api": true
+        }
+      },
+      "validation_sum": 100.0,
+      "api_verified": true
+    },
+    "BR": {
+      "_note": "Brazil",
+      "platforms": {
+        "prime": {
+          "normalized_percent": 28.0
+        },
+        "netflix": {
+          "normalized_percent": 30.0
+        },
+        "disney": {
+          "normalized_percent": 15.0
+        },
+        "hbo": {
+          "normalized_percent": 10.0
+        },
+        "globoplay": {
+          "normalized_percent": 10.0
+        },
+        "apple": {
+          "normalized_percent": 5.0
+        },
+        "other": {
+          "normalized_percent": 2.0
+        }
+      },
+      "validation_sum": 100.0
+    },
+    "MX": {
+      "_note": "Mexico",
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 32.0
+        },
+        "prime": {
+          "normalized_percent": 25.0
+        },
+        "disney": {
+          "normalized_percent": 18.0
+        },
+        "hbo": {
+          "normalized_percent": 10.0
+        },
+        "vix": {
+          "normalized_percent": 8.0
+        },
+        "apple": {
+          "normalized_percent": 5.0
+        },
+        "other": {
+          "normalized_percent": 2.0
+        }
+      },
+      "validation_sum": 100.0
+    },
+    "CN": {
+      "_note": "China - local platforms dominate",
+      "platforms": {
+        "tencent": {
+          "normalized_percent": 35.0
+        },
+        "iqiyi": {
+          "normalized_percent": 30.0
+        },
+        "youku": {
+          "normalized_percent": 20.0
+        },
+        "mango": {
+          "normalized_percent": 8.0
+        },
+        "bilibili": {
+          "normalized_percent": 5.0
+        },
+        "other": {
+          "normalized_percent": 2.0
+        }
+      },
+      "validation_sum": 100.0,
+      "notes": "Netflix, Prime, Disney+ not available in China"
+    },
+    "KR": {
+      "_note": "South Korea",
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 30.0
+        },
+        "tving": {
+          "normalized_percent": 20.0
+        },
+        "coupang": {
+          "normalized_percent": 18.0
+        },
+        "wavve": {
+          "normalized_percent": 15.0
+        },
+        "watcha": {
+          "normalized_percent": 8.0
+        },
+        "disney": {
+          "normalized_percent": 5.0
+        },
+        "other": {
+          "normalized_percent": 4.0
+        }
+      },
+      "validation_sum": 100.0
+    },
+    "ES": {
+      "_note": "Spain",
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 30.0
+        },
+        "prime": {
+          "normalized_percent": 25.0
+        },
+        "disney": {
+          "normalized_percent": 15.0
+        },
+        "hbo": {
+          "normalized_percent": 12.0
+        },
+        "movistar": {
+          "normalized_percent": 10.0
+        },
+        "apple": {
+          "normalized_percent": 5.0
+        },
+        "other": {
+          "normalized_percent": 3.0
+        }
+      },
+      "validation_sum": 100.0
+    },
+    "IT": {
+      "_note": "Italy",
+      "platforms": {
+        "prime": {
+          "normalized_percent": 28.0
+        },
+        "netflix": {
+          "normalized_percent": 28.0
+        },
+        "disney": {
+          "normalized_percent": 15.0
+        },
+        "sky": {
+          "normalized_percent": 12.0
+        },
+        "apple": {
+          "normalized_percent": 8.0
+        },
+        "timvision": {
+          "normalized_percent": 5.0
+        },
+        "other": {
+          "normalized_percent": 4.0
+        }
+      },
+      "validation_sum": 100.0
+    },
+    "NL": {
+      "_note": "Netherlands",
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 30.0
+        },
+        "prime": {
+          "normalized_percent": 25.0
+        },
+        "disney": {
+          "normalized_percent": 15.0
+        },
+        "videoland": {
+          "normalized_percent": 12.0
+        },
+        "apple": {
+          "normalized_percent": 8.0
+        },
+        "hbo": {
+          "normalized_percent": 5.0
+        },
+        "other": {
+          "normalized_percent": 5.0
+        }
+      },
+      "validation_sum": 100.0
+    },
+    "SE": {
+      "_note": "Sweden",
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 32.0
+        },
+        "prime": {
+          "normalized_percent": 22.0
+        },
+        "disney": {
+          "normalized_percent": 18.0
+        },
+        "hbo": {
+          "normalized_percent": 12.0
+        },
+        "apple": {
+          "normalized_percent": 8.0
+        },
+        "viaplay": {
+          "normalized_percent": 5.0
+        },
+        "other": {
+          "normalized_percent": 3.0
+        }
+      },
+      "validation_sum": 100.0
+    },
+    "SG": {
+      "_note": "Singapore",
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 30.0
+        },
+        "prime": {
+          "normalized_percent": 25.0
+        },
+        "disney": {
+          "normalized_percent": 18.0
+        },
+        "apple": {
+          "normalized_percent": 10.0
+        },
+        "hbo": {
+          "normalized_percent": 8.0
+        },
+        "viu": {
+          "normalized_percent": 5.0
+        },
+        "other": {
+          "normalized_percent": 4.0
+        }
+      },
+      "validation_sum": 100.0
+    },
+    "ROW": {
+      "_note": "Rest of World - global average",
+      "platforms": {
+        "netflix": {
+          "normalized_percent": 30.0
+        },
+        "prime": {
+          "normalized_percent": 25.0
+        },
+        "disney": {
+          "normalized_percent": 15.0
+        },
+        "apple": {
+          "normalized_percent": 10.0
+        },
+        "hbo": {
+          "normalized_percent": 8.0
+        },
+        "local": {
+          "normalized_percent": 7.0
+        },
+        "other": {
+          "normalized_percent": 5.0
+        }
+      },
+      "validation_sum": 100.0
+    }
+  },
+  "genre_platform_affinity": {
+    "_description": "Genre-platform affinity multipliers. 1.0 = neutral, >1.0 = genre skews toward platform, <1.0 = genre skews away.",
+    "_methodology": "Based on platform content strategies, catalog composition, and viewing patterns.",
+    "_usage": "final_share = base_share * genre_affinity[genre][platform]",
+    "_normalization": "After applying affinity, re-normalize to 100% per country",
+    "drama_serial": {
+      "netflix": 1.2,
+      "hbo": 1.35,
+      "prime": 1.05,
+      "apple": 1.25,
+      "disney": 0.8,
+      "hulu": 1.1,
+      "peacock": 0.9,
+      "paramount": 1.0,
+      "_default": 1.0,
+      "_notes": "Premium drama skews to Netflix, HBO, Apple TV+"
+    },
+    "comedy": {
+      "netflix": 1.15,
+      "hulu": 1.2,
+      "prime": 1.05,
+      "apple": 1.1,
+      "disney": 0.9,
+      "hbo": 1.0,
+      "peacock": 1.1,
+      "_default": 1.0,
+      "_notes": "Sitcoms spread across platforms, Netflix/Hulu stronger"
+    },
+    "horror": {
+      "netflix": 1.3,
+      "prime": 1.1,
+      "hulu": 1.15,
+      "shudder": 2.5,
+      "peacock": 1.05,
+      "disney": 0.4,
+      "apple": 0.8,
+      "_default": 1.0,
+      "_notes": "Horror concentrated on Netflix, Shudder, Prime",
+      "amc_plus": 1.3
+    },
+    "thriller": {
+      "netflix": 1.25,
+      "prime": 1.15,
+      "apple": 1.2,
+      "hbo": 1.1,
+      "hulu": 1.05,
+      "disney": 0.7,
+      "_default": 1.0,
+      "_notes": "Thrillers popular on Netflix, Prime, Apple"
+    },
+    "action": {
+      "prime": 1.25,
+      "netflix": 1.15,
+      "disney": 1.1,
+      "apple": 1.15,
+      "hbo": 1.0,
+      "hulu": 0.95,
+      "_default": 1.0,
+      "_notes": "Action strong on Prime (Reacher, Jack Ryan), Disney (Marvel)"
+    },
+    "sci_fi": {
+      "apple": 1.4,
+      "prime": 1.2,
+      "netflix": 1.15,
+      "disney": 1.0,
+      "hbo": 1.1,
+      "paramount": 1.15,
+      "_default": 1.0,
+      "_notes": "Sci-fi skews Apple (Foundation, Silo), Prime (Expanse)"
+    },
+    "fantasy": {
+      "prime": 1.3,
+      "hbo": 1.35,
+      "netflix": 1.1,
+      "disney": 1.15,
+      "apple": 1.0,
+      "_default": 1.0,
+      "_notes": "Fantasy concentrated on Prime (Rings of Power), HBO (Game of Thrones)"
+    },
+    "kids_animation": {
+      "disney": 1.8,
+      "netflix": 1.2,
+      "prime": 0.9,
+      "apple": 0.7,
+      "hulu": 0.8,
+      "peacock": 1.1,
+      "_default": 1.0,
+      "_notes": "Kids content heavily skews Disney+"
+    },
+    "family": {
+      "disney": 1.6,
+      "netflix": 1.1,
+      "prime": 1.0,
+      "apple": 0.85,
+      "peacock": 1.0,
+      "_default": 1.0,
+      "_notes": "Family content skews Disney"
+    },
+    "documentary": {
+      "netflix": 1.3,
+      "prime": 1.1,
+      "hbo": 1.2,
+      "apple": 1.15,
+      "disney": 0.8,
+      "discovery": 1.5,
+      "_default": 1.0,
+      "_notes": "Documentaries strong on Netflix, HBO, Discovery+"
+    },
+    "reality_tv": {
+      "netflix": 1.25,
+      "prime": 1.0,
+      "hulu": 1.2,
+      "peacock": 1.3,
+      "discovery": 1.4,
+      "disney": 0.6,
+      "apple": 0.5,
+      "_default": 1.0,
+      "_notes": "Reality TV concentrated on Netflix, Peacock, Discovery"
+    },
+    "crime": {
+      "netflix": 1.25,
+      "prime": 1.1,
+      "hulu": 1.15,
+      "peacock": 1.2,
+      "hbo": 1.1,
+      "disney": 0.7,
+      "_default": 1.0,
+      "_notes": "True crime, procedurals strong on Netflix, Peacock"
+    },
+    "romance": {
+      "netflix": 1.35,
+      "prime": 1.05,
+      "hulu": 1.1,
+      "disney": 0.9,
+      "apple": 0.85,
+      "_default": 1.0,
+      "_notes": "Romance concentrated on Netflix"
+    },
+    "sports": {
+      "prime": 1.3,
+      "apple": 1.25,
+      "peacock": 1.4,
+      "netflix": 0.9,
+      "disney": 0.85,
+      "_default": 1.0,
+      "_notes": "Sports rights spread across Prime, Apple, Peacock"
+    },
+    "talk_show": {
+      "netflix": 1.2,
+      "hulu": 1.15,
+      "peacock": 1.3,
+      "apple": 0.8,
+      "disney": 0.6,
+      "_default": 1.0,
+      "_notes": "Talk shows on Netflix, Peacock"
+    },
+    "anime": {
+      "netflix": 1.3,
+      "crunchyroll": 3.0,
+      "prime": 0.9,
+      "hulu": 1.1,
+      "disney": 0.4,
+      "apple": 0.6,
+      "_default": 1.0,
+      "_notes": "Anime concentrated on Crunchyroll, Netflix",
+      "_exclusivity_note": "Crunchyroll has most simulcast exclusives"
+    },
+    "news": {
+      "peacock": 1.5,
+      "paramount": 1.3,
+      "prime": 0.8,
+      "netflix": 0.5,
+      "disney": 0.4,
+      "apple": 0.6,
+      "_default": 1.0,
+      "_notes": "News content on Peacock (NBC), Paramount (CBS)"
+    },
+    "international": {
+      "netflix": 1.4,
+      "prime": 1.1,
+      "disney": 0.9,
+      "apple": 0.85,
+      "_default": 1.0,
+      "_notes": "Non-English content skews Netflix"
+    },
+    "british_drama": {
+      "_description": "British drama (BBC, ITV productions) - BritBox exclusive in US/CA/AU",
+      "britbox": 3.0,
+      "acorn": 2.0,
+      "iplayer": 1.8,
+      "itvx": 1.6,
+      "all4": 1.2,
+      "netflix": 0.8,
+      "prime": 0.7,
+      "disney": 0.3,
+      "_default": 0.5,
+      "_exclusivity_note": "Check platform_exclusivity_patterns.json for studio-based overrides"
+    },
+    "period_drama": {
+      "_description": "Period/costume drama - strong BritBox, PBS affinity",
+      "britbox": 2.5,
+      "acorn": 2.0,
+      "pbs": 1.8,
+      "netflix": 1.2,
+      "prime": 1.1,
+      "apple": 1.0,
+      "_default": 0.8
+    },
+    "mystery_crime_uk": {
+      "_description": "British mystery/crime (Agatha Christie, etc.)",
+      "britbox": 3.0,
+      "acorn": 2.5,
+      "iplayer": 1.5,
+      "itvx": 1.5,
+      "netflix": 0.9,
+      "prime": 0.8,
+      "_default": 0.6,
+      "_examples": [
+        "Poirot",
+        "Marple",
+        "Vera",
+        "Midsomer Murders",
+        "Inspector Lewis"
+      ]
+    }
+  },
+  "implementation": {
+    "step_1_formula": "For each country: V_country (from Phase 6)",
+    "step_2_base_share": "platform_base_share = platform_market_share_by_country[country][platform].normalized_percent",
+    "step_3_genre_affinity": "genre_mult = genre_platform_affinity[genre][platform] or genre_platform_affinity[genre]._default or 1.0",
+    "step_4_adjusted_share": "adjusted_share = platform_base_share * genre_mult",
+    "step_5_normalize": "final_share = adjusted_share / sum(all_adjusted_shares) * 100",
+    "step_6_allocate": "V_platform = V_country * (final_share / 100)",
+    "python_example": "def allocate_to_platforms(country_views, country, genre):\n    shares = platform_market_share_by_country[country]['platforms']\n    affinity = genre_platform_affinity.get(genre, {})\n    \n    adjusted = {}\n    for platform, data in shares.items():\n        base = data['normalized_percent']\n        mult = affinity.get(platform, affinity.get('_default', 1.0))\n        adjusted[platform] = base * mult\n    \n    total = sum(adjusted.values())\n    final = {p: (v / total) * 100 for p, v in adjusted.items()}\n    \n    return {p: int(country_views * (s / 100)) for p, s in final.items()}",
+    "exclusivity_check": {
+      "step_0": "BEFORE applying market share, check for studio-based exclusivity",
+      "step_0a": "Load platform_exclusivity_patterns.json",
+      "step_0b": "Match title.studio to exclusivity_rules[].origin_studios",
+      "step_0c": "Match title.origin_country to exclusivity_rules[].origin_countries",
+      "step_0d": "Match target_country to exclusivity_rules[].target_countries",
+      "step_0e": "If all match: use market_share_override_pct for that platform",
+      "example_britbox": {
+        "title": "Agatha Christie's Poirot",
+        "studio": "ITV Studios",
+        "origin_country": "GB",
+        "target_country": "US",
+        "result": "BritBox gets 45% market share override (not default 1.5%)"
+      }
+    }
+  },
+  "column_naming": {
+    "format": "views_{period}_{year}_{country}_{platform}",
+    "examples": [
+      "views_q1_2024_us_netflix",
+      "views_q1_2024_gb_prime",
+      "views_h1_2024_jp_tencent"
+    ],
+    "estimated_new_columns": "18 countries x 24 periods x ~10 platforms avg = ~4,320 columns"
+  },
+  "validation_rules": {
+    "rule_1": "sum(platform_shares_per_country) == 100.0",
+    "rule_2": "sum(platform_views_per_country) == country_views",
+    "rule_3": "all platform_views >= 0",
+    "rule_4": "genre_affinity values typically in range [0.4, 2.0]"
+  },
+  "_platform_canonical_mapping": {
+    "_description": "Maps short names used in this file to canonical names",
+    "netflix": "netflix",
+    "prime": "amazon_prime_video",
+    "disney": "disney_plus",
+    "hbo": "max_hbo",
+    "hulu": "hulu",
+    "peacock": "peacock",
+    "paramount": "paramount_plus",
+    "apple": "apple_tv_plus",
+    "discovery": "discovery_plus",
+    "crave": "crave",
+    "stan": "stan",
+    "now": "now_tv",
+    "iplayer": "bbc_iplayer",
+    "itvx": "itvx",
+    "all4": "channel4_all4",
+    "wow": "wow_germany",
+    "crunchyroll": "crunchyroll",
+    "shudder": "shudder",
+    "tencent": "tencent_video",
+    "iqiyi": "iqiyi",
+    "hotstar": "hotstar",
+    "jiocinema": "jiocinema",
+    "sonyliv": "sonyliv",
+    "zee5": "zee5",
+    "globoplay": "globoplay",
+    "vix": "vix",
+    "tving": "tving",
+    "coupang": "coupang_play",
+    "wavve": "wavve",
+    "watcha": "watcha",
+    "movistar": "movistar_plus",
+    "sky": "sky_go",
+    "timvision": "timvision",
+    "videoland": "videoland",
+    "viaplay": "viaplay",
+    "viu": "viu",
+    "u_next": "u_next",
+    "abema": "abema_tv",
+    "tver": "tver",
+    "canal": "canal_plus",
+    "rtl": "rtl_plus",
+    "joyn": "joyn",
+    "binge": "binge_au",
+    "crunchy": "crunchyroll",
+    "britbox": "britbox",
+    "amc": "amc_plus",
+    "amc+": "amc_plus",
+    "mubi": "mubi",
+    "starz": "starz",
+    "starzplay": "starz",
+    "mgm": "mgm_plus",
+    "mgm+": "mgm_plus",
+    "epix": "mgm_plus",
+    "acorn": "acorn_tv",
+    "sundance": "sundance_now",
+    "hallmark": "hallmark_plus",
+    "criterion": "criterion_channel"
+  },
+  "_platform_availability": {
+    "netflix": {
+      "countries": 59,
+      "regions": "GLOBAL"
+    },
+    "prime": {
+      "countries": 53,
+      "regions": "GLOBAL"
+    },
+    "disney": {
+      "countries": 46,
+      "regions": "GLOBAL"
+    },
+    "apple": {
+      "countries": 48,
+      "regions": "GLOBAL"
+    },
+    "mubi": {
+      "countries": 50,
+      "regions": "GLOBAL"
+    },
+    "zee5": {
+      "countries": 56,
+      "regions": "GLOBAL"
+    },
+    "curiosity": {
+      "countries": 53,
+      "regions": "GLOBAL"
+    },
+    "hbo": {
+      "countries": 36,
+      "regions": "US, LATAM, EU"
+    },
+    "paramount": {
+      "countries": 18,
+      "regions": "US, CA, UK, AU, DE, FR, IT, BR, MX"
+    },
+    "plutotv": {
+      "countries": 19,
+      "regions": "US, UK, DE, LATAM"
+    },
+    "discovery": {
+      "countries": 7,
+      "regions": "US, CA, UK, DE, IT"
+    },
+    "tubi": {
+      "countries": 7,
+      "regions": "US, CA, AU, NZ, MX"
+    },
+    "hotstar": {
+      "countries": 4,
+      "regions": "IN, CA, UK, SG"
+    },
+    "britbox": {
+      "countries": 4,
+      "regions": "US, CA, AU, ZA"
+    },
+    "now": {
+      "countries": 3,
+      "regions": "UK, IE, IT"
+    },
+    "all4": {
+      "countries": 2,
+      "regions": "UK, IE"
+    },
+    "iplayer": {
+      "countries": 1,
+      "regions": "UK only"
+    },
+    "itvx": {
+      "countries": 1,
+      "regions": "UK only"
+    },
+    "crave": {
+      "countries": 1,
+      "regions": "CA only"
+    },
+    "stan": {
+      "countries": 1,
+      "regions": "AU only"
+    },
+    "wow": {
+      "countries": 1,
+      "regions": "DE only"
+    },
+    "hulu": {
+      "countries": 1,
+      "regions": "US only"
+    },
+    "peacock": {
+      "countries": 1,
+      "regions": "US only"
+    },
+    "starz": {
+      "countries": 1,
+      "regions": "US only"
+    },
+    "sonyliv": {
+      "countries": 1,
+      "regions": "IN only"
+    }
+  },
+  "_regional_exclusives": {
+    "_description": "Platforms only available in specific regions",
+    "us_only": [
+      "hulu",
+      "peacock",
+      "starz"
+    ],
+    "uk_only": [
+      "iplayer",
+      "itvx"
+    ],
+    "ca_only": [
+      "crave"
+    ],
+    "au_only": [
+      "stan"
+    ],
+    "de_only": [
+      "wow"
+    ],
+    "in_only": [
+      "sonyliv"
+    ],
+    "uk_us_ca_au": [
+      "britbox"
+    ],
+    "note": "When allocating views, only include platforms available in that country"
+  }
+}

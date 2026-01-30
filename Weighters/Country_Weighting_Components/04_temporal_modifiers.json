@@ -1,0 +1,83 @@
+{
+  "_metadata": {
+    "component": "temporal_modifiers",
+    "version": "1.01",
+    "created": "2026-01-20",
+    "purpose": "Quarterly and half-yearly seasonal adjustments",
+    "usage": "adjusted_views = base_views * quarterly_modifier[period]",
+    "sources": [
+      "Samsung holiday viewing data",
+      "Netflix subscriber growth patterns",
+      "nScreenMedia seasonal analysis"
+    ]
+  },
+  "quarterly_modifiers": {
+    "Q1": {
+      "modifier": 1.04,
+      "months": ["January", "February", "March"],
+      "rationale": "Post-holiday engagement remains high. Netflix peak sub growth period.",
+      "viewing_pattern": "Winter months = higher indoor viewing",
+      "netflix_sub_trend": "peak"
+    },
+    "Q2": {
+      "modifier": 0.94,
+      "months": ["April", "May", "June"],
+      "rationale": "Lowest engagement. Warmer weather drives outdoor activities.",
+      "viewing_pattern": "Spring/early summer decline",
+      "netflix_sub_trend": "plummet"
+    },
+    "Q3": {
+      "modifier": 0.98,
+      "months": ["July", "August", "September"],
+      "rationale": "Summer slump with late-quarter recovery. Back-to-school prep.",
+      "viewing_pattern": "Mid-summer low, late summer recovery",
+      "netflix_sub_trend": "low/recovery"
+    },
+    "Q4": {
+      "modifier": 1.04,
+      "months": ["October", "November", "December"],
+      "rationale": "Holiday peak. Thanksgiving +11%, Christmas week +19%.",
+      "viewing_pattern": "Peak engagement during winter holidays",
+      "netflix_sub_trend": "peak",
+      "holiday_boosts": {
+        "thanksgiving_week_pct": 11,
+        "christmas_week_pct": 19,
+        "household_holiday_viewing_pct": 91,
+        "avg_holiday_content_hours": 21
+      }
+    }
+  },
+  "half_yearly_modifiers": {
+    "H1": {
+      "modifier": 0.99,
+      "months": ["January", "February", "March", "April", "May", "June"],
+      "rationale": "Q1 strong + Q2 weak averages slightly below par",
+      "netflix_report": "What We Watched Jan-Jun"
+    },
+    "H2": {
+      "modifier": 1.01,
+      "months": ["July", "August", "September", "October", "November", "December"],
+      "rationale": "Q3 recovery + Q4 peak averages slightly above par",
+      "netflix_report": "What We Watched Jul-Dec"
+    }
+  },
+  "monthly_indices": {
+    "January": 1.05,
+    "February": 1.04,
+    "March": 1.02,
+    "April": 0.96,
+    "May": 0.93,
+    "June": 0.92,
+    "July": 0.95,
+    "August": 0.97,
+    "September": 1.00,
+    "October": 1.02,
+    "November": 1.04,
+    "December": 1.10
+  },
+  "day_of_week_patterns": {
+    "most_popular_binge_time": "Sunday Afternoon",
+    "weekend_evening_share_pct": 19.5,
+    "peak_days": ["Friday", "Saturday", "Sunday"]
+  }
+}

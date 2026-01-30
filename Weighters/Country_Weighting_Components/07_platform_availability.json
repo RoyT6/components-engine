@@ -1,0 +1,88 @@
+{
+  "_metadata": {
+    "component": "platform_availability",
+    "version": "1.01",
+    "created": "2026-01-20",
+    "purpose": "Platform availability by country (true/false)",
+    "usage": "Check availability before applying platform multiplier"
+  },
+  "platforms": {
+    "Netflix": {
+      "available_countries": ["us", "ca", "gb", "de", "fr", "in", "jp", "kr", "br", "mx", "au", "es", "it", "nl", "se", "sg", "hk", "ie", "tr", "row"],
+      "blocked_countries": ["cn", "ru"],
+      "notes": "Available in 190+ countries. Blocked in China (government), Russia (sanctions)"
+    },
+    "Amazon_Prime_Video": {
+      "available_countries": ["us", "ca", "gb", "de", "fr", "in", "jp", "kr", "br", "mx", "au", "es", "it", "nl", "se", "sg", "hk", "ie", "tr", "row"],
+      "blocked_countries": ["cn", "ru"],
+      "notes": "Available in 200+ countries. Not available in China or Russia"
+    },
+    "Disney_Plus": {
+      "available_countries": ["us", "ca", "gb", "de", "fr", "in", "jp", "kr", "br", "mx", "au", "es", "it", "nl", "se", "sg", "hk", "ie", "tr", "row"],
+      "blocked_countries": ["cn", "ru"],
+      "notes": "India via JioHotstar. Not available in China or Russia"
+    },
+    "Max_HBO": {
+      "available_countries": ["us", "br", "mx", "es", "nl", "se"],
+      "limited_countries": ["row"],
+      "blocked_countries": ["cn", "ru", "gb", "de", "fr", "in", "jp", "kr", "au", "it", "sg", "hk", "ie", "tr", "ca"],
+      "notes": "Primarily US and LATAM. Limited international expansion"
+    },
+    "Paramount_Plus": {
+      "available_countries": ["us", "ca", "gb", "de", "br", "mx", "au", "it", "ie", "kr"],
+      "blocked_countries": ["cn", "ru", "in", "jp", "fr", "es", "nl", "se", "sg", "hk", "tr"],
+      "notes": "US-focused with growing international. Not in Asia outside Korea/Australia"
+    },
+    "Hulu": {
+      "available_countries": ["us"],
+      "separate_service": ["jp"],
+      "blocked_countries": ["cn", "ru", "gb", "de", "fr", "in", "kr", "br", "mx", "au", "es", "it", "nl", "se", "sg", "hk", "ie", "tr", "ca", "row"],
+      "notes": "US-only (Disney owned). Japan has separate Hulu Japan service"
+    },
+    "Peacock": {
+      "available_countries": ["us"],
+      "limited_countries": ["gb", "ie"],
+      "blocked_countries": ["cn", "ru", "de", "fr", "in", "jp", "kr", "br", "mx", "au", "es", "it", "nl", "se", "sg", "hk", "tr", "ca", "row"],
+      "notes": "Primarily US. Some content via Sky in UK/Ireland"
+    },
+    "Apple_TV_Plus": {
+      "available_countries": ["us", "ca", "gb", "de", "fr", "in", "jp", "kr", "br", "mx", "au", "es", "it", "nl", "se", "sg", "hk", "ie", "tr", "cn", "row"],
+      "blocked_countries": ["ru"],
+      "notes": "Available in 100+ countries including China. Not in Russia"
+    },
+    "Tencent_Video": {
+      "available_countries": ["cn"],
+      "blocked_countries": ["all_except_cn"],
+      "notes": "China-only platform"
+    },
+    "iQIYI": {
+      "available_countries": ["cn"],
+      "blocked_countries": ["all_except_cn"],
+      "notes": "China-only platform"
+    },
+    "KinoPoisk": {
+      "available_countries": ["ru"],
+      "blocked_countries": ["all_except_ru"],
+      "notes": "Russia-only platform (Yandex)"
+    },
+    "JioHotstar": {
+      "available_countries": ["in"],
+      "limited_countries": ["sg"],
+      "notes": "Primarily India. Some SEA presence"
+    }
+  },
+  "country_platform_matrix": {
+    "us": ["Netflix", "Amazon", "Disney+", "Max", "Paramount+", "Hulu", "Peacock", "Apple TV+"],
+    "cn": ["Tencent Video", "iQIYI", "Youku", "Bilibili", "Apple TV+"],
+    "in": ["Netflix", "Amazon", "JioHotstar", "SonyLIV", "Zee5", "Apple TV+"],
+    "gb": ["Netflix", "Amazon", "Disney+", "Apple TV+", "BBC iPlayer", "ITVX"],
+    "br": ["Netflix", "Amazon", "Disney+", "Max", "Paramount+", "Globoplay", "Apple TV+"],
+    "de": ["Netflix", "Amazon", "Disney+", "RTL+", "Apple TV+"],
+    "jp": ["Netflix", "Amazon", "Disney+", "TVer", "Hulu Japan", "Apple TV+"],
+    "fr": ["Netflix", "Amazon", "Disney+", "Canal+", "Apple TV+"],
+    "ru": ["KinoPoisk", "Okko", "ivi"],
+    "kr": ["Netflix", "Amazon", "Disney+", "Coupang Play", "Wavve", "Apple TV+"],
+    "au": ["Netflix", "Amazon", "Disney+", "Paramount+", "Stan", "Apple TV+"],
+    "mx": ["Netflix", "Amazon", "Disney+", "Max", "Paramount+", "ViX", "Apple TV+"]
+  }
+}

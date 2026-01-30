@@ -1,0 +1,237 @@
+{
+  "_metadata": {
+    "file_name": "studio_parent_subsidiaries.json",
+    "version": "1.0.0",
+    "created": "2026-01-15",
+    "purpose": "Comprehensive parent-subsidiary relationships for view rollup calculations",
+    "author": "FrameCore Studio Engine",
+    "patent_reference": "FC-STUDIO-ENGINE-2026-001",
+    "source_data": "Top 100 Independent TV Studios.csv, top 55 studios.json"
+  },
+
+  "rollup_rules": {
+    "description": "When calculating studio market share, views from subsidiaries roll up to parent",
+    "formula": "parent_views = SUM(subsidiary_views for all subsidiaries) + parent_direct_views",
+    "example": "All3Media views = Studio Lambert + Objective Media + Lion TV + ... + direct All3Media productions"
+  },
+
+  "parent_subsidiary_map": {
+    "all3media": {
+      "parent_canonical": "All3Media",
+      "parent_country": "GB",
+      "ultimate_owner": "Liberty Global / Sony Pictures Television",
+      "subsidiaries": [
+        {"name": "Bentley Productions", "country": "GB", "acquired": null},
+        {"name": "Company Pictures", "country": "GB", "acquired": null},
+        {"name": "Lime Pictures", "country": "GB", "acquired": null},
+        {"name": "Lion Television", "country": "GB", "acquired": null},
+        {"name": "Maverick Television", "country": "GB", "acquired": null},
+        {"name": "North One Television", "country": "GB", "acquired": null},
+        {"name": "Objective Media Group", "country": "GB", "acquired": null},
+        {"name": "Objective Productions Scotland", "country": "GB", "acquired": null},
+        {"name": "One Potato Two Potato Productions", "country": "GB", "acquired": null},
+        {"name": "Optomen Television", "country": "GB", "acquired": null},
+        {"name": "Studio Lambert", "country": "GB", "acquired": null},
+        {"name": "Little Dot Studios", "country": "GB", "acquired": null},
+        {"name": "Two Brothers Pictures", "country": "GB", "acquired": null},
+        {"name": "Neal Street Productions", "country": "GB", "acquired": null}
+      ]
+    },
+
+    "banijay": {
+      "parent_canonical": "Banijay",
+      "parent_country": "FR",
+      "ultimate_owner": "LOV Group / Vivendi",
+      "subsidiaries": [
+        {"name": "Endemol Shine Group", "country": "NL", "acquired": 2020},
+        {"name": "Remarkable Television", "country": "GB", "acquired": 2020},
+        {"name": "Initial", "country": "GB", "acquired": 2020},
+        {"name": "Tiger Aspect Productions", "country": "GB", "acquired": 2020},
+        {"name": "Zeppotron", "country": "GB", "acquired": 2020},
+        {"name": "Darlow Smithson Productions", "country": "GB", "acquired": 2020},
+        {"name": "Tigress Productions", "country": "GB", "acquired": 2020},
+        {"name": "Kudos", "country": "GB", "acquired": 2020},
+        {"name": "Princess Productions", "country": "GB", "acquired": 2020},
+        {"name": "Dragonfly Film and Television", "country": "GB", "acquired": 2020},
+        {"name": "Shine TV", "country": "GB", "acquired": 2020},
+        {"name": "Raw TV", "country": "GB", "acquired": null},
+        {"name": "Screentime", "country": "AU", "acquired": null},
+        {"name": "Bunim/Murray Productions", "country": "US", "acquired": null},
+        {"name": "Stephen David Entertainment", "country": "US", "acquired": null}
+      ]
+    },
+
+    "fremantle": {
+      "parent_canonical": "Fremantle",
+      "parent_country": "GB",
+      "ultimate_owner": "RTL Group / Bertelsmann",
+      "subsidiaries": [
+        {"name": "Thames Television", "country": "GB", "acquired": null},
+        {"name": "Boundless Productions", "country": "GB", "acquired": null},
+        {"name": "Retort", "country": "GB", "acquired": null},
+        {"name": "Talkback", "country": "GB", "acquired": null},
+        {"name": "Newman Street Productions", "country": "GB", "acquired": null},
+        {"name": "Euston Films", "country": "GB", "acquired": null},
+        {"name": "Original Productions", "country": "US", "acquired": null},
+        {"name": "Wildstar Films", "country": "GB", "acquired": null}
+      ]
+    },
+
+    "itv_studios": {
+      "parent_canonical": "ITV Studios",
+      "parent_country": "GB",
+      "ultimate_owner": "ITV plc",
+      "subsidiaries": [
+        {"name": "Mammoth Screen", "country": "GB", "acquired": 2015},
+        {"name": "Cattleya", "country": "IT", "acquired": 2019},
+        {"name": "Tetra Media", "country": "FR", "acquired": 2015},
+        {"name": "Tomorrow Studios", "country": "US", "acquired": 2021},
+        {"name": "Tall Story Pictures", "country": "GB", "acquired": 2020},
+        {"name": "Twofour Group", "country": "GB", "acquired": null},
+        {"name": "Big Talk Productions", "country": "GB", "acquired": null},
+        {"name": "World Productions", "country": "GB", "acquired": null}
+      ]
+    },
+
+    "sony_pictures_tv": {
+      "parent_canonical": "Sony Pictures Television",
+      "parent_country": "US",
+      "ultimate_owner": "Sony Pictures Entertainment",
+      "subsidiaries": [
+        {"name": "Left Bank Pictures", "country": "GB", "acquired": 2012},
+        {"name": "Silver River Productions", "country": "GB", "acquired": null},
+        {"name": "Victory Television", "country": "GB", "acquired": null},
+        {"name": "Gogglebox Entertainment", "country": "GB", "acquired": null},
+        {"name": "Stellify Media", "country": "GB", "acquired": null}
+      ]
+    },
+
+    "bbc_studios": {
+      "parent_canonical": "BBC Studios",
+      "parent_country": "GB",
+      "ultimate_owner": "BBC",
+      "subsidiaries": [
+        {"name": "BBC Studios Productions", "country": "GB", "acquired": null},
+        {"name": "BBC Studios Natural History Unit", "country": "GB", "acquired": null},
+        {"name": "BBC Studios Entertainment", "country": "GB", "acquired": null},
+        {"name": "Lookout Point", "country": "GB", "acquired": 2020}
+      ]
+    },
+
+    "disney": {
+      "parent_canonical": "The Walt Disney Company",
+      "parent_country": "US",
+      "ultimate_owner": null,
+      "subsidiaries": [
+        {"name": "Walt Disney Studios", "country": "US", "acquired": null},
+        {"name": "Marvel Studios", "country": "US", "acquired": 2009},
+        {"name": "Lucasfilm", "country": "US", "acquired": 2012},
+        {"name": "Pixar Animation Studios", "country": "US", "acquired": 2006},
+        {"name": "20th Century Studios", "country": "US", "acquired": 2019},
+        {"name": "Searchlight Pictures", "country": "US", "acquired": 2019},
+        {"name": "FX Productions", "country": "US", "acquired": 2019},
+        {"name": "ABC Studios", "country": "US", "acquired": null},
+        {"name": "20th Television", "country": "US", "acquired": 2019},
+        {"name": "ABC Signature", "country": "US", "acquired": null}
+      ]
+    },
+
+    "warner_bros_discovery": {
+      "parent_canonical": "Warner Bros. Discovery",
+      "parent_country": "US",
+      "ultimate_owner": null,
+      "subsidiaries": [
+        {"name": "Warner Bros. Pictures", "country": "US", "acquired": null},
+        {"name": "Warner Bros. Television", "country": "US", "acquired": null},
+        {"name": "HBO", "country": "US", "acquired": null},
+        {"name": "New Line Cinema", "country": "US", "acquired": 2008},
+        {"name": "Castle Rock Entertainment", "country": "US", "acquired": null},
+        {"name": "DC Studios", "country": "US", "acquired": null},
+        {"name": "Discovery Networks", "country": "US", "acquired": 2022},
+        {"name": "CNN", "country": "US", "acquired": null}
+      ]
+    },
+
+    "nbcuniversal": {
+      "parent_canonical": "NBCUniversal",
+      "parent_country": "US",
+      "ultimate_owner": "Comcast Corporation",
+      "subsidiaries": [
+        {"name": "Universal Pictures", "country": "US", "acquired": null},
+        {"name": "Universal Television", "country": "US", "acquired": null},
+        {"name": "Focus Features", "country": "US", "acquired": null},
+        {"name": "DreamWorks Animation", "country": "US", "acquired": 2016},
+        {"name": "Working Title Films", "country": "GB", "acquired": null},
+        {"name": "Carnival Films", "country": "GB", "acquired": 2008},
+        {"name": "Monkey Kingdom", "country": "GB", "acquired": null},
+        {"name": "Peacock", "country": "US", "acquired": null}
+      ]
+    },
+
+    "paramount_global": {
+      "parent_canonical": "Paramount Global",
+      "parent_country": "US",
+      "ultimate_owner": "National Amusements",
+      "subsidiaries": [
+        {"name": "Paramount Pictures", "country": "US", "acquired": null},
+        {"name": "Paramount Television Studios", "country": "US", "acquired": null},
+        {"name": "CBS Studios", "country": "US", "acquired": 2019},
+        {"name": "MTV Entertainment Studios", "country": "US", "acquired": null},
+        {"name": "Nickelodeon Animation Studio", "country": "US", "acquired": null},
+        {"name": "Showtime Networks", "country": "US", "acquired": null},
+        {"name": "Paramount+", "country": "US", "acquired": null}
+      ]
+    }
+  },
+
+  "independent_studios": {
+    "description": "Studios with no corporate parent that need to be tracked separately",
+    "studios": [
+      "A24",
+      "Neon",
+      "101 Studios",
+      "Blumhouse Productions",
+      "Plan B Entertainment",
+      "Legendary Entertainment",
+      "Anonymous Content",
+      "Fifth Season",
+      "Hat Trick Productions",
+      "Hartswood Films",
+      "Aardman Animations",
+      "Red Planet Pictures"
+    ]
+  },
+
+  "alias_to_parent_lookup": {
+    "Studio Lambert": "All3Media",
+    "Objective Media": "All3Media",
+    "Lion TV": "All3Media",
+    "Lime Pictures": "All3Media",
+    "Maverick Television": "All3Media",
+    "Endemol": "Banijay",
+    "Endemol Shine": "Banijay",
+    "Remarkable Television": "Banijay",
+    "Tiger Aspect": "Banijay",
+    "Kudos": "Banijay",
+    "Shine Group": "Banijay",
+    "Raw TV": "Banijay",
+    "Thames": "Fremantle",
+    "Talkback": "Fremantle",
+    "Boundless": "Fremantle",
+    "Mammoth Screen": "ITV Studios",
+    "Cattleya": "ITV Studios",
+    "Tomorrow Studios": "ITV Studios",
+    "Left Bank Pictures": "Sony Pictures Television",
+    "Marvel Studios": "Disney",
+    "Lucasfilm": "Disney",
+    "Pixar": "Disney",
+    "20th Century Studios": "Disney",
+    "FX": "Disney",
+    "Searchlight": "Disney",
+    "HBO": "Warner Bros. Discovery",
+    "New Line": "Warner Bros. Discovery",
+    "Working Title": "NBCUniversal",
+    "Carnival Films": "NBCUniversal",
+    "DreamWorks": "NBCUniversal"
+  }
+}

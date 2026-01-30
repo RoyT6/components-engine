@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrameCore Top 50 Studios Report - January 2026</title>
+    <style>
+        :root {
+            --primary: #1a1a2e;
+            --secondary: #16213e;
+            --accent: #0f3460;
+            --highlight: #e94560;
+            --text: #eaeaea;
+            --gold: #ffd700;
+            --silver: #c0c0c0;
+            --bronze: #cd7f32;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--text);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: var(--accent);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, var(--highlight), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+
+        .report-meta {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .meta-item {
+            background: rgba(255,255,255,0.1);
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+
+        .summary-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .summary-card {
+            background: var(--accent);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .summary-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .summary-card h3 {
+            font-size: 2.5rem;
+            color: var(--highlight);
+            margin-bottom: 5px;
+        }
+
+        .summary-card p {
+            opacity: 0.8;
+        }
+
+        .filter-bar {
+            background: var(--accent);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-bar label {
+            font-weight: bold;
+        }
+
+        .filter-bar select, .filter-bar input {
+            padding: 8px 15px;
+            border-radius: 6px;
+            border: none;
+            background: var(--secondary);
+            color: var(--text);
+            font-size: 1rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--secondary);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        thead {
+            background: var(--accent);
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+        }
+
+        th {
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            transition: background 0.2s ease;
+        }
+
+        tbody tr:hover {
+            background: rgba(233, 69, 96, 0.1);
+        }
+
+        .rank {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .rank-1 { color: var(--gold); }
+        .rank-2 { color: var(--silver); }
+        .rank-3 { color: var(--bronze); }
+
+        .studio-name {
+            font-weight: 600;
+        }
+
+        .type-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .type-major_studio { background: #e94560; }
+        .type-tv_studio { background: #4ecdc4; }
+        .type-streamer_studio { background: #7b2cbf; }
+        .type-production_company { background: #ff9f1c; color: #000; }
+        .type-vanity_label { background: #6c757d; }
+
+        .country-flag {
+            font-size: 1.2rem;
+        }
+
+        .notable-titles {
+            font-size: 0.85rem;
+            opacity: 0.8;
+            max-width: 300px;
+        }
+
+        .revenue-indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .revenue-yes { background: #28a745; }
+        .revenue-no { background: #dc3545; }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 30px;
+            opacity: 0.7;
+        }
+
+        .legend {
+            background: var(--accent);
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8rem; }
+            th, td { padding: 10px 8px; font-size: 0.85rem; }
+            .notable-titles { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FrameCore Top 50 Studios Report</h1>
+            <p class="subtitle">TV & Film Studio Rankings - January 2026</p>
+            <div class="report-meta">
+                <div class="meta-item">Generated: 2026-01-15</div>
+                <div class="meta-item">Engine: FC-STUDIO-ENGINE v1.0.0</div>
+                <div class="meta-item">Patent: FC-STUDIO-ENGINE-2026-001</div>
+            </div>
+        </header>
+
+        <div class="summary-cards">
+            <div class="summary-card">
+                <h3>50</h3>
+                <p>Studios Ranked</p>
+            </div>
+            <div class="summary-card">
+                <h3>7</h3>
+                <p>Major Studios</p>
+            </div>
+            <div class="summary-card">
+                <h3>10</h3>
+                <p>TV Studios</p>
+            </div>
+            <div class="summary-card">
+                <h3>6</h3>
+                <p>Streamer Studios</p>
+            </div>
+            <div class="summary-card">
+                <h3>27</h3>
+                <p>Production Companies</p>
+            </div>
+            <div class="summary-card">
+                <h3>24</h3>
+                <p>Revenue Customers</p>
+            </div>
+        </div>
+
+        <div class="filter-bar">
+            <label>Filter by Type:</label>
+            <select id="typeFilter" onchange="filterTable()">
+                <option value="all">All Types</option>
+                <option value="major_studio">Major Studios</option>
+                <option value="tv_studio">TV Studios</option>
+                <option value="streamer_studio">Streamer Studios</option>
+                <option value="production_company">Production Companies</option>
+            </select>
+            <label>Filter by Country:</label>
+            <select id="countryFilter" onchange="filterTable()">
+                <option value="all">All Countries</option>
+                <option value="US">United States</option>
+                <option value="GB">United Kingdom</option>
+                <option value="FR">France</option>
+                <option value="NL">Netherlands</option>
+                <option value="KR">South Korea</option>
+            </select>
+            <label>Search:</label>
+            <input type="text" id="searchInput" placeholder="Search studios..." onkeyup="filterTable()">
+        </div>
+
+        <table id="studioTable">
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Studio</th>
+                    <th>Type</th>
+                    <th>Country</th>
+                    <th>Parent Company</th>
+                    <th>Notable Titles</th>
+                    <th>Customer</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-type="streamer_studio" data-country="US">
+                    <td class="rank rank-1">1</td>
+                    <td class="studio-name">HBO / Max</td>
+                    <td><span class="type-badge type-streamer_studio">Streamer</span></td>
+                    <td class="country-flag">US</td>
+                    <td>Warner Bros. Discovery</td>
+                    <td class="notable-titles">The Pitt, The Penguin, Game of Thrones</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="streamer_studio" data-country="US">
+                    <td class="rank rank-2">2</td>
+                    <td class="studio-name">Netflix</td>
+                    <td><span class="type-badge type-streamer_studio">Streamer</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">Blue Eye Samurai, One Piece, Stranger Things</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="streamer_studio" data-country="US">
+                    <td class="rank rank-3">3</td>
+                    <td class="studio-name">Apple TV+</td>
+                    <td><span class="type-badge type-streamer_studio">Streamer</span></td>
+                    <td class="country-flag">US</td>
+                    <td>Apple Inc.</td>
+                    <td class="notable-titles">The Studio, Pluribus, Severance, Ted Lasso</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="major_studio" data-country="US">
+                    <td class="rank">4</td>
+                    <td class="studio-name">Warner Bros.</td>
+                    <td><span class="type-badge type-major_studio">Major Studio</span></td>
+                    <td class="country-flag">US</td>
+                    <td>Warner Bros. Discovery</td>
+                    <td class="notable-titles">Dune: Part Two, Superman</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="streamer_studio" data-country="US">
+                    <td class="rank">5</td>
+                    <td class="studio-name">Disney+</td>
+                    <td><span class="type-badge type-streamer_studio">Streamer</span></td>
+                    <td class="country-flag">US</td>
+                    <td>The Walt Disney Company</td>
+                    <td class="notable-titles">Deadpool & Wolverine, Ahsoka, Zootopia 2</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="streamer_studio" data-country="US">
+                    <td class="rank">6</td>
+                    <td class="studio-name">Amazon MGM Studios</td>
+                    <td><span class="type-badge type-streamer_studio">Streamer</span></td>
+                    <td class="country-flag">US</td>
+                    <td>Amazon.com Inc.</td>
+                    <td class="notable-titles">Fallout, Mighty Nein, The Boys</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">7</td>
+                    <td class="studio-name">A24</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">Beef, Marty Supreme, Everything Everywhere</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="tv_studio" data-country="US">
+                    <td class="rank">8</td>
+                    <td class="studio-name">FX</td>
+                    <td><span class="type-badge type-tv_studio">TV Studio</span></td>
+                    <td class="country-flag">US</td>
+                    <td>The Walt Disney Company</td>
+                    <td class="notable-titles">Shogun, The Bear, Fargo</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="major_studio" data-country="US">
+                    <td class="rank">9</td>
+                    <td class="studio-name">Universal Pictures</td>
+                    <td><span class="type-badge type-major_studio">Major Studio</span></td>
+                    <td class="country-flag">US</td>
+                    <td>Comcast NBCUniversal</td>
+                    <td class="notable-titles">Day of the Jackal, Wicked</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="tv_studio" data-country="US">
+                    <td class="rank">10</td>
+                    <td class="studio-name">Sony Pictures Television</td>
+                    <td><span class="type-badge type-tv_studio">TV Studio</span></td>
+                    <td class="country-flag">US</td>
+                    <td>Sony Pictures Entertainment</td>
+                    <td class="notable-titles">The Last of Us, The Boys, Pluribus</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">11</td>
+                    <td class="studio-name">Legendary Entertainment</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>Wanda Group</td>
+                    <td class="notable-titles">Dune: Part Two, Godzilla vs. Kong</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">12</td>
+                    <td class="studio-name">Kilter Films</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">Fallout</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="major_studio" data-country="US">
+                    <td class="rank">13</td>
+                    <td class="studio-name">Lucasfilm</td>
+                    <td><span class="type-badge type-major_studio">Major Studio</span></td>
+                    <td class="country-flag">US</td>
+                    <td>The Walt Disney Company</td>
+                    <td class="notable-titles">Ahsoka, The Mandalorian, Star Wars</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">14</td>
+                    <td class="studio-name">3 Arts Entertainment</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">Blue Eye Samurai</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="major_studio" data-country="US">
+                    <td class="rank">15</td>
+                    <td class="studio-name">Paramount Pictures</td>
+                    <td><span class="type-badge type-major_studio">Major Studio</span></td>
+                    <td class="country-flag">US</td>
+                    <td>Paramount Global</td>
+                    <td class="notable-titles">Mission: Impossible</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">16</td>
+                    <td class="studio-name">Plan B Entertainment</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">F1</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">17</td>
+                    <td class="studio-name">Scott Free Productions</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">Gladiator II</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="major_studio" data-country="US">
+                    <td class="rank">18</td>
+                    <td class="studio-name">Lionsgate</td>
+                    <td><span class="type-badge type-major_studio">Major Studio</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">The Housemaid</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">19</td>
+                    <td class="studio-name">Blumhouse Productions</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">Five Nights at Freddy's, M3GAN</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="major_studio" data-country="US">
+                    <td class="rank">20</td>
+                    <td class="studio-name">Searchlight Pictures</td>
+                    <td><span class="type-badge type-major_studio">Major Studio</span></td>
+                    <td class="country-flag">US</td>
+                    <td>The Walt Disney Company</td>
+                    <td class="notable-titles">Award-season indies</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="tv_studio" data-country="GB">
+                    <td class="rank">21</td>
+                    <td class="studio-name">ITV Studios</td>
+                    <td><span class="type-badge type-tv_studio">TV Studio</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>ITV plc</td>
+                    <td class="notable-titles">Love Island, The Voice, Hell's Kitchen</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="tv_studio" data-country="FR">
+                    <td class="rank">22</td>
+                    <td class="studio-name">Banijay</td>
+                    <td><span class="type-badge type-tv_studio">TV Studio</span></td>
+                    <td class="country-flag">FR</td>
+                    <td>LOV Group / Vivendi</td>
+                    <td class="notable-titles">Big Brother, MasterChef, Survivor</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="tv_studio" data-country="GB">
+                    <td class="rank">23</td>
+                    <td class="studio-name">Fremantle</td>
+                    <td><span class="type-badge type-tv_studio">TV Studio</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>RTL Group / Bertelsmann</td>
+                    <td class="notable-titles">American Idol, The X Factor, AGT</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="tv_studio" data-country="GB">
+                    <td class="rank">24</td>
+                    <td class="studio-name">All3Media</td>
+                    <td><span class="type-badge type-tv_studio">TV Studio</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>Liberty Global / Sony Pictures TV</td>
+                    <td class="notable-titles">Gogglebox, The Traitors</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="tv_studio" data-country="GB">
+                    <td class="rank">25</td>
+                    <td class="studio-name">BBC Studios</td>
+                    <td><span class="type-badge type-tv_studio">TV Studio</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>BBC</td>
+                    <td class="notable-titles">Doctor Who, Top Gear, Sherlock</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">26</td>
+                    <td class="studio-name">Fifth Season</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">Severance</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">27</td>
+                    <td class="studio-name">Anonymous Content</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">True Detective</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">28</td>
+                    <td class="studio-name">Neon</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">Parasite, Longlegs</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">29</td>
+                    <td class="studio-name">Berlanti Productions</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>Warner Bros. Television</td>
+                    <td class="notable-titles">The Flash, Arrow, Riverdale, You</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">30</td>
+                    <td class="studio-name">101 Studios</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">Yellowstone, 1883, 1923, Tulsa King</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">31</td>
+                    <td class="studio-name">Sister Pictures</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>-</td>
+                    <td class="notable-titles">The Crown, Adolescence</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">32</td>
+                    <td class="studio-name">Working Title Films</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>NBCUniversal</td>
+                    <td class="notable-titles">Four Weddings, Bridget Jones</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">33</td>
+                    <td class="studio-name">LuckyChap Entertainment</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">Barbie, I, Tonya</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">34</td>
+                    <td class="studio-name">21 Laps Entertainment</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>-</td>
+                    <td class="notable-titles">Stranger Things, Arrival</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="major_studio" data-country="US">
+                    <td class="rank">35</td>
+                    <td class="studio-name">Marvel Studios</td>
+                    <td><span class="type-badge type-major_studio">Major Studio</span></td>
+                    <td class="country-flag">US</td>
+                    <td>The Walt Disney Company</td>
+                    <td class="notable-titles">Avengers, WandaVision, Loki</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="tv_studio" data-country="KR">
+                    <td class="rank">36</td>
+                    <td class="studio-name">Studio Dragon</td>
+                    <td><span class="type-badge type-tv_studio">TV Studio</span></td>
+                    <td class="country-flag">KR</td>
+                    <td>CJ ENM</td>
+                    <td class="notable-titles">Crash Landing on You, Vincenzo</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="tv_studio" data-country="GB">
+                    <td class="rank">37</td>
+                    <td class="studio-name">Shine Group</td>
+                    <td><span class="type-badge type-tv_studio">TV Studio</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>Banijay</td>
+                    <td class="notable-titles">Broadchurch, Utopia, Spooks</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="tv_studio" data-country="NL">
+                    <td class="rank">38</td>
+                    <td class="studio-name">Endemol Shine Group</td>
+                    <td><span class="type-badge type-tv_studio">TV Studio</span></td>
+                    <td class="country-flag">NL</td>
+                    <td>Banijay</td>
+                    <td class="notable-titles">Big Brother, Deal or No Deal</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="US">
+                    <td class="rank">39</td>
+                    <td class="studio-name">Bad Robot Productions</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">US</td>
+                    <td>WarnerMedia</td>
+                    <td class="notable-titles">Lost, Westworld, Star Trek</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">40</td>
+                    <td class="studio-name">Mammoth Screen</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>ITV Studios</td>
+                    <td class="notable-titles">Poldark, Victoria, World on Fire</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">41</td>
+                    <td class="studio-name">Kudos</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>Banijay (via Shine)</td>
+                    <td class="notable-titles">Spooks, Life on Mars, Humans</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">42</td>
+                    <td class="studio-name">Studio Lambert</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>All3Media</td>
+                    <td class="notable-titles">Gogglebox, The Circle</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">43</td>
+                    <td class="studio-name">Hat Trick Productions</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>-</td>
+                    <td class="notable-titles">Have I Got News for You</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">44</td>
+                    <td class="studio-name">Left Bank Pictures</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>Sony Pictures Television</td>
+                    <td class="notable-titles">The Crown, Wallander</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">45</td>
+                    <td class="studio-name">Carnival Films</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>NBCUniversal</td>
+                    <td class="notable-titles">Downton Abbey, The Last Kingdom</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">46</td>
+                    <td class="studio-name">Hartswood Films</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>-</td>
+                    <td class="notable-titles">Sherlock, Dracula</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">47</td>
+                    <td class="studio-name">Love Productions</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>Sky</td>
+                    <td class="notable-titles">The Great British Bake Off</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">48</td>
+                    <td class="studio-name">Red Planet Pictures</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>Asacha Media Group</td>
+                    <td class="notable-titles">Death in Paradise</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">49</td>
+                    <td class="studio-name">Aardman Animations</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>-</td>
+                    <td class="notable-titles">Wallace & Gromit, Shaun the Sheep</td>
+                    <td><span class="revenue-indicator revenue-yes" title="Revenue customer"></span></td>
+                </tr>
+                <tr data-type="production_company" data-country="GB">
+                    <td class="rank">50</td>
+                    <td class="studio-name">Raw TV</td>
+                    <td><span class="type-badge type-production_company">Production</span></td>
+                    <td class="country-flag">GB</td>
+                    <td>Banijay</td>
+                    <td class="notable-titles">72 Dangerous Animals, Gold Rush</td>
+                    <td><span class="revenue-indicator revenue-no" title="Not a revenue customer"></span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="legend">
+            <div class="legend-item">
+                <span class="type-badge type-major_studio">Major Studio</span>
+                <span>Theatrical film studios</span>
+            </div>
+            <div class="legend-item">
+                <span class="type-badge type-tv_studio">TV Studio</span>
+                <span>Television content producers</span>
+            </div>
+            <div class="legend-item">
+                <span class="type-badge type-streamer_studio">Streamer</span>
+                <span>Platform in-house production</span>
+            </div>
+            <div class="legend-item">
+                <span class="type-badge type-production_company">Production</span>
+                <span>Independent production companies</span>
+            </div>
+            <div class="legend-item">
+                <span class="revenue-indicator revenue-yes"></span>
+                <span>Potential Revenue Customer</span>
+            </div>
+            <div class="legend-item">
+                <span class="revenue-indicator revenue-no"></span>
+                <span>Not a Revenue Customer</span>
+            </div>
+        </div>
+
+        <footer>
+            <p>FrameCore Studio Engine v1.0.0 | Patent Reference: FC-STUDIO-ENGINE-2026-001</p>
+            <p>Generated: 2026-01-15 | Data Source: studio_master_reference.json</p>
+            <p>For internal use only - Confidential</p>
+        </footer>
+    </div>
+
+    <script>
+        function filterTable() {
+            const typeFilter = document.getElementById('typeFilter').value;
+            const countryFilter = document.getElementById('countryFilter').value;
+            const searchInput = document.getElementById('searchInput').value.toLowerCase();
+            const rows = document.querySelectorAll('#studioTable tbody tr');
+
+            rows.forEach(row => {
+                const type = row.getAttribute('data-type');
+                const country = row.getAttribute('data-country');
+                const studioName = row.querySelector('.studio-name').textContent.toLowerCase();
+                const notableTitles = row.querySelector('.notable-titles').textContent.toLowerCase();
+
+                const typeMatch = typeFilter === 'all' || type === typeFilter;
+                const countryMatch = countryFilter === 'all' || country === countryFilter;
+                const searchMatch = searchInput === '' ||
+                    studioName.includes(searchInput) ||
+                    notableTitles.includes(searchInput);
+
+                row.style.display = (typeMatch && countryMatch && searchMatch) ? '' : 'none';
+            });
+        }
+    </script>
+</body>
+</html>

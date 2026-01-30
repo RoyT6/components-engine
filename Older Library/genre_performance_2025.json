@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "description": "Genre Performance Metrics for ALGO-80",
+    "version": "2025",
+    "generated_from": "genre_performance_2025.csv",
+    "generated_date": "2026-01-12",
+    "total_records": 13
+  },
+  "genres": {
+    "drama": {
+      "preference_rank": {
+        "value": "1-2",
+        "unit": "top genres",
+        "platform": "US",
+        "title_example": "Grey's Anatomy (38B mins)",
+        "source": "Statista/Nielsen",
+        "last_updated": "2025"
+      },
+      "binge_frequency": {
+        "value": "most binged",
+        "unit": "qualitative",
+        "platform": "all",
+        "source": "Gitnux",
+        "last_updated": "2025"
+      },
+      "netflix_h1_2025": [
+        {"title": "Adolescence", "views_millions": 145, "rank": 1},
+        {"title": "Zero Day", "views_millions": 61},
+        {"title": "American Primeval", "views_millions": 47}
+      ]
+    },
+    "comedy": {
+      "preference_rank": {
+        "value": "1-2",
+        "unit": "top genres",
+        "platform": "US",
+        "title_example": "Running Point (41M views)",
+        "source": "Statista/Netflix",
+        "last_updated": "2025"
+      },
+      "netflix_h1_2025": [
+        {"title": "Running Point S1", "views_millions": 41},
+        {"title": "The Four Seasons S1", "views_millions": 39}
+      ]
+    },
+    "sci_fi_action": {
+      "viewing_minutes": {
+        "value": 11.95,
+        "unit": "billion",
+        "platform": "Prime Video",
+        "title_example": "Fallout",
+        "source": "Nielsen ARTEY",
+        "last_updated": "2024"
+      }
+    },
+    "international_drama": {
+      "netflix_h1_2025": [
+        {"title": "The Gardener (Spain)", "views_millions": 34}
+      ]
+    },
+    "docuseries_crime": {
+      "binge_rate": {
+        "value": "higher",
+        "unit": "qualitative",
+        "comparison": "vs comedy/other drama",
+        "source": "Samba TV",
+        "last_updated": "2024"
+      }
+    },
+    "non_english": {
+      "share_of_viewing": {
+        "value": 33,
+        "unit": "percent",
+        "comparison": "plus",
+        "platform": "Netflix",
+        "title_example": "Squid Game (231M views)",
+        "source": "Netflix",
+        "last_updated": "2025"
+      }
+    },
+    "anime": {
+      "completion_rate": {
+        "value": 90,
+        "unit": "percent",
+        "platform": "all",
+        "notes": "stickiest genre",
+        "source": "Gitnux",
+        "last_updated": "2025"
+      }
+    }
+  },
+  "key_insights": {
+    "top_genres_us": ["drama", "comedy"],
+    "highest_binge_rate": "docuseries_crime",
+    "highest_completion_rate": {"genre": "anime", "rate_pct": 90},
+    "non_english_share": {"platform": "Netflix", "share_pct": 33}
+  }
+}

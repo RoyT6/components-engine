@@ -1,0 +1,50 @@
+{
+  "run_timestamp": "2026-01-13T15:27:33.680955",
+  "run_date": "20260113",
+  "version": "4.12",
+  "input_file": "C:\\Users\\RoyT6\\Downloads/Cranberry_BFD_MAPIE_RUN_20260113_V4.12.parquet",
+  "output_file": "C:\\Users\\RoyT6\\Downloads/Cranberry_BFD_RELEASE_VALIDATED_20260113_V4.12.parquet",
+  "today_date": "2026-01-13",
+  "stats": {
+    "total_records": 768641,
+    "tv_seasons": 226426,
+    "films": 542215,
+    "tmdb_lookups_attempted": 100,
+    "tmdb_lookups_success": 96,
+    "tmdb_lookups_failed": 4,
+    "dates_updated": 96,
+    "unreleased_flagged": 7241,
+    "views_blocked": "7241",
+    "views_blocked_total": 8777922753
+  },
+  "lookup_cache_sample": {
+    "(108978, 1)": {
+      "air_date": "2022-02-03",
+      "name": "Season 1",
+      "episode_count": 8,
+      "overview": "Based on \"Killing Floor,\" when retired Military Police Officer Jack Reacher is arrested for a murder"
+    },
+    "(108978, 2)": {
+      "air_date": "2023-12-14",
+      "name": "Season 2",
+      "episode_count": 8,
+      "overview": "Based on \"Bad Luck and Trouble,\" when members of Reacher's old military unit start turning up dead, "
+    },
+    "(108978, 3)": {
+      "air_date": "2025-02-20",
+      "name": "Season 3",
+      "episode_count": 8,
+      "overview": "Based on \"Persuader,\" Reacher hurtles into the dark heart of a vast criminal enterprise when trying "
+    },
+    "(108978, 4)": {
+      "air_date": null,
+      "status": "not_found"
+    },
+    "(88166, 1)": {
+      "air_date": "2020-05-09",
+      "name": "Miniseries",
+      "episode_count": 6,
+      "overview": ""
+    }
+  }
+}

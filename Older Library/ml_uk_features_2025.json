@@ -1,0 +1,402 @@
+{
+  "metadata": {
+    "description": "UK Market Features for ML/ALGO-80",
+    "version": "2025-Q4",
+    "total_features": 55,
+    "generated_from": "ml_gb_features_2025.csv",
+    "generated_date": "2026-01-12"
+  },
+  "features": {
+    "uk_svod_households": {
+      "value": 20.5,
+      "unit": "millions",
+      "category": "market_size",
+      "source": "BARB",
+      "data_date": "2025-Q3"
+    },
+    "uk_svod_penetration": {
+      "value": 69.5,
+      "unit": "percent",
+      "category": "market_size",
+      "source": "BARB",
+      "data_date": "2025-Q3"
+    },
+    "uk_total_subscriptions": {
+      "value": 52.0,
+      "unit": "millions",
+      "category": "market_size",
+      "source": "industry",
+      "data_date": "2025-Q3"
+    },
+    "uk_households_2plus_services": {
+      "value": 14.1,
+      "unit": "millions",
+      "category": "market_size",
+      "source": "BARB",
+      "data_date": "2025-Q1"
+    },
+    "uk_svod_market_value": {
+      "value": 4.81,
+      "unit": "billions_usd",
+      "category": "market_size",
+      "source": "Statista",
+      "data_date": "2025"
+    },
+    "uk_svod_cagr_2025_2029": {
+      "value": 6.07,
+      "unit": "percent",
+      "category": "growth",
+      "source": "Statista",
+      "data_date": "2025"
+    },
+    "uk_entertainment_market": {
+      "value": 11.4,
+      "unit": "billions_gbp",
+      "category": "market_size",
+      "source": "Futuresource",
+      "data_date": "2025"
+    },
+    "uk_svod_market_share": {
+      "value": 40.0,
+      "unit": "percent",
+      "category": "market_size",
+      "source": "Futuresource",
+      "data_date": "2025"
+    },
+    "uk_pay_tv_market_share": {
+      "value": 45.0,
+      "unit": "percent",
+      "category": "market_size",
+      "source": "Futuresource",
+      "data_date": "2025"
+    },
+    "uk_netflix_households": {
+      "value": 17.6,
+      "unit": "millions",
+      "category": "platform",
+      "source": "BARB",
+      "data_date": "2025-Q2"
+    },
+    "uk_netflix_penetration": {
+      "value": 59.5,
+      "unit": "percent",
+      "category": "platform",
+      "source": "BARB",
+      "data_date": "2025-Q2"
+    },
+    "uk_netflix_market_share": {
+      "value": 27.0,
+      "unit": "percent",
+      "category": "platform",
+      "source": "industry",
+      "data_date": "2025"
+    },
+    "uk_netflix_ad_tier": {
+      "value": 35.0,
+      "unit": "percent",
+      "category": "platform",
+      "source": "BARB",
+      "data_date": "2025-Q3"
+    },
+    "uk_netflix_qoq_growth": {
+      "value": 1.15,
+      "unit": "percent",
+      "category": "growth",
+      "source": "BARB",
+      "data_date": "2025-Q2"
+    },
+    "uk_prime_households": {
+      "value": 13.6,
+      "unit": "millions",
+      "category": "platform",
+      "source": "BARB",
+      "data_date": "2025-Q2"
+    },
+    "uk_prime_penetration": {
+      "value": 46.0,
+      "unit": "percent",
+      "category": "platform",
+      "source": "BARB",
+      "data_date": "2025-Q2"
+    },
+    "uk_prime_ad_tier": {
+      "value": 87.0,
+      "unit": "percent",
+      "category": "platform",
+      "source": "BARB",
+      "data_date": "2025-Q3"
+    },
+    "uk_disney_households": {
+      "value": 7.5,
+      "unit": "millions",
+      "category": "platform",
+      "source": "BARB",
+      "data_date": "2025-Q1"
+    },
+    "uk_disney_penetration": {
+      "value": 25.4,
+      "unit": "percent",
+      "category": "platform",
+      "source": "BARB",
+      "data_date": "2025-Q1"
+    },
+    "uk_disney_market_share": {
+      "value": 25.0,
+      "unit": "percent",
+      "category": "platform",
+      "source": "industry",
+      "data_date": "2025"
+    },
+    "uk_disney_ad_tier": {
+      "value": 30.0,
+      "unit": "percent",
+      "category": "platform",
+      "source": "BARB",
+      "data_date": "2025-Q3"
+    },
+    "uk_disney_qoq_growth": {
+      "value": -3.95,
+      "unit": "percent",
+      "category": "growth",
+      "source": "BARB",
+      "data_date": "2025-Q1"
+    },
+    "uk_itvx_reach": {
+      "value": 49.0,
+      "unit": "percent",
+      "category": "platform",
+      "source": "Ofcom",
+      "data_date": "2025"
+    },
+    "uk_itvx_digital_ad_growth": {
+      "value": 12.0,
+      "unit": "percent",
+      "category": "growth",
+      "source": "ITV",
+      "data_date": "2025"
+    },
+    "uk_paramount_qoq_growth": {
+      "value": 16.0,
+      "unit": "percent",
+      "category": "growth",
+      "source": "BARB",
+      "data_date": "2024-Q4"
+    },
+    "uk_paramount_yoy_growth": {
+      "value": 19.0,
+      "unit": "percent",
+      "category": "growth",
+      "source": "BARB",
+      "data_date": "2024-Q4"
+    },
+    "uk_churn_12m": {
+      "value": 28.0,
+      "unit": "percent",
+      "category": "churn",
+      "source": "Barclays",
+      "data_date": "2025"
+    },
+    "uk_churn_single_cancel": {
+      "value": 16.0,
+      "unit": "percent",
+      "category": "churn",
+      "source": "Barclays",
+      "data_date": "2025"
+    },
+    "uk_churn_multi_cancel": {
+      "value": 12.0,
+      "unit": "percent",
+      "category": "churn",
+      "source": "Barclays",
+      "data_date": "2025"
+    },
+    "uk_plan_cancel_tv_12m": {
+      "value": 22.0,
+      "unit": "percent",
+      "category": "churn",
+      "source": "research",
+      "data_date": "2025"
+    },
+    "uk_cancel_reason_cost": {
+      "value": 34.0,
+      "unit": "percent",
+      "category": "churn",
+      "source": "research",
+      "data_date": "2025"
+    },
+    "uk_avg_streaming_spend": {
+      "value": 175.0,
+      "unit": "gbp_annual",
+      "category": "spend",
+      "source": "Barclays",
+      "data_date": "2025"
+    },
+    "uk_box_office_2025": {
+      "value": 1.07,
+      "unit": "billions_gbp",
+      "category": "cinema",
+      "source": "Comscore",
+      "data_date": "2025"
+    },
+    "uk_box_office_yoy": {
+      "value": 1.0,
+      "unit": "percent",
+      "category": "cinema",
+      "source": "Comscore",
+      "data_date": "2025"
+    },
+    "uk_admissions": {
+      "value": 123.5,
+      "unit": "millions",
+      "category": "cinema",
+      "source": "Comscore",
+      "data_date": "2025"
+    },
+    "uk_admissions_yoy": {
+      "value": -2.4,
+      "unit": "percent",
+      "category": "cinema",
+      "source": "Comscore",
+      "data_date": "2025"
+    },
+    "uk_vs_2019_pandemic": {
+      "value": -21.0,
+      "unit": "percent",
+      "category": "cinema",
+      "source": "Comscore",
+      "data_date": "2025"
+    },
+    "uk_production_spend_q1": {
+      "value": 1.17,
+      "unit": "billions_gbp",
+      "category": "production",
+      "source": "BFI",
+      "data_date": "2025-Q1"
+    },
+    "uk_production_yoy_growth": {
+      "value": 174.0,
+      "unit": "percent",
+      "category": "production",
+      "source": "BFI",
+      "data_date": "2025-Q1"
+    },
+    "uk_inward_investment_share": {
+      "value": 86.0,
+      "unit": "percent",
+      "category": "production",
+      "source": "BFI",
+      "data_date": "2025-Q1"
+    },
+    "uk_production_2024": {
+      "value": 5.6,
+      "unit": "billions_gbp",
+      "category": "production",
+      "source": "BFI",
+      "data_date": "2024"
+    },
+    "uk_hetv_tax_relief_gross": {
+      "value": 34.0,
+      "unit": "percent",
+      "category": "tax",
+      "source": "HMRC",
+      "data_date": "2025"
+    },
+    "uk_hetv_tax_relief_net": {
+      "value": 25.5,
+      "unit": "percent",
+      "category": "tax",
+      "source": "HMRC",
+      "data_date": "2025"
+    },
+    "uk_vfx_tax_relief_net": {
+      "value": 29.25,
+      "unit": "percent",
+      "category": "tax",
+      "source": "HMRC",
+      "data_date": "2025"
+    },
+    "uk_tv_ad_market": {
+      "value": 4.84,
+      "unit": "billions_gbp",
+      "category": "advertising",
+      "source": "industry",
+      "data_date": "2025"
+    },
+    "itv_9m_revenue": {
+      "value": 2.79,
+      "unit": "billions_gbp",
+      "category": "broadcaster",
+      "source": "ITV",
+      "data_date": "2025"
+    },
+    "itv_9m_revenue_yoy": {
+      "value": 2.0,
+      "unit": "percent",
+      "category": "broadcaster",
+      "source": "ITV",
+      "data_date": "2025"
+    },
+    "itv_h1_ebita": {
+      "value": 146.0,
+      "unit": "millions_gbp",
+      "category": "broadcaster",
+      "source": "ITV",
+      "data_date": "2025"
+    },
+    "itv_h1_ebita_yoy": {
+      "value": -31.0,
+      "unit": "percent",
+      "category": "broadcaster",
+      "source": "ITV",
+      "data_date": "2025"
+    },
+    "itv_studios_growth": {
+      "value": 11.0,
+      "unit": "percent",
+      "category": "broadcaster",
+      "source": "ITV",
+      "data_date": "2025"
+    },
+    "itv_q4_ad_forecast": {
+      "value": -9.0,
+      "unit": "percent",
+      "category": "broadcaster",
+      "source": "ITV",
+      "data_date": "2025"
+    },
+    "itv_sky_sale_value": {
+      "value": 1.6,
+      "unit": "billions_gbp",
+      "category": "broadcaster",
+      "source": "reports",
+      "data_date": "2025"
+    },
+    "uk_abs_sub_growth_region": {
+      "value": 0.06,
+      "unit": "signal",
+      "category": "algo_feature",
+      "source": "calculated",
+      "data_date": "2025-Q4"
+    },
+    "uk_market_saturation_score": {
+      "value": 0.85,
+      "unit": "score_0_1",
+      "category": "algo_feature",
+      "source": "calculated",
+      "data_date": "2025-Q4"
+    }
+  },
+  "by_category": {
+    "market_size": ["uk_svod_households", "uk_svod_penetration", "uk_total_subscriptions", "uk_households_2plus_services", "uk_svod_market_value", "uk_entertainment_market", "uk_svod_market_share", "uk_pay_tv_market_share"],
+    "platform": ["uk_netflix_households", "uk_netflix_penetration", "uk_netflix_market_share", "uk_netflix_ad_tier", "uk_prime_households", "uk_prime_penetration", "uk_prime_ad_tier", "uk_disney_households", "uk_disney_penetration", "uk_disney_market_share", "uk_disney_ad_tier", "uk_itvx_reach"],
+    "growth": ["uk_svod_cagr_2025_2029", "uk_netflix_qoq_growth", "uk_disney_qoq_growth", "uk_itvx_digital_ad_growth", "uk_paramount_qoq_growth", "uk_paramount_yoy_growth"],
+    "churn": ["uk_churn_12m", "uk_churn_single_cancel", "uk_churn_multi_cancel", "uk_plan_cancel_tv_12m", "uk_cancel_reason_cost"],
+    "spend": ["uk_avg_streaming_spend"],
+    "cinema": ["uk_box_office_2025", "uk_box_office_yoy", "uk_admissions", "uk_admissions_yoy", "uk_vs_2019_pandemic"],
+    "production": ["uk_production_spend_q1", "uk_production_yoy_growth", "uk_inward_investment_share", "uk_production_2024"],
+    "tax": ["uk_hetv_tax_relief_gross", "uk_hetv_tax_relief_net", "uk_vfx_tax_relief_net"],
+    "advertising": ["uk_tv_ad_market"],
+    "broadcaster": ["itv_9m_revenue", "itv_9m_revenue_yoy", "itv_h1_ebita", "itv_h1_ebita_yoy", "itv_studios_growth", "itv_q4_ad_forecast", "itv_sky_sale_value"],
+    "algo_feature": ["uk_abs_sub_growth_region", "uk_market_saturation_score"]
+  }
+}

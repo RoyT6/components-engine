@@ -1,0 +1,850 @@
+{
+  "_metadata": {
+    "file_name": "studio_master_reference.json",
+    "version": "1.0.0",
+    "created": "2026-01-15",
+    "purpose": "Master reference for TV/Film studios with canonical names, aliases, and classification",
+    "author": "FrameCore Studio Engine",
+    "patent_reference": "FC-STUDIO-ENGINE-2026-001"
+  },
+
+  "entity_type_definitions": {
+    "major_studio": {
+      "description": "Vertically integrated, owns facilities, handles financing & distribution",
+      "characteristics": ["Owns soundstages/backlots", "Global distribution", "Absorbs production risk"],
+      "revenue_customer": false,
+      "reason": "They have their own data systems"
+    },
+    "tv_studio": {
+      "description": "TV-focused studio with production infrastructure and library",
+      "characteristics": ["Owns/controls production companies", "Format ownership", "International distribution"],
+      "revenue_customer": true,
+      "reason": "PRIMARY ENTERPRISE CUSTOMERS - ITV, Banijay, etc."
+    },
+    "production_company": {
+      "description": "Creative entity focused on project execution, no owned infrastructure",
+      "characteristics": ["Project-based", "Talent-driven", "Fee or equity participation"],
+      "revenue_customer": true,
+      "reason": "Potential customers for talent/project analytics"
+    },
+    "streamer_studio": {
+      "description": "Streaming platform's in-house production arm",
+      "characteristics": ["Vertically integrated with platform", "Exclusive content", "Direct-to-consumer"],
+      "revenue_customer": false,
+      "reason": "They have their own viewership data"
+    },
+    "vanity_label": {
+      "description": "Talent-owned production label, typically with studio housekeeping deal",
+      "characteristics": ["Talent-branded", "First-look deals", "Limited infrastructure"],
+      "revenue_customer": false,
+      "reason": "Views attributed to parent studio"
+    }
+  },
+
+  "studios": {
+    "hbo_max": {
+      "rank": 1,
+      "canonical_name": "HBO / Max",
+      "aliases": ["HBO", "Max", "HBO Max", "Warner Bros. Television", "WB Television"],
+      "type": "streamer_studio",
+      "country": "US",
+      "parent": "Warner Bros. Discovery",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["The Pitt", "The Penguin", "Game of Thrones", "Euphoria"],
+        "success_drivers": "Dominated Jan 2026 awards. The Pitt and The Penguin are the era's definitive dramas."
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [3268, 12],
+      "seeking_alpha_ticker": "WBD"
+    },
+    "netflix": {
+      "rank": 2,
+      "canonical_name": "Netflix",
+      "aliases": ["Netflix Studios", "Netflix Originals"],
+      "type": "streamer_studio",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Blue Eye Samurai", "One Piece", "Stranger Things", "Wednesday"],
+        "success_drivers": "Unmatched volume and high ratings across genres. Blue Eye Samurai is a critical peak."
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [213],
+      "seeking_alpha_ticker": "NFLX"
+    },
+    "apple_tv_plus": {
+      "rank": 3,
+      "canonical_name": "Apple TV+",
+      "aliases": ["Apple Studios", "Apple Original Films", "Apple TV Plus"],
+      "type": "streamer_studio",
+      "country": "US",
+      "parent": "Apple Inc.",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["The Studio", "Pluribus", "Severance", "Ted Lasso"],
+        "success_drivers": "The Quality King of 2026. The Studio and F1 swept the 2026 Critics Choice Awards."
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [158414],
+      "seeking_alpha_ticker": "AAPL"
+    },
+    "warner_bros": {
+      "rank": 4,
+      "canonical_name": "Warner Bros.",
+      "aliases": ["Warner Bros. Pictures", "WB", "Warner Brothers"],
+      "type": "major_studio",
+      "country": "US",
+      "parent": "Warner Bros. Discovery",
+      "subsidiaries": ["New Line Cinema", "Castle Rock Entertainment"],
+      "key_stats": {
+        "notable_titles": ["Dune: Part Two", "Superman", "One Battle After Another"],
+        "success_drivers": "Cinema's heavy hitter. One Battle After Another won Best Picture/Director (Jan '26)."
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [174, 17],
+      "seeking_alpha_ticker": "WBD"
+    },
+    "disney_plus": {
+      "rank": 5,
+      "canonical_name": "Disney+",
+      "aliases": ["Disney Plus", "Disney+ Originals", "Walt Disney Studios"],
+      "type": "streamer_studio",
+      "country": "US",
+      "parent": "The Walt Disney Company",
+      "subsidiaries": ["Marvel Studios", "Lucasfilm", "Pixar", "20th Century Studios"],
+      "key_stats": {
+        "notable_titles": ["Deadpool & Wolverine", "Ahsoka", "Zootopia 2"],
+        "success_drivers": "Box office dominance via Zootopia 2 ($1.5B) and massive franchise engagement."
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [2, 420],
+      "seeking_alpha_ticker": "DIS"
+    },
+    "amazon_mgm": {
+      "rank": 6,
+      "canonical_name": "Amazon MGM Studios",
+      "aliases": ["Amazon Studios", "MGM", "Prime Video Studios"],
+      "type": "streamer_studio",
+      "country": "US",
+      "parent": "Amazon.com Inc.",
+      "subsidiaries": ["MGM Television"],
+      "key_stats": {
+        "notable_titles": ["Fallout", "Mighty Nein", "The Boys", "Rings of Power"],
+        "success_drivers": "High-utility hits with massive niche-to-mainstream conversion."
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [20580, 21],
+      "seeking_alpha_ticker": "AMZN"
+    },
+    "a24": {
+      "rank": 7,
+      "canonical_name": "A24",
+      "aliases": ["A24 Films"],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Beef", "Marty Supreme", "Everything Everywhere All at Once"],
+        "success_drivers": "The indie-turned-major power. Marty Supreme won Best Actor for Chalamet in Jan '26."
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [41077],
+      "seeking_alpha_ticker": null
+    },
+    "fx": {
+      "rank": 8,
+      "canonical_name": "FX",
+      "aliases": ["FX Networks", "FX Productions", "FXP"],
+      "type": "tv_studio",
+      "country": "US",
+      "parent": "The Walt Disney Company",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Shogun", "The Bear", "Fargo"],
+        "success_drivers": "High prestige-to-volume ratio. Shogun remains an all-time critical benchmark."
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [6632],
+      "seeking_alpha_ticker": "DIS"
+    },
+    "universal": {
+      "rank": 9,
+      "canonical_name": "Universal Pictures",
+      "aliases": ["Universal", "Universal Studios", "NBCUniversal"],
+      "type": "major_studio",
+      "country": "US",
+      "parent": "Comcast NBCUniversal",
+      "subsidiaries": ["Focus Features", "DreamWorks Animation"],
+      "key_stats": {
+        "notable_titles": ["Day of the Jackal", "Wicked"],
+        "success_drivers": "Strong thriller and family presence. Wicked: For Good and Day of the Jackal."
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [33, 34],
+      "seeking_alpha_ticker": "CMCSA"
+    },
+    "sony_pictures_tv": {
+      "rank": 10,
+      "canonical_name": "Sony Pictures Television",
+      "aliases": ["SPT", "Sony TV", "Columbia Pictures Television"],
+      "type": "tv_studio",
+      "country": "US",
+      "parent": "Sony Pictures Entertainment",
+      "subsidiaries": ["TriStar Television", "Screen Gems Television"],
+      "key_stats": {
+        "notable_titles": ["The Last of Us", "The Boys", "Pluribus"],
+        "success_drivers": "Essential co-production partner for the biggest hits on the list."
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [34, 3045],
+      "seeking_alpha_ticker": "SONY"
+    },
+    "legendary": {
+      "rank": 11,
+      "canonical_name": "Legendary Entertainment",
+      "aliases": ["Legendary Pictures", "Legendary Television"],
+      "type": "production_company",
+      "country": "US",
+      "parent": "Wanda Group",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Dune: Part Two", "Godzilla vs. Kong"],
+        "success_drivers": "Co-lead on Dune: Part Two 8.6"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [923],
+      "seeking_alpha_ticker": null
+    },
+    "kilter_films": {
+      "rank": 12,
+      "canonical_name": "Kilter Films",
+      "aliases": [],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Fallout"],
+        "success_drivers": "The force behind Fallout 8.3"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [79963],
+      "seeking_alpha_ticker": null
+    },
+    "lucasfilm": {
+      "rank": 13,
+      "canonical_name": "Lucasfilm",
+      "aliases": ["Lucasfilm Ltd."],
+      "type": "major_studio",
+      "country": "US",
+      "parent": "The Walt Disney Company",
+      "subsidiaries": ["Industrial Light & Magic"],
+      "key_stats": {
+        "notable_titles": ["Ahsoka", "The Mandalorian", "Star Wars"],
+        "success_drivers": "Steady franchise votes via Star Wars / Ahsoka"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [1],
+      "seeking_alpha_ticker": "DIS"
+    },
+    "3_arts": {
+      "rank": 14,
+      "canonical_name": "3 Arts Entertainment",
+      "aliases": ["3Arts", "Three Arts Entertainment"],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Blue Eye Samurai"],
+        "success_drivers": "Animation prestige via Blue Eye Samurai"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [33178],
+      "seeking_alpha_ticker": null
+    },
+    "paramount": {
+      "rank": 15,
+      "canonical_name": "Paramount Pictures",
+      "aliases": ["Paramount", "Paramount+"],
+      "type": "major_studio",
+      "country": "US",
+      "parent": "Paramount Global",
+      "subsidiaries": ["Paramount Television Studios", "MTV Entertainment Studios"],
+      "key_stats": {
+        "notable_titles": ["Mission: Impossible"],
+        "success_drivers": "Action reliability with Mission: Impossible"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [4, 6735],
+      "seeking_alpha_ticker": "PARA"
+    },
+    "plan_b": {
+      "rank": 16,
+      "canonical_name": "Plan B Entertainment",
+      "aliases": ["Plan B"],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["F1"],
+        "success_drivers": "High-profile success with the F1 movie"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [2607],
+      "seeking_alpha_ticker": null
+    },
+    "scott_free": {
+      "rank": 17,
+      "canonical_name": "Scott Free Productions",
+      "aliases": ["Scott Free"],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Gladiator II"],
+        "success_drivers": "Legacy quality and Gladiator sequels"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [1645],
+      "seeking_alpha_ticker": null
+    },
+    "lionsgate": {
+      "rank": 18,
+      "canonical_name": "Lionsgate",
+      "aliases": ["Lionsgate Films", "Lions Gate Entertainment"],
+      "type": "major_studio",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": ["Summit Entertainment", "Starz"],
+      "key_stats": {
+        "notable_titles": ["The Housemaid"],
+        "success_drivers": "Mid-budget genre consistency; The Housemaid 2026 hit"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [1632],
+      "seeking_alpha_ticker": "LGF.A"
+    },
+    "blumhouse": {
+      "rank": 19,
+      "canonical_name": "Blumhouse Productions",
+      "aliases": ["Blumhouse"],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Five Nights at Freddy's", "M3GAN"],
+        "success_drivers": "Dominant in horror ROI and audience votes"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [3172],
+      "seeking_alpha_ticker": null
+    },
+    "searchlight": {
+      "rank": 20,
+      "canonical_name": "Searchlight Pictures",
+      "aliases": ["Fox Searchlight", "Searchlight"],
+      "type": "major_studio",
+      "country": "US",
+      "parent": "The Walt Disney Company",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": [],
+        "success_drivers": "Disney's prestige arm for award-season indies"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [43],
+      "seeking_alpha_ticker": "DIS"
+    },
+    "itv_studios": {
+      "rank": 21,
+      "canonical_name": "ITV Studios",
+      "aliases": ["ITV", "ITVS", "ITV Productions", "Granada"],
+      "type": "tv_studio",
+      "country": "GB",
+      "parent": "ITV plc",
+      "subsidiaries": ["Cattleya", "Tetra Media", "Tomorrow Studios", "Tall Story Pictures"],
+      "key_stats": {
+        "notable_titles": ["Love Island", "The Voice", "Hell's Kitchen"],
+        "success_drivers": "Format powerhouse with global reach",
+        "market_position": "#2",
+        "market_share_pct": 26.5
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [9],
+      "seeking_alpha_ticker": "ITV.L"
+    },
+    "banijay": {
+      "rank": 22,
+      "canonical_name": "Banijay",
+      "aliases": ["Banijay Group", "Banijay Entertainment"],
+      "type": "tv_studio",
+      "country": "FR",
+      "parent": "LOV Group / Vivendi",
+      "subsidiaries": ["Endemol Shine Group", "Remarkable Television", "Tiger Aspect", "Initial"],
+      "key_stats": {
+        "notable_titles": ["Big Brother", "MasterChef", "Survivor", "Black Mirror"],
+        "success_drivers": "World's largest unscripted/reality production house",
+        "market_position": "#1",
+        "market_share_pct": 29.3
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [],
+      "seeking_alpha_ticker": null
+    },
+    "fremantle": {
+      "rank": 23,
+      "canonical_name": "Fremantle",
+      "aliases": ["FremantleMedia", "Fremantle Productions"],
+      "type": "tv_studio",
+      "country": "GB",
+      "parent": "RTL Group / Bertelsmann",
+      "subsidiaries": ["Thames", "Boundless", "Talkback", "Newman Street"],
+      "key_stats": {
+        "notable_titles": ["American Idol", "The X Factor", "America's Got Talent", "Family Feud"],
+        "success_drivers": "Global format leaders and increasing prestige film presence"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [33751],
+      "seeking_alpha_ticker": null
+    },
+    "all3media": {
+      "rank": 24,
+      "canonical_name": "All3Media",
+      "aliases": ["All 3 Media", "All3"],
+      "type": "tv_studio",
+      "country": "GB",
+      "parent": "Liberty Global / Sony Pictures Television",
+      "subsidiaries": ["Studio Lambert", "Objective Media Group", "Lion Television", "Lime Pictures", "Maverick Television", "North One Television", "Optomen"],
+      "key_stats": {
+        "notable_titles": ["Gogglebox", "Undercover Boss", "The Traitors"],
+        "success_drivers": "Diverse output across UK and US markets"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [],
+      "seeking_alpha_ticker": null
+    },
+    "bbc_studios": {
+      "rank": 25,
+      "canonical_name": "BBC Studios",
+      "aliases": ["BBC", "British Broadcasting Corporation"],
+      "type": "tv_studio",
+      "country": "GB",
+      "parent": "BBC",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Doctor Who", "Top Gear", "Sherlock", "Peaky Blinders"],
+        "success_drivers": "Unrivaled legacy and consistency in high-quality drama"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [3324, 16549],
+      "seeking_alpha_ticker": null
+    },
+    "fifth_season": {
+      "rank": 26,
+      "canonical_name": "Fifth Season",
+      "aliases": ["Endeavor Content"],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Severance"],
+        "success_drivers": "Premium TV production including Severance"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [],
+      "seeking_alpha_ticker": null
+    },
+    "anonymous_content": {
+      "rank": 27,
+      "canonical_name": "Anonymous Content",
+      "aliases": [],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["True Detective"],
+        "success_drivers": "Prestige TV and the True Detective legacy"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [12341],
+      "seeking_alpha_ticker": null
+    },
+    "neon": {
+      "rank": 28,
+      "canonical_name": "Neon",
+      "aliases": ["Neon Films"],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Parasite", "Longlegs"],
+        "success_drivers": "The main rival to A24 for international/festival hits"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [90733],
+      "seeking_alpha_ticker": null
+    },
+    "berlanti_productions": {
+      "rank": 29,
+      "canonical_name": "Berlanti Productions",
+      "aliases": ["Berlanti"],
+      "type": "production_company",
+      "country": "US",
+      "parent": "Warner Bros. Television",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["The Flash", "Arrow", "Riverdale", "You"],
+        "success_drivers": "High volume and reliability in TV"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [76043],
+      "seeking_alpha_ticker": null
+    },
+    "101_studios": {
+      "rank": 30,
+      "canonical_name": "101 Studios",
+      "aliases": [],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Yellowstone", "1883", "1923", "Tulsa King"],
+        "success_drivers": "The backbone of the 'Sheriff Country' / Sheridan universe"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [117035],
+      "seeking_alpha_ticker": null
+    },
+    "sister_pictures": {
+      "rank": 31,
+      "canonical_name": "Sister Pictures",
+      "aliases": ["Sister"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["The Crown", "Adolescence"],
+        "success_drivers": "High-end drama like The Crown and Adolescence"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [],
+      "seeking_alpha_ticker": null
+    },
+    "working_title": {
+      "rank": 32,
+      "canonical_name": "Working Title Films",
+      "aliases": ["Working Title"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": "NBCUniversal",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Four Weddings", "Bridget Jones", "Pride"],
+        "success_drivers": "Consistent UK-based critical darlings"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [26],
+      "seeking_alpha_ticker": null
+    },
+    "luckychap": {
+      "rank": 33,
+      "canonical_name": "LuckyChap Entertainment",
+      "aliases": ["LuckyChap"],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Barbie", "I, Tonya", "Promising Young Woman"],
+        "success_drivers": "High industry heat following Barbie and new 2026 slates"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [82819],
+      "seeking_alpha_ticker": null
+    },
+    "21_laps": {
+      "rank": 34,
+      "canonical_name": "21 Laps Entertainment",
+      "aliases": ["21 Laps"],
+      "type": "production_company",
+      "country": "US",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Stranger Things", "Night at the Museum", "Arrival"],
+        "success_drivers": "High hit-rate for Netflix/Disney+ content"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [12],
+      "seeking_alpha_ticker": null
+    },
+    "marvel_studios": {
+      "rank": 35,
+      "canonical_name": "Marvel Studios",
+      "aliases": ["Marvel", "MCU"],
+      "type": "major_studio",
+      "country": "US",
+      "parent": "The Walt Disney Company",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Avengers", "WandaVision", "Loki"],
+        "success_drivers": "Dominant superhero franchise"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [420],
+      "seeking_alpha_ticker": "DIS"
+    },
+    "studio_dragon": {
+      "rank": 36,
+      "canonical_name": "Studio Dragon",
+      "aliases": [],
+      "type": "tv_studio",
+      "country": "KR",
+      "parent": "CJ ENM",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Crash Landing on You", "Vincenzo", "Goblin"],
+        "success_drivers": "Korea's top drama producer"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [86418],
+      "seeking_alpha_ticker": null
+    },
+    "shine_group": {
+      "rank": 37,
+      "canonical_name": "Shine Group",
+      "aliases": ["Shine TV"],
+      "type": "tv_studio",
+      "country": "GB",
+      "parent": "Banijay",
+      "subsidiaries": ["Kudos", "Princess Productions", "Dragonfly"],
+      "key_stats": {
+        "notable_titles": ["Broadchurch", "Utopia", "Spooks"],
+        "success_drivers": "Acquired by Banijay, strong drama slate"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [],
+      "seeking_alpha_ticker": null
+    },
+    "endemol": {
+      "rank": 38,
+      "canonical_name": "Endemol Shine Group",
+      "aliases": ["Endemol", "Endemol UK"],
+      "type": "tv_studio",
+      "country": "NL",
+      "parent": "Banijay",
+      "subsidiaries": ["Remarkable Television", "Initial", "Tiger Aspect", "Zeppotron"],
+      "key_stats": {
+        "notable_titles": ["Big Brother", "Deal or No Deal", "Black Mirror"],
+        "success_drivers": "Reality format giants merged into Banijay"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [1301],
+      "seeking_alpha_ticker": null
+    },
+    "bad_robot": {
+      "rank": 39,
+      "canonical_name": "Bad Robot Productions",
+      "aliases": ["Bad Robot"],
+      "type": "production_company",
+      "country": "US",
+      "parent": "WarnerMedia",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Lost", "Westworld", "Star Trek"],
+        "success_drivers": "J.J. Abrams' production company"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [11461],
+      "seeking_alpha_ticker": null
+    },
+    "mammoth_screen": {
+      "rank": 40,
+      "canonical_name": "Mammoth Screen",
+      "aliases": ["Mammoth"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": "ITV Studios",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Poldark", "Victoria", "World on Fire"],
+        "success_drivers": "Period drama specialists"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [34975],
+      "seeking_alpha_ticker": null
+    },
+    "kudos": {
+      "rank": 41,
+      "canonical_name": "Kudos",
+      "aliases": ["Kudos Film and Television"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": "Banijay (via Shine Group)",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Spooks", "Life on Mars", "Humans"],
+        "success_drivers": "British drama excellence"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [6761],
+      "seeking_alpha_ticker": null
+    },
+    "studio_lambert": {
+      "rank": 42,
+      "canonical_name": "Studio Lambert",
+      "aliases": [],
+      "type": "production_company",
+      "country": "GB",
+      "parent": "All3Media",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Gogglebox", "The Circle", "Undercover Boss"],
+        "success_drivers": "Format innovation"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [35461],
+      "seeking_alpha_ticker": null
+    },
+    "hat_trick": {
+      "rank": 43,
+      "canonical_name": "Hat Trick Productions",
+      "aliases": ["Hat Trick"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Have I Got News for You", "Outnumbered"],
+        "success_drivers": "British comedy institution"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [6671],
+      "seeking_alpha_ticker": null
+    },
+    "left_bank": {
+      "rank": 44,
+      "canonical_name": "Left Bank Pictures",
+      "aliases": ["Left Bank"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": "Sony Pictures Television",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["The Crown", "Wallander"],
+        "success_drivers": "Behind Netflix's most prestigious drama"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [26727],
+      "seeking_alpha_ticker": null
+    },
+    "carnival_films": {
+      "rank": 45,
+      "canonical_name": "Carnival Films",
+      "aliases": ["Carnival Film & Television"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": "NBCUniversal",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Downton Abbey", "The Last Kingdom"],
+        "success_drivers": "Period drama specialists"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [4283],
+      "seeking_alpha_ticker": null
+    },
+    "hartswood_films": {
+      "rank": 46,
+      "canonical_name": "Hartswood Films",
+      "aliases": ["Hartswood"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Sherlock", "Dracula"],
+        "success_drivers": "Moffat/Gatiss partnership"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [6620],
+      "seeking_alpha_ticker": null
+    },
+    "love_productions": {
+      "rank": 47,
+      "canonical_name": "Love Productions",
+      "aliases": ["Love"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": "Sky",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["The Great British Bake Off"],
+        "success_drivers": "GBBO phenomenon"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [],
+      "seeking_alpha_ticker": null
+    },
+    "red_planet": {
+      "rank": 48,
+      "canonical_name": "Red Planet Pictures",
+      "aliases": ["Red Planet"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": "Asacha Media Group",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Death in Paradise"],
+        "success_drivers": "BBC One hit factory"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [23423],
+      "seeking_alpha_ticker": null
+    },
+    "aardman": {
+      "rank": 49,
+      "canonical_name": "Aardman Animations",
+      "aliases": ["Aardman"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": null,
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["Wallace & Gromit", "Shaun the Sheep"],
+        "success_drivers": "Stop-motion animation masters"
+      },
+      "revenue_customer": true,
+      "tmdb_company_ids": [297],
+      "seeking_alpha_ticker": null
+    },
+    "raw_tv": {
+      "rank": 50,
+      "canonical_name": "Raw TV",
+      "aliases": ["Raw"],
+      "type": "production_company",
+      "country": "GB",
+      "parent": "Banijay",
+      "subsidiaries": [],
+      "key_stats": {
+        "notable_titles": ["72 Dangerous Animals", "Gold Rush"],
+        "success_drivers": "Factual entertainment specialists"
+      },
+      "revenue_customer": false,
+      "tmdb_company_ids": [],
+      "seeking_alpha_ticker": null
+    }
+  }
+}

@@ -1,0 +1,1259 @@
+{
+  "metadata": {
+    "description": "Global Streaming Platforms Master Reference",
+    "source": "Global_Top_100_Streaming_Platforms.csv",
+    "created": "2025-11-29",
+    "total_platforms": 85,
+    "total_subscribers_m": 1558.9
+  },
+  "platforms": {
+    "netflix": {
+      "display_name": "Netflix",
+      "canonical_name": "netflix",
+      "rank": 1,
+      "subscribers_m": 301.6,
+      "primary_region": "global",
+      "original_region": "ROW (Global)",
+      "aliases": [
+        "netflix",
+        "nflx"
+      ],
+      "bfd_tracked": true
+    },
+    "amazon_prime_video": {
+      "display_name": "Amazon Prime Video",
+      "canonical_name": "amazon_prime_video",
+      "rank": 2,
+      "subscribers_m": 200.0,
+      "primary_region": "global",
+      "original_region": "ROW (Global)",
+      "aliases": [
+        "amazon_prime",
+        "prime_video",
+        "amazon",
+        "prime"
+      ],
+      "bfd_tracked": true
+    },
+    "disney_plus": {
+      "display_name": "Disney+",
+      "canonical_name": "disney_plus",
+      "rank": 3,
+      "subscribers_m": 127.8,
+      "primary_region": "global",
+      "original_region": "ROW (Global)",
+      "aliases": [
+        "disney_plus",
+        "disney+",
+        "disneyplus",
+        "d+"
+      ],
+      "bfd_tracked": true
+    },
+    "max_hbo": {
+      "display_name": "Max (HBO)",
+      "canonical_name": "max_hbo",
+      "rank": 4,
+      "subscribers_m": 125.7,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "max",
+        "hbo_max",
+        "hbomax",
+        "hbo"
+      ],
+      "bfd_tracked": true
+    },
+    "tencent_video": {
+      "display_name": "Tencent Video",
+      "canonical_name": "tencent_video",
+      "rank": 5,
+      "subscribers_m": 117.0,
+      "primary_region": "cn",
+      "original_region": "ROW (China)",
+      "aliases": [
+        "tencent_video"
+      ],
+      "bfd_tracked": false
+    },
+    "iqiyi": {
+      "display_name": "iQIYI",
+      "canonical_name": "iqiyi",
+      "rank": 6,
+      "subscribers_m": 101.1,
+      "primary_region": "cn",
+      "original_region": "ROW (China)",
+      "aliases": [
+        "iqiyi"
+      ],
+      "bfd_tracked": false
+    },
+    "paramount_plus": {
+      "display_name": "Paramount+",
+      "canonical_name": "paramount_plus",
+      "rank": 7,
+      "subscribers_m": 77.7,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "paramount_plus",
+        "paramount+",
+        "paramountplus",
+        "cbs"
+      ],
+      "bfd_tracked": true
+    },
+    "hulu": {
+      "display_name": "Hulu",
+      "canonical_name": "hulu",
+      "rank": 8,
+      "subscribers_m": 55.5,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "hulu"
+      ],
+      "bfd_tracked": true
+    },
+    "peacock": {
+      "display_name": "Peacock",
+      "canonical_name": "peacock",
+      "rank": 9,
+      "subscribers_m": 41.0,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "peacock",
+        "nbc"
+      ],
+      "bfd_tracked": true
+    },
+    "hotstar": {
+      "display_name": "Hotstar",
+      "canonical_name": "hotstar",
+      "rank": 10,
+      "subscribers_m": 35.9,
+      "primary_region": "in",
+      "original_region": "ROW (India)",
+      "aliases": [
+        "hotstar"
+      ],
+      "bfd_tracked": false
+    },
+    "sonyliv": {
+      "display_name": "SonyLiv",
+      "canonical_name": "sonyliv",
+      "rank": 11,
+      "subscribers_m": 33.3,
+      "primary_region": "in",
+      "original_region": "ROW (India)",
+      "aliases": [
+        "sonyliv"
+      ],
+      "bfd_tracked": false
+    },
+    "apple_tv_plus": {
+      "display_name": "Apple TV+",
+      "canonical_name": "apple_tv_plus",
+      "rank": 12,
+      "subscribers_m": 30.0,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "apple_tv_plus",
+        "apple_tv+",
+        "appletv",
+        "atv+"
+      ],
+      "bfd_tracked": true
+    },
+    "curiositystream": {
+      "display_name": "CuriosityStream",
+      "canonical_name": "curiositystream",
+      "rank": 13,
+      "subscribers_m": 25.0,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "curiositystream"
+      ],
+      "bfd_tracked": true
+    },
+    "espn_plus": {
+      "display_name": "ESPN+",
+      "canonical_name": "espn_plus",
+      "rank": 14,
+      "subscribers_m": 24.1,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "espn_plus",
+        "espn+",
+        "espn"
+      ],
+      "bfd_tracked": true
+    },
+    "dazn": {
+      "display_name": "DAZN",
+      "canonical_name": "dazn",
+      "rank": 15,
+      "subscribers_m": 20.0,
+      "primary_region": "gb",
+      "original_region": "UK",
+      "aliases": [
+        "dazn"
+      ],
+      "bfd_tracked": true
+    },
+    "starz": {
+      "display_name": "Starz",
+      "canonical_name": "starz",
+      "rank": 16,
+      "subscribers_m": 15.9,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "starz",
+        "starzplay"
+      ],
+      "bfd_tracked": true
+    },
+    "crunchyroll": {
+      "display_name": "Crunchyroll",
+      "canonical_name": "crunchyroll",
+      "rank": 17,
+      "subscribers_m": 15.0,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "crunchyroll",
+        "cr"
+      ],
+      "bfd_tracked": true
+    },
+    "mubi": {
+      "display_name": "MUBI",
+      "canonical_name": "mubi",
+      "rank": 18,
+      "subscribers_m": 12.0,
+      "primary_region": "gb",
+      "original_region": "UK",
+      "aliases": [
+        "mubi"
+      ],
+      "bfd_tracked": true
+    },
+    "viu": {
+      "display_name": "Viu",
+      "canonical_name": "viu",
+      "rank": 19,
+      "subscribers_m": 11.7,
+      "primary_region": "seasia",
+      "original_region": "ROW (Asia)",
+      "aliases": [
+        "viu"
+      ],
+      "bfd_tracked": false
+    },
+    "amc_plus": {
+      "display_name": "AMC+",
+      "canonical_name": "amc_plus",
+      "rank": 20,
+      "subscribers_m": 11.6,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "amc_plus",
+        "amc+",
+        "amc"
+      ],
+      "bfd_tracked": true
+    },
+    "jiocinema": {
+      "display_name": "JioCinema",
+      "canonical_name": "jiocinema",
+      "rank": 21,
+      "subscribers_m": 10.0,
+      "primary_region": "in",
+      "original_region": "ROW (India)",
+      "aliases": [
+        "jiocinema"
+      ],
+      "bfd_tracked": false
+    },
+    "kinopoisk": {
+      "display_name": "KinoPoisk",
+      "canonical_name": "kinopoisk",
+      "rank": 22,
+      "subscribers_m": 9.8,
+      "primary_region": "ru",
+      "original_region": "ROW (Russia)",
+      "aliases": [
+        "kinopoisk"
+      ],
+      "bfd_tracked": false
+    },
+    "globoplay": {
+      "display_name": "Globoplay",
+      "canonical_name": "globoplay",
+      "rank": 23,
+      "subscribers_m": 8.0,
+      "primary_region": "row",
+      "original_region": "ROW (Brazil)",
+      "aliases": [
+        "globoplay"
+      ],
+      "bfd_tracked": false
+    },
+    "vix": {
+      "display_name": "Vix",
+      "canonical_name": "vix",
+      "rank": 24,
+      "subscribers_m": 7.0,
+      "primary_region": "row",
+      "original_region": "ROW (LatAm)",
+      "aliases": [
+        "vix"
+      ],
+      "bfd_tracked": false
+    },
+    "discovery_plus": {
+      "display_name": "Discovery+",
+      "canonical_name": "discovery_plus",
+      "rank": 25,
+      "subscribers_m": 7.0,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "discovery_plus",
+        "discovery+",
+        "discovery"
+      ],
+      "bfd_tracked": true
+    },
+    "rtl_plus": {
+      "display_name": "RTL Plus",
+      "canonical_name": "rtl_plus",
+      "rank": 26,
+      "subscribers_m": 6.76,
+      "primary_region": "eu",
+      "original_region": "ROW (Germany)",
+      "aliases": [
+        "rtl_plus"
+      ],
+      "bfd_tracked": true
+    },
+    "zee5": {
+      "display_name": "Zee5",
+      "canonical_name": "zee5",
+      "rank": 27,
+      "subscribers_m": 6.5,
+      "primary_region": "in",
+      "original_region": "ROW (India)",
+      "aliases": [
+        "zee5"
+      ],
+      "bfd_tracked": false
+    },
+    "ivi_tv": {
+      "display_name": "ivi TV",
+      "canonical_name": "ivi_tv",
+      "rank": 28,
+      "subscribers_m": 5.3,
+      "primary_region": "ru",
+      "original_region": "ROW (Russia)",
+      "aliases": [
+        "ivi_tv"
+      ],
+      "bfd_tracked": false
+    },
+    "shahid": {
+      "display_name": "Shahid",
+      "canonical_name": "shahid",
+      "rank": 29,
+      "subscribers_m": 5.0,
+      "primary_region": "row",
+      "original_region": "ROW (MENA)",
+      "aliases": [
+        "shahid"
+      ],
+      "bfd_tracked": false
+    },
+    "eros_now": {
+      "display_name": "Eros Now",
+      "canonical_name": "eros_now",
+      "rank": 30,
+      "subscribers_m": 5.0,
+      "primary_region": "in",
+      "original_region": "ROW (India)",
+      "aliases": [
+        "eros_now"
+      ],
+      "bfd_tracked": false
+    },
+    "viaplay": {
+      "display_name": "Viaplay",
+      "canonical_name": "viaplay",
+      "rank": 31,
+      "subscribers_m": 4.65,
+      "primary_region": "eu",
+      "original_region": "ROW (Nordic)",
+      "aliases": [
+        "viaplay"
+      ],
+      "bfd_tracked": true
+    },
+    "tving": {
+      "display_name": "tving",
+      "canonical_name": "tving",
+      "rank": 32,
+      "subscribers_m": 4.2,
+      "primary_region": "kr",
+      "original_region": "ROW (South Korea)",
+      "aliases": [
+        "tving"
+      ],
+      "bfd_tracked": false
+    },
+    "vidio": {
+      "display_name": "Vidio",
+      "canonical_name": "vidio",
+      "rank": 33,
+      "subscribers_m": 4.1,
+      "primary_region": "seasia",
+      "original_region": "ROW (Indonesia)",
+      "aliases": [
+        "vidio"
+      ],
+      "bfd_tracked": false
+    },
+    "britbox": {
+      "display_name": "BritBox",
+      "canonical_name": "britbox",
+      "rank": 34,
+      "subscribers_m": 4.0,
+      "primary_region": "gb",
+      "original_region": "UK",
+      "aliases": [
+        "britbox",
+        "brit_box"
+      ],
+      "bfd_tracked": true
+    },
+    "altbalaji": {
+      "display_name": "ALTBalaji",
+      "canonical_name": "altbalaji",
+      "rank": 35,
+      "subscribers_m": 3.88,
+      "primary_region": "in",
+      "original_region": "ROW (India)",
+      "aliases": [
+        "altbalaji"
+      ],
+      "bfd_tracked": false
+    },
+    "crave": {
+      "display_name": "Crave",
+      "canonical_name": "crave",
+      "rank": 36,
+      "subscribers_m": 3.64,
+      "primary_region": "usa",
+      "original_region": "ROW (Canada)",
+      "aliases": [
+        "crave"
+      ],
+      "bfd_tracked": true
+    },
+    "movistar_plus": {
+      "display_name": "movistar+",
+      "canonical_name": "movistar_plus",
+      "rank": 37,
+      "subscribers_m": 3.52,
+      "primary_region": "eu",
+      "original_region": "ROW (Spain)",
+      "aliases": [
+        "movistar_plus"
+      ],
+      "bfd_tracked": true
+    },
+    "starzplay": {
+      "display_name": "StarzPlay",
+      "canonical_name": "starzplay",
+      "rank": 38,
+      "subscribers_m": 3.22,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "starzplay"
+      ],
+      "bfd_tracked": true
+    },
+    "coupang_play": {
+      "display_name": "Coupang Play",
+      "canonical_name": "coupang_play",
+      "rank": 39,
+      "subscribers_m": 3.11,
+      "primary_region": "kr",
+      "original_region": "ROW (South Korea)",
+      "aliases": [
+        "coupang_play"
+      ],
+      "bfd_tracked": false
+    },
+    "watchit": {
+      "display_name": "WatchIT",
+      "canonical_name": "watchit",
+      "rank": 40,
+      "subscribers_m": 3.0,
+      "primary_region": "row",
+      "original_region": "ROW (Egypt)",
+      "aliases": [
+        "watchit"
+      ],
+      "bfd_tracked": false
+    },
+    "docomo": {
+      "display_name": "Docomo",
+      "canonical_name": "docomo",
+      "rank": 41,
+      "subscribers_m": 3.0,
+      "primary_region": "jp",
+      "original_region": "ROW (Japan)",
+      "aliases": [
+        "docomo"
+      ],
+      "bfd_tracked": false
+    },
+    "hulu_japan": {
+      "display_name": "Hulu (Japan)",
+      "canonical_name": "hulu_japan",
+      "rank": 42,
+      "subscribers_m": 3.0,
+      "primary_region": "jp",
+      "original_region": "ROW (Japan)",
+      "aliases": [
+        "hulu_japan"
+      ],
+      "bfd_tracked": false
+    },
+    "wavve": {
+      "display_name": "Wavve",
+      "canonical_name": "wavve",
+      "rank": 43,
+      "subscribers_m": 3.0,
+      "primary_region": "kr",
+      "original_region": "ROW (South Korea)",
+      "aliases": [
+        "wavve"
+      ],
+      "bfd_tracked": false
+    },
+    "u_next": {
+      "display_name": "U-Next",
+      "canonical_name": "u_next",
+      "rank": 44,
+      "subscribers_m": 3.0,
+      "primary_region": "jp",
+      "original_region": "ROW (Japan)",
+      "aliases": [
+        "u_next"
+      ],
+      "bfd_tracked": false
+    },
+    "now_tv": {
+      "display_name": "NOW TV",
+      "canonical_name": "now_tv",
+      "rank": 45,
+      "subscribers_m": 3.0,
+      "primary_region": "gb",
+      "original_region": "UK",
+      "aliases": [
+        "now_tv",
+        "nowtv",
+        "now"
+      ],
+      "bfd_tracked": true
+    },
+    "ocs": {
+      "display_name": "OCS",
+      "canonical_name": "ocs",
+      "rank": 46,
+      "subscribers_m": 2.9,
+      "primary_region": "eu",
+      "original_region": "ROW (France)",
+      "aliases": [
+        "ocs"
+      ],
+      "bfd_tracked": true
+    },
+    "joyn": {
+      "display_name": "Joyn",
+      "canonical_name": "joyn",
+      "rank": 47,
+      "subscribers_m": 2.8,
+      "primary_region": "eu",
+      "original_region": "ROW (Germany)",
+      "aliases": [
+        "joyn"
+      ],
+      "bfd_tracked": true
+    },
+    "canal_plus": {
+      "display_name": "Canal Plus",
+      "canonical_name": "canal_plus",
+      "rank": 48,
+      "subscribers_m": 2.8,
+      "primary_region": "eu",
+      "original_region": "ROW (France)",
+      "aliases": [
+        "canal_plus"
+      ],
+      "bfd_tracked": true
+    },
+    "shudder": {
+      "display_name": "Shudder",
+      "canonical_name": "shudder",
+      "rank": 49,
+      "subscribers_m": 2.8,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "shudder"
+      ],
+      "bfd_tracked": true
+    },
+    "stan": {
+      "display_name": "Stan",
+      "canonical_name": "stan",
+      "rank": 50,
+      "subscribers_m": 2.6,
+      "primary_region": "aus",
+      "original_region": "ROW (Australia)",
+      "aliases": [
+        "stan"
+      ],
+      "bfd_tracked": true
+    },
+    "osn": {
+      "display_name": "OSN",
+      "canonical_name": "osn",
+      "rank": 51,
+      "subscribers_m": 2.5,
+      "primary_region": "row",
+      "original_region": "ROW (MENA)",
+      "aliases": [
+        "osn"
+      ],
+      "bfd_tracked": false
+    },
+    "timvision": {
+      "display_name": "TIMvision",
+      "canonical_name": "timvision",
+      "rank": 52,
+      "subscribers_m": 2.39,
+      "primary_region": "eu",
+      "original_region": "ROW (Italy)",
+      "aliases": [
+        "timvision"
+      ],
+      "bfd_tracked": true
+    },
+    "showmax": {
+      "display_name": "Showmax",
+      "canonical_name": "showmax",
+      "rank": 53,
+      "subscribers_m": 2.1,
+      "primary_region": "row",
+      "original_region": "ROW (Africa)",
+      "aliases": [
+        "showmax"
+      ],
+      "bfd_tracked": false
+    },
+    "sling_tv": {
+      "display_name": "Sling TV",
+      "canonical_name": "sling_tv",
+      "rank": 54,
+      "subscribers_m": 2.09,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "sling_tv"
+      ],
+      "bfd_tracked": true
+    },
+    "fubotv": {
+      "display_name": "FuboTV",
+      "canonical_name": "fubotv",
+      "rank": 55,
+      "subscribers_m": 2.04,
+      "primary_region": "usa",
+      "original_region": "USA",
+      "aliases": [
+        "fubotv"
+      ],
+      "bfd_tracked": true
+    },
+    "trueid": {
+      "display_name": "TrueID",
+      "canonical_name": "trueid",
+      "rank": 56,
+      "subscribers_m": 2.0,
+      "primary_region": "seasia",
+      "original_region": "ROW (Thailand)",
+      "aliases": [
+        "trueid"
+      ],
+      "bfd_tracked": false
+    },
+    "skyshowtime": {
+      "display_name": "SkyShowtime",
+      "canonical_name": "skyshowtime",
+      "rank": 57,
+      "subscribers_m": 2.0,
+      "primary_region": "gb",
+      "original_region": "UK",
+      "aliases": [
+        "skyshowtime"
+      ],
+      "bfd_tracked": true
+    },
+    "tv_plus": {
+      "display_name": "TV+",
+      "canonical_name": "tv_plus",
+      "rank": 58,
+      "subscribers_m": 1.66,
+      "primary_region": "row",
+      "original_region": "ROW (Turkey)",
+      "aliases": [
+        "tv_plus"
+      ],
+      "bfd_tracked": false
+    },
+    "mediaset": {
+      "display_name": "Mediaset",
+      "canonical_name": "mediaset",
+      "rank": 59,
+      "subscribers_m": 1.64,
+      "primary_region": "eu",
+      "original_region": "ROW (Italy)",
+      "aliases": [
+        "mediaset"
+      ],
+      "bfd_tracked": true
+    },
+    "blutv": {
+      "display_name": "BluTV",
+      "canonical_name": "blutv",
+      "rank": 60,
+      "subscribers_m": 1.6,
+      "primary_region": "row",
+      "original_region": "ROW (Turkey)",
+      "aliases": [
+        "blutv"
+      ],
+      "bfd_tracked": false
+    },
+    "videoland": {
+      "display_name": "Videoland",
+      "canonical_name": "videoland",
+      "rank": 61,
+      "subscribers_m": 1.6,
+      "primary_region": "eu",
+      "original_region": "ROW (Netherlands)",
+      "aliases": [
+        "videoland"
+      ],
+      "bfd_tracked": true
+    },
+    "binge": {
+      "display_name": "Binge",
+      "canonical_name": "binge",
+      "rank": 62,
+      "subscribers_m": 1.55,
+      "primary_region": "aus",
+      "original_region": "ROW (Australia)",
+      "aliases": [
+        "binge"
+      ],
+      "bfd_tracked": true
+    },
+    "kayo_sports": {
+      "display_name": "Kayo Sports",
+      "canonical_name": "kayo_sports",
+      "rank": 63,
+      "subscribers_m": 1.5,
+      "primary_region": "aus",
+      "original_region": "ROW (Australia)",
+      "aliases": [
+        "kayo_sports"
+      ],
+      "bfd_tracked": true
+    },
+    "polsat": {
+      "display_name": "Polsat",
+      "canonical_name": "polsat",
+      "rank": 64,
+      "subscribers_m": 1.4,
+      "primary_region": "eu",
+      "original_region": "ROW (Poland)",
+      "aliases": [
+        "polsat"
+      ],
+      "bfd_tracked": true
+    },
+    "oneplay": {
+      "display_name": "Oneplay",
+      "canonical_name": "oneplay",
+      "rank": 65,
+      "subscribers_m": 1.4,
+      "primary_region": "row",
+      "original_region": "ROW (Mexico)",
+      "aliases": [
+        "oneplay"
+      ],
+      "bfd_tracked": false
+    },
+    "tivubu": {
+      "display_name": "Tivubu",
+      "canonical_name": "tivubu",
+      "rank": 66,
+      "subscribers_m": 1.15,
+      "primary_region": "row",
+      "original_region": "ROW (Turkey)",
+      "aliases": [
+        "tivubu"
+      ],
+      "bfd_tracked": false
+    },
+    "exxen": {
+      "display_name": "Exxen",
+      "canonical_name": "exxen",
+      "rank": 67,
+      "subscribers_m": 1.1,
+      "primary_region": "row",
+      "original_region": "ROW (Turkey)",
+      "aliases": [
+        "exxen"
+      ],
+      "bfd_tracked": false
+    },
+    "claro_video": {
+      "display_name": "Claro Video",
+      "canonical_name": "claro_video",
+      "rank": 68,
+      "subscribers_m": 1.0,
+      "primary_region": "row",
+      "original_region": "ROW (LatAm)",
+      "aliases": [
+        "claro_video"
+      ],
+      "bfd_tracked": false
+    },
+    "itv": {
+      "display_name": "ITV",
+      "canonical_name": "itv",
+      "rank": 69,
+      "subscribers_m": 1.0,
+      "primary_region": "gb",
+      "original_region": "UK",
+      "aliases": [
+        "itv"
+      ],
+      "bfd_tracked": true
+    },
+    "player": {
+      "display_name": "Player",
+      "canonical_name": "player",
+      "rank": 70,
+      "subscribers_m": 1.0,
+      "primary_region": "eu",
+      "original_region": "ROW (Poland)",
+      "aliases": [
+        "player"
+      ],
+      "bfd_tracked": true
+    },
+    "tv_2_denmark": {
+      "display_name": "TV 2 (Denmark)",
+      "canonical_name": "tv_2_denmark",
+      "rank": 71,
+      "subscribers_m": 0.987,
+      "primary_region": "eu",
+      "original_region": "ROW (Denmark)",
+      "aliases": [
+        "tv_2_denmark"
+      ],
+      "bfd_tracked": true
+    },
+    "tv4_sweden": {
+      "display_name": "TV4 (Sweden)",
+      "canonical_name": "tv4_sweden",
+      "rank": 72,
+      "subscribers_m": 0.887,
+      "primary_region": "eu",
+      "original_region": "ROW (Sweden)",
+      "aliases": [
+        "tv4_sweden"
+      ],
+      "bfd_tracked": true
+    },
+    "wow_germany": {
+      "display_name": "WOW (Germany)",
+      "canonical_name": "wow_germany",
+      "rank": 73,
+      "subscribers_m": 0.8,
+      "primary_region": "eu",
+      "original_region": "ROW (Germany)",
+      "aliases": [
+        "wow_germany"
+      ],
+      "bfd_tracked": true
+    },
+    "cda_poland": {
+      "display_name": "CDA (Poland)",
+      "canonical_name": "cda_poland",
+      "rank": 74,
+      "subscribers_m": 0.655,
+      "primary_region": "eu",
+      "original_region": "ROW (Poland)",
+      "aliases": [
+        "cda_poland"
+      ],
+      "bfd_tracked": true
+    },
+    "megogo_ukraine": {
+      "display_name": "Megogo (Ukraine)",
+      "canonical_name": "megogo_ukraine",
+      "rank": 75,
+      "subscribers_m": 0.638,
+      "primary_region": "eu",
+      "original_region": "ROW (Ukraine)",
+      "aliases": [
+        "megogo_ukraine"
+      ],
+      "bfd_tracked": true
+    },
+    "atresmedia_spain": {
+      "display_name": "Atresmedia (Spain)",
+      "canonical_name": "atresmedia_spain",
+      "rank": 76,
+      "subscribers_m": 0.593,
+      "primary_region": "eu",
+      "original_region": "ROW (Spain)",
+      "aliases": [
+        "atresmedia_spain"
+      ],
+      "bfd_tracked": true
+    },
+    "voyo_czech/slovakia": {
+      "display_name": "Voyo (Czech/Slovakia)",
+      "canonical_name": "voyo_czech/slovakia",
+      "rank": 77,
+      "subscribers_m": 0.58,
+      "primary_region": "eu",
+      "original_region": "ROW (CEE)",
+      "aliases": [
+        "voyo_czech/slovakia"
+      ],
+      "bfd_tracked": true
+    },
+    "tv2_norge": {
+      "display_name": "TV2 Norge",
+      "canonical_name": "tv2_norge",
+      "rank": 78,
+      "subscribers_m": 0.5,
+      "primary_region": "eu",
+      "original_region": "ROW (Norway)",
+      "aliases": [
+        "tv2_norge"
+      ],
+      "bfd_tracked": true
+    },
+    "go3_baltics": {
+      "display_name": "GO3 (Baltics)",
+      "canonical_name": "go3_baltics",
+      "rank": 79,
+      "subscribers_m": 0.5,
+      "primary_region": "eu",
+      "original_region": "ROW (Baltic States)",
+      "aliases": [
+        "go3_baltics"
+      ],
+      "bfd_tracked": true
+    },
+    "kyivstar_ukraine": {
+      "display_name": "Kyivstar (Ukraine)",
+      "canonical_name": "kyivstar_ukraine",
+      "rank": 80,
+      "subscribers_m": 0.48,
+      "primary_region": "eu",
+      "original_region": "ROW (Ukraine)",
+      "aliases": [
+        "kyivstar_ukraine"
+      ],
+      "bfd_tracked": true
+    },
+    "streamz_belgium": {
+      "display_name": "Streamz (Belgium)",
+      "canonical_name": "streamz_belgium",
+      "rank": 81,
+      "subscribers_m": 0.365,
+      "primary_region": "eu",
+      "original_region": "ROW (Belgium)",
+      "aliases": [
+        "streamz_belgium"
+      ],
+      "bfd_tracked": true
+    },
+    "bein_middle_east": {
+      "display_name": "Bein (Middle East)",
+      "canonical_name": "bein_middle_east",
+      "rank": 82,
+      "subscribers_m": 0.329,
+      "primary_region": "row",
+      "original_region": "ROW (MENA)",
+      "aliases": [
+        "bein_middle_east"
+      ],
+      "bfd_tracked": false
+    },
+    "iprima_czech_republic": {
+      "display_name": "iPrima (Czech Republic)",
+      "canonical_name": "iprima_czech_republic",
+      "rank": 83,
+      "subscribers_m": 0.25,
+      "primary_region": "eu",
+      "original_region": "ROW (Czech Republic)",
+      "aliases": [
+        "iprima_czech_republic"
+      ],
+      "bfd_tracked": true
+    },
+    "foxtel_australia": {
+      "display_name": "Foxtel (Australia)",
+      "canonical_name": "foxtel_australia",
+      "rank": 84,
+      "subscribers_m": 0.131,
+      "primary_region": "aus",
+      "original_region": "ROW (Australia)",
+      "aliases": [
+        "foxtel_australia"
+      ],
+      "bfd_tracked": true
+    },
+    "iroko_nigeria": {
+      "display_name": "iROKO (Nigeria)",
+      "canonical_name": "iroko_nigeria",
+      "rank": 85,
+      "subscribers_m": 0.036,
+      "primary_region": "row",
+      "original_region": "ROW (Nigeria)",
+      "aliases": [
+        "iroko_nigeria"
+      ],
+      "bfd_tracked": false
+    }
+  },
+  "canonical_lookup": {
+    "netflix": "netflix",
+    "nflx": "netflix",
+    "amazon_prime": "amazon_prime_video",
+    "prime_video": "amazon_prime_video",
+    "amazon": "amazon_prime_video",
+    "prime": "amazon_prime_video",
+    "amazon prime video": "amazon_prime_video",
+    "disney_plus": "disney_plus",
+    "disney+": "disney_plus",
+    "disneyplus": "disney_plus",
+    "d+": "disney_plus",
+    "max": "max_hbo",
+    "hbo_max": "max_hbo",
+    "hbomax": "max_hbo",
+    "hbo": "max_hbo",
+    "max (hbo)": "max_hbo",
+    "tencent_video": "tencent_video",
+    "tencent video": "tencent_video",
+    "iqiyi": "iqiyi",
+    "paramount_plus": "paramount_plus",
+    "paramount+": "paramount_plus",
+    "paramountplus": "paramount_plus",
+    "cbs": "paramount_plus",
+    "hulu": "hulu",
+    "peacock": "peacock",
+    "nbc": "peacock",
+    "hotstar": "hotstar",
+    "sonyliv": "sonyliv",
+    "apple_tv_plus": "apple_tv_plus",
+    "apple_tv+": "apple_tv_plus",
+    "appletv": "apple_tv_plus",
+    "atv+": "apple_tv_plus",
+    "apple tv+": "apple_tv_plus",
+    "curiositystream": "curiositystream",
+    "espn_plus": "espn_plus",
+    "espn+": "espn_plus",
+    "espn": "espn_plus",
+    "dazn": "dazn",
+    "starz": "starz",
+    "starzplay": "starzplay",
+    "crunchyroll": "crunchyroll",
+    "cr": "crunchyroll",
+    "mubi": "mubi",
+    "viu": "viu",
+    "amc_plus": "amc_plus",
+    "amc+": "amc_plus",
+    "amc": "amc_plus",
+    "jiocinema": "jiocinema",
+    "kinopoisk": "kinopoisk",
+    "globoplay": "globoplay",
+    "vix": "vix",
+    "discovery_plus": "discovery_plus",
+    "discovery+": "discovery_plus",
+    "discovery": "discovery_plus",
+    "rtl_plus": "rtl_plus",
+    "rtl plus": "rtl_plus",
+    "zee5": "zee5",
+    "ivi_tv": "ivi_tv",
+    "ivi tv": "ivi_tv",
+    "shahid": "shahid",
+    "eros_now": "eros_now",
+    "eros now": "eros_now",
+    "viaplay": "viaplay",
+    "tving": "tving",
+    "vidio": "vidio",
+    "britbox": "britbox",
+    "brit_box": "britbox",
+    "altbalaji": "altbalaji",
+    "crave": "crave",
+    "movistar_plus": "movistar_plus",
+    "movistar+": "movistar_plus",
+    "coupang_play": "coupang_play",
+    "coupang play": "coupang_play",
+    "watchit": "watchit",
+    "docomo": "docomo",
+    "hulu_japan": "hulu_japan",
+    "hulu (japan)": "hulu_japan",
+    "wavve": "wavve",
+    "u_next": "u_next",
+    "u-next": "u_next",
+    "now_tv": "now_tv",
+    "nowtv": "now_tv",
+    "now": "now_tv",
+    "now tv": "now_tv",
+    "ocs": "ocs",
+    "joyn": "joyn",
+    "canal_plus": "canal_plus",
+    "canal plus": "canal_plus",
+    "shudder": "shudder",
+    "stan": "stan",
+    "osn": "osn",
+    "timvision": "timvision",
+    "showmax": "showmax",
+    "sling_tv": "sling_tv",
+    "sling tv": "sling_tv",
+    "fubotv": "fubotv",
+    "trueid": "trueid",
+    "skyshowtime": "skyshowtime",
+    "tv_plus": "tv_plus",
+    "tv+": "tv_plus",
+    "mediaset": "mediaset",
+    "blutv": "blutv",
+    "videoland": "videoland",
+    "binge": "binge",
+    "kayo_sports": "kayo_sports",
+    "kayo sports": "kayo_sports",
+    "polsat": "polsat",
+    "oneplay": "oneplay",
+    "tivubu": "tivubu",
+    "exxen": "exxen",
+    "claro_video": "claro_video",
+    "claro video": "claro_video",
+    "itv": "itv",
+    "player": "player",
+    "tv_2_denmark": "tv_2_denmark",
+    "tv 2 (denmark)": "tv_2_denmark",
+    "tv4_sweden": "tv4_sweden",
+    "tv4 (sweden)": "tv4_sweden",
+    "wow_germany": "wow_germany",
+    "wow (germany)": "wow_germany",
+    "cda_poland": "cda_poland",
+    "cda (poland)": "cda_poland",
+    "megogo_ukraine": "megogo_ukraine",
+    "megogo (ukraine)": "megogo_ukraine",
+    "atresmedia_spain": "atresmedia_spain",
+    "atresmedia (spain)": "atresmedia_spain",
+    "voyo_czech/slovakia": "voyo_czech/slovakia",
+    "voyo (czech/slovakia)": "voyo_czech/slovakia",
+    "tv2_norge": "tv2_norge",
+    "tv2 norge": "tv2_norge",
+    "go3_baltics": "go3_baltics",
+    "go3 (baltics)": "go3_baltics",
+    "kyivstar_ukraine": "kyivstar_ukraine",
+    "kyivstar (ukraine)": "kyivstar_ukraine",
+    "streamz_belgium": "streamz_belgium",
+    "streamz (belgium)": "streamz_belgium",
+    "bein_middle_east": "bein_middle_east",
+    "bein (middle east)": "bein_middle_east",
+    "iprima_czech_republic": "iprima_czech_republic",
+    "iprima (czech republic)": "iprima_czech_republic",
+    "foxtel_australia": "foxtel_australia",
+    "foxtel (australia)": "foxtel_australia",
+    "iroko_nigeria": "iroko_nigeria",
+    "iroko (nigeria)": "iroko_nigeria"
+  },
+  "bfd_tracked": [
+    "netflix",
+    "amazon_prime_video",
+    "disney_plus",
+    "max_hbo",
+    "paramount_plus",
+    "hulu",
+    "peacock",
+    "apple_tv_plus",
+    "curiositystream",
+    "espn_plus",
+    "dazn",
+    "starz",
+    "crunchyroll",
+    "mubi",
+    "amc_plus",
+    "discovery_plus",
+    "rtl_plus",
+    "viaplay",
+    "britbox",
+    "crave",
+    "movistar_plus",
+    "starzplay",
+    "now_tv",
+    "ocs",
+    "joyn",
+    "canal_plus",
+    "shudder",
+    "stan",
+    "timvision",
+    "sling_tv",
+    "fubotv",
+    "skyshowtime",
+    "mediaset",
+    "videoland",
+    "binge",
+    "kayo_sports",
+    "polsat",
+    "itv",
+    "player",
+    "tv_2_denmark",
+    "tv4_sweden",
+    "wow_germany",
+    "cda_poland",
+    "megogo_ukraine",
+    "atresmedia_spain",
+    "voyo_czech/slovakia",
+    "tv2_norge",
+    "go3_baltics",
+    "kyivstar_ukraine",
+    "streamz_belgium",
+    "iprima_czech_republic",
+    "foxtel_australia"
+  ]
+}

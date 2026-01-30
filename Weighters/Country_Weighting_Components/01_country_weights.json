@@ -1,0 +1,212 @@
+{
+  "_metadata": {
+    "component": "country_weights",
+    "version": "1.01",
+    "created": "2026-01-20",
+    "schema_alignment": "SCHEMA_V25.00.json - countries_22",
+    "total_weight": 100.0,
+    "usage": "country_views = total_views * (weight_percent / 100)"
+  },
+  "countries": {
+    "us": {
+      "country_name": "United States",
+      "iso_alpha2": "US",
+      "iso_alpha3": "USA",
+      "region": "north_america",
+      "weight_percent": 36.0,
+      "confidence": "high"
+    },
+    "cn": {
+      "country_name": "China",
+      "iso_alpha2": "CN",
+      "iso_alpha3": "CHN",
+      "region": "asia_pacific",
+      "weight_percent": 12.0,
+      "confidence": "high"
+    },
+    "in": {
+      "country_name": "India",
+      "iso_alpha2": "IN",
+      "iso_alpha3": "IND",
+      "region": "asia_pacific",
+      "weight_percent": 8.0,
+      "confidence": "medium"
+    },
+    "gb": {
+      "country_name": "United Kingdom",
+      "iso_alpha2": "GB",
+      "iso_alpha3": "GBR",
+      "region": "europe",
+      "weight_percent": 6.0,
+      "confidence": "high"
+    },
+    "br": {
+      "country_name": "Brazil",
+      "iso_alpha2": "BR",
+      "iso_alpha3": "BRA",
+      "region": "latin_america",
+      "weight_percent": 5.0,
+      "confidence": "medium"
+    },
+    "de": {
+      "country_name": "Germany",
+      "iso_alpha2": "DE",
+      "iso_alpha3": "DEU",
+      "region": "europe",
+      "weight_percent": 4.5,
+      "confidence": "medium"
+    },
+    "jp": {
+      "country_name": "Japan",
+      "iso_alpha2": "JP",
+      "iso_alpha3": "JPN",
+      "region": "asia_pacific",
+      "weight_percent": 4.0,
+      "confidence": "medium"
+    },
+    "fr": {
+      "country_name": "France",
+      "iso_alpha2": "FR",
+      "iso_alpha3": "FRA",
+      "region": "europe",
+      "weight_percent": 3.5,
+      "confidence": "medium"
+    },
+    "ca": {
+      "country_name": "Canada",
+      "iso_alpha2": "CA",
+      "iso_alpha3": "CAN",
+      "region": "north_america",
+      "weight_percent": 3.3,
+      "confidence": "medium"
+    },
+    "mx": {
+      "country_name": "Mexico",
+      "iso_alpha2": "MX",
+      "iso_alpha3": "MEX",
+      "region": "latin_america",
+      "weight_percent": 3.0,
+      "confidence": "medium"
+    },
+    "au": {
+      "country_name": "Australia",
+      "iso_alpha2": "AU",
+      "iso_alpha3": "AUS",
+      "region": "oceania",
+      "weight_percent": 2.5,
+      "confidence": "medium"
+    },
+    "es": {
+      "country_name": "Spain",
+      "iso_alpha2": "ES",
+      "iso_alpha3": "ESP",
+      "region": "europe",
+      "weight_percent": 2.0,
+      "confidence": "medium"
+    },
+    "it": {
+      "country_name": "Italy",
+      "iso_alpha2": "IT",
+      "iso_alpha3": "ITA",
+      "region": "europe",
+      "weight_percent": 2.0,
+      "confidence": "medium"
+    },
+    "kr": {
+      "country_name": "South Korea",
+      "iso_alpha2": "KR",
+      "iso_alpha3": "KOR",
+      "region": "asia_pacific",
+      "weight_percent": 1.8,
+      "confidence": "medium"
+    },
+    "ru": {
+      "country_name": "Russia",
+      "iso_alpha2": "RU",
+      "iso_alpha3": "RUS",
+      "region": "europe",
+      "weight_percent": 1.5,
+      "confidence": "low"
+    },
+    "tr": {
+      "country_name": "Turkey",
+      "iso_alpha2": "TR",
+      "iso_alpha3": "TUR",
+      "region": "europe",
+      "weight_percent": 1.2,
+      "confidence": "medium"
+    },
+    "nl": {
+      "country_name": "Netherlands",
+      "iso_alpha2": "NL",
+      "iso_alpha3": "NLD",
+      "region": "europe",
+      "weight_percent": 1.0,
+      "confidence": "medium"
+    },
+    "se": {
+      "country_name": "Sweden",
+      "iso_alpha2": "SE",
+      "iso_alpha3": "SWE",
+      "region": "europe",
+      "weight_percent": 0.7,
+      "confidence": "high"
+    },
+    "ie": {
+      "country_name": "Ireland",
+      "iso_alpha2": "IE",
+      "iso_alpha3": "IRL",
+      "region": "europe",
+      "weight_percent": 0.6,
+      "confidence": "medium"
+    },
+    "sg": {
+      "country_name": "Singapore",
+      "iso_alpha2": "SG",
+      "iso_alpha3": "SGP",
+      "region": "asia_pacific",
+      "weight_percent": 0.5,
+      "confidence": "medium"
+    },
+    "hk": {
+      "country_name": "Hong Kong",
+      "iso_alpha2": "HK",
+      "iso_alpha3": "HKG",
+      "region": "asia_pacific",
+      "weight_percent": 0.4,
+      "confidence": "medium"
+    },
+    "row": {
+      "country_name": "Rest of World",
+      "iso_alpha2": "ROW",
+      "iso_alpha3": "ROW",
+      "region": "mixed",
+      "weight_percent": 0.5,
+      "confidence": "low"
+    }
+  },
+  "weights_array": [
+    {"code": "us", "weight": 36.0},
+    {"code": "cn", "weight": 12.0},
+    {"code": "in", "weight": 8.0},
+    {"code": "gb", "weight": 6.0},
+    {"code": "br", "weight": 5.0},
+    {"code": "de", "weight": 4.5},
+    {"code": "jp", "weight": 4.0},
+    {"code": "fr", "weight": 3.5},
+    {"code": "ca", "weight": 3.3},
+    {"code": "mx", "weight": 3.0},
+    {"code": "au", "weight": 2.5},
+    {"code": "es", "weight": 2.0},
+    {"code": "it", "weight": 2.0},
+    {"code": "kr", "weight": 1.8},
+    {"code": "ru", "weight": 1.5},
+    {"code": "tr", "weight": 1.2},
+    {"code": "nl", "weight": 1.0},
+    {"code": "se", "weight": 0.7},
+    {"code": "ie", "weight": 0.6},
+    {"code": "sg", "weight": 0.5},
+    {"code": "hk", "weight": 0.4},
+    {"code": "row", "weight": 0.5}
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "source_file": "Streaming_Services_Global_with_Weighted_Index.csv",
+    "rows": 5,
+    "columns": [
+      "Rank",
+      "Company",
+      "Brand",
+      "Country",
+      "Type",
+      "Countries Available",
+      "Region Coverage Index",
+      "Continent-Weighted Index"
+    ],
+    "converted_date": "2026-01-12"
+  },
+  "data": [
+    {
+      "Rank": 1,
+      "Company": "Netflix",
+      "Brand": "Netflix",
+      "Country": "United States",
+      "Type": "SVOD",
+      "Countries Available": 192,
+      "Region Coverage Index": 1.0,
+      "Continent-Weighted Index": 0.9424083769633508
+    },
+    {
+      "Rank": 2,
+      "Company": "Amazon Prime",
+      "Brand": "Amazon Prime",
+      "Country": "United States",
+      "Type": "SVOD",
+      "Countries Available": 191,
+      "Region Coverage Index": 0.9947916666666666,
+      "Continent-Weighted Index": 0.8812500000000001
+    },
+    {
+      "Rank": 3,
+      "Company": "MUBI",
+      "Brand": "MUBI",
+      "Country": "United Kingdom",
+      "Type": "SVOD",
+      "Countries Available": 191,
+      "Region Coverage Index": 0.9947916666666666,
+      "Continent-Weighted Index": 1.0
+    },
+    {
+      "Rank": 4,
+      "Company": "Google",
+      "Brand": "Google",
+      "Country": "United States",
+      "Type": "TVOD",
+      "Countries Available": 112,
+      "Region Coverage Index": 0.5833333333333334,
+      "Continent-Weighted Index": 0.5130890052356022
+    },
+    {
+      "Rank": 5,
+      "Company": "iTunes",
+      "Brand": "iTunes",
+      "Country": "United States",
+      "Type": "TVOD",
+      "Countries Available": 102,
+      "Region Coverage Index": 0.53125,
+      "Continent-Weighted Index": 0.4380726439790576
+    }
+  ]
+}

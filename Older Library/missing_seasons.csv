@@ -1,0 +1,872 @@
+tmdb_id,actual_seasons,max_seasons,title,missing
+133713.0,1,59,60 Minutes,58
+11956.0,1,56,Sesame Street,55
+83775.0,3,55,University Challenge,52
+32321.0,1,47,Crime Time,46
+81687.0,3,47,Crime Time,44
+63468.0,1,41,The Challenge,40
+138788.0,1,39,48 Hours,38
+41262.0,1,39,48 Hours,38
+3670.0,1,37,Cops,36
+44137.0,1,36,Who Wants to Be a Millionaire?,35
+5990.0,1,36,Who Wants to Be a Millionaire?,35
+21124.0,6,38,The Amazing Race,32
+302789.0,2,34,Dateline,32
+58543.0,2,34,MTV Unplugged,32
+38609.0,1,31,The Daily Show,30
+236104.0,1,29,The First 48,28
+74729.0,1,29,The Bachelor,28
+112031.0,1,28,Robinson,27
+272741.0,1,28,Mahabharatham,27
+7038.0,6,33,Top Gear,27
+65733.0,1,27,Doraemon,26
+133855.0,5,28,Never Mind the Buzzcocks,23
+223749.0,9,29,The Bachelor,20
+57480.0,7,27,Om Nom Stories,20
+231950.0,9,28,Ninja Warrior,19
+58541.0,10,29,The Bachelor,19
+217558.0,1,19,Alice Nevers,18
+71795.0,1,19,Criminal Minds,18
+152386.0,12,29,The Bachelor,17
+55295.0,12,29,The Bachelor,17
+116854.0,1,17,Switch,16
+119564.0,1,17,Switch,16
+127515.0,1,17,Switch,16
+25493.0,2,18,The Biggest Loser,16
+77735.0,1,17,Switch,16
+82152.0,1,17,Switch,16
+106783.0,1,16,All My Children,15
+158907.0,1,16,Upin & Ipin: The Helping Heroes,15
+239934.0,1,16,All My Children,15
+44396.0,3,18,Bob the Builder,15
+218626.0,3,17,Switch,14
+21984.0,1,15,I've Got a Secret,14
+112930.0,1,14,Big Family,13
+136009.0,4,17,Blankety Blank,13
+16256.0,5,18,The Biggest Loser,13
+17505.0,5,18,The Biggest Loser,13
+21677.0,1,14,TV Burp,13
+271522.0,1,13,MeatEater,12
+128102.0,1,12,Birds of a Feather,11
+138594.0,1,12,Comedy Lab,11
+225119.0,1,12,Red Dwarf,11
+233336.0,1,12,Zeg 'ns Aaa,11
+286330.0,2,13,The Neighbourhood's Gate,11
+37759.0,3,14,Dallas,11
+293772.0,1,11,Cheers,10
+40859.0,1,11,Cheers,10
+111211.0,1,10,Sistas,9
+119308.0,1,10,Friends,9
+2029.0,1,10,Summer House,9
+216646.0,1,10,Friends,9
+297185.0,1,10,Friends,9
+46397.0,1,10,Hi-5,9
+64953.0,1,10,Minder,9
+83069.0,1,10,Murphy Brown,9
+90692.0,1,10,As Time Goes By,9
+110813.0,1,9,Secrets of War,8
+116009.0,1,9,Back to Field,8
+123345.0,39,47,Crime Time,8
+15717.0,1,9,Little House on the Prairie,8
+236356.0,1,9,Family Matters,8
+285037.0,1,9,Passions,8
+299341.0,1,9,Coach,8
+55841.0,1,9,Crime Stories,8
+60675.0,1,9,Tales of the Unexpected,8
+11757.0,1,8,The Shop,7
+203071.0,1,8,Chiquititas,7
+285755.0,1,8,Chiquititas,7
+30161.0,2,9,Family Matters,7
+38729.0,1,8,Love Thy Neighbour,7
+46694.0,1,8,Ironside,7
+58566.0,1,8,Chiquititas,7
+67277.0,1,8,Entourage,7
+72608.0,1,8,screenPLAY,7
+9784.0,2,9,Mutual of Omaha's Wild Kingdom,7
+126276.0,1,7,Hunter,6
+136402.0,1,7,Naagin,6
+154783.0,1,7,Hunter,6
+16270.0,1,7,Hunter,6
+18109.0,1,7,Melrose Place,6
+226011.0,1,7,Family Ties,6
+229381.0,1,7,The Clinic,6
+250912.0,1,7,To the Ends of the Earth,6
+28632.0,1,7,Cheyenne,6
+33862.0,1,7,To the Ends of the Earth,6
+39684.0,1,7,Prime Suspect,6
+56569.0,1,7,Candid Camera,6
+82035.0,1,7,Hunter,6
+87728.0,1,7,The Clinic,6
+93091.0,1,7,Cold Case,6
+97939.0,4,10,Doc Martin,6
+103190.0,1,6,Reno 911!,5
+113941.0,5,10,Hauptsache Kultur,5
+129318.0,1,6,Lost,5
+14432.0,2,7,American Gladiators,5
+204091.0,1,6,Catch! Teenieping,5
+204346.0,2,7,The Prince of Tennis,5
+223488.0,1,6,Dream On,5
+248478.0,1,6,The Saint,5
+261840.0,1,6,The Millionaire,5
+3690.0,8,13,Tyler Perry's House of Payne,5
+51051.0,1,6,For Better or Worse,5
+51817.0,5,10,Teenage Mutant Ninja Turtles,5
+62457.0,2,7,The Clinic,5
+68245.0,1,6,WWII Megaweapons,5
+74321.0,3,8,Will & Grace,5
+80514.0,1,6,Lost,5
+95614.0,1,6,"Yes, Dear",5
+104708.0,1,5,The Wind in the Willows,4
+111434.0,1,5,La promesa,4
+132399.0,1,5,See You Again,4
+133988.0,1,5,See You Again,4
+15516.0,1,5,Providence,4
+156317.0,3,7,La Boîte à secrets,4
+16374.0,1,5,Kojak,4
+196166.0,1,5,See You Again,4
+197945.0,3,7,Hunter,4
+207608.0,1,5,Bigg Boss Kannada,4
+213519.0,2,6,The Surreal Life,4
+217716.0,1,5,Angel,4
+225553.0,1,5,Gran hermano,4
+237363.0,1,5,Angel,4
+237814.0,1,5,Keep it in the Family,4
+24989.0,1,5,Invincible,4
+252868.0,1,5,Happy ever after,4
+252921.0,1,5,Happy ever after,4
+287948.0,1,5,Bigg Boss Kannada,4
+35220.0,1,5,Wapos Bay: The Series,4
+35272.0,1,5,Grace Under Fire,4
+40177.0,1,5,Elvira's Movie Macabre,4
+43146.0,1,5,X-Men,4
+46010.0,6,10,Evening Urgant,4
+56840.0,1,5,The Arsenio Hall Show,4
+65795.0,2,6,Bananas in Pyjamas,4
+67208.0,3,7,Robot Wars,4
+81197.0,3,7,Cold Case,4
+91035.0,1,5,See You Again,4
+103482.0,1,4,Ultimate Force,3
+111552.0,5,8,Night patrol,3
+121975.0,6,9,Breakfast with Champions,3
+135930.0,7,10,30 minuter,3
+146278.0,1,4,Jungle Beat,3
+15131.0,1,4,Kath & Kim,3
+15655.0,1,4,Knight Rider,3
+16202.0,3,6,The Electric Company,3
+18317.0,16,19,E:60,3
+201872.0,1,4,V.I.P.,3
+202329.0,11,14,Boonie Bears,3
+203398.0,1,4,Naked City,3
+209945.0,1,4,The Expert,3
+216813.0,1,4,Jungle Beat,3
+219321.0,1,4,The Sisters,3
+220803.0,2,5,A Melhor Amiga da Noiva,3
+221595.0,1,4,The sisters,3
+22553.0,1,4,Emily of New Moon,3
+239919.0,1,4,Weird or What?,3
+249890.0,1,4,Route 66,3
+255881.0,1,4,Maison Ikkoku,3
+256889.0,1,4,Life Goes On,3
+26705.0,1,4,Citizen Smith,3
+278449.0,1,4,The Way Home,3
+281423.0,1,4,Spillet,3
+293447.0,1,4,Sign2Win,3
+29588.0,2,5,Keep It In The Family,3
+298716.0,1,4,The Sisters,3
+302667.0,1,4,All Of Us,3
+31984.0,1,4,Coupling,3
+35338.0,15,18,La que se avecina,3
+38165.0,1,4,ThunderCats,3
+38657.0,46,49,Ridiculousness,3
+61225.0,1,4,Matador,3
+67834.0,11,14,Autopsy: The Last Hours of...,3
+71084.0,1,4,Warship,3
+71459.0,2,5,Ancient Mysteries,3
+73233.0,1,4,Saturday Night Live: Weekend Update Summer Edition,3
+74237.0,2,5,Rakshasa Street,3
+80850.0,7,10,Yakka Dee!,3
+83472.0,1,4,Chronicles of a Champion Golfer,3
+85632.0,2,5,Exatlon Hungary,3
+90003.0,1,4,Police Woman,3
+103200.0,3,5,Murphy's Law,2
+112794.0,1,3,Out of The Box,2
+115948.0,1,3,Close Your Eyes,2
+117135.0,5,7,Kærlighed hvor kragerne vender,2
+122632.0,1,3,Method,2
+125861.0,2,4,DBS Sparks,2
+129957.0,3,5,A Country Life for Half the Price with Kate Humble,2
+13534.0,1,3,Time,2
+137547.0,1,3,The Guardian,2
+18289.0,1,3,Between the Lines,2
+194945.0,1,3,Sister,2
+194972.0,1,3,Edicola Fiore,2
+201292.0,4,6,Scam Interceptors,2
+208038.0,1,3,wheel of fortune,2
+209607.0,1,3,Sister,2
+210155.0,1,3,Enclaves,2
+210713.0,1,3,Perícia Lab,2
+211089.0,3,5,Strange Tales of Tang Dynasty,2
+215639.0,1,3,Bored,2
+216435.0,1,3,The Guardian,2
+217650.0,11,13,"Dunaj, k vašim službám",2
+217908.0,3,5,The Tommy Tiernan Show,2
+224024.0,1,3,Max & the Midknights,2
+224221.0,1,3,Ana Cabrera Reports,2
+225029.0,1,3,Time,2
+229574.0,1,3,Smart Guy,2
+237418.0,1,3,The Lost World,2
+240909.0,2,4,La Casa de los Famosos Colombia,2
+241457.0,1,3,New Year's Eve Live: Nashville's Big Bash,2
+242605.0,1,3,Welke & Pastewka - Wiedersehen macht Freude,2
+242897.0,1,3,Between the Lines,2
+243764.0,1,3,Wheel of Fortune,2
+247735.0,1,3,Close Your Eyes,2
+254536.0,1,3,Space Patrol,2
+257153.0,1,3,Duet,2
+257864.0,1,3,American Dreams,2
+273644.0,1,3,Time,2
+276033.0,6,8,Love Thy Neighbour,2
+276231.0,1,3,Space Patrol,2
+278549.0,1,3,Yorkshire Air 999,2
+279610.0,2,4,Amazon Music Live,2
+279805.0,1,3,zero hour,2
+280059.0,1,3,Superhumans,2
+285320.0,1,3,A Ghost Story for Christmas,2
+285488.0,1,3,Klan,2
+293343.0,1,3,Wonder Woman,2
+294650.0,1,3,The Laughing Salesman,2
+295217.0,1,3,Västra gymnasiet,2
+29569.0,2,4,Warship,2
+298581.0,14,16,BriannaPlayz,2
+299640.0,3,5,Disventure Camp,2
+43964.0,1,3,Zero Hour,2
+44215.0,1,3,Very Important People,2
+66121.0,13,15,Hot oder Schrott: Die Allestester,2
+66645.0,2,4,Clandestino,2
+68885.0,1,3,ZAGURI,2
+71761.0,10,12,Taskmaster Sweden,2
+71856.0,1,3,Flip or Flop Vegas,2
+76417.0,1,3,Wheel of Fortune,2
+80855.0,1,3,Millennium,2
+80964.0,1,3,Time,2
+81240.0,4,6,Twirlywoos,2
+81502.0,1,3,The Story of Ming Lan,2
+87684.0,1,3,Shame,2
+90417.0,1,3,Euphoria,2
+92040.0,1,3,Flipping Virgins,2
+93548.0,3,5,Molly of Denali,2
+94250.0,1,3,The Adventures of Blinky Bill,2
+95557.0,3,5,INVINCIBLE,2
+95580.0,1,3,Biker Mice from Mars,2
+95926.0,8,10,Inspector Rex,2
+98271.0,8,10,ARTE Re:,2
+98739.0,1,3,MTV Nishedh,2
+100054.0,7,8,I Like to Watch,1
+100347.0,10,11,Celebrity IOU,1
+100554.0,6,7,Female Stand-up,1
+100913.0,2,3,AnnDroid,1
+102394.0,6,7,Celebrity Task Force,1
+102740.0,8,9,Cápák között,1
+103540.0,2,3,Percy Jackson and the Olympians,1
+103741.0,1,2,Love Designer,1
+103791.0,5,6,Taronga: Who's Who In The Zoo,1
+103972.0,6,7,Airport Brazil: Restricted Areas,1
+104236.0,2,3,Terra X - Welten-Saga,1
+104321.0,7,8,Jo færre jo bedre,1
+104598.0,1,2,In Therapy,1
+105550.0,2,3,Death to Spies,1
+106914.0,8,9,Die Carolin Kebekus Show,1
+107336.0,1,2,Power Trip: The Story of Energy,1
+107365.0,3,4,Bel-Air,1
+110110.0,1,2,Mask,1
+110233.0,1,2,How to Marry a Millionaire,1
+111412.0,1,2,Un bon moment,1
+111569.0,3,4,Andermans Zaken,1
+111851.0,5,6,Familien Lykke,1
+111953.0,8,9,Too Many Spirits,1
+112136.0,1,2,Η Φαμίλια,1
+112195.0,2,3,Εσύ... Στον Κόσμο σου,1
+112482.0,5,6,Ice Airport Alaska,1
+112556.0,14,15,Svenska fall,1
+112620.0,8,9,Ja for Fanø!,1
+112747.0,5,6,The Parisian Agency: Exclusive Properties,1
+112829.0,5,6,L'oeil du cyclone,1
+112933.0,6,7,RIDE ON TIME,1
+113085.0,6,7,History's Greatest Mysteries,1
+113132.0,5,6,Norge bak fasaden,1
+113207.0,5,6,Big Brother Célébrités,1
+113597.0,1,2,Injustice With Nancy Grace,1
+113660.0,5,6,"Sorry, I Didn't Know",1
+113890.0,5,6,Michael McIntyre's The Wheel,1
+114111.0,5,6,In de voetsporen van,1
+114455.0,13,14,Temptation Island Suomi,1
+114718.0,11,12,Cocomelon,1
+114823.0,2,3,12 Reči,1
+116392.0,1,2,Counter Space,1
+116518.0,3,4,Promis unter Palmen,1
+116785.0,5,6,El desafío,1
+117926.0,1,2,Paraíso,1
+118362.0,16,17,Veritasium,1
+118627.0,7,8,deep und deutlich,1
+119293.0,7,8,Das Gipfeltreffen,1
+119965.0,6,7,A New Life in the Sun: Where Are They Now?,1
+120954.0,3,4,Makari,1
+121062.0,2,3,Almania,1
+121241.0,1,2,The Girl from Oslo,1
+121798.0,15,16,Trucker Babes,1
+12309.0,2,3,It Takes a Thief,1
+124428.0,5,6,B&B Vol Liefde,1
+125410.0,3,4,Patrões Fora,1
+125506.0,3,4,Below Deck Down Under,1
+125792.0,6,7,Kurzstrecke mit Pierre M. Krause,1
+126116.0,2,3,Time,1
+126178.0,6,7,Weathered,1
+126645.0,6,7,Essential,1
+126824.0,4,5,The Patrick Star Show,1
+127133.0,1,2,Beach Around the World,1
+127365.0,7,8,O Dono do Lar,1
+127716.0,2,3,Trigger Point,1
+127865.0,1,2,The Chestnut Man,1
+128023.0,1,2,Jade Armor,1
+128822.0,4,5,The Office PL,1
+128904.0,3,4,Dark Winds,1
+130099.0,4,5,See You Again,1
+130464.0,2,3,Tell Me Lies,1
+131013.0,4,5,The Ms. Pat Show,1
+131049.0,2,3,Les Stroud's Wild Harvest,1
+131672.0,3,4,Face à face,1
+131906.0,2,3,Deeply,1
+133039.0,1,2,Homefront,1
+133688.0,4,5,No Poverty Land,1
+134133.0,4,5,Jenseits der Spree,1
+134317.0,7,8,Earth Odyssey with Dylan Dreyer,1
+135712.0,1,2,MTV Webbed,1
+135794.0,3,4,Life as Carlo,1
+135944.0,1,2,This Just In,1
+136275.0,4,5,The Madame Blanc Mysteries,1
+136311.0,2,3,Shrinking,1
+136342.0,1,2,Disney Twisted Wonderland: The Animation,1
+136463.0,1,2,My Mom's Penguins,1
+136562.0,1,2,Iconic Justice,1
+136624.0,2,3,Snapped: Behind Bars,1
+136915.0,5,6,Catch! Teenieping,1
+137042.0,1,2,The Invaders,1
+137453.0,4,5,LOL: Last One Laughing Brazil,1
+138017.0,4,5,Celebrity Yorkshire Auction House,1
+138108.0,2,3,Hidden Assets,1
+138395.0,2,3,Un Professore,1
+138399.0,1,2,3 Roses,1
+138987.0,2,3,Firebuds,1
+138993.0,4,5,Hard Knocks: In Season,1
+139168.0,4,5,Fabulous Beasts,1
+139421.0,4,5,Dra. Darci,1
+139492.0,4,5,Hope Street,1
+1433.0,21,22,American Dad!,1
+14385.0,1,2,Out of the Blue,1
+153312.0,3,4,Tulsa King,1
+153779.0,3,4,Killer Relationship with Faith Jenkins,1
+153858.0,3,4,Christmas Cruising with Susan Calman,1
+153870.0,4,5,Shark Tank India,1
+153989.0,4,5,16 ukers helvete,1
+154214.0,4,5,Ant & Dec's Limitless Win,1
+154404.0,3,4,Sergius Against Evil Spirits,1
+154509.0,8,9,Vrede op Aarde,1
+154770.0,4,5,Hello Saturday,1
+155780.0,2,3,Batwheels,1
+156127.0,3,4,Muster Dogs,1
+156228.0,3,4,True Crime Belgium,1
+157075.0,4,5,Celebrity Help! My House Is Haunted,1
+157139.0,6,7,Spacetime,1
+157747.0,3,4,Transformers: EarthSpark,1
+158756.0,4,5,Shoresy,1
+194768.0,1,2,Go Buster!,1
+195407.0,5,6,The Creature Cases,1
+196912.0,5,6,Be My Guest with Ina Garten,1
+197906.0,4,5,Infinity and Beyond,1
+198102.0,1,2,Hijack,1
+201030.0,2,3,Chernobyl: Zone of Exclusion,1
+201289.0,1,2,The Last Thing He Told Me,1
+201426.0,3,4,Caught in the Act: Unfaithful,1
+201834.0,1,2,ted,1
+201836.0,3,4,The Way Home,1
+202140.0,1,2,The Light in the Hall,1
+202208.0,1,2,The Artful Dodger,1
+202362.0,1,2,Sarah Kohr,1
+202382.0,1,2,The Fast History Of...,1
+202411.0,1,2,Monarch: Legacy of Monsters,1
+202555.0,1,2,Daredevil: Born Again,1
+203276.0,1,2,The Brigade,1
+203326.0,3,4,Come Dine with Me Mexico,1
+203531.0,2,3,Feludar Goyendagiri,1
+204092.0,1,2,Fangoria Chainsaw Awards,1
+20450.0,1,2,Witchblade,1
+204551.0,3,4,Trucking Heavy,1
+204658.0,1,2,Gangs of Puri,1
+205373.0,5,6,Road Wars,1
+205586.0,3,4,Das große Promi-Büßen,1
+205901.0,4,5,Beach Cottage Chronicles,1
+206593.0,6,7,Dateline: Unforgettable,1
+207668.0,1,2,The Legend of ShenLi,1
+207837.0,3,4,The Dirty D,1
+208569.0,3,4,Will Trent,1
+208919.0,1,2,Chasing the Undercurrent,1
+209363.0,4,5,2DEZIT,1
+209415.0,6,7,Sunday with Laura Kuenssberg,1
+209611.0,1,2,Celebrity Lingo,1
+209752.0,3,4,Celebrity Jeopardy!,1
+209851.0,1,2,Mammoth,1
+209936.0,4,5,Weird History Food,1
+21009.0,1,2,Colditz,1
+212122.0,1,2,"Tage, die es nicht gab",1
+212626.0,3,4,Acting Good,1
+212907.0,4,5,La promesa,1
+213357.0,2,3,The Football Academy,1
+214132.0,6,7,Customer Wars,1
+214453.0,3,4,Forsthaus Rampensau,1
+214461.0,4,5,The Travelling Auctioneers,1
+214462.0,5,6,The Tribute - Battle of the Bands,1
+214911.0,10,11,Pregnant at 16,1
+215072.0,1,2,A Shop for Killers,1
+215092.0,3,4,Alpha Males,1
+215115.0,1,2,Journey to the West,1
+215337.0,15,16,Takedown with Chris Hansen,1
+215455.0,4,5,Forensics: Catching the Killer,1
+216224.0,1,2,Kitchen Knife and Green Chili Pepper,1
+216247.0,5,6,CBS Mornings,1
+216601.0,3,4,Supertato,1
+216843.0,3,4,Ultraman New Generation Stars,1
+217745.0,3,4,LOL: Last One Laughing Quebec,1
+217815.0,3,4,"Make Love, Fake Love",1
+217898.0,2,3,Gólkirályság,1
+218532.0,2,3,Call my agent - Italy,1
+218729.0,1,2,Asbest,1
+219081.0,3,4,Robson Green's Weekend Escapes,1
+219282.0,3,4,Beau geste,1
+219360.0,3,4,Till Reiners' Happy Hour,1
+219707.0,2,3,My Music with Rhiannon Giddens,1
+219735.0,2,3,Sister,1
+219974.0,1,2,Mask,1
+220051.0,2,3,Bestemming X,1
+220152.0,6,7,Corrida das Blogueiras,1
+220717.0,4,5,Magical Japanese,1
+220724.0,3,4,Style Theory,1
+220969.0,12,13,Belve,1
+221523.0,10,11,Celebrity Catchphrase,1
+223270.0,15,16,Handwerkskunst!,1
+223393.0,2,3,Changing Ends,1
+223432.0,3,4,Dag & Nacht,1
+223663.0,2,3,King of Collectibles: The Goldin Touch,1
+224330.0,2,3,Stranded with My Mother-in-Law,1
+225351.0,1,2,Missing: Dead or Alive?,1
+225458.0,2,3,The Ravages of Time,1
+225780.0,1,2,Deadloch,1
+225964.0,2,3,Ibn-i Sina: The Young Genius,1
+225968.0,2,3,Green Sea: Millenium,1
+226045.0,1,2,The Great Ruler,1
+226544.0,1,2,Iliza's Locals,1
+226687.0,3,4,All Elite Wrestling: Collision,1
+226878.0,2,3,Love Transit,1
+227521.0,2,3,The UnBelievable with Dan Aykroyd,1
+227669.0,1,2,Bloody Bites,1
+228656.0,2,3,Out of the Box,1
+228669.0,1,2,Disney Junior Ariel,1
+229534.0,7,8,Rembob'Ina,1
+22980.0,22,23,Watch What Happens Live with Andy Cohen,1
+231045.0,1,2,Paraíso Blanco,1
+231386.0,1,2,Mysteries of the Ancient World,1
+231394.0,1,2,Tales of the Teenage Mutant Ninja Turtles,1
+231620.0,3,4,Natural High,1
+231824.0,1,2,"Mother, May I Murder?",1
+232429.0,7,8,Project Fear,1
+232435.0,2,3,Mathis Court With Judge Mathis,1
+232436.0,2,3,Justice for the People with Judge Milian,1
+233779.0,1,2,Mystery Lane,1
+234230.0,2,3,Celebrity Race Across the World,1
+234300.0,1,2,The Black Cloud,1
+234337.0,3,4,Die Landarztpraxis,1
+234372.0,5,6,Piquantes !,1
+234382.0,1,2,SuperIvanovs,1
+234773.0,2,3,Alan Carr's Picture Slam,1
+234955.0,1,2,Groapa,1
+235389.0,1,2,Re:Monster,1
+235974.0,1,2,Culte,1
+236182.0,2,3,Amazing Race Finland,1
+236445.0,5,6,Campus Beats,1
+236561.0,1,2,Adventure Gold Diggers,1
+236572.0,2,3,The Good Ship Murder,1
+236817.0,1,2,Neue Geschichten vom Pumuckl,1
+237247.0,1,2,Oxen,1
+237797.0,1,2,Karlas fantalastiske klasse,1
+237938.0,2,3,Ms. Pat Settles It,1
+238296.0,1,2,Outlaws,1
+238892.0,1,2,I Parry Everything,1
+239028.0,2,3,Happy Friends,1
+239148.0,1,2,The Magic District,1
+239172.0,2,3,Mom will be against it,1
+239236.0,2,3,Lege kommt auf den Geschmack,1
+239271.0,1,2,BravoCon Live with Andy Cohen!,1
+239275.0,2,3,Dossier Jarak,1
+239870.0,5,6,Keep Running Special Seasons,1
+239933.0,2,3,Vinnie Jones in the Country,1
+240005.0,3,4,Op My Eish!,1
+240131.0,2,3,Les plus belles comptines d'Okoo,1
+240169.0,1,2,Die Unfallklinik,1
+240444.0,8,9,Without A Recipe,1
+240735.0,2,3,Very Important People,1
+240932.0,2,3,Wild Cards,1
+241103.0,1,2,Cœur vintage,1
+241337.0,1,2,Daddy Issues,1
+241373.0,2,3,The Manny,1
+241576.0,1,2,Had I Not Seen the Sun,1
+241609.0,1,2,Your Friends & Neighbors,1
+241728.0,19,20,Sohvaperunat,1
+241918.0,1,2,Fading Gigolo,1
+242008.0,1,2,Marbella,1
+242195.0,1,2,Draw With Will,1
+242267.0,2,3,Wheel of Fortune,1
+242303.0,5,6,Onnela,1
+242417.0,2,3,Building Outside the Lines,1
+242429.0,2,3,Celebrity Escape to the Country,1
+242476.0,2,3,The Traitors: Uncloaked,1
+242616.0,2,3,"The Floor, à la conquête du sol",1
+242894.0,2,3,Lakay nou,1
+242939.0,2,3,School of Champions,1
+242976.0,16,17,Switch,1
+243092.0,1,2,Open to It,1
+243117.0,2,3,"Plus belle la vie, encore plus belle",1
+243126.0,1,2,Bert and Ernie's Great Adventures,1
+243200.0,1,2,"Old Dog, New Tricks",1
+243518.0,3,4,Spillet,1
+243549.0,2,3,Reality Backpackers,1
+243596.0,2,3,Batalla de restaurantes,1
+2437.0,4,5,Pocoyo,1
+243924.0,1,2,Family Fortune,1
+244532.0,1,2,L’ultim Rumantsch,1
+245441.0,2,3,Veronika,1
+245475.0,2,3,Fuet,1
+245684.0,1,2,Culinary Class Wars,1
+246033.0,2,3,Changing Signs,1
+246929.0,1,2,Her Majesty,1
+247704.0,1,2,Red Eye,1
+247723.0,1,2,The Hunting Party,1
+247769.0,3,4,The Great Indian Kapil Show,1
+247805.0,3,4,Whenever Possible,1
+247990.0,2,3,Wildcard Kitchen,1
+248361.0,1,2,Beyond the Gates,1
+248835.0,1,2,Out of Order,1
+248949.0,1,2,Don't Hate Your House with the Property Brothers,1
+248960.0,2,3,Atasco,1
+248984.0,1,2,Unlocked: A Jail Experiment,1
+249348.0,7,8,Gloves Off,1
+249522.0,1,2,Beast Games,1
+250449.0,1,2,Martin Scorsese Presents: The Saints,1
+250767.0,1,2,Bojhena Se Bojhena,1
+250950.0,2,3,Signature Dish,1
+251643.0,2,3,Bestemming X,1
+252019.0,1,2,World's Most Dangerous Prisoners,1
+252119.0,1,2,Secrets in the Sand,1
+252193.0,1,2,Last Samurai Standing,1
+252395.0,6,7,Shakshuka,1
+252605.0,1,2,Geek Girl,1
+252747.0,1,2,The Mothers of Penguins,1
+253030.0,1,2,Love Is Blind: Germany,1
+253410.0,1,2,Hollywood Squares,1
+253833.0,1,2,How to Ruin Love,1
+254442.0,1,2,Pop Culture Jeopardy!,1
+254552.0,1,2,Murder at the Motel,1
+254605.0,1,2,Een Keer Om Die Son,1
+254799.0,1,2,Are You Sure?!,1
+255120.0,3,4,TXQ FICTION,1
+255135.0,2,3,A Killer Makes a Call,1
+255206.0,1,2,Welt der Gewürze,1
+255351.0,1,2,Saint-Pierre,1
+256220.0,1,2,The Boyfriend,1
+256468.0,1,2,Curious Varvara,1
+256564.0,4,5,Congela,1
+257530.0,2,3,Laughter Chefs Unlimited Entertainment,1
+25758.0,1,2,Rags to Riches,1
+258312.0,1,2,Waiko,1
+258321.0,15,16,Jet Lag: The Game,1
+258427.0,1,2,Freedom at Midnight,1
+258731.0,2,3,In the Eye of the Storm,1
+258771.0,1,2,Ingebrigtsen: Born to Run,1
+258866.0,1,2,Dance Moms: A New Era,1
+258926.0,1,2,Tim Rex in Space,1
+259017.0,1,2,Oríllese a la Orilla,1
+259386.0,1,2,Champions: Full Gallop,1
+25955.0,19,20,Ranking the Stars,1
+260202.0,1,2,Full or Empty,1
+261009.0,1,2,Football Parents,1
+261298.0,1,2,Possibly the Greatest Alchemist of All Time,1
+261507.0,3,4,Have I Got News for You,1
+261557.0,1,2,SuperKitties: Su-Purr Adventures (Shorts),1
+261576.0,1,2,1000 Babies,1
+261615.0,2,3,Envious,1
+261625.0,1,2,Here Come the Irish,1
+261931.0,2,3,Single Bells,1
+262695.0,1,2,Vokteren,1
+262873.0,1,2,Pete Wicks: For Dogs’ Sake,1
+263208.0,2,3,Shame,1
+263226.0,1,2,Exploring the Unknown with Wang Yibo,1
+263689.0,1,2,Sins of the Father,1
+270487.0,1,2,I Left My A-Rank Party to Help My Former Students Reach the Dungeon Depths!,1
+271084.0,1,2,Tom & Lola,1
+271134.0,9,10,Hier Sit Die Manne,1
+272036.0,1,2,Katy Tur Reports,1
+272139.0,10,11,Velshi,1
+272193.0,1,2,The Beat: Weekend,1
+272429.0,1,2,The Office Movers,1
+272435.0,1,2,Reality Ranis of the Jungle,1
+273050.0,2,3,The Last Will,1
+273500.0,1,2,Northwoods Survival,1
+273671.0,1,2,Mojo Swoptops,1
+273705.0,1,2,"Hjälp, vi har köpt ett franskt ruckel!",1
+273801.0,1,2,"It's Florida, Man.",1
+274368.0,2,3,Morlock Motors - Big Deals im Westerwald,1
+274617.0,1,2,Le parloir,1
+274633.0,2,3,Interview With a Killer,1
+274671.0,1,2,The Beginning After the End,1
+274753.0,2,3,Smosh Cast,1
+274766.0,1,2,The Unreal,1
+275106.0,2,3,Expedition Files,1
+275144.0,1,2,Is It Cake? Holiday,1
+275223.0,1,2,The Last Woodsmen,1
+275303.0,2,3,Big Brother - Knossi Edition,1
+275312.0,1,2,¿Qué miras?,1
+275505.0,1,2,Jaakko Keso: This is America,1
+275636.0,1,2,Bachelor Czech Republic,1
+275715.0,1,2,I'm a Celebrity... Unpacked,1
+276080.0,1,2,Shiva,1
+276409.0,1,2,Hein,1
+276510.0,1,2,Tonnano,1
+277860.0,1,2,Wir sind die Burnetts,1
+277881.0,1,2,The Unaware Atelier Meister,1
+278292.0,11,12,Ensitreffit alttarilla,1
+278412.0,1,2,24 stjerners julekalender,1
+278538.0,1,2,Det Sorte Kageshow,1
+278631.0,3,4,La CQ: Nuevo ingreso,1
+278919.0,1,2,TRUE COLORS,1
+278939.0,2,3,Haffa,1
+279055.0,1,2,Boksen,1
+279379.0,1,2,The Curious Case of...,1
+279427.0,1,2,Border Guards,1
+279603.0,1,2,Patience,1
+279667.0,3,4,Face à face,1
+279796.0,1,2,Vie$ de rêve,1
+279901.0,1,2,Molly-Mae: Behind It All,1
+279914.0,2,3,Sľub,1
+280030.0,2,3,Gassal,1
+280774.0,2,3,Humoretaten,1
+280829.0,1,2,Pokoli rokonok,1
+280957.0,1,2,The Voice Kids Croatia,1
+280978.0,1,2,"falsch, aber anders lustig",1
+282124.0,1,2,Die Seenotretter,1
+282129.0,2,3,Power Couple Romania - La bine si la greu,1
+282229.0,2,3,Lubach,1
+282483.0,1,2,Jon blir bonde,1
+282776.0,1,2,Tafers Code,1
+282813.0,1,2,Celebrity Substitute,1
+282935.0,1,2,In therapy,1
+283160.0,1,2,HELLO HELLO HELLO Road to RuPaul's Drag Race Season 17,1
+283534.0,1,2,WWE EVOLVE,1
+283645.0,3,4,K-foodie meets J-foodie,1
+283647.0,2,3,Screwballs,1
+284358.0,1,2,Sixth Sense: City Tour,1
+285677.0,1,2,S:t Görans sjukhus,1
+285744.0,1,2,Border of Worlds,1
+286993.0,2,3,Con esa misma mirada,1
+288980.0,11,12,Unspeakable Plays,1
+289465.0,1,2,Mi fin de semana perfecto,1
+289485.0,1,2,WWE: Unreal,1
+290148.0,1,2,Formula E: DRIVER,1
+290330.0,2,3,Förrädarna - Gravkammaren,1
+290433.0,1,2,Two Percent,1
+290536.0,1,2,Adventure,1
+291440.0,1,2,Barbie Vlogs,1
+291904.0,1,2,The Wonderfully Weird World of Gumball,1
+292219.0,1,2,Bakemesterskapet junior,1
+292752.0,1,2,¡ALTO! Frontera,1
+293445.0,4,5,Sevier Heights,1
+293703.0,1,2,"Dr. Seuss's Red Fish, Blue Fish",1
+294240.0,1,2,First Copy,1
+295009.0,12,13,Hannes aan Huis,1
+295279.0,4,5,Heat Eaters,1
+295326.0,1,2,Nytt liv i gamle hus,1
+296126.0,1,2,RTL Tonight,1
+299679.0,1,2,Strobe Edge,1
+302101.0,1,2,1FW,1
+302322.0,1,2,My Secret Agent Husband 2,1
+31479.0,1,2,The Invisible Man,1
+31783.0,29,30,Worst Cooks in America,1
+31991.0,19,20,WWE NXT,1
+32836.0,19,20,Back Streets,1
+32978.0,1,2,Journey to the West,1
+33037.0,1,2,Journey to the West,1
+33901.0,12,13,Digging for Britain,1
+33982.0,8,9,MasterChef India,1
+3599.0,1,2,The Lineup,1
+36361.0,21,22,Ulice,1
+36392.0,34,35,Showder Klub,1
+37606.0,7,8,The Amazing World of Gumball,1
+37649.0,11,12,Top Chef Canada,1
+38183.0,10,11,After the First 48,1
+38618.0,1,2,Boomtown,1
+38622.0,1,2,James May's Road Trip,1
+39416.0,25,26,Geordie Shore,1
+39479.0,14,15,Off the Air,1
+39793.0,14,15,Call the Midwife,1
+4057.0,18,19,Criminal Minds,1
+41956.0,14,15,Death in Paradise,1
+43221.0,11,12,Finding Your Roots,1
+43982.0,6,7,Line of Duty,1
+44810.0,12,13,The Dumping Ground,1
+45472.0,3,4,Ushijima the Loan Shark,1
+45749.0,2,3,Larry King Now,1
+46080.0,7,8,Masha and the Bear,1
+46268.0,14,15,Moonshiners,1
+46504.0,12,13,MeatEater,1
+46707.0,14,15,WWE Main Event,1
+46788.0,1,2,Creature Comforts,1
+46923.0,9,10,Shetland,1
+46974.0,2,3,Max Steel,1
+51035.0,16,17,Mesternes mester,1
+53193.0,12,13,Hubert und Staller,1
+56559.0,15,16,Theatre of Darkness: Yamishibai,1
+57764.0,1,2,Haunted History,1
+58581.0,22,23,Antiques Road Trip,1
+59022.0,15,16,Die Chefin,1
+59941.0,13,14,The Tonight Show Starring Jimmy Fallon,1
+61511.0,12,13,Father Brown,1
+61581.0,11,12,Vanderpump Rules,1
+61780.0,26,27,De Slimste Mens,1
+61822.0,8,9,Mindfuck,1
+61833.0,16,17,Expedition Unknown,1
+62124.0,1,2,Family Feud,1
+62185.0,10,11,Southern Charm,1
+62481.0,41,42,Beat Bobby Flay,1
+62543.0,15,16,7 Little Johnstons,1
+62595.0,40,41,Guy's Grocery Games,1
+62806.0,1,2,Mask,1
+62957.0,18,19,Der Bergdoktor,1
+62974.0,28,29,8 Out of 10 Cats Does Countdown,1
+63706.0,33,34,The Last Leg,1
+63980.0,5,6,Camera Café,1
+64129.0,3,4,Sketch History,1
+64446.0,2,3,Method,1
+64503.0,12,13,Vai Que Cola,1
+65376.0,7,8,Grand Designs: House of the Year,1
+65642.0,1,2,Family Feud,1
+66349.0,1,2,My Amazing Boyfriend,1
+66922.0,10,11,Still Standing,1
+67235.0,4,5,Escape the Night,1
+67295.0,2,3,Never Ever Do This at Home!,1
+68073.0,9,10,The Loud House,1
+68207.0,20,21,Studio C,1
+68661.0,15,16,Chefi la cuțite,1
+69021.0,15,16,Cauchemar en cuisine avec Philippe Etchebest,1
+69358.0,8,9,For My Man,1
+69509.0,1,2,This Just In,1
+69720.0,9,10,Summer House,1
+69898.0,11,12,Maine Cabin Masters,1
+69949.0,9,10,A mi kis falunk,1
+70249.0,18,19,Evil Lives Here,1
+70923.0,4,5,Rakshasa Street,1
+71026.0,18,19,Super Wings,1
+71105.0,1,2,Ein Fall für TKKG,1
+71560.0,8,9,Plusminus,1
+71870.0,4,5,La Petite Histoire de France,1
+72230.0,9,10,Farmen Kjendis,1
+72793.0,9,10,Inside the Factory,1
+7299.0,1,2,The Strip,1
+73247.0,2,3,Japanese Style Originator,1
+73319.0,7,8,90 Day Fiancé: Before the 90 Days,1
+73320.0,12,13,American Monster,1
+7333.0,1,2,The Owl,1
+73693.0,14,15,Abandoned Engineering,1
+7388.0,7,8,Hollyoaks Later,1
+74121.0,1,2,Late Nite Eats,1
+7420.0,15,16,MTV Splitsvilla,1
+74284.0,15,16,Dateline: Secrets Uncovered,1
+74553.0,1,2,Jack of All Trades,1
+74561.0,10,11,Who's the Murderer,1
+74974.0,3,4,The Sisters,1
+75036.0,1,2,Game of Hunting,1
+75087.0,7,8,"Tiny House, Big Living",1
+75430.0,6,7,Ázsia Expressz,1
+76034.0,6,7,Love & Hip Hop Miami,1
+76178.0,5,6,My Next Guest Needs No Introduction with David Letterman,1
+76300.0,6,7,Love After Lockup,1
+76700.0,8,9,Cassandre,1
+76757.0,4,5,Golden Kamuy,1
+76791.0,6,7,Naagin,1
+76831.0,9,10,World's Most Evil Killers,1
+77068.0,1,2,Koombiyo,1
+77631.0,8,9,The Great Pottery Throw Down,1
+78834.0,5,6,Alexandra Ehle,1
+78889.0,11,12,Portrait Artist of the Year,1
+80157.0,1,2,Buying Blind,1
+80328.0,7,8,Mortimer & Whitehouse: Gone Fishing,1
+80605.0,20,21,Pékin Express,1
+80715.0,8,9,Firing Line with Margaret Hoover,1
+80761.0,19,20,Whatcha Packin',1
+81187.0,7,8,The Shop,1
+81329.0,7,8,Chronicles of the Sun,1
+81340.0,10,11,Investigação Criminal,1
+81780.0,5,6,The Columbus,1
+82117.0,8,9,MasterChef Türkiye,1
+82428.0,7,8,All American,1
+82497.0,3,4,JX Online 3: The Adventure of Shen Jianxin,1
+82549.0,7,8,SOKO Potsdam,1
+82781.0,2,3,Forbidden: Dying for Love,1
+82873.0,6,7,The Kelly Clarkson Show,1
+84007.0,5,6,Carl Weber's The Family Business,1
+85224.0,9,10,Britain's Most Evil Killers,1
+85552.0,2,3,Euphoria,1
+86092.0,9,10,The Beat with Ari Melber,1
+86225.0,7,8,Rob & Romesh Vs,1
+86714.0,7,8,Torpet Kjendis,1
+86845.0,9,10,Paranormal Caught on Camera,1
+87310.0,21,22,The Pit Stop,1
+87790.0,2,3,Teodore. Without the H,1
+88005.0,3,4,Ryan's Mystery Playdate: Level Up,1
+88126.0,7,8,Celebrity SAS: Who Dares Wins,1
+88384.0,5,6,Astrid et Raphaëlle,1
+88386.0,1,2,Jeremy Wade's Dark Waters,1
+88939.0,8,9,Back to Field,1
+89600.0,3,4,Educators,1
+90228.0,1,2,Dune: Prophecy,1
+90266.0,6,7,Press Your Luck,1
+90628.0,5,6,"Accident, Suicide or Murder",1
+91063.0,2,3,Pavilion,1
+91183.0,9,10,Body Cam,1
+91371.0,7,8,The UnXplained,1
+91555.0,7,8,All Elite Wrestling: Dynamite,1
+91767.0,4,5,Peyton's Places,1
+91901.0,15,16,Mittendrin - Flughafen Frankfurt,1
+92256.0,1,2,"Yes, Prime Minister",1
+92301.0,5,6,The Last Cowboy,1
+93005.0,9,10,The Murder Tapes,1
+93198.0,1,2,Mask,1
+93437.0,7,8,Inside the Tower of London,1
+94009.0,12,13,90 Day Fiancé: Pillow Talk,1
+94038.0,5,6,Canada's Drag Race,1
+94521.0,6,7,Fixer to Fabulous,1
+94686.0,9,10,Tyler Perry's Sistas,1
+94785.0,10,11,Ready to Love,1
+94855.0,7,8,Dr. Driver,1
+94947.0,4,5,The Territory,1
+95612.0,2,3,Home for Christmas,1
+95676.0,8,9,La Isla de las Tentaciones,1
+96171.0,10,11,Alessandro Borghese - 4 Ristoranti,1
+96450.0,5,6,Miss Scarlet,1
+96529.0,2,3,"Moi, j'habite nulle part",1
+97076.0,3,4,Peče celá země,1
+97425.0,2,3,Kyojo,1
+97530.0,7,8,Dogs Behaving (Very) Badly,1
+97867.0,6,7,Family Feud Canada,1
+97952.0,1,2,BIFL: The Series,1
+98132.0,5,6,Qui veut être mon associé ?,1
+98410.0,7,8,1000-lb Sisters,1
+98874.0,1,2,The Great Ruler,1
+99060.0,3,4,Athleticus,1
+99125.0,3,4,Renegaded Archangel,1

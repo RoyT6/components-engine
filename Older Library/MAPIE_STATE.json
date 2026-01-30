@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "history": [
+    {
+      "iteration": 1,
+      "timestamp": "2026-01-13T14:00:52.632028",
+      "mape": 0.0007372220450429839,
+      "r2": 0.9999661003063549,
+      "scale_factor": 1.0,
+      "training_rows": 110774,
+      "features": 382
+    }
+  ],
+  "best_mape": 0.0007372220450429839,
+  "best_r2": 0.9999661003063549,
+  "learning_rate": 0.095,
+  "scale_factor": 1.0,
+  "feature_weights": {},
+  "created": "2026-01-13T13:59:46.156922",
+  "updated": "2026-01-13T14:00:52.632061"
+}

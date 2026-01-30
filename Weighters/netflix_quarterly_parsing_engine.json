@@ -1,0 +1,425 @@
+{
+  "_metadata": {
+    "name": "NETFLIX_6M_TO_QUARTERLY_PARSING_ENGINE",
+    "version": "1.0.0",
+    "created": "2026-01-21",
+    "purpose": "Parse Netflix 6-month global views reports into quarterly allocations using a comprehensive weighting lookup table",
+    "input_format": "Netflix 'What We Watched' 6-month reports (H1 Jan-Jun, H2 Jul-Dec)",
+    "output_format": "Quarterly views (Q1, Q2, Q3, Q4) by country and platform",
+    "algorithm_version": "ALGO-80",
+    "sources": [
+      "country_views_weighting_lookup_v1.01.json",
+      "country_viewership_weights_2025.json",
+      "component_Views_Viewed_Countrie weighting.json",
+      "component_weather_effects_on_views.json",
+      "component_platform_allocation_weights.json",
+      "component_streaming_financial_data_Q4_2025.json"
+    ]
+  },
+
+  "_report_schedule": {
+    "h1_report": {
+      "name": "What We Watched: January - June",
+      "coverage_period": "Q1 + Q2",
+      "release_timing": "Late August / Early September",
+      "quarters_covered": ["Q1", "Q2"]
+    },
+    "h2_report": {
+      "name": "What We Watched: July - December",
+      "coverage_period": "Q3 + Q4",
+      "release_timing": "Late February / Early March",
+      "quarters_covered": ["Q3", "Q4"]
+    }
+  },
+
+  "quarterly_allocation_weights": {
+    "_description": "Weights to split 6-month totals into quarterly estimates based on seasonality patterns",
+    "_methodology": "Derived from viewing seasonality, weather effects, holidays, and content release patterns",
+    "_total_validation": "H1 quarters (Q1+Q2) must sum to 1.0, H2 quarters (Q3+Q4) must sum to 1.0",
+
+    "H1_split": {
+      "_description": "How to split H1 (Jan-Jun) views between Q1 and Q2",
+      "Q1": {
+        "base_weight": 0.52,
+        "seasonality_reason": "Winter months drive higher viewing (Jan-Feb-Mar), post-holiday content drops",
+        "weather_boost": 0.03,
+        "notes": "Q1 typically 2-5% higher than Q2 due to winter indoor viewing"
+      },
+      "Q2": {
+        "base_weight": 0.48,
+        "seasonality_reason": "Spring months see decline (Apr-May-Jun), improving weather, outdoor activities",
+        "weather_reduction": -0.03,
+        "notes": "Q2 sees content drought before summer tentpoles"
+      },
+      "validation_sum": 1.0
+    },
+
+    "H2_split": {
+      "_description": "How to split H2 (Jul-Dec) views between Q3 and Q4",
+      "Q3": {
+        "base_weight": 0.46,
+        "seasonality_reason": "Summer months (Jul-Aug-Sep), vacation travel, outdoor activities",
+        "weather_reduction": -0.04,
+        "notes": "Q3 is typically lowest viewing quarter, summer slump"
+      },
+      "Q4": {
+        "base_weight": 0.54,
+        "seasonality_reason": "Fall/Holiday months (Oct-Nov-Dec), holiday season, winter begins",
+        "weather_boost": 0.04,
+        "notes": "Q4 is highest viewing quarter, major content releases, holiday binge-watching"
+      },
+      "validation_sum": 1.0
+    }
+  },
+
+  "quarterly_seasonality_modifiers": {
+    "_description": "Refined quarterly modifiers for year-over-year normalisation",
+    "_source": "country_views_weighting_lookup_v1.01.json + component_weather_effects_on_views.json",
+
+    "global_modifiers": {
+      "Q1": {
+        "modifier": 1.04,
+        "index_vs_average": 104,
+        "drivers": ["Winter viewing boost", "Post-holiday content", "Awards season"]
+      },
+      "Q2": {
+        "modifier": 0.94,
+        "index_vs_average": 94,
+        "drivers": ["Spring decline", "Outdoor activities", "Content drought"]
+      },
+      "Q3": {
+        "modifier": 0.98,
+        "index_vs_average": 98,
+        "drivers": ["Summer slump offset", "Vacation travel", "Back-to-school late Q3"]
+      },
+      "Q4": {
+        "modifier": 1.04,
+        "index_vs_average": 104,
+        "drivers": ["Holiday season peak", "Winter viewing", "Major tentpole releases"]
+      }
+    },
+
+    "half_yearly_modifiers": {
+      "H1": {
+        "modifier": 0.99,
+        "index_vs_average": 99,
+        "notes": "Slightly below annual average"
+      },
+      "H2": {
+        "modifier": 1.01,
+        "index_vs_average": 101,
+        "notes": "Slightly above annual average due to Q4 boost"
+      }
+    }
+  },
+
+  "country_weights": {
+    "_description": "Percentage distribution of global Netflix views by country",
+    "_total": 100.0,
+    "_source": "country_viewership_weights_2025.json + country_views_weighting_lookup_v1.01.json",
+
+    "weights": {
+      "US": {"weight_percent": 37.0, "region": "North_America", "netflix_available": true},
+      "CN": {"weight_percent": 12.5, "region": "Asia_Pacific", "netflix_available": false, "note": "Netflix blocked - redistribute to other APAC"},
+      "IN": {"weight_percent": 8.0, "region": "Asia_Pacific", "netflix_available": true},
+      "GB": {"weight_percent": 6.5, "region": "Europe", "netflix_available": true},
+      "BR": {"weight_percent": 5.0, "region": "Latin_America", "netflix_available": true},
+      "DE": {"weight_percent": 4.5, "region": "Europe", "netflix_available": true},
+      "JP": {"weight_percent": 4.0, "region": "Asia_Pacific", "netflix_available": true},
+      "FR": {"weight_percent": 3.5, "region": "Europe", "netflix_available": true},
+      "CA": {"weight_percent": 3.5, "region": "North_America", "netflix_available": true},
+      "MX": {"weight_percent": 3.0, "region": "Latin_America", "netflix_available": true},
+      "AU": {"weight_percent": 2.5, "region": "Oceania", "netflix_available": true},
+      "ES": {"weight_percent": 2.0, "region": "Europe", "netflix_available": true},
+      "IT": {"weight_percent": 2.0, "region": "Europe", "netflix_available": true},
+      "KR": {"weight_percent": 1.8, "region": "Asia_Pacific", "netflix_available": true},
+      "NL": {"weight_percent": 1.0, "region": "Europe", "netflix_available": true},
+      "SE": {"weight_percent": 0.7, "region": "Europe", "netflix_available": true},
+      "SG": {"weight_percent": 0.5, "region": "Asia_Pacific", "netflix_available": true},
+      "ROW": {"weight_percent": 2.0, "region": "Mixed", "netflix_available": true}
+    },
+
+    "netflix_adjusted_weights": {
+      "_description": "Weights adjusted for Netflix availability (China redistributed)",
+      "_methodology": "CN 12.5% redistributed proportionally to other Netflix-available countries",
+      "US": 42.3,
+      "IN": 9.1,
+      "GB": 7.4,
+      "BR": 5.7,
+      "DE": 5.1,
+      "JP": 4.6,
+      "FR": 4.0,
+      "CA": 4.0,
+      "MX": 3.4,
+      "AU": 2.9,
+      "ES": 2.3,
+      "IT": 2.3,
+      "KR": 2.1,
+      "NL": 1.1,
+      "SE": 0.8,
+      "SG": 0.6,
+      "ROW": 2.3
+    }
+  },
+
+  "regional_aggregates": {
+    "_description": "Regional totals for Netflix-available markets",
+    "North_America": {
+      "weight_percent": 46.3,
+      "countries": ["US", "CA"]
+    },
+    "Europe": {
+      "weight_percent": 23.0,
+      "countries": ["GB", "DE", "FR", "ES", "IT", "NL", "SE"]
+    },
+    "Asia_Pacific": {
+      "weight_percent": 16.4,
+      "countries": ["IN", "JP", "KR", "SG"],
+      "notes": "Excludes China where Netflix unavailable"
+    },
+    "Latin_America": {
+      "weight_percent": 9.1,
+      "countries": ["BR", "MX"]
+    },
+    "Rest_of_World": {
+      "weight_percent": 5.2,
+      "countries": ["AU", "ROW"]
+    }
+  },
+
+  "country_quarterly_modifiers": {
+    "_description": "Country-specific quarterly adjustments based on hemisphere and local factors",
+    "_source": "component_weather_effects_on_views.json",
+
+    "northern_hemisphere": {
+      "countries": ["US", "GB", "DE", "FR", "CA", "JP", "KR", "NL", "SE", "ES", "IT", "MX", "IN", "SG"],
+      "Q1_modifier": 1.05,
+      "Q2_modifier": 0.93,
+      "Q3_modifier": 0.97,
+      "Q4_modifier": 1.05
+    },
+
+    "southern_hemisphere": {
+      "countries": ["AU", "BR"],
+      "Q1_modifier": 0.95,
+      "Q2_modifier": 1.03,
+      "Q3_modifier": 1.05,
+      "Q4_modifier": 0.97,
+      "_note": "Seasons reversed - Q3 is winter in Southern Hemisphere"
+    },
+
+    "tropical_equatorial": {
+      "countries": ["SG", "IN_south"],
+      "Q1_modifier": 1.00,
+      "Q2_modifier": 0.98,
+      "Q3_modifier": 0.98,
+      "Q4_modifier": 1.04,
+      "_note": "Less seasonal variation, holiday effects still apply"
+    }
+  },
+
+  "content_origin_adjustments": {
+    "_description": "Adjustments for content origin affecting country allocation",
+    "_source": "international_content_exclusivity.json",
+
+    "K_content": {
+      "origin_country": "KR",
+      "content_types": ["K-Drama", "K-pop content"],
+      "boost_markets": {
+        "KR": 1.5,
+        "JP": 1.2,
+        "SG": 1.3,
+        "US": 1.1
+      }
+    },
+    "anime": {
+      "origin_country": "JP",
+      "content_types": ["anime"],
+      "boost_markets": {
+        "JP": 1.4,
+        "US": 1.2,
+        "BR": 1.15,
+        "MX": 1.15
+      }
+    },
+    "bollywood": {
+      "origin_country": "IN",
+      "content_types": ["Bollywood", "Indian regional"],
+      "boost_markets": {
+        "IN": 1.5,
+        "GB": 1.2,
+        "US": 1.05
+      }
+    },
+    "spanish_language": {
+      "origin_countries": ["ES", "MX", "AR", "CO"],
+      "content_types": ["Spanish drama", "telenovela"],
+      "boost_markets": {
+        "ES": 1.3,
+        "MX": 1.3,
+        "BR": 1.1,
+        "US": 1.1
+      }
+    }
+  },
+
+  "parsing_algorithm": {
+    "_description": "Step-by-step algorithm to parse Netflix 6-month report into quarterly views",
+
+    "step_1_input_validation": {
+      "action": "Validate Netflix 6-month report structure",
+      "expected_columns": ["title", "available_globally", "release_date", "hours_viewed"],
+      "output": "Validated dataframe with global views per title"
+    },
+
+    "step_2_identify_report_period": {
+      "action": "Determine if H1 (Jan-Jun) or H2 (Jul-Dec) report",
+      "logic": "Parse report filename or date range from metadata",
+      "output": "report_period = 'H1' or 'H2'"
+    },
+
+    "step_3_convert_hours_to_views": {
+      "action": "Convert Netflix hours_viewed to estimated views count",
+      "formula": "views = hours_viewed * 60 / avg_view_duration_min",
+      "avg_view_duration_min": 15,
+      "source": "component_WatchTime_to_Views_Config.json",
+      "output": "Estimated global views per title"
+    },
+
+    "step_4_split_to_quarters": {
+      "action": "Split 6-month global views into quarterly estimates",
+      "h1_logic": {
+        "Q1_views": "global_views * H1_split.Q1.base_weight",
+        "Q2_views": "global_views * H1_split.Q2.base_weight"
+      },
+      "h2_logic": {
+        "Q3_views": "global_views * H2_split.Q3.base_weight",
+        "Q4_views": "global_views * H2_split.Q4.base_weight"
+      },
+      "output": "Quarterly global views per title"
+    },
+
+    "step_5_allocate_to_countries": {
+      "action": "Distribute quarterly global views to countries",
+      "formula": "country_views = quarterly_global_views * (netflix_adjusted_weights[country] / 100)",
+      "apply_modifiers": "country_views *= country_quarterly_modifiers[country][quarter]",
+      "output": "Quarterly views per title per country"
+    },
+
+    "step_6_content_origin_adjustment": {
+      "action": "Apply content origin boosts for international content",
+      "condition": "If title matches content_origin_adjustments criteria",
+      "formula": "country_views *= content_origin_adjustments[type].boost_markets[country]",
+      "output": "Adjusted quarterly views per title per country"
+    },
+
+    "step_7_normalize_and_validate": {
+      "action": "Ensure country allocations sum to quarterly global total",
+      "validation": "sum(all_country_views) == quarterly_global_views",
+      "adjustment": "If off, proportionally scale to match total",
+      "output": "Validated quarterly views by country"
+    }
+  },
+
+  "lookup_table": {
+    "_description": "Quick lookup table for quarterly allocation factors",
+
+    "quarterly_split_from_H1": {
+      "Q1": 0.52,
+      "Q2": 0.48
+    },
+
+    "quarterly_split_from_H2": {
+      "Q3": 0.46,
+      "Q4": 0.54
+    },
+
+    "hours_to_views_divisor": 4,
+    "hours_to_views_formula": "views = hours_viewed / 4 (assuming 4 hours avg runtime gives 1 view)",
+
+    "country_allocation_percent": {
+      "US": 42.3,
+      "IN": 9.1,
+      "GB": 7.4,
+      "BR": 5.7,
+      "DE": 5.1,
+      "JP": 4.6,
+      "FR": 4.0,
+      "CA": 4.0,
+      "MX": 3.4,
+      "AU": 2.9,
+      "ES": 2.3,
+      "IT": 2.3,
+      "KR": 2.1,
+      "NL": 1.1,
+      "SE": 0.8,
+      "SG": 0.6,
+      "ROW": 2.3
+    },
+
+    "quarter_seasonality_index": {
+      "Q1": 104,
+      "Q2": 94,
+      "Q3": 98,
+      "Q4": 104
+    }
+  },
+
+  "python_implementation": {
+    "_description": "Python code to implement the parsing engine",
+
+    "imports": "import pandas as pd\nimport json\nfrom datetime import datetime",
+
+    "parse_netflix_6m_to_quarterly": "def parse_netflix_6m_to_quarterly(df, report_period, weights_config):\n    \"\"\"\n    Parse Netflix 6-month report into quarterly views by country.\n    \n    Args:\n        df: DataFrame with columns ['title', 'hours_viewed']\n        report_period: 'H1' (Jan-Jun) or 'H2' (Jul-Dec)\n        weights_config: Loaded from netflix_quarterly_parsing_engine.json\n    \n    Returns:\n        DataFrame with quarterly views by country\n    \"\"\"\n    # Step 1: Convert hours to views (4 hours = 1 view rough estimate)\n    df['global_views'] = df['hours_viewed'] / 4\n    \n    # Step 2: Get quarterly split weights\n    if report_period == 'H1':\n        q_splits = {'Q1': 0.52, 'Q2': 0.48}\n        quarters = ['Q1', 'Q2']\n    else:\n        q_splits = {'Q3': 0.46, 'Q4': 0.54}\n        quarters = ['Q3', 'Q4']\n    \n    # Step 3: Split to quarters\n    for q in quarters:\n        df[f'views_{q.lower()}_global'] = df['global_views'] * q_splits[q]\n    \n    # Step 4: Allocate to countries\n    country_weights = weights_config['lookup_table']['country_allocation_percent']\n    \n    for q in quarters:\n        for country, pct in country_weights.items():\n            col_name = f'views_{q.lower()}_{country.lower()}'\n            df[col_name] = df[f'views_{q.lower()}_global'] * (pct / 100)\n    \n    return df",
+
+    "get_quarterly_views_for_title": "def get_quarterly_views_for_title(title_hours, report_period, weights_config):\n    \"\"\"\n    Get quarterly views breakdown for a single title.\n    \n    Args:\n        title_hours: Hours viewed for the title in 6-month period\n        report_period: 'H1' or 'H2'\n        weights_config: Config dict\n    \n    Returns:\n        Dict with quarterly views by country\n    \"\"\"\n    global_views = title_hours / 4  # Convert hours to views\n    \n    if report_period == 'H1':\n        quarters = {\n            'Q1': global_views * 0.52,\n            'Q2': global_views * 0.48\n        }\n    else:\n        quarters = {\n            'Q3': global_views * 0.46,\n            'Q4': global_views * 0.54\n        }\n    \n    country_weights = weights_config['lookup_table']['country_allocation_percent']\n    \n    result = {}\n    for q, q_views in quarters.items():\n        result[q] = {}\n        result[q]['global'] = q_views\n        for country, pct in country_weights.items():\n            result[q][country] = q_views * (pct / 100)\n    \n    return result"
+  },
+
+  "usage_example": {
+    "scenario": "Parse Netflix H1 2025 report (100M hours for a title)",
+    "input": {
+      "title": "Example Show",
+      "hours_viewed": 100000000,
+      "report_period": "H1"
+    },
+    "calculation": {
+      "global_views": "100M hours / 4 = 25M views",
+      "Q1_global": "25M * 0.52 = 13M views",
+      "Q2_global": "25M * 0.48 = 12M views",
+      "Q1_US": "13M * 0.423 = 5.5M views",
+      "Q1_GB": "13M * 0.074 = 962K views",
+      "Q2_US": "12M * 0.423 = 5.08M views"
+    },
+    "output": {
+      "Q1": {
+        "global": 13000000,
+        "US": 5499000,
+        "IN": 1183000,
+        "GB": 962000,
+        "BR": 741000
+      },
+      "Q2": {
+        "global": 12000000,
+        "US": 5076000,
+        "IN": 1092000,
+        "GB": 888000,
+        "BR": 684000
+      }
+    }
+  },
+
+  "validation_rules": {
+    "rule_1": "H1 quarterly splits (Q1 + Q2) must equal 1.0 (0.52 + 0.48)",
+    "rule_2": "H2 quarterly splits (Q3 + Q4) must equal 1.0 (0.46 + 0.54)",
+    "rule_3": "Country allocation percentages must sum to 100%",
+    "rule_4": "Sum of country views for each quarter must equal quarterly global views",
+    "rule_5": "No negative view counts allowed"
+  },
+
+  "data_refresh_schedule": {
+    "weights_update": "Annually (Q1 of each year)",
+    "country_weights_update": "When Netflix reports regional subscriber changes",
+    "seasonal_modifiers_update": "Based on previous year actuals",
+    "next_refresh_due": "2027-01-01"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "source_file": "streaming_share_aug2025.csv",
+    "rows": 10,
+    "columns": [
+      "Service",
+      "Share (%)"
+    ],
+    "converted_date": "2026-01-12"
+  },
+  "data": [
+    {
+      "Service": "YouTube",
+      "Share (%)": 13.1
+    },
+    {
+      "Service": "Netflix",
+      "Share (%)": 8.7
+    },
+    {
+      "Service": "Disney",
+      "Share (%)": 4.6
+    },
+    {
+      "Service": "Prime Video",
+      "Share (%)": 3.9
+    },
+    {
+      "Service": "Roku Channel",
+      "Share (%)": 2.8
+    },
+    {
+      "Service": "Tubi",
+      "Share (%)": 2.2
+    },
+    {
+      "Service": "Paramount",
+      "Share (%)": 2.0
+    },
+    {
+      "Service": "Warner Bros. Discovery",
+      "Share (%)": 1.4
+    },
+    {
+      "Service": "Peacock",
+      "Share (%)": 1.4
+    },
+    {
+      "Service": "All others",
+      "Share (%)": 6.4
+    }
+  ]
+}

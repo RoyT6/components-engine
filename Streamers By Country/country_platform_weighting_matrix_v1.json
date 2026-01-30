@@ -1,0 +1,2154 @@
+{
+  "_metadata": {
+    "schema_version": "25.01",
+    "created": "2026-01-20",
+    "updated": "2026-01-21",
+    "description": "Country-by-Platform Views Weighting Matrix for ALGO 95.2 - 66 Streaming Platforms with Netflix Non-Global Title Support",
+    "total_countries": 22,
+    "total_platforms": 74,
+    "usage": "Apply platform weights within each country to split views by streaming platform",
+    "algorithm": "CRANBERRY/ALGO 95.2",
+    "source_data": [
+      "platform_subscribers_mau_2025.json",
+      "streaming_financial_data_Q4_2025.json",
+      "streaming_api_platform_availability.json",
+      "Top_Streaming_Apps_By_Country.json",
+      "Netflix Engagement Report H1 2025",
+      "Netflix Engagement Report H2 2025 (Netflix_2HY_25.xlsx)",
+      "JustWatch scraped data (41 countries)"
+    ],
+    "netflix_non_global_support": {
+      "enabled": true,
+      "alternatives_file": "../Weighters/netflix_non_global_alternatives.json",
+      "source_file": "Netflix_2HY_Views_Alt_Countries.xlsx",
+      "titles_count": 1471,
+      "countries_covered": 41,
+      "description": "For titles where Netflix does not have global rights, alternative streaming platforms are available per country"
+    },
+    "justwatch_country_codes": ["ae", "ar", "at", "au", "be", "br", "ca", "ch", "co", "cz", "de", "eg", "es", "fi", "fr", "gb", "gr", "hu", "id", "ie", "in", "it", "jp", "kr", "mx", "my", "no", "nz", "pe", "ph", "pl", "pt", "ro", "ru", "sa", "se", "sg", "tr", "tw", "us", "za"]
+  },
+  "country_weights": {
+    "US": {
+      "name": "United States",
+      "region": "North_America",
+      "global_weight_pct": 37.0
+    },
+    "CN": {
+      "name": "China",
+      "region": "APAC",
+      "global_weight_pct": 15.0
+    },
+    "IN": {
+      "name": "India",
+      "region": "APAC",
+      "global_weight_pct": 8.0
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "region": "EMEA",
+      "global_weight_pct": 6.5
+    },
+    "BR": {
+      "name": "Brazil",
+      "region": "LATAM",
+      "global_weight_pct": 5.0
+    },
+    "DE": {
+      "name": "Germany",
+      "region": "EMEA",
+      "global_weight_pct": 4.0
+    },
+    "JP": {
+      "name": "Japan",
+      "region": "APAC",
+      "global_weight_pct": 4.0
+    },
+    "FR": {
+      "name": "France",
+      "region": "EMEA",
+      "global_weight_pct": 3.5
+    },
+    "CA": {
+      "name": "Canada",
+      "region": "North_America",
+      "global_weight_pct": 3.0
+    },
+    "MX": {
+      "name": "Mexico",
+      "region": "LATAM",
+      "global_weight_pct": 2.5
+    },
+    "AU": {
+      "name": "Australia",
+      "region": "APAC",
+      "global_weight_pct": 2.0
+    },
+    "ES": {
+      "name": "Spain",
+      "region": "EMEA",
+      "global_weight_pct": 2.0
+    },
+    "IT": {
+      "name": "Italy",
+      "region": "EMEA",
+      "global_weight_pct": 1.5
+    },
+    "KR": {
+      "name": "South Korea",
+      "region": "APAC",
+      "global_weight_pct": 1.5
+    },
+    "NL": {
+      "name": "Netherlands",
+      "region": "EMEA",
+      "global_weight_pct": 1.0
+    },
+    "SE": {
+      "name": "Sweden",
+      "region": "EMEA",
+      "global_weight_pct": 0.5
+    },
+    "SG": {
+      "name": "Singapore",
+      "region": "APAC",
+      "global_weight_pct": 0.3
+    },
+    "HK": {
+      "name": "Hong Kong",
+      "region": "APAC",
+      "global_weight_pct": 0.3
+    },
+    "IE": {
+      "name": "Ireland",
+      "region": "EMEA",
+      "global_weight_pct": 0.2
+    },
+    "RU": {
+      "name": "Russia",
+      "region": "EMEA",
+      "global_weight_pct": 0.2
+    },
+    "TR": {
+      "name": "Turkey",
+      "region": "EMEA",
+      "global_weight_pct": 0.3
+    },
+    "ROW": {
+      "name": "Rest of World",
+      "region": "Global",
+      "global_weight_pct": 2.0
+    }
+  },
+  "platform_master": {
+    "netflix": {
+      "name": "Netflix",
+      "subscribers_m": 301.6,
+      "global_reach": 192,
+      "type": "SVOD"
+    },
+    "amazon_prime_video": {
+      "name": "Amazon Prime Video",
+      "subscribers_m": 200.0,
+      "global_reach": 191,
+      "type": "SVOD"
+    },
+    "disney_plus": {
+      "name": "Disney+",
+      "subscribers_m": 127.8,
+      "global_reach": 150,
+      "type": "SVOD"
+    },
+    "max_hbo": {
+      "name": "Max (HBO)",
+      "subscribers_m": 128.0,
+      "global_reach": 65,
+      "type": "SVOD"
+    },
+    "tencent_video": {
+      "name": "Tencent Video",
+      "subscribers_m": 117.0,
+      "global_reach": 3,
+      "type": "SVOD"
+    },
+    "iqiyi": {
+      "name": "iQIYI",
+      "subscribers_m": 101.1,
+      "global_reach": 20,
+      "type": "SVOD"
+    },
+    "paramount_plus": {
+      "name": "Paramount+",
+      "subscribers_m": 79.1,
+      "global_reach": 60,
+      "type": "SVOD"
+    },
+    "hulu": {
+      "name": "Hulu",
+      "subscribers_m": 55.5,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "peacock": {
+      "name": "Peacock",
+      "subscribers_m": 41.0,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "apple_tv_plus": {
+      "name": "Apple TV+",
+      "subscribers_m": 45.0,
+      "global_reach": 100,
+      "type": "SVOD"
+    },
+    "hotstar": {
+      "name": "Disney+ Hotstar",
+      "subscribers_m": 35.9,
+      "global_reach": 5,
+      "type": "SVOD"
+    },
+    "sonyliv": {
+      "name": "SonyLIV",
+      "subscribers_m": 33.3,
+      "global_reach": 5,
+      "type": "SVOD"
+    },
+    "curiositystream": {
+      "name": "CuriosityStream",
+      "subscribers_m": 25.0,
+      "global_reach": 175,
+      "type": "SVOD"
+    },
+    "espn_plus": {
+      "name": "ESPN+",
+      "subscribers_m": 24.1,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "dazn": {
+      "name": "DAZN",
+      "subscribers_m": 20.0,
+      "global_reach": 200,
+      "type": "SVOD"
+    },
+    "starz": {
+      "name": "Starz",
+      "subscribers_m": 15.9,
+      "global_reach": 60,
+      "type": "SVOD"
+    },
+    "crunchyroll": {
+      "name": "Crunchyroll",
+      "subscribers_m": 15.0,
+      "global_reach": 200,
+      "type": "SVOD"
+    },
+    "mubi": {
+      "name": "MUBI",
+      "subscribers_m": 12.0,
+      "global_reach": 191,
+      "type": "SVOD"
+    },
+    "viu": {
+      "name": "Viu",
+      "subscribers_m": 11.7,
+      "global_reach": 16,
+      "type": "AVOD"
+    },
+    "amc_plus": {
+      "name": "AMC+",
+      "subscribers_m": 11.6,
+      "global_reach": 10,
+      "type": "SVOD"
+    },
+    "jiocinema": {
+      "name": "JioCinema",
+      "subscribers_m": 10.0,
+      "global_reach": 2,
+      "type": "AVOD"
+    },
+    "kinopoisk": {
+      "name": "KinoPoisk",
+      "subscribers_m": 9.8,
+      "global_reach": 5,
+      "type": "SVOD"
+    },
+    "globoplay": {
+      "name": "Globoplay",
+      "subscribers_m": 8.0,
+      "global_reach": 3,
+      "type": "SVOD"
+    },
+    "discovery_plus": {
+      "name": "Discovery+",
+      "subscribers_m": 7.0,
+      "global_reach": 80,
+      "type": "SVOD"
+    },
+    "vix": {
+      "name": "ViX",
+      "subscribers_m": 7.0,
+      "global_reach": 20,
+      "type": "SVOD"
+    },
+    "rtl_plus": {
+      "name": "RTL+",
+      "subscribers_m": 6.8,
+      "global_reach": 5,
+      "type": "SVOD"
+    },
+    "zee5": {
+      "name": "Zee5",
+      "subscribers_m": 6.5,
+      "global_reach": 190,
+      "type": "SVOD"
+    },
+    "shahid": {
+      "name": "Shahid",
+      "subscribers_m": 5.0,
+      "global_reach": 20,
+      "type": "SVOD"
+    },
+    "eros_now": {
+      "name": "Eros Now",
+      "subscribers_m": 5.0,
+      "global_reach": 10,
+      "type": "SVOD"
+    },
+    "britbox": {
+      "name": "BritBox",
+      "subscribers_m": 4.0,
+      "global_reach": 4,
+      "type": "SVOD"
+    },
+    "youtube_premium": {
+      "name": "YouTube Premium",
+      "subscribers_m": 100.0,
+      "global_reach": 200,
+      "type": "SVOD"
+    },
+    "tubi": {
+      "name": "Tubi",
+      "subscribers_m": 80.0,
+      "global_reach": 10,
+      "type": "AVOD"
+    },
+    "pluto_tv": {
+      "name": "Pluto TV",
+      "subscribers_m": 80.0,
+      "global_reach": 35,
+      "type": "AVOD"
+    },
+    "roku_channel": {
+      "name": "Roku Channel",
+      "subscribers_m": 65.0,
+      "global_reach": 5,
+      "type": "AVOD"
+    },
+    "freevee": {
+      "name": "Freevee",
+      "subscribers_m": 50.0,
+      "global_reach": 5,
+      "type": "AVOD"
+    },
+    "plex": {
+      "name": "Plex",
+      "subscribers_m": 30.0,
+      "global_reach": 180,
+      "type": "AVOD"
+    },
+    "xumo": {
+      "name": "Xumo",
+      "subscribers_m": 25.0,
+      "global_reach": 10,
+      "type": "AVOD"
+    },
+    "sling_tv": {
+      "name": "Sling TV",
+      "subscribers_m": 2.1,
+      "global_reach": 1,
+      "type": "vMVPD"
+    },
+    "fubo_tv": {
+      "name": "FuboTV",
+      "subscribers_m": 1.5,
+      "global_reach": 3,
+      "type": "vMVPD"
+    },
+    "philo": {
+      "name": "Philo",
+      "subscribers_m": 0.8,
+      "global_reach": 1,
+      "type": "vMVPD"
+    },
+    "bbc_iplayer": {
+      "name": "BBC iPlayer",
+      "subscribers_m": 30.0,
+      "global_reach": 1,
+      "type": "BVOD"
+    },
+    "itvx": {
+      "name": "ITVX",
+      "subscribers_m": 25.0,
+      "global_reach": 1,
+      "type": "BVOD"
+    },
+    "channel_4": {
+      "name": "Channel 4",
+      "subscribers_m": 20.0,
+      "global_reach": 1,
+      "type": "BVOD"
+    },
+    "now_tv": {
+      "name": "NOW TV",
+      "subscribers_m": 2.5,
+      "global_reach": 5,
+      "type": "SVOD"
+    },
+    "sky_go": {
+      "name": "Sky Go",
+      "subscribers_m": 5.0,
+      "global_reach": 10,
+      "type": "SVOD"
+    },
+    "stan": {
+      "name": "Stan",
+      "subscribers_m": 3.0,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "binge": {
+      "name": "Binge",
+      "subscribers_m": 2.0,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "youku": {
+      "name": "Youku",
+      "subscribers_m": 80.0,
+      "global_reach": 3,
+      "type": "SVOD"
+    },
+    "bilibili": {
+      "name": "Bilibili",
+      "subscribers_m": 40.0,
+      "global_reach": 3,
+      "type": "SVOD"
+    },
+    "mango_tv": {
+      "name": "Mango TV",
+      "subscribers_m": 25.0,
+      "global_reach": 2,
+      "type": "SVOD"
+    },
+    "tver": {
+      "name": "TVer",
+      "subscribers_m": 25.0,
+      "global_reach": 1,
+      "type": "BVOD"
+    },
+    "u_next": {
+      "name": "U-NEXT",
+      "subscribers_m": 5.0,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "wavve": {
+      "name": "Wavve",
+      "subscribers_m": 4.0,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "watcha": {
+      "name": "Watcha",
+      "subscribers_m": 3.0,
+      "global_reach": 2,
+      "type": "SVOD"
+    },
+    "coupang_play": {
+      "name": "Coupang Play",
+      "subscribers_m": 5.0,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "tving": {
+      "name": "Tving",
+      "subscribers_m": 5.0,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "vidio": {
+      "name": "Vidio",
+      "subscribers_m": 4.0,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "canal_plus": {
+      "name": "Canal+",
+      "subscribers_m": 24.0,
+      "global_reach": 40,
+      "type": "SVOD"
+    },
+    "movistar_plus": {
+      "name": "Movistar+",
+      "subscribers_m": 4.0,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "orange_tv": {
+      "name": "Orange TV",
+      "subscribers_m": 3.0,
+      "global_reach": 5,
+      "type": "SVOD"
+    },
+    "tf1_plus": {
+      "name": "TF1+",
+      "subscribers_m": 10.0,
+      "global_reach": 1,
+      "type": "BVOD"
+    },
+    "arte": {
+      "name": "Arte",
+      "subscribers_m": 8.0,
+      "global_reach": 2,
+      "type": "BVOD"
+    },
+    "joyn": {
+      "name": "Joyn",
+      "subscribers_m": 5.0,
+      "global_reach": 1,
+      "type": "AVOD"
+    },
+    "videoland": {
+      "name": "Videoland",
+      "subscribers_m": 1.5,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "viaplay": {
+      "name": "Viaplay",
+      "subscribers_m": 6.5,
+      "global_reach": 10,
+      "type": "SVOD"
+    },
+    "claro_video": {
+      "name": "Claro Video",
+      "subscribers_m": 3.0,
+      "global_reach": 15,
+      "type": "SVOD"
+    },
+    "blim_tv": {
+      "name": "Blim TV",
+      "subscribers_m": 2.0,
+      "global_reach": 3,
+      "type": "SVOD"
+    },
+    "star_plus": {
+      "name": "Star+",
+      "subscribers_m": 15.0,
+      "global_reach": 20,
+      "type": "SVOD"
+    },
+    "directv_go": {
+      "name": "DirecTV Go",
+      "subscribers_m": 2.0,
+      "global_reach": 15,
+      "type": "SVOD"
+    },
+    "blutv": {
+      "name": "BluTV",
+      "subscribers_m": 2.0,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "gain": {
+      "name": "Gain",
+      "subscribers_m": 1.0,
+      "global_reach": 1,
+      "type": "SVOD"
+    },
+    "ivi": {
+      "name": "Ivi",
+      "subscribers_m": 5.0,
+      "global_reach": 3,
+      "type": "SVOD"
+    },
+    "okko": {
+      "name": "Okko",
+      "subscribers_m": 3.0,
+      "global_reach": 2,
+      "type": "SVOD"
+    },
+    "amediateka": {
+      "name": "Amediateka",
+      "subscribers_m": 2.0,
+      "global_reach": 2,
+      "type": "SVOD"
+    }
+  },
+  "country_platform_matrix": {
+    "US": {
+      "country_name": "United States",
+      "region": "North_America",
+      "platforms_available": 26,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 19.75,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 13.1,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 8.37,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "max_hbo": {
+          "weight_pct": 8.38,
+          "available": true,
+          "platform_name": "Max (HBO)",
+          "type": "SVOD"
+        },
+        "hulu": {
+          "weight_pct": 3.63,
+          "available": true,
+          "platform_name": "Hulu",
+          "type": "SVOD"
+        },
+        "peacock": {
+          "weight_pct": 2.69,
+          "available": true,
+          "platform_name": "Peacock",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 5.18,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 2.95,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "espn_plus": {
+          "weight_pct": 1.58,
+          "available": true,
+          "platform_name": "ESPN+",
+          "type": "SVOD"
+        },
+        "starz": {
+          "weight_pct": 1.04,
+          "available": true,
+          "platform_name": "Starz",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 0.98,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "amc_plus": {
+          "weight_pct": 0.76,
+          "available": true,
+          "platform_name": "AMC+",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.46,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        },
+        "tubi": {
+          "weight_pct": 5.24,
+          "available": true,
+          "platform_name": "Tubi",
+          "type": "AVOD"
+        },
+        "pluto_tv": {
+          "weight_pct": 5.24,
+          "available": true,
+          "platform_name": "Pluto TV",
+          "type": "AVOD"
+        },
+        "roku_channel": {
+          "weight_pct": 4.26,
+          "available": true,
+          "platform_name": "Roku Channel",
+          "type": "AVOD"
+        },
+        "curiositystream": {
+          "weight_pct": 1.64,
+          "available": true,
+          "platform_name": "CuriosityStream",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 0.79,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "britbox": {
+          "weight_pct": 0.26,
+          "available": true,
+          "platform_name": "BritBox",
+          "type": "SVOD"
+        },
+        "youtube_premium": {
+          "weight_pct": 6.55,
+          "available": true,
+          "platform_name": "YouTube Premium",
+          "type": "SVOD"
+        },
+        "freevee": {
+          "weight_pct": 3.27,
+          "available": true,
+          "platform_name": "Freevee",
+          "type": "AVOD"
+        },
+        "plex": {
+          "weight_pct": 1.96,
+          "available": true,
+          "platform_name": "Plex",
+          "type": "AVOD"
+        },
+        "xumo": {
+          "weight_pct": 1.64,
+          "available": true,
+          "platform_name": "Xumo",
+          "type": "AVOD"
+        },
+        "sling_tv": {
+          "weight_pct": 0.14,
+          "available": true,
+          "platform_name": "Sling TV",
+          "type": "vMVPD"
+        },
+        "fubo_tv": {
+          "weight_pct": 0.1,
+          "available": true,
+          "platform_name": "FuboTV",
+          "type": "vMVPD"
+        },
+        "philo": {
+          "weight_pct": 0.05,
+          "available": true,
+          "platform_name": "Philo",
+          "type": "vMVPD"
+        }
+      }
+    },
+    "CN": {
+      "country_name": "China",
+      "region": "APAC",
+      "platforms_available": 5,
+      "platform_weights": {
+        "tencent_video": {
+          "weight_pct": 32.22,
+          "available": true,
+          "platform_name": "Tencent Video",
+          "type": "SVOD"
+        },
+        "iqiyi": {
+          "weight_pct": 27.84,
+          "available": true,
+          "platform_name": "iQIYI",
+          "type": "SVOD"
+        },
+        "youku": {
+          "weight_pct": 22.03,
+          "available": true,
+          "platform_name": "Youku",
+          "type": "SVOD"
+        },
+        "bilibili": {
+          "weight_pct": 11.02,
+          "available": true,
+          "platform_name": "Bilibili",
+          "type": "SVOD"
+        },
+        "mango_tv": {
+          "weight_pct": 6.89,
+          "available": true,
+          "platform_name": "Mango TV",
+          "type": "SVOD"
+        }
+      }
+    },
+    "IN": {
+      "country_name": "India",
+      "region": "APAC",
+      "platforms_available": 13,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 37.2,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 24.67,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 15.76,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "hotstar": {
+          "weight_pct": 4.43,
+          "available": true,
+          "platform_name": "Disney+ Hotstar",
+          "type": "SVOD"
+        },
+        "sonyliv": {
+          "weight_pct": 4.11,
+          "available": true,
+          "platform_name": "SonyLIV",
+          "type": "SVOD"
+        },
+        "zee5": {
+          "weight_pct": 0.8,
+          "available": true,
+          "platform_name": "Zee5",
+          "type": "SVOD"
+        },
+        "jiocinema": {
+          "weight_pct": 1.23,
+          "available": true,
+          "platform_name": "JioCinema",
+          "type": "AVOD"
+        },
+        "viu": {
+          "weight_pct": 1.44,
+          "available": true,
+          "platform_name": "Viu",
+          "type": "AVOD"
+        },
+        "eros_now": {
+          "weight_pct": 0.62,
+          "available": true,
+          "platform_name": "Eros Now",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 5.55,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.48,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.85,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.86,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        }
+      }
+    },
+    "GB": {
+      "country_name": "United Kingdom",
+      "region": "EMEA",
+      "platforms_available": 17,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 27.24,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 18.07,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 11.54,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "max_hbo": {
+          "weight_pct": 11.56,
+          "available": true,
+          "platform_name": "Max (HBO)",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 7.15,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 4.07,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "bbc_iplayer": {
+          "weight_pct": 2.71,
+          "available": true,
+          "platform_name": "BBC iPlayer",
+          "type": "BVOD"
+        },
+        "itvx": {
+          "weight_pct": 2.26,
+          "available": true,
+          "platform_name": "ITVX",
+          "type": "BVOD"
+        },
+        "channel_4": {
+          "weight_pct": 1.81,
+          "available": true,
+          "platform_name": "Channel 4",
+          "type": "BVOD"
+        },
+        "now_tv": {
+          "weight_pct": 0.23,
+          "available": true,
+          "platform_name": "NOW TV",
+          "type": "SVOD"
+        },
+        "sky_go": {
+          "weight_pct": 0.45,
+          "available": true,
+          "platform_name": "Sky Go",
+          "type": "SVOD"
+        },
+        "britbox": {
+          "weight_pct": 0.36,
+          "available": true,
+          "platform_name": "BritBox",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.63,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.08,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.36,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "pluto_tv": {
+          "weight_pct": 7.23,
+          "available": true,
+          "platform_name": "Pluto TV",
+          "type": "AVOD"
+        },
+        "curiositystream": {
+          "weight_pct": 2.26,
+          "available": true,
+          "platform_name": "CuriosityStream",
+          "type": "SVOD"
+        }
+      }
+    },
+    "BR": {
+      "country_name": "Brazil",
+      "region": "LATAM",
+      "platforms_available": 13,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 29.53,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 19.58,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 12.51,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "max_hbo": {
+          "weight_pct": 12.53,
+          "available": true,
+          "platform_name": "Max (HBO)",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 7.74,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 4.41,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "globoplay": {
+          "weight_pct": 0.78,
+          "available": true,
+          "platform_name": "Globoplay",
+          "type": "SVOD"
+        },
+        "star_plus": {
+          "weight_pct": 1.47,
+          "available": true,
+          "platform_name": "Star+",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.47,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.69,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        },
+        "pluto_tv": {
+          "weight_pct": 7.83,
+          "available": true,
+          "platform_name": "Pluto TV",
+          "type": "AVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.17,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "claro_video": {
+          "weight_pct": 0.29,
+          "available": true,
+          "platform_name": "Claro Video",
+          "type": "SVOD"
+        }
+      }
+    },
+    "DE": {
+      "country_name": "Germany",
+      "region": "EMEA",
+      "platforms_available": 14,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 29.13,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 19.32,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 12.34,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "max_hbo": {
+          "weight_pct": 12.36,
+          "available": true,
+          "platform_name": "Max (HBO)",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 7.64,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 4.35,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "joyn": {
+          "weight_pct": 0.48,
+          "available": true,
+          "platform_name": "Joyn",
+          "type": "AVOD"
+        },
+        "rtl_plus": {
+          "weight_pct": 0.66,
+          "available": true,
+          "platform_name": "RTL+",
+          "type": "SVOD"
+        },
+        "arte": {
+          "weight_pct": 0.77,
+          "available": true,
+          "platform_name": "Arte",
+          "type": "BVOD"
+        },
+        "dazn": {
+          "weight_pct": 1.93,
+          "available": true,
+          "platform_name": "DAZN",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.16,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.45,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.68,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        },
+        "pluto_tv": {
+          "weight_pct": 7.73,
+          "available": true,
+          "platform_name": "Pluto TV",
+          "type": "AVOD"
+        }
+      }
+    },
+    "JP": {
+      "country_name": "Japan",
+      "region": "APAC",
+      "platforms_available": 9,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 40.13,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 26.61,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 17.01,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 5.99,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "tver": {
+          "weight_pct": 3.33,
+          "available": true,
+          "platform_name": "TVer",
+          "type": "BVOD"
+        },
+        "u_next": {
+          "weight_pct": 0.67,
+          "available": true,
+          "platform_name": "U-NEXT",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 2.0,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "dazn": {
+          "weight_pct": 2.66,
+          "available": true,
+          "platform_name": "DAZN",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.6,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        }
+      }
+    },
+    "FR": {
+      "country_name": "France",
+      "region": "EMEA",
+      "platforms_available": 13,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 31.4,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 20.82,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 13.31,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "max_hbo": {
+          "weight_pct": 13.33,
+          "available": true,
+          "platform_name": "Max (HBO)",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 8.24,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 4.69,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "canal_plus": {
+          "weight_pct": 2.5,
+          "available": true,
+          "platform_name": "Canal+",
+          "type": "SVOD"
+        },
+        "tf1_plus": {
+          "weight_pct": 1.04,
+          "available": true,
+          "platform_name": "TF1+",
+          "type": "BVOD"
+        },
+        "arte": {
+          "weight_pct": 0.83,
+          "available": true,
+          "platform_name": "Arte",
+          "type": "BVOD"
+        },
+        "orange_tv": {
+          "weight_pct": 0.31,
+          "available": true,
+          "platform_name": "Orange TV",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.25,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.56,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.73,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        }
+      }
+    },
+    "CA": {
+      "country_name": "Canada",
+      "region": "North_America",
+      "platforms_available": 10,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 34.61,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 22.95,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 14.66,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 9.08,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 5.16,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.72,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.8,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.38,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "britbox": {
+          "weight_pct": 0.46,
+          "available": true,
+          "platform_name": "BritBox",
+          "type": "SVOD"
+        },
+        "pluto_tv": {
+          "weight_pct": 9.18,
+          "available": true,
+          "platform_name": "Pluto TV",
+          "type": "AVOD"
+        }
+      }
+    },
+    "MX": {
+      "country_name": "Mexico",
+      "region": "LATAM",
+      "platforms_available": 12,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 30.05,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 19.93,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 12.74,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "max_hbo": {
+          "weight_pct": 12.76,
+          "available": true,
+          "platform_name": "Max (HBO)",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 7.88,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 4.48,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "star_plus": {
+          "weight_pct": 1.49,
+          "available": true,
+          "platform_name": "Star+",
+          "type": "SVOD"
+        },
+        "claro_video": {
+          "weight_pct": 0.3,
+          "available": true,
+          "platform_name": "Claro Video",
+          "type": "SVOD"
+        },
+        "blim_tv": {
+          "weight_pct": 0.2,
+          "available": true,
+          "platform_name": "Blim TV",
+          "type": "SVOD"
+        },
+        "vix": {
+          "weight_pct": 0.7,
+          "available": true,
+          "platform_name": "ViX",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.49,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "pluto_tv": {
+          "weight_pct": 7.97,
+          "available": true,
+          "platform_name": "Pluto TV",
+          "type": "AVOD"
+        }
+      }
+    },
+    "AU": {
+      "country_name": "Australia",
+      "region": "APAC",
+      "platforms_available": 11,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 37.87,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 25.11,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 16.05,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 9.93,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 5.65,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "stan": {
+          "weight_pct": 0.38,
+          "available": true,
+          "platform_name": "Stan",
+          "type": "SVOD"
+        },
+        "binge": {
+          "weight_pct": 0.25,
+          "available": true,
+          "platform_name": "Binge",
+          "type": "SVOD"
+        },
+        "britbox": {
+          "weight_pct": 0.5,
+          "available": true,
+          "platform_name": "BritBox",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.88,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.51,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.88,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        }
+      }
+    },
+    "ES": {
+      "country_name": "Spain",
+      "region": "EMEA",
+      "platforms_available": 12,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 29.58,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 19.62,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 12.54,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "max_hbo": {
+          "weight_pct": 12.56,
+          "available": true,
+          "platform_name": "Max (HBO)",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 7.76,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 4.41,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "movistar_plus": {
+          "weight_pct": 0.39,
+          "available": true,
+          "platform_name": "Movistar+",
+          "type": "SVOD"
+        },
+        "dazn": {
+          "weight_pct": 1.96,
+          "available": true,
+          "platform_name": "DAZN",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.18,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.47,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.69,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        },
+        "pluto_tv": {
+          "weight_pct": 7.85,
+          "available": true,
+          "platform_name": "Pluto TV",
+          "type": "AVOD"
+        }
+      }
+    },
+    "IT": {
+      "country_name": "Italy",
+      "region": "EMEA",
+      "platforms_available": 10,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 33.98,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 22.54,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 14.4,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 8.91,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 5.07,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "dazn": {
+          "weight_pct": 2.25,
+          "available": true,
+          "platform_name": "DAZN",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.35,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.69,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.79,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        },
+        "pluto_tv": {
+          "weight_pct": 9.01,
+          "available": true,
+          "platform_name": "Pluto TV",
+          "type": "AVOD"
+        }
+      }
+    },
+    "KR": {
+      "country_name": "South Korea",
+      "region": "APAC",
+      "platforms_available": 9,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 42.7,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 28.31,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 18.09,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 6.37,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "wavve": {
+          "weight_pct": 0.57,
+          "available": true,
+          "platform_name": "Wavve",
+          "type": "SVOD"
+        },
+        "watcha": {
+          "weight_pct": 0.42,
+          "available": true,
+          "platform_name": "Watcha",
+          "type": "SVOD"
+        },
+        "coupang_play": {
+          "weight_pct": 0.71,
+          "available": true,
+          "platform_name": "Coupang Play",
+          "type": "SVOD"
+        },
+        "tving": {
+          "weight_pct": 0.71,
+          "available": true,
+          "platform_name": "Tving",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 2.12,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        }
+      }
+    },
+    "NL": {
+      "country_name": "Netherlands",
+      "region": "EMEA",
+      "platforms_available": 10,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 32.89,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 21.81,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 13.94,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "max_hbo": {
+          "weight_pct": 13.96,
+          "available": true,
+          "platform_name": "Max (HBO)",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 8.63,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 4.91,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "videoland": {
+          "weight_pct": 0.16,
+          "available": true,
+          "platform_name": "Videoland",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.31,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.64,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.76,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        }
+      }
+    },
+    "SE": {
+      "country_name": "Sweden",
+      "region": "EMEA",
+      "platforms_available": 10,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 32.71,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 21.69,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 13.86,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "max_hbo": {
+          "weight_pct": 13.88,
+          "available": true,
+          "platform_name": "Max (HBO)",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 8.58,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 4.88,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "viaplay": {
+          "weight_pct": 0.7,
+          "available": true,
+          "platform_name": "Viaplay",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.3,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.63,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.76,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        }
+      }
+    },
+    "SG": {
+      "country_name": "Singapore",
+      "region": "APAC",
+      "platforms_available": 8,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 35.86,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 23.78,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 15.19,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "max_hbo": {
+          "weight_pct": 15.22,
+          "available": true,
+          "platform_name": "Max (HBO)",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 5.35,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "viu": {
+          "weight_pct": 1.39,
+          "available": true,
+          "platform_name": "Viu",
+          "type": "AVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.43,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 1.78,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        }
+      }
+    },
+    "HK": {
+      "country_name": "Hong Kong",
+      "region": "APAC",
+      "platforms_available": 6,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 43.2,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 28.65,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 18.31,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 6.45,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "viu": {
+          "weight_pct": 1.68,
+          "available": true,
+          "platform_name": "Viu",
+          "type": "AVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.72,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        }
+      }
+    },
+    "IE": {
+      "country_name": "Ireland",
+      "region": "EMEA",
+      "platforms_available": 9,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 38.72,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 25.67,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 16.41,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "paramount_plus": {
+          "weight_pct": 10.15,
+          "available": true,
+          "platform_name": "Paramount+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 5.78,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "now_tv": {
+          "weight_pct": 0.32,
+          "available": true,
+          "platform_name": "NOW TV",
+          "type": "SVOD"
+        },
+        "discovery_plus": {
+          "weight_pct": 0.9,
+          "available": true,
+          "platform_name": "Discovery+",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.54,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "britbox": {
+          "weight_pct": 0.51,
+          "available": true,
+          "platform_name": "BritBox",
+          "type": "SVOD"
+        }
+      }
+    },
+    "RU": {
+      "country_name": "Russia",
+      "region": "EMEA",
+      "platforms_available": 4,
+      "platform_weights": {
+        "kinopoisk": {
+          "weight_pct": 49.49,
+          "available": true,
+          "platform_name": "KinoPoisk",
+          "type": "SVOD"
+        },
+        "ivi": {
+          "weight_pct": 25.25,
+          "available": true,
+          "platform_name": "Ivi",
+          "type": "SVOD"
+        },
+        "okko": {
+          "weight_pct": 15.15,
+          "available": true,
+          "platform_name": "Okko",
+          "type": "SVOD"
+        },
+        "amediateka": {
+          "weight_pct": 10.1,
+          "available": true,
+          "platform_name": "Amediateka",
+          "type": "SVOD"
+        }
+      }
+    },
+    "TR": {
+      "country_name": "Turkey",
+      "region": "EMEA",
+      "platforms_available": 8,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 42.82,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 28.39,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 18.14,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 6.39,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "blutv": {
+          "weight_pct": 0.28,
+          "available": true,
+          "platform_name": "BluTV",
+          "type": "SVOD"
+        },
+        "gain": {
+          "weight_pct": 0.14,
+          "available": true,
+          "platform_name": "Gain",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.7,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 2.13,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        }
+      }
+    },
+    "ROW": {
+      "country_name": "Rest of World",
+      "region": "Global",
+      "platforms_available": 6,
+      "platform_weights": {
+        "netflix": {
+          "weight_pct": 43.0,
+          "available": true,
+          "platform_name": "Netflix",
+          "type": "SVOD"
+        },
+        "amazon_prime_video": {
+          "weight_pct": 28.51,
+          "available": true,
+          "platform_name": "Amazon Prime Video",
+          "type": "SVOD"
+        },
+        "disney_plus": {
+          "weight_pct": 18.22,
+          "available": true,
+          "platform_name": "Disney+",
+          "type": "SVOD"
+        },
+        "apple_tv_plus": {
+          "weight_pct": 6.42,
+          "available": true,
+          "platform_name": "Apple TV+",
+          "type": "SVOD"
+        },
+        "mubi": {
+          "weight_pct": 1.71,
+          "available": true,
+          "platform_name": "MUBI",
+          "type": "SVOD"
+        },
+        "crunchyroll": {
+          "weight_pct": 2.14,
+          "available": true,
+          "platform_name": "Crunchyroll",
+          "type": "SVOD"
+        }
+      }
+    }
+  }
+}

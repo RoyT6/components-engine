@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "compiled_date": "2026-01-29",
+    "sources": [
+      "Netflix What We Watched",
+      "Nielsen Streaming Top 10",
+      "Nielsen ARTEY Awards",
+      "Box Office Mojo",
+      "Variety",
+      "Hollywood Reporter",
+      "Statista",
+      "FlixPatrol"
+    ]
+  },
+  "netflix": {
+    "all_time_leaders": [
+      {
+        "title": "Squid Game",
+        "seasons": "all",
+        "hours_viewed": 5000000000,
+        "total_views": 265200000,
+        "period": "2021-2025",
+        "metric_type": "cumulative"
+      },
+      {
+        "title": "Stranger Things",
+        "seasons": "all",
+        "hours_viewed": 3000000000,
+        "total_views": 1200000000,
+        "period": "2016-2025",
+        "metric_type": "cumulative"
+      },
+      {
+        "title": "Squid Game S1",
+        "hours_viewed": 1650450000,
+        "total_views": 265200000,
+        "release_date": "2021-09-17"
+      },
+      {
+        "title": "Wednesday S1",
+        "hours_viewed": 1237150000,
+        "total_views": 252100000,
+        "release_date": "2022-11-23"
+      }
+    ],
+    "h1_2024": [
+      {"title": "Fool Me Once", "views": 108000000, "type": "series", "origin": "UK"},
+      {"title": "Young Sheldon", "views": 106000000, "type": "licensed", "seasons": 6},
+      {"title": "Baby Reindeer", "views": 88000000, "type": "series", "origin": "UK"},
+      {"title": "The Gentlemen", "views": 76000000, "type": "series", "origin": "UK"},
+      {"title": "One Day", "views": 39000000, "type": "series", "origin": "UK"}
+    ],
+    "h2_2024": {
+      "total_hours": 94000000000,
+      "yoy_change": 0.05,
+      "top_titles": [
+        {"title": "Squid Game S2", "views": 87000000, "days_available": 6, "type": "original"},
+        {"title": "Dr. Seuss' The Grinch", "views": 67000000, "type": "licensed_film"},
+        {"title": "Trolls Band Together", "views": 61000000, "type": "licensed_film"},
+        {"title": "That Christmas", "views": 60000000, "type": "original_film"},
+        {"title": "Sing", "views": 58000000, "type": "licensed_film"},
+        {"title": "Saving Bikini Bottom", "views": 56000000, "type": "original_film"},
+        {"title": "The Menendez Brothers", "views": 39000000, "type": "documentary"},
+        {"title": "American Murder: Laci Peterson", "views": 37000000, "type": "documentary"}
+      ]
+    },
+    "h1_2025": [
+      {"title": "WWE (all events)", "hours_viewed": 280000000, "type": "live_sports"},
+      {"title": "Zero Day", "views": 61000000, "type": "original"},
+      {"title": "American Primeval", "views": 47000000, "type": "original"}
+    ],
+    "h2_2025": [
+      {"title": "KPop Demon Hunters", "views": 482000000, "note": "Most watched of 2025"},
+      {"title": "Stranger Things S5", "views_week1": 59600000, "note": "2nd biggest premiere ever"}
+    ],
+    "opening_week_records": [
+      {"title": "Squid Game S2", "week1_views": 68000000, "date": "2024-12"},
+      {"title": "Stranger Things S5", "week1_views": 59600000, "date": "2025"},
+      {"title": "Wednesday S1", "week1_views": 50000000, "date": "2022-11"}
+    ]
+  },
+  "nielsen_streaming": {
+    "annual_totals": {
+      "2024": {"total_minutes": 12000000000000, "yoy_change": 0.10},
+      "streaming_share_of_tv": {
+        "2021-05": 0.26,
+        "2024-12": 0.43,
+        "2025-11": 0.467
+      }
+    },
+    "2024_top_programs_by_minutes": [
+      {"rank": 1, "title": "Bluey", "platform": "Disney+", "minutes": 55620000000},
+      {"rank": 2, "title": "Grey's Anatomy", "platform": "Hulu/Netflix", "minutes": 47850000000},
+      {"rank": 3, "title": "Family Guy", "platform": "Hulu", "minutes": 42440000000},
+      {"rank": 4, "title": "Bob's Burgers", "platform": "Hulu", "minutes": 36800000000},
+      {"rank": 5, "title": "NCIS", "platform": "Multi", "minutes": 35910000000}
+    ],
+    "2024_top_originals": [
+      {"title": "Bridgerton", "platform": "Netflix", "minutes": 21000000000},
+      {"title": "Love Is Blind", "platform": "Netflix", "minutes": 16500000000}
+    ],
+    "h1_2025": [
+      {"title": "Bluey", "platform": "Disney+", "minutes": 25000000000},
+      {"title": "1923", "platform": "Paramount+", "minutes": 8500000000},
+      {"title": "Landman", "platform": "Paramount+", "minutes": 7800000000},
+      {"title": "Moana 2", "platform": "Disney+", "minutes": 7200000000, "type": "film"},
+      {"title": "Despicable Me 4", "platform": "Netflix", "minutes": 6300000000, "type": "film"}
+    ],
+    "record_days": [
+      {"date": "2024-12-25", "minutes": 51000000000, "note": "All-time record"},
+      {"date": "2025-11-29", "minutes": 47600000000, "rank": 2},
+      {"date": "2025-11-27", "minutes": 103400000000, "note": "Thanksgiving total TV"}
+    ]
+  },
+  "disney_plus": {
+    "2024": [
+      {"title": "Bluey", "minutes": 55620000000, "source": "Nielsen"},
+      {"title": "Moana", "minutes": 13000000000, "note": "Most watched film 2024", "type": "film"},
+      {"title": "Percy Jackson", "minutes": 3000000000, "note": "Top D+ Original"}
+    ],
+    "2025": [
+      {"title": "Bluey", "rewatches": 26500000, "note": "Most watched series"},
+      {"title": "Moana 2", "rewatches": 80000000, "note": "Most watched film"}
+    ]
+  },
+  "amazon_prime_video": {
+    "platform_stats": {
+      "global_subscribers_2025": 167000000,
+      "us_viewers_2024": 164000000,
+      "ad_supported_monthly_viewers_2025": 130000000,
+      "us_market_share_q4_2024": 0.22
+    },
+    "top_content": [
+      {"title": "Fallout", "minutes": 2900000000, "period": "Q1 2024"},
+      {"title": "Thursday Night Football", "avg_viewers": 13200000, "period": "2024 season"},
+      {"title": "Reacher", "viewers": 17300000, "period": "2024-25 season"},
+      {"title": "The Bondsman", "viewers": 6000000, "period": "2024-25 season"}
+    ]
+  },
+  "paramount_plus": {
+    "platform_stats": {
+      "global_subscribers_2025": 80000000
+    },
+    "2024_25_season": [
+      {"title": "Landman", "viewers": 15800000, "overall_rank": 7},
+      {"title": "1923", "viewers": 11900000, "overall_rank": 19},
+      {"title": "MobLand", "viewers": 11000000, "overall_rank": 26},
+      {"title": "Tulsa King", "viewers": 8400000, "overall_rank": 50},
+      {"title": "Special Ops: Lioness", "viewers": 7800000, "overall_rank": 61}
+    ]
+  },
+  "peacock": {
+    "platform_stats": {
+      "subscribers_2025": 41000000,
+      "us_viewers_2023": 70700000,
+      "us_viewers_projected_2026": 80600000
+    }
+  },
+  "apple_tv_plus": {
+    "platform_stats": {
+      "paid_subscribers_2025": 25000000,
+      "us_viewers_2025": 45900000,
+      "us_viewers_2024": 44100000,
+      "yoy_growth": 0.0408
+    },
+    "top_shows": [
+      {"title": "Severance", "viewers": 6800000, "period": "2024-25 season"}
+    ]
+  },
+  "broadcast_tv": {
+    "2024_25_season_multiplatform": [
+      {"rank": 1, "title": "Squid Game", "platform": "Netflix", "viewers": 27100000},
+      {"rank": 2, "title": "Adolescence", "platform": "Netflix", "viewers": 19000000},
+      {"rank": 3, "title": "Tracker", "platform": "CBS", "viewers": 17400000},
+      {"rank": 4, "title": "Reacher", "platform": "Prime Video", "viewers": 17300000},
+      {"rank": 5, "title": "High Potential", "platform": "ABC", "viewers": 16100000},
+      {"rank": 6, "title": "Matlock", "platform": "CBS", "viewers": 16000000},
+      {"rank": 7, "title": "Landman", "platform": "Paramount+", "viewers": 15800000}
+    ],
+    "network_averages_2024_25": {
+      "CBS": 9100000,
+      "NBC": 7200000,
+      "ABC": 6900000,
+      "FOX": 4300000
+    },
+    "sports": [
+      {"program": "Sunday Night Football", "avg_viewers": 18900000, "with_streaming": 21600000, "network": "NBC"},
+      {"program": "Monday Night Football", "avg_viewers": 15000000, "network": "ABC/ESPN"},
+      {"program": "Saturday College Football", "avg_viewers": 7440000, "network": "ABC"}
+    ]
+  },
+  "live_events": {
+    "super_bowl": [
+      {
+        "year": 2025,
+        "game": "LIX",
+        "matchup": "Eagles vs Chiefs",
+        "avg_viewers": 127700000,
+        "peak_viewers": 137700000,
+        "halftime_viewers": 133500000,
+        "streaming_viewers": 13600000
+      },
+      {
+        "year": 2024,
+        "game": "LVIII",
+        "matchup": "Chiefs vs 49ers",
+        "avg_viewers": 123700000
+      }
+    ]
+  },
+  "box_office_2024": {
+    "domestic_total": 8604990784,
+    "domestic_tickets_sold": 760830308,
+    "top_films_worldwide": [
+      {"rank": 1, "title": "Inside Out 2", "worldwide_gross": 1699000000},
+      {"rank": 2, "title": "Moana 2", "worldwide_gross": 1059000000},
+      {"rank": 3, "title": "Deadpool & Wolverine", "worldwide_gross": 972000000},
+      {"rank": 4, "title": "Wicked", "worldwide_gross": 756000000},
+      {"rank": 5, "title": "Mufasa: The Lion King", "worldwide_gross": 723000000},
+      {"rank": 6, "title": "Dune: Part Two", "worldwide_gross": 715000000},
+      {"rank": 7, "title": "Godzilla x Kong", "worldwide_gross": 572000000},
+      {"rank": 8, "title": "Kung Fu Panda 4", "worldwide_gross": 548000000},
+      {"rank": 9, "title": "Sonic the Hedgehog 3", "worldwide_gross": 491000000},
+      {"rank": 10, "title": "Venom: The Last Dance", "worldwide_gross": 479000000},
+      {"rank": 11, "title": "Gladiator II", "worldwide_gross": 462000000},
+      {"rank": 12, "title": "Beetlejuice Beetlejuice", "worldwide_gross": 451000000}
+    ]
+  },
+  "chinese_platforms": {
+    "mau_september_2024": [
+      {"platform": "Youku", "mau": 443000000, "owner": "Alibaba"},
+      {"platform": "Tencent Video", "mau": 422000000, "owner": "Tencent"},
+      {"platform": "iQIYI", "mau": 413000000, "owner": "Baidu"},
+      {"platform": "Bilibili", "paying_users": 28100000, "avg_daily_minutes": 87}
+    ],
+    "additional_metrics": {
+      "tencent_video_households": 110000000,
+      "iqiyi_households": 102730000,
+      "youku_households": 91630000,
+      "iqiyi_q1_2023_daily_subs": 129000000,
+      "iqiyi_2023_revenue_usd": 4500000000
+    }
+  },
+  "correlation_proxies": [
+    {"source": "Google Search Volume", "correlation": 0.72, "access": "free"},
+    {"source": "YouTube Search Queries", "correlation": 0.74, "access": "free"},
+    {"source": "YouTube Trailer Views", "correlation": 0.86, "correlation_to": "box_office", "access": "free"},
+    {"source": "YouTube Engagement", "correlation": 0.58, "access": "free"},
+    {"source": "Wikipedia Activity", "correlation": "positive", "access": "free"},
+    {"source": "Social Engagement", "correlation": "2.5x_tune_in_lift", "access": "various"}
+  ]
+}

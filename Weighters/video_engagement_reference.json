@@ -1,0 +1,85 @@
+{
+  "title": "Video Engagement Metrics Reference Guide",
+  "description": "Guidelines for comparing views and watch time to measure viewer engagement",
+
+  "metrics": {
+    "average_view_duration": {
+      "definition": "Total Watch Time (in minutes) divided by Total Views",
+      "formula": "Average View Duration = Total Watch Time (min) / Total Views",
+      "example": {
+        "total_watch_time_minutes": 1000,
+        "total_views": 100,
+        "average_view_duration_minutes": 10
+      }
+    },
+    "views": {
+      "description": "Can be misleading as a 3-second view can count as a 'view' on some platforms",
+      "limitation": "A viewer might see a tiny portion of video and leave, still counting as a view"
+    },
+    "watch_time": {
+      "description": "Shows how long viewers are truly engaged and absorbing content",
+      "importance": "More valuable to platform algorithms for ranking and recommendations"
+    }
+  },
+
+  "target_engagement_rates": {
+    "short_videos": {
+      "duration_threshold": "under 5 minutes",
+      "target_percentage_watched": {
+        "min": 50,
+        "max": 70,
+        "unit": "percent"
+      }
+    },
+    "long_videos": {
+      "duration_threshold": "5 minutes or longer",
+      "target_percentage_watched": {
+        "min": 40,
+        "max": 60,
+        "unit": "percent"
+      }
+    }
+  },
+
+  "estimation_logic": {
+    "description": "Assumptions for estimating views based on watch time data",
+    "assumption": "Each country's daily viewing corresponds to watching content of some average video length",
+
+    "content_categories": [
+      {
+        "category": "Short-form",
+        "platforms": ["YouTube", "TikTok"],
+        "average_video_length_minutes": 5,
+        "expected_percentage_watched": 60,
+        "average_view_duration_minutes": 3.0
+      },
+      {
+        "category": "Long-form",
+        "platforms": ["TV episodes", "movies", "series"],
+        "average_video_length_minutes": 30,
+        "expected_percentage_watched": 50,
+        "average_view_duration_minutes": 15.0
+      }
+    ],
+
+    "model_selection": {
+      "chosen_model": "Long-form",
+      "reason": "Dataset represents television and streaming (predominantly long-form)",
+      "average_view_duration_used": 15,
+      "unit": "minutes per view"
+    },
+
+    "calculation": {
+      "new_column_name": "Estimated_Views_per_Person_Per_Day",
+      "formula": "Total_Min / 15",
+      "description": "Approximate number of long-form content views per person per day for each region"
+    }
+  },
+
+  "formulas": {
+    "binomial_expansion": {
+      "expression": "(1+x)^n = 1 + nx/1! + (n(n-1)x^2)/2! + ...",
+      "type": "Binomial series expansion"
+    }
+  }
+}
