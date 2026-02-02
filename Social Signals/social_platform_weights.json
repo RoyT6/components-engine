@@ -1,9 +1,11 @@
 {
   "_metadata": {
     "name": "FC_SOCIAL_PLATFORM_WEIGHTS",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "created": "2026-01-12",
-    "purpose": "Platform weights for multi-platform social signal aggregation - ALGO 80",
+    "updated": "2026-01-31",
+    "purpose": "Platform weights for multi-platform social signal aggregation - ALGO 95.66",
+    "nielsen_integration": "Nielsen July 2025 YouTube share (13.4%) integrated",
     "api_source": "instagram-statistics-api.p.rapidapi.com",
     "api_key_ref": "Views Training Data/ALL API KEYS UPDATED V20.pdf",
     "competitor_benchmark": "Parrot Analytics Demand Expressions"
