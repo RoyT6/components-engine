@@ -15,7 +15,7 @@ Data sources (priority order):
 
 Version: 1.01
 Created: 2026-01-15
-Updated: 2026-01-16 (GPU Enablement)
+Updated: 2026-02-02 (GPU Engine)
 Author: Framecore Inc
 
 USAGE (WSL GPU):

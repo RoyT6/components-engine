@@ -11,7 +11,7 @@ NO OTHER DIRECTORIES ARE TO BE USED.
 EXCLUDED:
 - Freckles/ (raw data archive - NOT USED)
 - BIG MESS/ (legacy archive - NOT USED)
-- GPU Enablement/ (runtime scripts only)
+- GPU Engine/ (runtime scripts only)
 - .claude/ (IDE config)
 - HTML/ (web interface)
 - latest/ (utilities)
@@ -119,10 +119,16 @@ CANONICAL_DIRECTORIES = {
         "engines": ["FC_ALGO_80"],
     },
     "schema": {
-        "path": "Schema",
+        "path": "Schema Engine",
         "description": "Column definitions and documentation",
         "required": True,
         "engines": ["ALL"],
+    },
+    "merge_engine": {
+        "path": "Merge Engine",
+        "description": "FlixPatrol merge, Season Lock, VBUS memory management",
+        "required": True,
+        "engines": ["MERGE_ENGINE", "SEASON_LOCK"],
     },
 }
 
@@ -130,7 +136,7 @@ CANONICAL_DIRECTORIES = {
 EXCLUDED_DIRECTORIES = [
     "Freckles",      # Raw data archive - NOT USED
     "BIG MESS",      # Legacy archive - NOT USED
-    "GPU Enablement", # Runtime scripts only
+    "GPU Engine",    # Runtime scripts only
     ".claude",       # IDE config
     "HTML",          # Web interface
     "latest",        # Utilities
